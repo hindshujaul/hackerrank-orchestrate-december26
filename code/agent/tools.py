@@ -333,7 +333,9 @@ class CaseTools:
 
 def _collect_ids(obj: Any) -> list[str]:
     """Pull record IDs out of a result so traces show which evidence was retrieved."""
-    keys = ("report_id", "delivery_id", "scope_id", "limit_id", "comparison_id", "segment_report_id", "ad_id", "source_id")
+    keys = ("report_id", "delivery_id", "scope_id", "limit_id", "comparison_id", "arm_id",
+            "segment_report_id", "ad_id", "source_id", "campaign_id", "case_id")
+    list_keys = ("delivery_ids", "scope_ids", "ad_ids")
     found: set[str] = set()
 
     def walk(o: Any) -> None:
@@ -341,6 +343,8 @@ def _collect_ids(obj: Any) -> list[str]:
             for k, v in o.items():
                 if k in keys and isinstance(v, str):
                     found.add(v)
+                elif k in list_keys and isinstance(v, list):
+                    found.update(x for x in v if isinstance(x, str))
                 walk(v)
         elif isinstance(o, list):
             for v in o:

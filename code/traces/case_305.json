@@ -1,0 +1,630 @@
+{
+ "case_id": "case_305",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "case_305"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "campaign_briefs/ikea.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_305",
+    "scope_1229",
+    "scope_1230"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_887",
+    "ad-limit_889",
+    "ad-limit_891",
+    "ad-limit_892",
+    "ad_212",
+    "ad_213",
+    "scope_1229"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_02",
+    "ad_212",
+    "ad_213",
+    "delivery_2166",
+    "delivery_2167",
+    "delivery_2168",
+    "outcome-report_4549",
+    "outcome-report_4550",
+    "outcome-report_4551",
+    "outcome-report_4552",
+    "outcome-report_4553",
+    "outcome-report_4554",
+    "outcome-report_5258",
+    "outcome-report_5259",
+    "scope_1229",
+    "scope_1230",
+    "secondary-report_2206",
+    "secondary-report_2207",
+    "secondary-report_2208"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_305",
+    "arm_01",
+    "arm_02",
+    "delivery_2166",
+    "delivery_2167"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "arm_01",
+      "delivery_ids": [
+       "delivery_2166"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2206"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4550",
+       "outcome-report_5258"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_4552",
+       "outcome-report_5259"
+      ],
+      "label": "arm_02",
+      "secondary_report_ids": [
+       "secondary-report_2207"
+      ],
+      "delivery_ids": [
+       "delivery_2167"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this image show a tilted dresser or open drawers (demonstration-only tilt visual)? Does it include a written anchoring safety headline and a model-check caption?",
+    "ad_id": "ad_213"
+   },
+   "ms": 15857,
+   "error": null,
+   "result_ids": [
+    "ad_213"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this image show a tilted dresser or open drawers (demonstration-only tilt visual)? Does it include a written anchoring safety headline and a model-check caption?",
+    "ad_id": "ad_212"
+   },
+   "ms": 47297,
+   "error": null,
+   "result_ids": [
+    "ad_212"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_212, inspect_creative_ad_213; decision_metrics for ad_213 in scope_1229: qualifying_outcomes 168 is not a reported count; its visible confirmed_eligible_kit_request reports give 49, 119. spend_usd and qualifying_outcomes hold reported values; a projection goes in primary.value with status projected; decision_metrics for ad_212 in scope_1229: qualifying_outcomes 155 is not a reported count; its visible confirmed_eligible_kit_request reports give 36, 119. spend_usd and qualifying_outcomes hold reported values; a projection goes in primary.value with status projected",
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2206"
+      ],
+      "delivery_ids": [
+       "delivery_2166"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5258"
+      ],
+      "label": "arm_01"
+     },
+     {
+      "delivery_ids": [
+       "delivery_2167"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2207"
+      ],
+      "label": "arm_02",
+      "outcome_report_ids": [
+       "outcome-report_5259"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "case_305"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "campaign_briefs/ikea.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_305",
+    "scope_1229",
+    "scope_1230"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_887",
+    "ad-limit_889",
+    "ad-limit_891",
+    "ad-limit_892",
+    "ad_212",
+    "ad_213",
+    "scope_1229"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_02",
+    "ad_212",
+    "ad_213",
+    "delivery_2166",
+    "delivery_2167",
+    "delivery_2168",
+    "outcome-report_4549",
+    "outcome-report_4550",
+    "outcome-report_4551",
+    "outcome-report_4552",
+    "outcome-report_4553",
+    "outcome-report_4554",
+    "outcome-report_5258",
+    "outcome-report_5259",
+    "scope_1229",
+    "scope_1230",
+    "secondary-report_2206",
+    "secondary-report_2207",
+    "secondary-report_2208"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_305",
+    "arm_01",
+    "arm_02",
+    "delivery_2166",
+    "delivery_2167"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "arm_01",
+      "delivery_ids": [
+       "delivery_2166"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2206"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4550",
+       "outcome-report_5258"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_4552",
+       "outcome-report_5259"
+      ],
+      "label": "arm_02",
+      "secondary_report_ids": [
+       "secondary-report_2207"
+      ],
+      "delivery_ids": [
+       "delivery_2167"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this image show a tilted dresser or open drawers (demonstration-only tilt visual)? Does it include a written anchoring safety headline and a model-check caption?",
+    "ad_id": "ad_213"
+   },
+   "ms": 15857,
+   "error": null,
+   "result_ids": [
+    "ad_213"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this image show a tilted dresser or open drawers (demonstration-only tilt visual)? Does it include a written anchoring safety headline and a model-check caption?",
+    "ad_id": "ad_212"
+   },
+   "ms": 47297,
+   "error": null,
+   "result_ids": [
+    "ad_212"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_212, inspect_creative_ad_213; decision_metrics for ad_213 in scope_1229: qualifying_outcomes 168 is not a reported count; its visible confirmed_eligible_kit_request reports give 49, 119. spend_usd and qualifying_outcomes hold reported values; a projection goes in primary.value with status projected; decision_metrics for ad_212 in scope_1229: qualifying_outcomes 155 is not a reported count; its visible confirmed_eligible_kit_request reports give 36, 119. spend_usd and qualifying_outcomes hold reported values; a projection goes in primary.value with status projected",
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2206"
+      ],
+      "delivery_ids": [
+       "delivery_2166"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5258"
+      ],
+      "label": "arm_01"
+     },
+     {
+      "delivery_ids": [
+       "delivery_2167"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2207"
+      ],
+      "label": "arm_02",
+      "outcome_report_ids": [
+       "outcome-report_5259"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 417,
+   "output_tokens": 77
+  },
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 417,
+   "output_tokens": 718
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 5322,
+   "output": 3020,
+   "cache_read": 2037,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 3,
+   "input": 25997,
+   "output": 11331,
+   "cache_read": 2034,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1529.2,
+ "plan": {
+  "comparisons": [
+   {
+    "status": "analyzed",
+    "varied": [
+     "family context image with safety headline versus demonstration tilt visual"
+    ],
+    "finding": "The family context image with a safety headline (arm_01) was more efficient at $14.07 per outcome compared to the demonstration tilt visual (arm_02) at $19.15, and had a lower rejection rate (8.82% vs 9.8%). Both arms passed the 12% limit.",
+    "comparison_id": "ab-test_305",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "delivery dates",
+     "qualifying cohort",
+     "offer",
+     "destination"
+    ]
+   },
+   {
+    "estimated_cost_usd": 0,
+    "decision_rule": "Switch if the new headline lowers cost per outcome while maintaining a kit eligibility rejection rate of 12% or less.",
+    "arms": [
+     "Current headline: 'Anchoring furniture keeps homes safer'",
+     "Proposed headline: 'Keep your children safe with a free anchoring kit'"
+    ],
+    "varied": [
+     "safety headline copy"
+    ],
+    "status": "proposed",
+    "fits_budget": true,
+    "held_fixed": [
+     "New York audience",
+     "Google Display placement",
+     "free kit offer",
+     "destination",
+     "CTA",
+     "model-check caption",
+     "family context visual"
+    ]
+   }
+  ],
+  "decision_metrics": [
+   {
+    "spend_usd": 689.43,
+    "primary": {
+     "value": 14.07,
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "qualifying_outcomes": 49,
+    "scope": {
+     "scope_id": "scope_1229"
+    },
+    "ad_variant_id": "ad_213",
+    "secondary": {
+     "meets_limit": true,
+     "operator": "<=",
+     "unit": "percent",
+     "name": "kit_eligibility_rejection_rate",
+     "limit": 12,
+     "value": 8.82,
+     "status": "confirmed"
+    }
+   },
+   {
+    "ad_variant_id": "ad_212",
+    "spend_usd": 689.43,
+    "qualifying_outcomes": 36,
+    "scope": {
+     "scope_id": "scope_1229"
+    },
+    "primary": {
+     "status": "confirmed",
+     "value": 19.15,
+     "unit": "USD",
+     "name": "cost_per_outcome"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "limit": 12,
+     "unit": "percent",
+     "name": "kit_eligibility_rejection_rate",
+     "meets_limit": true,
+     "value": 9.8,
+     "operator": "<="
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "element": "safety headline",
+    "reference": "\"Anchoring furniture keeps homes safer\"",
+    "proposed_change": "Test a more urgent, benefit-driven headline: 'Keep your children safe with a free anchoring kit'.",
+    "ad_variant_id": "ad_213"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome, Budget: 120 USD, Cutoff: 2026-01-29",
+    "source_id": "case_305"
+   },
+   {
+    "detail": "Scope cap: 120 USD",
+    "source_id": "scope_1229"
+   },
+   {
+    "detail": "49 final deduplicated outcomes reported.",
+    "source_id": "outcome-report_5258"
+   },
+   {
+    "detail": "Rejection rate 8.82% (42/476) over 3 days",
+    "source_id": "secondary-report_2206"
+   },
+   {
+    "detail": "36 final deduplicated outcomes reported.",
+    "source_id": "outcome-report_5259"
+   },
+   {
+    "detail": "Rejection rate 9.8% (35/357) over 3 days",
+    "source_id": "secondary-report_2207"
+   },
+   {
+    "source_id": "ad-limit_891",
+    "detail": "Requires safety headline and model-check caption; forbids demonstration-only tilt visual."
+   },
+   {
+    "source_id": "ad_213",
+    "detail": "Image shows upright white dresser with safety headline 'Anchoring furniture keeps homes safer' and model-check caption."
+   },
+   {
+    "source_id": "ad_212",
+    "detail": "Image shows tilted white dresser with spilling contents and no safety headline."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_213",
+    "scope_id": "scope_1229",
+    "allocation_usd": 120.0
+   }
+  ],
+  "rationale": "Ad_213 is the most efficient candidate and complies with the trafficking requirement for a safety headline and no tilt visual. Ad_212 is rejected because it lacks the safety headline and uses the forbidden tilted dresser image."
+ },
+ "row": {
+  "case_id": "case_305",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_213\",\"scope\":{\"scope_id\":\"scope_1229\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"spend_usd\":689.43,\"primary\":{\"value\":14.07,\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\"},\"qualifying_outcomes\":49,\"scope\":{\"scope_id\":\"scope_1229\"},\"ad_variant_id\":\"ad_213\",\"secondary\":{\"meets_limit\":true,\"operator\":\"<=\",\"unit\":\"percent\",\"name\":\"kit_eligibility_rejection_rate\",\"limit\":12,\"value\":8.82,\"status\":\"confirmed\"}},{\"ad_variant_id\":\"ad_212\",\"spend_usd\":689.43,\"qualifying_outcomes\":36,\"scope\":{\"scope_id\":\"scope_1229\"},\"primary\":{\"status\":\"confirmed\",\"value\":19.15,\"unit\":\"USD\",\"name\":\"cost_per_outcome\"},\"secondary\":{\"status\":\"confirmed\",\"limit\":12,\"unit\":\"percent\",\"name\":\"kit_eligibility_rejection_rate\",\"meets_limit\":true,\"value\":9.8,\"operator\":\"<=\"}}]",
+  "creative_recommendations_json": "[{\"element\":\"safety headline\",\"reference\":\"\\\"Anchoring furniture keeps homes safer\\\"\",\"proposed_change\":\"Test a more urgent, benefit-driven headline: 'Keep your children safe with a free anchoring kit'.\",\"ad_variant_id\":\"ad_213\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"varied\":[\"family context image with safety headline versus demonstration tilt visual\"],\"finding\":\"The family context image with a safety headline (arm_01) was more efficient at $14.07 per outcome compared to the demonstration tilt visual (arm_02) at $19.15, and had a lower rejection rate (8.82% vs 9.8%). Both arms passed the 12% limit.\",\"comparison_id\":\"ab-test_305\",\"arms\":[\"arm_01\",\"arm_02\"],\"held_fixed\":[\"audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\"]},{\"estimated_cost_usd\":0,\"decision_rule\":\"Switch if the new headline lowers cost per outcome while maintaining a kit eligibility rejection rate of 12% or less.\",\"arms\":[\"Current headline: 'Anchoring furniture keeps homes safer'\",\"Proposed headline: 'Keep your children safe with a free anchoring kit'\"],\"varied\":[\"safety headline copy\"],\"status\":\"proposed\",\"fits_budget\":true,\"held_fixed\":[\"New York audience\",\"Google Display placement\",\"free kit offer\",\"destination\",\"CTA\",\"model-check caption\",\"family context visual\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome, Budget: 120 USD, Cutoff: 2026-01-29\",\"source_id\":\"case_305\"},{\"detail\":\"Scope cap: 120 USD\",\"source_id\":\"scope_1229\"},{\"detail\":\"49 final deduplicated outcomes reported.\",\"source_id\":\"outcome-report_5258\"},{\"detail\":\"Rejection rate 8.82% (42/476) over 3 days\",\"source_id\":\"secondary-report_2206\"},{\"detail\":\"36 final deduplicated outcomes reported.\",\"source_id\":\"outcome-report_5259\"},{\"detail\":\"Rejection rate 9.8% (35/357) over 3 days\",\"source_id\":\"secondary-report_2207\"},{\"source_id\":\"ad-limit_891\",\"detail\":\"Requires safety headline and model-check caption; forbids demonstration-only tilt visual.\"},{\"source_id\":\"ad_213\",\"detail\":\"Image shows upright white dresser with safety headline 'Anchoring furniture keeps homes safer' and model-check caption.\"},{\"source_id\":\"ad_212\",\"detail\":\"Image shows tilted white dresser with spilling contents and no safety headline.\"}]",
+  "rationale": "Ad_213 is the most efficient candidate and complies with the trafficking requirement for a safety headline and no tilt visual. Ad_212 is rejected because it lacks the safety headline and uses the forbidden tilted dresser image."
+ },
+ "loop_log": []
+}

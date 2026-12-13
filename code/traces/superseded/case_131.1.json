@@ -1,0 +1,387 @@
+{
+ "case_id": "case_131",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "case_131"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "campaign_briefs/target.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_131",
+    "scope_1125",
+    "scope_1126"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_09",
+    "ad_11",
+    "delivery_2021",
+    "delivery_2022",
+    "delivery_2023",
+    "outcome-report_4245",
+    "outcome-report_4246",
+    "outcome-report_4247",
+    "outcome-report_4248",
+    "outcome-report_4249",
+    "outcome-report_4250",
+    "outcome-report_4251",
+    "scope_1125",
+    "scope_1126",
+    "secondary-report_2083",
+    "secondary-report_2084",
+    "secondary-report_2085"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_09_scope_1125",
+      "secondary_report_ids": [
+       "secondary-report_2083"
+      ],
+      "delivery_ids": [
+       "delivery_2021"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4246"
+      ]
+     },
+     {
+      "label": "ad_11_scope_1125",
+      "outcome_report_ids": [
+       "outcome-report_4248"
+      ],
+      "delivery_ids": [
+       "delivery_2022"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2084"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: list_ads",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "case_131"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "campaign_briefs/target.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_131",
+    "scope_1125",
+    "scope_1126"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_09",
+    "ad_11",
+    "delivery_2021",
+    "delivery_2022",
+    "delivery_2023",
+    "outcome-report_4245",
+    "outcome-report_4246",
+    "outcome-report_4247",
+    "outcome-report_4248",
+    "outcome-report_4249",
+    "outcome-report_4250",
+    "outcome-report_4251",
+    "scope_1125",
+    "scope_1126",
+    "secondary-report_2083",
+    "secondary-report_2084",
+    "secondary-report_2085"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_09_scope_1125",
+      "secondary_report_ids": [
+       "secondary-report_2083"
+      ],
+      "delivery_ids": [
+       "delivery_2021"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4246"
+      ]
+     },
+     {
+      "label": "ad_11_scope_1125",
+      "outcome_report_ids": [
+       "outcome-report_4248"
+      ],
+      "delivery_ids": [
+       "delivery_2022"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2084"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: list_ads",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 3,
+   "input": 13028,
+   "output": 3953,
+   "cache_read": 10163,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 106.8,
+ "plan": {
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_4246",
+    "detail": "ad_09 in scope_1125 had 200 confirmed outcomes and a 2.7% late_gift_fulfillment_rate."
+   },
+   {
+    "detail": "ad_11 in scope_1125 had 160 confirmed outcomes and a 4.0% late_gift_fulfillment_rate.",
+    "source_id": "outcome-report_4248"
+   },
+   {
+    "detail": "Reference delivery_2024 was not found in the provided agency records.",
+    "source_id": "case_131"
+   },
+   {
+    "detail": "Peer ad_10 provides emotional framing inspiration found in case data.",
+    "source_id": "case_131"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_09",
+    "secondary": {
+     "meets_limit": true,
+     "status": "confirmed",
+     "limit": 6,
+     "name": "late_gift_fulfillment_rate",
+     "operator": "<=",
+     "unit": "percent",
+     "value": 2.7
+    },
+    "scope": {
+     "scope_id": "scope_1125"
+    },
+    "primary": {
+     "unit": "count",
+     "name": "max_confirmed_outcomes",
+     "value": 200,
+     "status": "confirmed"
+    }
+   },
+   {
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "meets_limit": true,
+     "limit": 6,
+     "status": "confirmed",
+     "operator": "<=",
+     "unit": "percent",
+     "value": 4
+    },
+    "primary": {
+     "value": 160,
+     "status": "confirmed",
+     "name": "max_confirmed_outcomes",
+     "unit": "count"
+    },
+    "ad_variant_id": "ad_11",
+    "scope": {
+     "scope_id": "scope_1125"
+    }
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope_id": "scope_1125",
+    "allocation_usd": 125.0
+   }
+  ],
+  "comparisons": [],
+  "rationale": "Ad_09 is the top performer on the primary objective (max_confirmed_outcomes) in the only eligible scope (scope_1125) and passes the secondary metric limit. We have allocated the full 125 USD budget to ad_09. Delivery_2024 was not present in the agency records. The Best Buy peer ad cannot be used as a direct benchmark due to different product categories and branding, but its focus on emotional benefits offers a useful creative idea for future testing.",
+  "creative_recommendations": [
+   {
+    "reference": "ad_10: 'When you give a Garmin, they get new ways to track their health and wellness. And new reasons for holiday joy.'",
+    "element": "Ad copy and emotional messaging",
+    "proposed_change": "Adopt the emotional framing used in the peer ad (ad_10) by emphasizing how the product enhances health, wellness, and holiday joy, rather than just focusing on features and pickup availability.",
+    "ad_variant_id": "ad_145"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_131",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1125\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"secondary\":{\"meets_limit\":true,\"status\":\"confirmed\",\"limit\":6,\"name\":\"late_gift_fulfillment_rate\",\"operator\":\"<=\",\"unit\":\"percent\",\"value\":2.7},\"scope\":{\"scope_id\":\"scope_1125\"},\"primary\":{\"unit\":\"count\",\"name\":\"max_confirmed_outcomes\",\"value\":200,\"status\":\"confirmed\"}},{\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"meets_limit\":true,\"limit\":6,\"status\":\"confirmed\",\"operator\":\"<=\",\"unit\":\"percent\",\"value\":4},\"primary\":{\"value\":160,\"status\":\"confirmed\",\"name\":\"max_confirmed_outcomes\",\"unit\":\"count\"},\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1125\"}}]",
+  "creative_recommendations_json": "[{\"reference\":\"ad_10: 'When you give a Garmin, they get new ways to track their health and wellness. And new reasons for holiday joy.'\",\"element\":\"Ad copy and emotional messaging\",\"proposed_change\":\"Adopt the emotional framing used in the peer ad (ad_10) by emphasizing how the product enhances health, wellness, and holiday joy, rather than just focusing on features and pickup availability.\",\"ad_variant_id\":\"ad_145\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"outcome-report_4246\",\"detail\":\"ad_09 in scope_1125 had 200 confirmed outcomes and a 2.7% late_gift_fulfillment_rate.\"},{\"detail\":\"ad_11 in scope_1125 had 160 confirmed outcomes and a 4.0% late_gift_fulfillment_rate.\",\"source_id\":\"outcome-report_4248\"},{\"detail\":\"Reference delivery_2024 was not found in the provided agency records.\",\"source_id\":\"case_131\"},{\"detail\":\"Peer ad_10 provides emotional framing inspiration found in case data.\",\"source_id\":\"case_131\"}]",
+  "rationale": "Ad_09 is the top performer on the primary objective (max_confirmed_outcomes) in the only eligible scope (scope_1125) and passes the secondary metric limit. We have allocated the full 125 USD budget to ad_09. Delivery_2024 was not present in the agency records. The Best Buy peer ad cannot be used as a direct benchmark due to different product categories and branding, but its focus on emotional benefits offers a useful creative idea for future testing."
+ },
+ "loop_log": []
+}

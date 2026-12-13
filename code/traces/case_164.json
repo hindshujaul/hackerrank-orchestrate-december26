@@ -1,0 +1,384 @@
+{
+ "case_id": "case_164",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "case_164"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "campaign_briefs/ikea.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_164",
+    "scope_400",
+    "scope_401"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_05",
+    "delivery_923",
+    "delivery_924",
+    "delivery_925",
+    "outcome-report_1878",
+    "outcome-report_1879",
+    "outcome-report_1880",
+    "outcome-report_1881",
+    "outcome-report_1883",
+    "outcome-report_1884",
+    "outcome-report_5212",
+    "scope_400",
+    "scope_401",
+    "secondary-report_992",
+    "secondary-report_993",
+    "secondary-report_994"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1879"
+      ],
+      "delivery_ids": [
+       "delivery_923"
+      ],
+      "label": "ad_01_scope_400",
+      "secondary_report_ids": [
+       "secondary-report_992"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_924"
+      ],
+      "label": "ad_05_scope_400",
+      "secondary_report_ids": [
+       "secondary-report_993"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1881"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "case_164"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "campaign_briefs/ikea.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_164",
+    "scope_400",
+    "scope_401"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_05",
+    "delivery_923",
+    "delivery_924",
+    "delivery_925",
+    "outcome-report_1878",
+    "outcome-report_1879",
+    "outcome-report_1880",
+    "outcome-report_1881",
+    "outcome-report_1883",
+    "outcome-report_1884",
+    "outcome-report_5212",
+    "scope_400",
+    "scope_401",
+    "secondary-report_992",
+    "secondary-report_993",
+    "secondary-report_994"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1879"
+      ],
+      "delivery_ids": [
+       "delivery_923"
+      ],
+      "label": "ad_01_scope_400",
+      "secondary_report_ids": [
+       "secondary-report_992"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_924"
+      ],
+      "label": "ad_05_scope_400",
+      "secondary_report_ids": [
+       "secondary-report_993"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1881"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 13050,
+   "output": 3710,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 893.0,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_01",
+    "scope_id": "scope_400",
+    "allocation_usd": 120.0
+   }
+  ],
+  "creative_recommendations": [],
+  "rationale": "Ad 01 is funded in the New York City scope because it achieved the lowest cost per outcome ($4.86) while meeting the kit eligibility rejection rate limit of 12%. Ad 05 also passed the limit but had a higher cost per outcome ($6.58). Signed reconciliation reports were used to ensure unique, confirmed requests per household.",
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome, Budget: $120, Cutoff: 2026-01-29.",
+    "source_id": "case_164"
+   },
+   {
+    "detail": "Eligible scope with cap of $120.0.",
+    "source_id": "scope_400"
+   },
+   {
+    "source_id": "outcome-report_1879",
+    "detail": "23 confirmed eligible kit requests (one per household)."
+   },
+   {
+    "source_id": "secondary-report_992",
+    "detail": "Rejection rate of 9.3% (12/129)."
+   },
+   {
+    "source_id": "outcome-report_1881",
+    "detail": "17 confirmed eligible kit requests (one per household)."
+   },
+   {
+    "detail": "Rejection rate of 9.62% (10/104).",
+    "source_id": "secondary-report_993"
+   },
+   {
+    "source_id": "outcome-report_5212",
+    "detail": "Excluded as it includes repeated household submissions and pending checks, violating the requirement to count unique confirmed requests."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "limit": 12,
+     "value": 9.3,
+     "unit": "percent",
+     "meets_limit": true,
+     "operator": "<=",
+     "status": "confirmed"
+    },
+    "spend_usd": 111.83,
+    "qualifying_outcomes": 23,
+    "scope": {
+     "scope_id": "scope_400"
+    },
+    "ad_variant_id": "ad_01",
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 4.86,
+     "unit": "USD"
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_400"
+    },
+    "ad_variant_id": "ad_05",
+    "secondary": {
+     "operator": "<=",
+     "limit": 12,
+     "value": 9.62,
+     "status": "confirmed",
+     "meets_limit": true,
+     "unit": "percent",
+     "name": "kit_eligibility_rejection_rate"
+    },
+    "spend_usd": 111.83,
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 6.58,
+     "name": "cost_per_outcome"
+    },
+    "qualifying_outcomes": 17
+   }
+  ],
+  "comparisons": []
+ },
+ "row": {
+  "case_id": "case_164",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_400\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"limit\":12,\"value\":9.3,\"unit\":\"percent\",\"meets_limit\":true,\"operator\":\"<=\",\"status\":\"confirmed\"},\"spend_usd\":111.83,\"qualifying_outcomes\":23,\"scope\":{\"scope_id\":\"scope_400\"},\"ad_variant_id\":\"ad_01\",\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":4.86,\"unit\":\"USD\"}},{\"scope\":{\"scope_id\":\"scope_400\"},\"ad_variant_id\":\"ad_05\",\"secondary\":{\"operator\":\"<=\",\"limit\":12,\"value\":9.62,\"status\":\"confirmed\",\"meets_limit\":true,\"unit\":\"percent\",\"name\":\"kit_eligibility_rejection_rate\"},\"spend_usd\":111.83,\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":6.58,\"name\":\"cost_per_outcome\"},\"qualifying_outcomes\":17}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome, Budget: $120, Cutoff: 2026-01-29.\",\"source_id\":\"case_164\"},{\"detail\":\"Eligible scope with cap of $120.0.\",\"source_id\":\"scope_400\"},{\"source_id\":\"outcome-report_1879\",\"detail\":\"23 confirmed eligible kit requests (one per household).\"},{\"source_id\":\"secondary-report_992\",\"detail\":\"Rejection rate of 9.3% (12/129).\"},{\"source_id\":\"outcome-report_1881\",\"detail\":\"17 confirmed eligible kit requests (one per household).\"},{\"detail\":\"Rejection rate of 9.62% (10/104).\",\"source_id\":\"secondary-report_993\"},{\"source_id\":\"outcome-report_5212\",\"detail\":\"Excluded as it includes repeated household submissions and pending checks, violating the requirement to count unique confirmed requests.\"}]",
+  "rationale": "Ad 01 is funded in the New York City scope because it achieved the lowest cost per outcome ($4.86) while meeting the kit eligibility rejection rate limit of 12%. Ad 05 also passed the limit but had a higher cost per outcome ($6.58). Signed reconciliation reports were used to ensure unique, confirmed requests per household."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,368 @@
+{
+ "case_id": "case_327",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_327"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_327",
+    "scope_492"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_104",
+    "ad_86",
+    "scope_492"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_85",
+    "ad_86",
+    "delivery_1064",
+    "delivery_1065",
+    "outcome-report_2203",
+    "outcome-report_2204",
+    "outcome-report_2205",
+    "outcome-report_2206",
+    "scope_492",
+    "secondary-report_1133",
+    "secondary-report_1134"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_2205"
+      ],
+      "label": "ad_86 in scope_492",
+      "delivery_ids": [
+       "delivery_1065"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1134"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 0
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_327"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_327",
+    "scope_492"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_104",
+    "ad_86",
+    "scope_492"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_85",
+    "ad_86",
+    "delivery_1064",
+    "delivery_1065",
+    "outcome-report_2203",
+    "outcome-report_2204",
+    "outcome-report_2205",
+    "outcome-report_2206",
+    "scope_492",
+    "secondary-report_1133",
+    "secondary-report_1134"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_2205"
+      ],
+      "label": "ad_86 in scope_492",
+      "delivery_ids": [
+       "delivery_1065"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1134"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 0
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 9045,
+   "output": 10357,
+   "cache_read": 4070,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 5433,
+   "output": 572,
+   "cache_read": 2034,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1014.8,
+ "plan": {
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_86",
+    "spend_usd": 82.23,
+    "qualifying_outcomes": 13,
+    "primary": {
+     "value": 6.33,
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "limit": 10,
+     "unit": "percent",
+     "name": "first_order_delivery_failure_rate",
+     "operator": "<=",
+     "meets_limit": true,
+     "value": 8.22,
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_492"
+    }
+   },
+   {
+    "secondary": {
+     "operator": "<=",
+     "value": 7.08,
+     "meets_limit": true,
+     "name": "first_order_delivery_failure_rate",
+     "unit": "percent",
+     "status": "confirmed",
+     "limit": 10
+    },
+    "scope": {
+     "scope_id": "scope_492"
+    },
+    "qualifying_outcomes": 0,
+    "primary": {
+     "status": "pending",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": null
+    },
+    "ad_variant_id": "ad_85",
+    "spend_usd": 82.23
+   }
+  ],
+  "rationale": "We cannot commit the $120 because the only proven ad in the eligible scope (ad_86) has already exceeded its $60 ad limit, and the only other ad in the scope (ad_85) has not yet reached the 11 confirmed outcomes required for an unproven option.",
+  "comparisons": [],
+  "creative_recommendations": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_327",
+    "detail": "Request requires at least 11 confirmed outcomes for unproven options"
+   },
+   {
+    "detail": "The only eligible scope for funding",
+    "source_id": "scope_492"
+   },
+   {
+    "source_id": "ad-limit_104",
+    "detail": "ad_86 has a $60 spend ceiling in scope_492"
+   },
+   {
+    "source_id": "outcome-report_2205",
+    "detail": "ad_86 has 13 confirmed outcomes"
+   },
+   {
+    "source_id": "outcome-report_2206",
+    "detail": "ad_85 success outcomes are currently pending"
+   },
+   {
+    "source_id": "secondary-report_1134",
+    "detail": "ad_86 failure rate is 8.22%"
+   },
+   {
+    "detail": "ad_85 failure rate is 7.08%",
+    "source_id": "secondary-report_1133"
+   }
+  ],
+  "allocations": []
+ },
+ "row": {
+  "case_id": "case_327",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "120",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_86\",\"spend_usd\":82.23,\"qualifying_outcomes\":13,\"primary\":{\"value\":6.33,\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"secondary\":{\"limit\":10,\"unit\":\"percent\",\"name\":\"first_order_delivery_failure_rate\",\"operator\":\"<=\",\"meets_limit\":true,\"value\":8.22,\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_492\"}},{\"secondary\":{\"operator\":\"<=\",\"value\":7.08,\"meets_limit\":true,\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"status\":\"confirmed\",\"limit\":10},\"scope\":{\"scope_id\":\"scope_492\"},\"qualifying_outcomes\":0,\"primary\":{\"status\":\"pending\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":null},\"ad_variant_id\":\"ad_85\",\"spend_usd\":82.23}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_327\",\"detail\":\"Request requires at least 11 confirmed outcomes for unproven options\"},{\"detail\":\"The only eligible scope for funding\",\"source_id\":\"scope_492\"},{\"source_id\":\"ad-limit_104\",\"detail\":\"ad_86 has a $60 spend ceiling in scope_492\"},{\"source_id\":\"outcome-report_2205\",\"detail\":\"ad_86 has 13 confirmed outcomes\"},{\"source_id\":\"outcome-report_2206\",\"detail\":\"ad_85 success outcomes are currently pending\"},{\"source_id\":\"secondary-report_1134\",\"detail\":\"ad_86 failure rate is 8.22%\"},{\"detail\":\"ad_85 failure rate is 7.08%\",\"source_id\":\"secondary-report_1133\"}]",
+  "rationale": "We cannot commit the $120 because the only proven ad in the eligible scope (ad_86) has already exceeded its $60 ad limit, and the only other ad in the scope (ad_85) has not yet reached the 11 confirmed outcomes required for an unproven option."
+ },
+ "loop_log": [
+  {
+   "turn": 2,
+   "stop": "no_tool_call"
+  }
+ ]
+}

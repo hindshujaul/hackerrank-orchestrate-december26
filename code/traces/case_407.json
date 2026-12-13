@@ -1,0 +1,466 @@
+{
+ "case_id": "case_407",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "case_407"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "campaign_briefs/barnes-and-noble.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_407",
+    "scope_1279",
+    "scope_1280"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "campaign_11"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_50",
+    "ad_51",
+    "ad_53",
+    "delivery_2235",
+    "delivery_2236",
+    "delivery_2237",
+    "outcome-report_4696",
+    "outcome-report_4697",
+    "outcome-report_4698",
+    "outcome-report_4699",
+    "outcome-report_4700",
+    "outcome-report_4701",
+    "scope_1279",
+    "scope_1280",
+    "secondary-report_2263",
+    "secondary-report_2264",
+    "secondary-report_2265"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2236"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4699"
+      ],
+      "value_per_outcome_usd": 26,
+      "label": "ad_51_scope_1279",
+      "secondary_report_ids": [
+       "secondary-report_2264"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2235"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2263"
+      ],
+      "value_per_outcome_usd": 26,
+      "label": "ad_50_scope_1279",
+      "outcome_report_ids": [
+       "outcome-report_4697"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 125,
+      "ad_id": "ad_51",
+      "scope_id": "scope_1279"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is shown in this video? Specifically, is there a delivery promise callout?",
+    "ad_id": "ad_51"
+   },
+   "ms": 12905,
+   "error": null,
+   "result_ids": [
+    "ad_51"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "case_407"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "campaign_briefs/barnes-and-noble.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_407",
+    "scope_1279",
+    "scope_1280"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "campaign_11"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_50",
+    "ad_51",
+    "ad_53",
+    "delivery_2235",
+    "delivery_2236",
+    "delivery_2237",
+    "outcome-report_4696",
+    "outcome-report_4697",
+    "outcome-report_4698",
+    "outcome-report_4699",
+    "outcome-report_4700",
+    "outcome-report_4701",
+    "scope_1279",
+    "scope_1280",
+    "secondary-report_2263",
+    "secondary-report_2264",
+    "secondary-report_2265"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2236"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4699"
+      ],
+      "value_per_outcome_usd": 26,
+      "label": "ad_51_scope_1279",
+      "secondary_report_ids": [
+       "secondary-report_2264"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2235"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2263"
+      ],
+      "value_per_outcome_usd": 26,
+      "label": "ad_50_scope_1279",
+      "outcome_report_ids": [
+       "outcome-report_4697"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 125,
+      "ad_id": "ad_51",
+      "scope_id": "scope_1279"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is shown in this video? Specifically, is there a delivery promise callout?",
+    "ad_id": "ad_51"
+   },
+   "ms": 12905,
+   "error": null,
+   "result_ids": [
+    "ad_51"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3383,
+   "output_tokens": 284
+  }
+ ],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 10065,
+   "output": 2157,
+   "cache_read": 4052,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 5102,
+   "output": 436,
+   "cache_read": 2028,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 64.1,
+ "plan": {
+  "comparisons": [
+   {
+    "varied": [
+     "delivery promise callout added to video and copy"
+    ],
+    "status": "proposed",
+    "held_fixed": [
+     "audience",
+     "offer",
+     "placement",
+     "spend"
+    ],
+    "arms": [
+     "current video without delivery promise",
+     "video with delivery promise callout"
+    ],
+    "comparison_id": null,
+    "decision_rule": "Switch or add callout if it further reduces late delivery rate below 4.92% without harming net value."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_1279"
+    },
+    "ad_variant_id": "ad_51",
+    "spend_usd": 686.49,
+    "qualifying_outcomes": 77,
+    "primary": {
+     "value": 1315.51,
+     "status": "confirmed",
+     "name": "net_value",
+     "unit": "USD"
+    },
+    "secondary": {
+     "meets_limit": true,
+     "limit": 8,
+     "value": 4.92,
+     "status": "confirmed",
+     "name": "late_gift_delivery_rate",
+     "unit": "percent",
+     "operator": "<="
+    }
+   },
+   {
+    "secondary": {
+     "limit": 8,
+     "operator": "<=",
+     "status": "confirmed",
+     "unit": "percent",
+     "value": 5.77,
+     "name": "late_gift_delivery_rate",
+     "meets_limit": true
+    },
+    "ad_variant_id": "ad_50",
+    "qualifying_outcomes": 77,
+    "scope": {
+     "scope_id": "scope_1279"
+    },
+    "primary": {
+     "name": "net_value",
+     "value": 1315.51,
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "spend_usd": 686.49
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_51",
+    "scope_id": "scope_1279",
+    "allocation_usd": 125.0
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_51",
+    "proposed_change": "Keep the Red Roof Country Home Gift Set packaging and storytelling elements visible, and consider adding a delivery promise callout to assist late gift shoppers.",
+    "element": "video closing and copy",
+    "reference": "00:28.77"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Case request case_407 objective net_value and budget USD 125.0",
+    "source_id": "case_407"
+   },
+   {
+    "detail": "Scope scope_1279 eligible is True with max_spend_usd 125.0",
+    "source_id": "scope_1279"
+   },
+   {
+    "detail": "Delivery delivery_2236 used ad_51 in scope_1279 with net value USD 1315.51 and late delivery rate 4.92%",
+    "source_id": "delivery_2236"
+   },
+   {
+    "detail": "Delivery delivery_2235 used ad_50 in scope_1279 with net value USD 1315.51 and late delivery rate 5.77%",
+    "source_id": "delivery_2235"
+   },
+   {
+    "source_id": "ad_51",
+    "detail": "Inspector showing Red Roof Country Home Gift Set at 00:28.77 in ad_51"
+   }
+  ],
+  "rationale": "Fund ad_51 (Country Home) in scope_1279 because it satisfies the placement requirement for Country Home play-focused creative, achieves a confirmed net value of $1,315.51 with 77 outcomes, and meets the late gift delivery rate limit of 4.92% (<= 8.0%). Ad_50 is rejected because it features the Cozy Cottage, which does not meet the placement review requirement. A delivery promise callout is proposed to help late gift shoppers while maintaining strong performance."
+ },
+ "row": {
+  "case_id": "case_407",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1279\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_1279\"},\"ad_variant_id\":\"ad_51\",\"spend_usd\":686.49,\"qualifying_outcomes\":77,\"primary\":{\"value\":1315.51,\"status\":\"confirmed\",\"name\":\"net_value\",\"unit\":\"USD\"},\"secondary\":{\"meets_limit\":true,\"limit\":8,\"value\":4.92,\"status\":\"confirmed\",\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"operator\":\"<=\"}},{\"secondary\":{\"limit\":8,\"operator\":\"<=\",\"status\":\"confirmed\",\"unit\":\"percent\",\"value\":5.77,\"name\":\"late_gift_delivery_rate\",\"meets_limit\":true},\"ad_variant_id\":\"ad_50\",\"qualifying_outcomes\":77,\"scope\":{\"scope_id\":\"scope_1279\"},\"primary\":{\"name\":\"net_value\",\"value\":1315.51,\"status\":\"confirmed\",\"unit\":\"USD\"},\"spend_usd\":686.49}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_51\",\"proposed_change\":\"Keep the Red Roof Country Home Gift Set packaging and storytelling elements visible, and consider adding a delivery promise callout to assist late gift shoppers.\",\"element\":\"video closing and copy\",\"reference\":\"00:28.77\"}]",
+  "comparisons_json": "[{\"varied\":[\"delivery promise callout added to video and copy\"],\"status\":\"proposed\",\"held_fixed\":[\"audience\",\"offer\",\"placement\",\"spend\"],\"arms\":[\"current video without delivery promise\",\"video with delivery promise callout\"],\"comparison_id\":null,\"decision_rule\":\"Switch or add callout if it further reduces late delivery rate below 4.92% without harming net value.\"}]",
+  "evidence_refs_json": "[{\"detail\":\"Case request case_407 objective net_value and budget USD 125.0\",\"source_id\":\"case_407\"},{\"detail\":\"Scope scope_1279 eligible is True with max_spend_usd 125.0\",\"source_id\":\"scope_1279\"},{\"detail\":\"Delivery delivery_2236 used ad_51 in scope_1279 with net value USD 1315.51 and late delivery rate 4.92%\",\"source_id\":\"delivery_2236\"},{\"detail\":\"Delivery delivery_2235 used ad_50 in scope_1279 with net value USD 1315.51 and late delivery rate 5.77%\",\"source_id\":\"delivery_2235\"},{\"source_id\":\"ad_51\",\"detail\":\"Inspector showing Red Roof Country Home Gift Set at 00:28.77 in ad_51\"}]",
+  "rationale": "Fund ad_51 (Country Home) in scope_1279 because it satisfies the placement requirement for Country Home play-focused creative, achieves a confirmed net value of $1,315.51 with 77 outcomes, and meets the late gift delivery rate limit of 4.92% (<= 8.0%). Ad_50 is rejected because it features the Cozy Cottage, which does not meet the placement review requirement. A delivery promise callout is proposed to help late gift shoppers while maintaining strong performance."
+ },
+ "loop_log": []
+}

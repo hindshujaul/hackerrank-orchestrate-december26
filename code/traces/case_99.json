@@ -1,0 +1,386 @@
+{
+ "case_id": "case_99",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "case_99"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "campaign_briefs/red-bull.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_99",
+    "scope_1110",
+    "scope_1111",
+    "scope_1112"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_67",
+    "ad_68",
+    "delivery_2001",
+    "delivery_2002",
+    "delivery_2003",
+    "delivery_2004",
+    "outcome-report_4203",
+    "outcome-report_4204",
+    "outcome-report_4205",
+    "outcome-report_4206",
+    "outcome-report_4207",
+    "outcome-report_4208",
+    "outcome-report_4209",
+    "outcome-report_4210",
+    "outcome-report_4211",
+    "scope_1110",
+    "scope_1111",
+    "scope_1112",
+    "secondary-report_2065",
+    "secondary-report_2066",
+    "secondary-report_2067"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2065"
+      ],
+      "delivery_ids": [
+       "delivery_2001"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4204"
+      ],
+      "label": "ad_67_scope_1111"
+     },
+     {
+      "label": "ad_68_scope_1111",
+      "secondary_report_ids": [
+       "secondary-report_2066"
+      ],
+      "delivery_ids": [
+       "delivery_2002"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4206"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "case_99"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "campaign_briefs/red-bull.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_99",
+    "scope_1110",
+    "scope_1111",
+    "scope_1112"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_67",
+    "ad_68",
+    "delivery_2001",
+    "delivery_2002",
+    "delivery_2003",
+    "delivery_2004",
+    "outcome-report_4203",
+    "outcome-report_4204",
+    "outcome-report_4205",
+    "outcome-report_4206",
+    "outcome-report_4207",
+    "outcome-report_4208",
+    "outcome-report_4209",
+    "outcome-report_4210",
+    "outcome-report_4211",
+    "scope_1110",
+    "scope_1111",
+    "scope_1112",
+    "secondary-report_2065",
+    "secondary-report_2066",
+    "secondary-report_2067"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2065"
+      ],
+      "delivery_ids": [
+       "delivery_2001"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4204"
+      ],
+      "label": "ad_67_scope_1111"
+     },
+     {
+      "label": "ad_68_scope_1111",
+      "secondary_report_ids": [
+       "secondary-report_2066"
+      ],
+      "delivery_ids": [
+       "delivery_2002"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4206"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 12815,
+   "output": 3485,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 296.6,
+ "plan": {
+  "evidence_refs": [
+   {
+    "detail": "Budget of $145.00.",
+    "source_id": "case_99"
+   },
+   {
+    "source_id": "scope_1111",
+    "detail": "Eligible scope with max spend of $145.00."
+   },
+   {
+    "detail": "Reference delivery lacked outcome reports for fulfilled_featured_multipack_order.",
+    "source_id": "delivery_2004"
+   },
+   {
+    "source_id": "outcome-report_4204",
+    "detail": "ad_67 in scope_1111 had 252 outcomes and $1406.72 spend."
+   },
+   {
+    "detail": "ad_67 in scope_1111 had a 4.44% stock-related cancellation rate.",
+    "source_id": "secondary-report_2065"
+   },
+   {
+    "detail": "ad_68 in scope_1111 had 196 outcomes and $1406.72 spend.",
+    "source_id": "outcome-report_4206"
+   },
+   {
+    "source_id": "secondary-report_2066",
+    "detail": "ad_68 in scope_1111 had a 6.38% stock-related cancellation rate."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_67",
+    "scope_id": "scope_1111",
+    "allocation_usd": 145.0
+   }
+  ],
+  "rationale": "Delivery_2004 is not a usable benchmark as it contains no data for the qualifying outcome. In the eligible scope scope_1111, ad_67 is funded as it achieved a lower cost per outcome than ad_68 while both passed the secondary cancellation rate limit.",
+  "comparisons": [],
+  "creative_recommendations": [],
+  "decision_metrics": [
+   {
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 5.58
+    },
+    "qualifying_outcomes": 252,
+    "secondary": {
+     "limit": 8,
+     "status": "confirmed",
+     "unit": "percent",
+     "meets_limit": true,
+     "value": 4.44,
+     "name": "stock_related_cancellation_rate",
+     "operator": "<="
+    },
+    "spend_usd": 1406.72,
+    "ad_variant_id": "ad_67",
+    "scope": {
+     "scope_id": "scope_1111"
+    }
+   },
+   {
+    "qualifying_outcomes": 196,
+    "ad_variant_id": "ad_68",
+    "scope": {
+     "scope_id": "scope_1111"
+    },
+    "spend_usd": 1406.72,
+    "secondary": {
+     "meets_limit": true,
+     "limit": 8,
+     "unit": "percent",
+     "status": "confirmed",
+     "name": "stock_related_cancellation_rate",
+     "value": 6.38,
+     "operator": "<="
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 7.18,
+     "unit": "USD"
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_99",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1111\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":5.58},\"qualifying_outcomes\":252,\"secondary\":{\"limit\":8,\"status\":\"confirmed\",\"unit\":\"percent\",\"meets_limit\":true,\"value\":4.44,\"name\":\"stock_related_cancellation_rate\",\"operator\":\"<=\"},\"spend_usd\":1406.72,\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1111\"}},{\"qualifying_outcomes\":196,\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1111\"},\"spend_usd\":1406.72,\"secondary\":{\"meets_limit\":true,\"limit\":8,\"unit\":\"percent\",\"status\":\"confirmed\",\"name\":\"stock_related_cancellation_rate\",\"value\":6.38,\"operator\":\"<=\"},\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":7.18,\"unit\":\"USD\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Budget of $145.00.\",\"source_id\":\"case_99\"},{\"source_id\":\"scope_1111\",\"detail\":\"Eligible scope with max spend of $145.00.\"},{\"detail\":\"Reference delivery lacked outcome reports for fulfilled_featured_multipack_order.\",\"source_id\":\"delivery_2004\"},{\"source_id\":\"outcome-report_4204\",\"detail\":\"ad_67 in scope_1111 had 252 outcomes and $1406.72 spend.\"},{\"detail\":\"ad_67 in scope_1111 had a 4.44% stock-related cancellation rate.\",\"source_id\":\"secondary-report_2065\"},{\"detail\":\"ad_68 in scope_1111 had 196 outcomes and $1406.72 spend.\",\"source_id\":\"outcome-report_4206\"},{\"source_id\":\"secondary-report_2066\",\"detail\":\"ad_68 in scope_1111 had a 6.38% stock-related cancellation rate.\"}]",
+  "rationale": "Delivery_2004 is not a usable benchmark as it contains no data for the qualifying outcome. In the eligible scope scope_1111, ad_67 is funded as it achieved a lower cost per outcome than ad_68 while both passed the secondary cancellation rate limit."
+ },
+ "loop_log": []
+}

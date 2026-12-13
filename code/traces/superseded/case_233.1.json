@@ -1,0 +1,506 @@
+{
+ "case_id": "case_233",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "case_233"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "campaign_briefs/att.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_233",
+    "scope_301",
+    "scope_302"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_30",
+    "ad-limit_31",
+    "ad_28",
+    "scope_301"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_28",
+    "ad_29",
+    "delivery_771",
+    "delivery_772",
+    "delivery_773",
+    "outcome-report_1541",
+    "outcome-report_1542",
+    "outcome-report_1543",
+    "outcome-report_1544",
+    "outcome-report_1545",
+    "outcome-report_1546",
+    "scope_301",
+    "scope_302",
+    "secondary-report_840",
+    "secondary-report_841",
+    "secondary-report_842"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1541"
+      ],
+      "delivery_ids": [
+       "delivery_771"
+      ],
+      "label": "ad_28_scope_301",
+      "secondary_report_ids": [
+       "secondary-report_840"
+      ],
+      "value_per_outcome_usd": null
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1543"
+      ],
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_841"
+      ],
+      "label": "ad_29_scope_302",
+      "delivery_ids": [
+       "delivery_772"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_842"
+      ],
+      "delivery_ids": [
+       "delivery_773"
+      ],
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_1545"
+      ],
+      "label": "ad_29_scope_301"
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: list_case_scopes; creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty; comparisons[0] (proposed) is missing varied, held_fixed",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "case_233"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "campaign_briefs/att.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_233",
+    "scope_301",
+    "scope_302"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_30",
+    "ad-limit_31",
+    "ad_28",
+    "scope_301"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_28",
+    "ad_29",
+    "delivery_771",
+    "delivery_772",
+    "delivery_773",
+    "outcome-report_1541",
+    "outcome-report_1542",
+    "outcome-report_1543",
+    "outcome-report_1544",
+    "outcome-report_1545",
+    "outcome-report_1546",
+    "scope_301",
+    "scope_302",
+    "secondary-report_840",
+    "secondary-report_841",
+    "secondary-report_842"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1541"
+      ],
+      "delivery_ids": [
+       "delivery_771"
+      ],
+      "label": "ad_28_scope_301",
+      "secondary_report_ids": [
+       "secondary-report_840"
+      ],
+      "value_per_outcome_usd": null
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1543"
+      ],
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_841"
+      ],
+      "label": "ad_29_scope_302",
+      "delivery_ids": [
+       "delivery_772"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_842"
+      ],
+      "delivery_ids": [
+       "delivery_773"
+      ],
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_1545"
+      ],
+      "label": "ad_29_scope_301"
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: list_case_scopes; creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty; comparisons[0] (proposed) is missing varied, held_fixed",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 6068,
+   "output": 2934,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 12314,
+   "output": 2975,
+   "cache_read": 8133,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 47.1,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope_id": "scope_301",
+    "allocation_usd": 96.0
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "scope_id": "scope_302",
+    "allocation_usd": 75.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_301"
+    },
+    "secondary": {
+     "unit": "percent",
+     "limit": 10,
+     "operator": "<=",
+     "value": 7.55,
+     "status": "confirmed",
+     "name": "number_transfer_failure_rate",
+     "meets_limit": true
+    },
+    "primary": {
+     "value": 3.58,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "ad_variant_id": "ad_28"
+   },
+   {
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "value": 7.84,
+     "limit": 10,
+     "status": "confirmed",
+     "operator": "<=",
+     "meets_limit": true,
+     "unit": "percent"
+    },
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_302"
+    },
+    "primary": {
+     "value": 4.43,
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed"
+    }
+   },
+   {
+    "secondary": {
+     "unit": "percent",
+     "limit": 10,
+     "meets_limit": false,
+     "status": "confirmed",
+     "value": 13.11,
+     "operator": "<=",
+     "name": "number_transfer_failure_rate"
+    },
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_301"
+    },
+    "primary": {
+     "unit": "USD",
+     "value": 2.82,
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    }
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Case request parameters and constraints for case_233",
+    "source_id": "case_233"
+   },
+   {
+    "source_id": "ad-limit_31",
+    "detail": "Ad limit ad-limit_31 capping ad_28 in scope_301 at $96.00"
+   },
+   {
+    "detail": "Delivery 771 for ad_28 in scope_301",
+    "source_id": "delivery_771"
+   },
+   {
+    "source_id": "delivery_772",
+    "detail": "Delivery 772 for ad_29 in scope_302"
+   },
+   {
+    "detail": "Delivery 773 for ad_29 in scope_301",
+    "source_id": "delivery_773"
+   },
+   {
+    "detail": "Outcome report 1541 confirming 26 outcomes for delivery 771",
+    "source_id": "outcome-report_1541"
+   },
+   {
+    "source_id": "outcome-report_1543",
+    "detail": "Outcome report 1543 confirming 21 outcomes for delivery 772"
+   },
+   {
+    "detail": "Outcome report 1545 confirming 33 outcomes for delivery 773",
+    "source_id": "outcome-report_1545"
+   },
+   {
+    "source_id": "secondary-report_840",
+    "detail": "Secondary report 840 showing 7.55% failure rate for delivery 771"
+   },
+   {
+    "detail": "Secondary report 841 showing 7.84% failure rate for delivery 772",
+    "source_id": "secondary-report_841"
+   },
+   {
+    "source_id": "secondary-report_842",
+    "detail": "Secondary report 842 showing 13.11% failure rate for delivery 773"
+   }
+  ],
+  "rationale": "Funded ad_28 in Dallas–Fort Worth up to its tightest ad limit cap of $96.00 and ad_29 in Houston up to its scope cap of $75.00, as both met the 10% secondary transfer failure rate limit. Alternative ad_29 in Dallas–Fort Worth was rejected because its 13.11% failure rate violated the secondary limit. The remaining balance ($44.00) is insufficient to fund the proposed test requiring $64.00 ($32 per arm), so the test is proposed without funding.",
+  "comparisons": [
+   {
+    "varied": [
+     "ad copy messaging regarding phone count"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer"
+    ],
+    "decision_rule": "Switch if the flexible messaging lowers cost per qualifying household while keeping the transfer failure rate at or below 10%.",
+    "fits_budget": false,
+    "fits_deadline": true,
+    "status": "proposed",
+    "arms": [
+     "4-line messaging",
+     "fewer-than-4-lines messaging"
+    ]
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "reference": null,
+    "element": "ad copy",
+    "proposed_change": "Create a variation addressing households with fewer than four eligible phones to test earlier qualification."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_233",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_301\"},\"allocation_usd\":96},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_302\"},\"allocation_usd\":75}]",
+  "unallocated_budget_usd": "44",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_301\"},\"secondary\":{\"unit\":\"percent\",\"limit\":10,\"operator\":\"<=\",\"value\":7.55,\"status\":\"confirmed\",\"name\":\"number_transfer_failure_rate\",\"meets_limit\":true},\"primary\":{\"value\":3.58,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"ad_variant_id\":\"ad_28\"},{\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.84,\"limit\":10,\"status\":\"confirmed\",\"operator\":\"<=\",\"meets_limit\":true,\"unit\":\"percent\"},\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_302\"},\"primary\":{\"value\":4.43,\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\"}},{\"secondary\":{\"unit\":\"percent\",\"limit\":10,\"meets_limit\":false,\"status\":\"confirmed\",\"value\":13.11,\"operator\":\"<=\",\"name\":\"number_transfer_failure_rate\"},\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_301\"},\"primary\":{\"unit\":\"USD\",\"value\":2.82,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"}}]",
+  "creative_recommendations_json": "[{\"reference\":null,\"element\":\"ad copy\",\"proposed_change\":\"Create a variation addressing households with fewer than four eligible phones to test earlier qualification.\"}]",
+  "comparisons_json": "[{\"varied\":[\"ad copy messaging regarding phone count\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\"],\"decision_rule\":\"Switch if the flexible messaging lowers cost per qualifying household while keeping the transfer failure rate at or below 10%.\",\"fits_budget\":false,\"fits_deadline\":true,\"status\":\"proposed\",\"arms\":[\"4-line messaging\",\"fewer-than-4-lines messaging\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Case request parameters and constraints for case_233\",\"source_id\":\"case_233\"},{\"source_id\":\"ad-limit_31\",\"detail\":\"Ad limit ad-limit_31 capping ad_28 in scope_301 at $96.00\"},{\"detail\":\"Delivery 771 for ad_28 in scope_301\",\"source_id\":\"delivery_771\"},{\"source_id\":\"delivery_772\",\"detail\":\"Delivery 772 for ad_29 in scope_302\"},{\"detail\":\"Delivery 773 for ad_29 in scope_301\",\"source_id\":\"delivery_773\"},{\"detail\":\"Outcome report 1541 confirming 26 outcomes for delivery 771\",\"source_id\":\"outcome-report_1541\"},{\"source_id\":\"outcome-report_1543\",\"detail\":\"Outcome report 1543 confirming 21 outcomes for delivery 772\"},{\"detail\":\"Outcome report 1545 confirming 33 outcomes for delivery 773\",\"source_id\":\"outcome-report_1545\"},{\"source_id\":\"secondary-report_840\",\"detail\":\"Secondary report 840 showing 7.55% failure rate for delivery 771\"},{\"detail\":\"Secondary report 841 showing 7.84% failure rate for delivery 772\",\"source_id\":\"secondary-report_841\"},{\"source_id\":\"secondary-report_842\",\"detail\":\"Secondary report 842 showing 13.11% failure rate for delivery 773\"}]",
+  "rationale": "Funded ad_28 in Dallas–Fort Worth up to its tightest ad limit cap of $96.00 and ad_29 in Houston up to its scope cap of $75.00, as both met the 10% secondary transfer failure rate limit. Alternative ad_29 in Dallas–Fort Worth was rejected because its 13.11% failure rate violated the secondary limit. The remaining balance ($44.00) is insufficient to fund the proposed test requiring $64.00 ($32 per arm), so the test is proposed without funding."
+ },
+ "loop_log": []
+}

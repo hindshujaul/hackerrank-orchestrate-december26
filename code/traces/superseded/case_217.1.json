@@ -1,0 +1,425 @@
+{
+ "case_id": "case_217",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "case_217"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "campaign_briefs/linkedin.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_217",
+    "scope_1171",
+    "scope_1172",
+    "scope_1173"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "campaign_28"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "delivery_2086",
+    "delivery_2087",
+    "delivery_2088",
+    "delivery_2089",
+    "outcome-report_4382",
+    "outcome-report_4383",
+    "outcome-report_4384",
+    "outcome-report_4385",
+    "outcome-report_4386",
+    "outcome-report_4387",
+    "outcome-report_4388",
+    "outcome-report_4389",
+    "scope_1171",
+    "scope_1172",
+    "scope_1173",
+    "secondary-report_2137",
+    "secondary-report_2138",
+    "secondary-report_2139"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4383"
+      ],
+      "label": "ad_131",
+      "secondary_report_ids": [
+       "secondary-report_2137"
+      ],
+      "delivery_ids": [
+       "delivery_2086"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2087"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4385"
+      ],
+      "label": "ad_132",
+      "secondary_report_ids": [
+       "secondary-report_2138"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1172",
+      "allocation_usd": 120,
+      "ad_id": "ad_131"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "case_217"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "campaign_briefs/linkedin.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_217",
+    "scope_1171",
+    "scope_1172",
+    "scope_1173"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "campaign_28"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "delivery_2086",
+    "delivery_2087",
+    "delivery_2088",
+    "delivery_2089",
+    "outcome-report_4382",
+    "outcome-report_4383",
+    "outcome-report_4384",
+    "outcome-report_4385",
+    "outcome-report_4386",
+    "outcome-report_4387",
+    "outcome-report_4388",
+    "outcome-report_4389",
+    "scope_1171",
+    "scope_1172",
+    "scope_1173",
+    "secondary-report_2137",
+    "secondary-report_2138",
+    "secondary-report_2139"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4383"
+      ],
+      "label": "ad_131",
+      "secondary_report_ids": [
+       "secondary-report_2137"
+      ],
+      "delivery_ids": [
+       "delivery_2086"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2087"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4385"
+      ],
+      "label": "ad_132",
+      "secondary_report_ids": [
+       "secondary-report_2138"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1172",
+      "allocation_usd": 120,
+      "ad_id": "ad_131"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 9118,
+   "output": 1662,
+   "cache_read": 4057,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 7674,
+   "output": 1153,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 56.9,
+ "plan": {
+  "rationale": "Ad 131 is the most cost-effective performer in the eligible scope 1172, with a cost per outcome of $7.18, compared to $9.23 for Ad 132. Both ads successfully met the first_sandbox_publish_failure_rate limit of 10%. I have allocated the full $120 budget to Ad 131. Delivery 2089 was not used as a benchmark because it measured outbound clicks, not the success event required by this campaign.",
+  "comparisons": [
+   {
+    "comparison_id": null,
+    "status": "proposed",
+    "arms": [
+     "ad_131",
+     "ad_132"
+    ],
+    "held_fixed": [
+     "scope_1172 audience",
+     "platform",
+     "placement"
+    ],
+    "decision_rule": "Ad 131 was chosen because it achieved a lower cost per verified first sandbox campaign ($7.18) compared to Ad 132 ($9.23), while both met the publish failure rate limit of <10%.",
+    "finding": "Ad 131 was more cost-effective.",
+    "varied": [
+     "ad_copy",
+     "cta"
+    ]
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 7.18
+    },
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_1172"
+    },
+    "secondary": {
+     "meets_limit": true,
+     "operator": "<=",
+     "name": "first_sandbox_publish_failure_rate",
+     "limit": 10,
+     "status": "confirmed",
+     "unit": "percent",
+     "value": 8.33
+    }
+   },
+   {
+    "ad_variant_id": "ad_132",
+    "scope": {
+     "scope_id": "scope_1172"
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.23,
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "secondary": {
+     "unit": "percent",
+     "limit": 10,
+     "operator": "<=",
+     "name": "first_sandbox_publish_failure_rate",
+     "status": "confirmed",
+     "value": 7.69,
+     "meets_limit": true
+    }
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope_id": "scope_1172",
+    "allocation_usd": 120.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Delivery 2089 (ad_131, scope 1171) is not a usable benchmark because it does not measure the success event: verified_first_sandbox_campaign_published.",
+    "source_id": "delivery_2089"
+   },
+   {
+    "source_id": "delivery_2086",
+    "detail": "Ad 131 (delivery 2086) had 72 outcomes at $516.88 spend."
+   },
+   {
+    "source_id": "delivery_2087",
+    "detail": "Ad 132 (delivery 2087) had 56 outcomes at $516.88 spend."
+   },
+   {
+    "source_id": "case_217",
+    "detail": "Budget for scope 1172 is $120.0. Ad limit not applicable."
+   }
+  ],
+  "creative_recommendations": []
+ },
+ "row": {
+  "case_id": "case_217",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1172\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.18},\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1172\"},\"secondary\":{\"meets_limit\":true,\"operator\":\"<=\",\"name\":\"first_sandbox_publish_failure_rate\",\"limit\":10,\"status\":\"confirmed\",\"unit\":\"percent\",\"value\":8.33}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1172\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.23,\"status\":\"confirmed\",\"unit\":\"USD\"},\"secondary\":{\"unit\":\"percent\",\"limit\":10,\"operator\":\"<=\",\"name\":\"first_sandbox_publish_failure_rate\",\"status\":\"confirmed\",\"value\":7.69,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"comparison_id\":null,\"status\":\"proposed\",\"arms\":[\"ad_131\",\"ad_132\"],\"held_fixed\":[\"scope_1172 audience\",\"platform\",\"placement\"],\"decision_rule\":\"Ad 131 was chosen because it achieved a lower cost per verified first sandbox campaign ($7.18) compared to Ad 132 ($9.23), while both met the publish failure rate limit of <10%.\",\"finding\":\"Ad 131 was more cost-effective.\",\"varied\":[\"ad_copy\",\"cta\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Delivery 2089 (ad_131, scope 1171) is not a usable benchmark because it does not measure the success event: verified_first_sandbox_campaign_published.\",\"source_id\":\"delivery_2089\"},{\"source_id\":\"delivery_2086\",\"detail\":\"Ad 131 (delivery 2086) had 72 outcomes at $516.88 spend.\"},{\"source_id\":\"delivery_2087\",\"detail\":\"Ad 132 (delivery 2087) had 56 outcomes at $516.88 spend.\"},{\"source_id\":\"case_217\",\"detail\":\"Budget for scope 1172 is $120.0. Ad limit not applicable.\"}]",
+  "rationale": "Ad 131 is the most cost-effective performer in the eligible scope 1172, with a cost per outcome of $7.18, compared to $9.23 for Ad 132. Both ads successfully met the first_sandbox_publish_failure_rate limit of 10%. I have allocated the full $120 budget to Ad 131. Delivery 2089 was not used as a benchmark because it measured outbound clicks, not the success event required by this campaign."
+ },
+ "loop_log": []
+}

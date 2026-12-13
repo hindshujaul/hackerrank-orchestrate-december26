@@ -1,0 +1,443 @@
+{
+ "case_id": "case_314",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 4,
+ "repairs": 2,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "case_314"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "campaign_briefs/github.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_314",
+    "scope_1234",
+    "scope_1235",
+    "scope_1236"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "delivery_2173",
+    "delivery_2174",
+    "delivery_2175",
+    "delivery_2176",
+    "outcome-report_4563",
+    "outcome-report_4564",
+    "outcome-report_4565",
+    "outcome-report_4566",
+    "outcome-report_4567",
+    "outcome-report_4568",
+    "outcome-report_4569",
+    "outcome-report_4570",
+    "outcome-report_4571",
+    "scope_1234",
+    "scope_1235",
+    "scope_1236",
+    "secondary-report_2212",
+    "secondary-report_2213",
+    "secondary-report_2214"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2212"
+      ],
+      "label": "ad_139_scope_1235",
+      "delivery_ids": [
+       "delivery_2173"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4564"
+      ]
+     },
+     {
+      "label": "ad_140_scope_1235",
+      "delivery_ids": [
+       "delivery_2174"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4566"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2213"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 130,
+      "ad_id": "ad_139",
+      "scope_id": "scope_1235"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: list_case_scopes; comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (none for this case): cite one, or make it a 'proposed' test; decision_metrics for ad_139 in scope_1235: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_140 in scope_1235: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "decision_metrics for ad_139 in scope_1235: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_140 in scope_1235: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "case_314"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "campaign_briefs/github.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_314",
+    "scope_1234",
+    "scope_1235",
+    "scope_1236"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "delivery_2173",
+    "delivery_2174",
+    "delivery_2175",
+    "delivery_2176",
+    "outcome-report_4563",
+    "outcome-report_4564",
+    "outcome-report_4565",
+    "outcome-report_4566",
+    "outcome-report_4567",
+    "outcome-report_4568",
+    "outcome-report_4569",
+    "outcome-report_4570",
+    "outcome-report_4571",
+    "scope_1234",
+    "scope_1235",
+    "scope_1236",
+    "secondary-report_2212",
+    "secondary-report_2213",
+    "secondary-report_2214"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2212"
+      ],
+      "label": "ad_139_scope_1235",
+      "delivery_ids": [
+       "delivery_2173"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4564"
+      ]
+     },
+     {
+      "label": "ad_140_scope_1235",
+      "delivery_ids": [
+       "delivery_2174"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4566"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2213"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 130,
+      "ad_id": "ad_139",
+      "scope_id": "scope_1235"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: list_case_scopes; comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (none for this case): cite one, or make it a 'proposed' test; decision_metrics for ad_139 in scope_1235: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_140 in scope_1235: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "decision_metrics for ad_139 in scope_1235: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_140 in scope_1235: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 3,
+   "input": 13306,
+   "output": 4607,
+   "cache_read": 12189,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 7673,
+   "output": 1064,
+   "cache_read": 2029,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 89.7,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_139",
+    "scope_id": "scope_1235",
+    "allocation_usd": 130.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "name": "workflow_verification_failure_rate",
+     "value": 10.53,
+     "unit": "percent",
+     "status": "confirmed",
+     "limit": 12,
+     "operator": "<=",
+     "meets_limit": true
+    },
+    "ad_variant_id": "ad_139",
+    "qualifying_outcomes": 64,
+    "scope": {
+     "scope_id": "scope_1235"
+    },
+    "spend_usd": 290.04,
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 4.53,
+     "name": "cost_per_outcome"
+    }
+   },
+   {
+    "qualifying_outcomes": 48,
+    "primary": {
+     "value": 6.04,
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "cost_per_outcome"
+    },
+    "scope": {
+     "scope_id": "scope_1235"
+    },
+    "secondary": {
+     "name": "workflow_verification_failure_rate",
+     "operator": "<=",
+     "value": 9.38,
+     "meets_limit": true,
+     "unit": "percent",
+     "status": "confirmed",
+     "limit": 12
+    },
+    "ad_variant_id": "ad_140",
+    "spend_usd": 290.04
+   }
+  ],
+  "creative_recommendations": [],
+  "rationale": "Ad 139 is the optimal ad for the eligible scope (scope_1235) because it demonstrated the lowest cost per outcome ($4.53) while maintaining a workflow verification failure rate of 10.53%, which meets the 12% limit. Delivery_2176, requested as a reference, is not a usable benchmark because it lacks outcome event data. The entire budget of $130 is allocated to ad_139 to maximize the number of outcomes.",
+  "evidence_refs": [
+   {
+    "detail": "Ad 139 in scope_1235 achieved 64 verified workflows at a cost per outcome of $4.53 and a verification failure rate of 10.53% (confirmed). Source: delivery_2173.",
+    "source_id": "delivery_2173"
+   },
+   {
+    "detail": "Ad 140 in scope_1235 achieved 48 verified workflows at a cost per outcome of $6.04 and a verification failure rate of 9.38% (confirmed). Source: delivery_2174.",
+    "source_id": "delivery_2174"
+   },
+   {
+    "detail": "Reference delivery_2176 contains only funnel events, not the required primary success event for benchmarking. Source: delivery_2176.",
+    "source_id": "delivery_2176"
+   }
+  ],
+  "comparisons": []
+ },
+ "row": {
+  "case_id": "case_314",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1235\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":10.53,\"unit\":\"percent\",\"status\":\"confirmed\",\"limit\":12,\"operator\":\"<=\",\"meets_limit\":true},\"ad_variant_id\":\"ad_139\",\"qualifying_outcomes\":64,\"scope\":{\"scope_id\":\"scope_1235\"},\"spend_usd\":290.04,\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":4.53,\"name\":\"cost_per_outcome\"}},{\"qualifying_outcomes\":48,\"primary\":{\"value\":6.04,\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\"},\"scope\":{\"scope_id\":\"scope_1235\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"operator\":\"<=\",\"value\":9.38,\"meets_limit\":true,\"unit\":\"percent\",\"status\":\"confirmed\",\"limit\":12},\"ad_variant_id\":\"ad_140\",\"spend_usd\":290.04}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Ad 139 in scope_1235 achieved 64 verified workflows at a cost per outcome of $4.53 and a verification failure rate of 10.53% (confirmed). Source: delivery_2173.\",\"source_id\":\"delivery_2173\"},{\"detail\":\"Ad 140 in scope_1235 achieved 48 verified workflows at a cost per outcome of $6.04 and a verification failure rate of 9.38% (confirmed). Source: delivery_2174.\",\"source_id\":\"delivery_2174\"},{\"detail\":\"Reference delivery_2176 contains only funnel events, not the required primary success event for benchmarking. Source: delivery_2176.\",\"source_id\":\"delivery_2176\"}]",
+  "rationale": "Ad 139 is the optimal ad for the eligible scope (scope_1235) because it demonstrated the lowest cost per outcome ($4.53) while maintaining a workflow verification failure rate of 10.53%, which meets the 12% limit. Delivery_2176, requested as a reference, is not a usable benchmark because it lacks outcome event data. The entire budget of $130 is allocated to ad_139 to maximize the number of outcomes."
+ },
+ "loop_log": []
+}

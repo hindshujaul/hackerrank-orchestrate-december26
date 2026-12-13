@@ -1,0 +1,501 @@
+{
+ "case_id": "case_614",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_04",
+    "case_614"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 136,
+   "error": null,
+   "result_ids": [
+    "campaign_04",
+    "campaign_briefs/cadbury.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_614",
+    "scope_1373",
+    "scope_1374"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 34,
+   "error": null,
+   "result_ids": [
+    "ad_147",
+    "ad_148",
+    "ad_18",
+    "ad_19",
+    "ad_20",
+    "ad_21",
+    "ad_22",
+    "ad_23",
+    "campaign_04"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 28,
+   "error": null,
+   "result_ids": [
+    "ad-limit_679",
+    "ad-limit_680",
+    "ad-limit_682",
+    "ad-limit_683",
+    "ad_21",
+    "ad_23",
+    "scope_1373"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 94,
+   "error": null,
+   "result_ids": [
+    "ad_18",
+    "ad_21",
+    "ad_23",
+    "delivery_2363",
+    "delivery_2364",
+    "delivery_2365",
+    "outcome-report_4961",
+    "outcome-report_4962",
+    "outcome-report_4963",
+    "outcome-report_4964",
+    "outcome-report_4965",
+    "outcome-report_4966",
+    "scope_1373",
+    "scope_1374",
+    "secondary-report_2374",
+    "secondary-report_2375",
+    "secondary-report_2376"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 26,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2374"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4962"
+      ],
+      "delivery_ids": [
+       "delivery_2363"
+      ],
+      "label": "ad_21 in scope_1373"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2375"
+      ],
+      "delivery_ids": [
+       "delivery_2364"
+      ],
+      "label": "ad_23 in scope_1373",
+      "outcome_report_ids": [
+       "outcome-report_4964"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the video show both the physical Postal Service sign and the presenter’s purple gift message board?",
+    "ad_id": "ad_21"
+   },
+   "ms": 57136,
+   "error": null,
+   "result_ids": [
+    "ad_21"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_23",
+    "question": "Does the video show both the physical Postal Service sign and the presenter’s purple gift message board? What are the key visual elements to keep for a shorter version?"
+   },
+   "ms": 20443,
+   "error": null,
+   "result_ids": [
+    "ad_23"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_21, inspect_creative_ad_23",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_04",
+    "case_614"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 136,
+   "error": null,
+   "result_ids": [
+    "campaign_04",
+    "campaign_briefs/cadbury.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_614",
+    "scope_1373",
+    "scope_1374"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 34,
+   "error": null,
+   "result_ids": [
+    "ad_147",
+    "ad_148",
+    "ad_18",
+    "ad_19",
+    "ad_20",
+    "ad_21",
+    "ad_22",
+    "ad_23",
+    "campaign_04"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 28,
+   "error": null,
+   "result_ids": [
+    "ad-limit_679",
+    "ad-limit_680",
+    "ad-limit_682",
+    "ad-limit_683",
+    "ad_21",
+    "ad_23",
+    "scope_1373"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 94,
+   "error": null,
+   "result_ids": [
+    "ad_18",
+    "ad_21",
+    "ad_23",
+    "delivery_2363",
+    "delivery_2364",
+    "delivery_2365",
+    "outcome-report_4961",
+    "outcome-report_4962",
+    "outcome-report_4963",
+    "outcome-report_4964",
+    "outcome-report_4965",
+    "outcome-report_4966",
+    "scope_1373",
+    "scope_1374",
+    "secondary-report_2374",
+    "secondary-report_2375",
+    "secondary-report_2376"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 26,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2374"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4962"
+      ],
+      "delivery_ids": [
+       "delivery_2363"
+      ],
+      "label": "ad_21 in scope_1373"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2375"
+      ],
+      "delivery_ids": [
+       "delivery_2364"
+      ],
+      "label": "ad_23 in scope_1373",
+      "outcome_report_ids": [
+       "outcome-report_4964"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the video show both the physical Postal Service sign and the presenter’s purple gift message board?",
+    "ad_id": "ad_21"
+   },
+   "ms": 57136,
+   "error": null,
+   "result_ids": [
+    "ad_21"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_23",
+    "question": "Does the video show both the physical Postal Service sign and the presenter’s purple gift message board? What are the key visual elements to keep for a shorter version?"
+   },
+   "ms": 20443,
+   "error": null,
+   "result_ids": [
+    "ad_23"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_21, inspect_creative_ad_23",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3382,
+   "output_tokens": 425
+  },
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3395,
+   "output_tokens": 221
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 13943,
+   "output": 4872,
+   "cache_read": 2036,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 6299,
+   "output": 3245,
+   "cache_read": 2033,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1304.9,
+ "plan": {
+  "rationale": "Ad 21 is the only cut that meets the production sign-off (must include physical Postal Service sign and purple message board); Ad 23 is animated-only and thus ineligible. For a shorter version of the approved cut, I would keep the physical sign (00:00.25) and the presenter's purple board (00:01.26). Allocation is capped at $116 by ad-limit_680.",
+  "decision_metrics": [
+   {
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 5.35,
+     "unit": "USD"
+    },
+    "ad_variant_id": "ad_21",
+    "spend_usd": 770.24,
+    "secondary": {
+     "value": 5,
+     "unit": "percent",
+     "name": "rejected_eligible_area_claim_rate",
+     "status": "confirmed",
+     "meets_limit": true,
+     "operator": "<=",
+     "limit": 8
+    },
+    "scope": {
+     "scope_id": "scope_1373"
+    },
+    "qualifying_outcomes": 144
+   },
+   {
+    "primary": {
+     "value": 5.35,
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_1373"
+    },
+    "spend_usd": 770.24,
+    "secondary": {
+     "status": "confirmed",
+     "unit": "percent",
+     "limit": 8,
+     "name": "rejected_eligible_area_claim_rate",
+     "value": 4.55,
+     "operator": "<=",
+     "meets_limit": true
+    },
+    "qualifying_outcomes": 144,
+    "ad_variant_id": "ad_23"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_614",
+    "detail": "Objective cost_per_outcome, budget 135.0 USD, cutoff 2026-12-11."
+   },
+   {
+    "source_id": "scope_1373",
+    "detail": "Greater London scope cap 135.0 USD."
+   },
+   {
+    "source_id": "outcome-report_4962",
+    "detail": "Ad 21 outcomes: 144."
+   },
+   {
+    "detail": "Ad 21 rejection rate: 5.0%.",
+    "source_id": "secondary-report_2374"
+   },
+   {
+    "source_id": "outcome-report_4964",
+    "detail": "Ad 23 outcomes: 144."
+   },
+   {
+    "source_id": "secondary-report_2375",
+    "detail": "Ad 23 rejection rate: 4.55%."
+   },
+   {
+    "source_id": "ad-limit_680",
+    "detail": "Ad 21 limit: 116.0 USD; requires physical sign and purple message board."
+   },
+   {
+    "detail": "Ad 23 limit: requires physical sign and purple message board.",
+    "source_id": "ad-limit_683"
+   },
+   {
+    "detail": "Ad 21 contains physical sign (00:00.25) and purple board (00:01.26).",
+    "source_id": "ad_21"
+   },
+   {
+    "detail": "Ad 23 is animated-only and lacks physical sign/board.",
+    "source_id": "ad_23"
+   }
+  ],
+  "comparisons": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_21",
+    "scope_id": "scope_1373",
+    "allocation_usd": 116.0
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_21",
+    "proposed_change": "Keep the physical Postal Service sign (00:00.25) and the presenter's purple gift message board (00:01.26).",
+    "reference": "00:00.25, 00:01.26",
+    "element": "visuals"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_614",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_1373\"},\"allocation_usd\":116}]",
+  "unallocated_budget_usd": "19",
+  "decision_metrics_json": "[{\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":5.35,\"unit\":\"USD\"},\"ad_variant_id\":\"ad_21\",\"spend_usd\":770.24,\"secondary\":{\"value\":5,\"unit\":\"percent\",\"name\":\"rejected_eligible_area_claim_rate\",\"status\":\"confirmed\",\"meets_limit\":true,\"operator\":\"<=\",\"limit\":8},\"scope\":{\"scope_id\":\"scope_1373\"},\"qualifying_outcomes\":144},{\"primary\":{\"value\":5.35,\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_1373\"},\"spend_usd\":770.24,\"secondary\":{\"status\":\"confirmed\",\"unit\":\"percent\",\"limit\":8,\"name\":\"rejected_eligible_area_claim_rate\",\"value\":4.55,\"operator\":\"<=\",\"meets_limit\":true},\"qualifying_outcomes\":144,\"ad_variant_id\":\"ad_23\"}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_21\",\"proposed_change\":\"Keep the physical Postal Service sign (00:00.25) and the presenter's purple gift message board (00:01.26).\",\"reference\":\"00:00.25, 00:01.26\",\"element\":\"visuals\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_614\",\"detail\":\"Objective cost_per_outcome, budget 135.0 USD, cutoff 2026-12-11.\"},{\"source_id\":\"scope_1373\",\"detail\":\"Greater London scope cap 135.0 USD.\"},{\"source_id\":\"outcome-report_4962\",\"detail\":\"Ad 21 outcomes: 144.\"},{\"detail\":\"Ad 21 rejection rate: 5.0%.\",\"source_id\":\"secondary-report_2374\"},{\"source_id\":\"outcome-report_4964\",\"detail\":\"Ad 23 outcomes: 144.\"},{\"source_id\":\"secondary-report_2375\",\"detail\":\"Ad 23 rejection rate: 4.55%.\"},{\"source_id\":\"ad-limit_680\",\"detail\":\"Ad 21 limit: 116.0 USD; requires physical sign and purple message board.\"},{\"detail\":\"Ad 23 limit: requires physical sign and purple message board.\",\"source_id\":\"ad-limit_683\"},{\"detail\":\"Ad 21 contains physical sign (00:00.25) and purple board (00:01.26).\",\"source_id\":\"ad_21\"},{\"detail\":\"Ad 23 is animated-only and lacks physical sign/board.\",\"source_id\":\"ad_23\"}]",
+  "rationale": "Ad 21 is the only cut that meets the production sign-off (must include physical Postal Service sign and purple message board); Ad 23 is animated-only and thus ineligible. For a shorter version of the approved cut, I would keep the physical sign (00:00.25) and the presenter's purple board (00:01.26). Allocation is capped at $116 by ad-limit_680."
+ },
+ "loop_log": []
+}

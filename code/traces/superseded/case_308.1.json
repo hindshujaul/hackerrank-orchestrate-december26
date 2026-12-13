@@ -1,0 +1,419 @@
+{
+ "case_id": "case_308",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "case_308"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "campaign_briefs/linkedin.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_308",
+    "scope_482",
+    "scope_483"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "campaign_28"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_734",
+    "ad-limit_735",
+    "ad-limit_736",
+    "ad_131",
+    "ad_132",
+    "scope_482"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "delivery_1048",
+    "delivery_1049",
+    "delivery_1050",
+    "outcome-report_2167",
+    "outcome-report_2168",
+    "outcome-report_2169",
+    "outcome-report_2170",
+    "outcome-report_2171",
+    "outcome-report_2172",
+    "outcome-report_2173",
+    "scope_482",
+    "scope_483",
+    "secondary-report_1117",
+    "secondary-report_1118",
+    "secondary-report_1119"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_2171"
+      ],
+      "label": "ad_131",
+      "delivery_ids": [
+       "delivery_1048"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1117"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1118"
+      ],
+      "label": "ad_132",
+      "outcome_report_ids": [
+       "outcome-report_2170"
+      ],
+      "delivery_ids": [
+       "delivery_1049"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_131",
+      "allocation_usd": 112,
+      "scope_id": "scope_482"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "case_308"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "campaign_briefs/linkedin.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_308",
+    "scope_482",
+    "scope_483"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "campaign_28"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_734",
+    "ad-limit_735",
+    "ad-limit_736",
+    "ad_131",
+    "ad_132",
+    "scope_482"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "delivery_1048",
+    "delivery_1049",
+    "delivery_1050",
+    "outcome-report_2167",
+    "outcome-report_2168",
+    "outcome-report_2169",
+    "outcome-report_2170",
+    "outcome-report_2171",
+    "outcome-report_2172",
+    "outcome-report_2173",
+    "scope_482",
+    "scope_483",
+    "secondary-report_1117",
+    "secondary-report_1118",
+    "secondary-report_1119"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_2171"
+      ],
+      "label": "ad_131",
+      "delivery_ids": [
+       "delivery_1048"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1117"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1118"
+      ],
+      "label": "ad_132",
+      "outcome_report_ids": [
+       "outcome-report_2170"
+      ],
+      "delivery_ids": [
+       "delivery_1049"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_131",
+      "allocation_usd": 112,
+      "scope_id": "scope_482"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 5928,
+   "output": 1506,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 10713,
+   "output": 2065,
+   "cache_read": 6097,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 60.4,
+ "plan": {
+  "rationale": "I funded the block for ad_131 in Texas because it yields the highest projected verified publications (12) compared to ad_132 (8), while both pass the failure rate limit of 10%. Per the requirement, I used the historical delivery spend and outcomes to project the capacity of each block, and capped the allocation at the signed $112 limit. The remaining $8 of the $120 budget is unallocated as no other complete blocks can be booked.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope_id": "scope_482",
+    "allocation_usd": 112.0
+   }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "detail": "Budget of $120 for Texas sandbox enrollment (case_308).",
+    "source_id": "case_308"
+   },
+   {
+    "source_id": "ad-limit_734",
+    "detail": "Ad 131 in scope_482 capped at $112 (ad-limit_734)."
+   },
+   {
+    "detail": "Ad 131 had 70 verified publications (outcome-report_2171).",
+    "source_id": "outcome-report_2171"
+   },
+   {
+    "source_id": "secondary-report_1117",
+    "detail": "Ad 131 had a failure rate of 7.92% (secondary-report_1117)."
+   },
+   {
+    "detail": "Ad 132 had 98 verified publications (outcome-report_2170).",
+    "source_id": "outcome-report_2170"
+   },
+   {
+    "source_id": "secondary-report_1118",
+    "detail": "Ad 132 had a failure rate of 7.04% (secondary-report_1118)."
+   }
+  ],
+  "creative_recommendations": [],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_131",
+    "secondary": {
+     "value": 7.92,
+     "name": "first_sandbox_publish_failure_rate",
+     "unit": "percent",
+     "operator": "<=",
+     "limit": 10,
+     "meets_limit": true,
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_482"
+    },
+    "primary": {
+     "unit": "count",
+     "value": 12,
+     "name": "max_confirmed_outcomes",
+     "status": "confirmed"
+    }
+   },
+   {
+    "secondary": {
+     "value": 7.04,
+     "operator": "<=",
+     "name": "first_sandbox_publish_failure_rate",
+     "unit": "percent",
+     "meets_limit": true,
+     "limit": 10,
+     "status": "confirmed"
+    },
+    "primary": {
+     "value": 8,
+     "unit": "count",
+     "name": "max_confirmed_outcomes",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_482"
+    },
+    "ad_variant_id": "ad_132"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_308",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_482\"},\"allocation_usd\":112}]",
+  "unallocated_budget_usd": "8",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"secondary\":{\"value\":7.92,\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true,\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_482\"},\"primary\":{\"unit\":\"count\",\"value\":12,\"name\":\"max_confirmed_outcomes\",\"status\":\"confirmed\"}},{\"secondary\":{\"value\":7.04,\"operator\":\"<=\",\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"meets_limit\":true,\"limit\":10,\"status\":\"confirmed\"},\"primary\":{\"value\":8,\"unit\":\"count\",\"name\":\"max_confirmed_outcomes\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_482\"},\"ad_variant_id\":\"ad_132\"}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Budget of $120 for Texas sandbox enrollment (case_308).\",\"source_id\":\"case_308\"},{\"source_id\":\"ad-limit_734\",\"detail\":\"Ad 131 in scope_482 capped at $112 (ad-limit_734).\"},{\"detail\":\"Ad 131 had 70 verified publications (outcome-report_2171).\",\"source_id\":\"outcome-report_2171\"},{\"source_id\":\"secondary-report_1117\",\"detail\":\"Ad 131 had a failure rate of 7.92% (secondary-report_1117).\"},{\"detail\":\"Ad 132 had 98 verified publications (outcome-report_2170).\",\"source_id\":\"outcome-report_2170\"},{\"source_id\":\"secondary-report_1118\",\"detail\":\"Ad 132 had a failure rate of 7.04% (secondary-report_1118).\"}]",
+  "rationale": "I funded the block for ad_131 in Texas because it yields the highest projected verified publications (12) compared to ad_132 (8), while both pass the failure rate limit of 10%. Per the requirement, I used the historical delivery spend and outcomes to project the capacity of each block, and capped the allocation at the signed $112 limit. The remaining $8 of the $120 budget is unallocated as no other complete blocks can be booked."
+ },
+ "loop_log": []
+}

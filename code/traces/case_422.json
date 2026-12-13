@@ -1,0 +1,380 @@
+{
+ "case_id": "case_422",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "case_422"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 162,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "campaign_briefs/ikea.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_422",
+    "scope_547"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 43,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 4,
+   "error": null,
+   "result_ids": [
+    "ad-limit_111",
+    "ad_05",
+    "scope_547"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 52,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_05",
+    "delivery_1146",
+    "delivery_1147",
+    "outcome-report_2389",
+    "outcome-report_2390",
+    "outcome-report_2391",
+    "outcome-report_2392",
+    "outcome-report_2393",
+    "scope_547",
+    "secondary-report_1215",
+    "secondary-report_1216"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 67,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_2393"
+      ],
+      "delivery_ids": [
+       "delivery_1146"
+      ],
+      "label": "ad_01_scope_547",
+      "secondary_report_ids": [
+       "secondary-report_1215"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_1147"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2391"
+      ],
+      "label": "ad_05_scope_547",
+      "secondary_report_ids": [
+       "secondary-report_1216"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "case_422"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 162,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "campaign_briefs/ikea.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_422",
+    "scope_547"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 43,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 4,
+   "error": null,
+   "result_ids": [
+    "ad-limit_111",
+    "ad_05",
+    "scope_547"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 52,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_05",
+    "delivery_1146",
+    "delivery_1147",
+    "outcome-report_2389",
+    "outcome-report_2390",
+    "outcome-report_2391",
+    "outcome-report_2392",
+    "outcome-report_2393",
+    "scope_547",
+    "secondary-report_1215",
+    "secondary-report_1216"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 67,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_2393"
+      ],
+      "delivery_ids": [
+       "delivery_1146"
+      ],
+      "label": "ad_01_scope_547",
+      "secondary_report_ids": [
+       "secondary-report_1215"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_1147"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2391"
+      ],
+      "label": "ad_05_scope_547",
+      "secondary_report_ids": [
+       "secondary-report_1216"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 8250,
+   "output": 4047,
+   "cache_read": 4069,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 209.9,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_01",
+    "scope_id": "scope_547",
+    "allocation_usd": 120.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "spend_usd": 83.53,
+    "primary": {
+     "value": 4.18,
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_01",
+    "scope": {
+     "scope_id": "scope_547"
+    },
+    "qualifying_outcomes": 20,
+    "secondary": {
+     "unit": "percent",
+     "value": 9.52,
+     "name": "kit_eligibility_rejection_rate",
+     "status": "confirmed",
+     "limit": 12,
+     "operator": "<=",
+     "meets_limit": true
+    }
+   },
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.59,
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12,
+     "unit": "percent",
+     "meets_limit": true,
+     "name": "kit_eligibility_rejection_rate",
+     "value": 9.88
+    },
+    "scope": {
+     "scope_id": "scope_547"
+    },
+    "ad_variant_id": "ad_05",
+    "qualifying_outcomes": 11,
+    "spend_usd": 83.53
+   }
+  ],
+  "creative_recommendations": [],
+  "rationale": "Ad_01 is funded in scope_547 as it has the lowest cost per outcome ($4.18) among ads that meet the secondary rejection rate limit (<= 12%). Ad_05 also meets the limit but is more expensive per outcome ($7.59).",
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_422",
+    "detail": "Objective: cost_per_outcome, budget: $120, cutoff: 2026-01-27."
+   },
+   {
+    "detail": "Eligible scope for NYC dresser owners on Facebook mobile iOS.",
+    "source_id": "scope_547"
+   },
+   {
+    "source_id": "outcome-report_2393",
+    "detail": "20 confirmed unique qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1215",
+    "detail": "Rejection rate of 9.52% (10/105) meets 12% limit."
+   },
+   {
+    "source_id": "outcome-report_2391",
+    "detail": "11 confirmed unique qualifying outcomes."
+   },
+   {
+    "source_id": "secondary-report_1216",
+    "detail": "Rejection rate of 9.88% (8/81) meets 12% limit."
+   },
+   {
+    "source_id": "ad-limit_111",
+    "detail": "Spend limit of $60 for ad_05 in scope_547."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_422",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_547\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"spend_usd\":83.53,\"primary\":{\"value\":4.18,\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_547\"},\"qualifying_outcomes\":20,\"secondary\":{\"unit\":\"percent\",\"value\":9.52,\"name\":\"kit_eligibility_rejection_rate\",\"status\":\"confirmed\",\"limit\":12,\"operator\":\"<=\",\"meets_limit\":true}},{\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.59,\"status\":\"confirmed\",\"unit\":\"USD\"},\"secondary\":{\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"unit\":\"percent\",\"meets_limit\":true,\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.88},\"scope\":{\"scope_id\":\"scope_547\"},\"ad_variant_id\":\"ad_05\",\"qualifying_outcomes\":11,\"spend_usd\":83.53}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_422\",\"detail\":\"Objective: cost_per_outcome, budget: $120, cutoff: 2026-01-27.\"},{\"detail\":\"Eligible scope for NYC dresser owners on Facebook mobile iOS.\",\"source_id\":\"scope_547\"},{\"source_id\":\"outcome-report_2393\",\"detail\":\"20 confirmed unique qualifying outcomes.\"},{\"source_id\":\"secondary-report_1215\",\"detail\":\"Rejection rate of 9.52% (10/105) meets 12% limit.\"},{\"source_id\":\"outcome-report_2391\",\"detail\":\"11 confirmed unique qualifying outcomes.\"},{\"source_id\":\"secondary-report_1216\",\"detail\":\"Rejection rate of 9.88% (8/81) meets 12% limit.\"},{\"source_id\":\"ad-limit_111\",\"detail\":\"Spend limit of $60 for ad_05 in scope_547.\"}]",
+  "rationale": "Ad_01 is funded in scope_547 as it has the lowest cost per outcome ($4.18) among ads that meet the secondary rejection rate limit (<= 12%). Ad_05 also meets the limit but is more expensive per outcome ($7.59)."
+ },
+ "loop_log": []
+}

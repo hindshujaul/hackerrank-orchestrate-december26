@@ -1,0 +1,418 @@
+{
+ "case_id": "case_89",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "case_89"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 130,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "campaign_briefs/dailyobjects.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_89",
+    "scope_154",
+    "scope_155"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 25,
+   "error": null,
+   "result_ids": [
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "campaign_07"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 5,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 72,
+   "error": null,
+   "result_ids": [
+    "ad_153",
+    "ad_33",
+    "ad_34",
+    "delivery_564",
+    "delivery_565",
+    "delivery_566",
+    "outcome-report_1183",
+    "outcome-report_1184",
+    "outcome-report_1185",
+    "outcome-report_1186",
+    "outcome-report_1187",
+    "outcome-report_1188",
+    "scope_154",
+    "scope_155",
+    "secondary-report_654",
+    "secondary-report_655",
+    "secondary-report_657"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 81,
+   "error": null,
+   "result_ids": [
+    "ab-test_89",
+    "arm_01",
+    "arm_02",
+    "delivery_564",
+    "delivery_565"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_1184"
+      ],
+      "delivery_ids": [
+       "delivery_564"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_654"
+      ],
+      "label": "Arm A (ad_33)"
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1186"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_655"
+      ],
+      "value_per_outcome_usd": null,
+      "label": "Arm B (ad_153)",
+      "delivery_ids": [
+       "delivery_565"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "case_89"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 130,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "campaign_briefs/dailyobjects.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_89",
+    "scope_154",
+    "scope_155"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 25,
+   "error": null,
+   "result_ids": [
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "campaign_07"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 5,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 72,
+   "error": null,
+   "result_ids": [
+    "ad_153",
+    "ad_33",
+    "ad_34",
+    "delivery_564",
+    "delivery_565",
+    "delivery_566",
+    "outcome-report_1183",
+    "outcome-report_1184",
+    "outcome-report_1185",
+    "outcome-report_1186",
+    "outcome-report_1187",
+    "outcome-report_1188",
+    "scope_154",
+    "scope_155",
+    "secondary-report_654",
+    "secondary-report_655",
+    "secondary-report_657"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 81,
+   "error": null,
+   "result_ids": [
+    "ab-test_89",
+    "arm_01",
+    "arm_02",
+    "delivery_564",
+    "delivery_565"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_1184"
+      ],
+      "delivery_ids": [
+       "delivery_564"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_654"
+      ],
+      "label": "Arm A (ad_33)"
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1186"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_655"
+      ],
+      "value_per_outcome_usd": null,
+      "label": "Arm B (ad_153)",
+      "delivery_ids": [
+       "delivery_565"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 14416,
+   "output": 6865,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1170.6,
+ "plan": {
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome, Budget: 150, Cutoff: 2026-05-16",
+    "source_id": "case_89"
+   },
+   {
+    "detail": "Mumbai scope capped at 150.0 USD.",
+    "source_id": "scope_154"
+   },
+   {
+    "source_id": "outcome-report_1184",
+    "detail": "Ad 33 produced 84 retained eligible case orders."
+   },
+   {
+    "detail": "Ad 33 had a confirmed return rate of 8.74% (limit <= 10%).",
+    "source_id": "secondary-report_654"
+   },
+   {
+    "source_id": "outcome-report_1186",
+    "detail": "Ad 153 produced 138 retained eligible case orders."
+   },
+   {
+    "source_id": "secondary-report_655",
+    "detail": "Ad 153 return rate is pending until 2026-05-19."
+   },
+   {
+    "detail": "Comparison isolates opening line of caption.",
+    "source_id": "ab-test_89"
+   }
+  ],
+  "rationale": "The proposed creative edit (adding an opening line to the caption) significantly improved the cost per outcome from $8.17 to $4.97. However, the return rate for this edit is pending until 2026-05-19, which is after the May 18 decision deadline. Therefore, the team cannot apply the edit before the next flight, and only the control ad (ad_33) with confirmed secondary metric success is funded.",
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 84,
+    "spend_usd": 686.16,
+    "secondary": {
+     "unit": "percent",
+     "status": "confirmed",
+     "meets_limit": true,
+     "operator": "<=",
+     "limit": 10,
+     "value": 8.74,
+     "name": "eligible_case_return_rate"
+    },
+    "scope": {
+     "scope_id": "scope_154"
+    },
+    "ad_variant_id": "ad_33",
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 8.17,
+     "name": "cost_per_outcome"
+    }
+   },
+   {
+    "ad_variant_id": "ad_153",
+    "primary": {
+     "value": 4.97,
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "scope": {
+     "scope_id": "scope_154"
+    },
+    "secondary": {
+     "meets_limit": null,
+     "unit": "percent",
+     "status": "pending",
+     "value": null,
+     "name": "eligible_case_return_rate",
+     "operator": "<=",
+     "limit": 10
+    },
+    "spend_usd": 686.16,
+    "qualifying_outcomes": 138
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "analyzed",
+    "held_fixed": [
+     "audience eligibility",
+     "platform",
+     "placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label",
+     "total arm spend"
+    ],
+    "finding": "Arm B (ad_153) reduced the cost per retained eligible case order from $8.17 to $4.97, but its return rate is pending until 2026-05-19. Arm A (ad_33) passed the 10% return rate limit with a confirmed rate of 8.74%.",
+    "comparison_id": "ab-test_89",
+    "varied": [
+     "Opening line of the caption"
+    ],
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ]
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_33",
+    "scope_id": "scope_154",
+    "allocation_usd": 150.0
+   }
+  ],
+  "creative_recommendations": []
+ },
+ "row": {
+  "case_id": "case_89",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_154\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":84,\"spend_usd\":686.16,\"secondary\":{\"unit\":\"percent\",\"status\":\"confirmed\",\"meets_limit\":true,\"operator\":\"<=\",\"limit\":10,\"value\":8.74,\"name\":\"eligible_case_return_rate\"},\"scope\":{\"scope_id\":\"scope_154\"},\"ad_variant_id\":\"ad_33\",\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":8.17,\"name\":\"cost_per_outcome\"}},{\"ad_variant_id\":\"ad_153\",\"primary\":{\"value\":4.97,\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"scope\":{\"scope_id\":\"scope_154\"},\"secondary\":{\"meets_limit\":null,\"unit\":\"percent\",\"status\":\"pending\",\"value\":null,\"name\":\"eligible_case_return_rate\",\"operator\":\"<=\",\"limit\":10},\"spend_usd\":686.16,\"qualifying_outcomes\":138}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"Arm B (ad_153) reduced the cost per retained eligible case order from $8.17 to $4.97, but its return rate is pending until 2026-05-19. Arm A (ad_33) passed the 10% return rate limit with a confirmed rate of 8.74%.\",\"comparison_id\":\"ab-test_89\",\"varied\":[\"Opening line of the caption\"],\"arms\":[\"arm_01\",\"arm_02\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome, Budget: 150, Cutoff: 2026-05-16\",\"source_id\":\"case_89\"},{\"detail\":\"Mumbai scope capped at 150.0 USD.\",\"source_id\":\"scope_154\"},{\"source_id\":\"outcome-report_1184\",\"detail\":\"Ad 33 produced 84 retained eligible case orders.\"},{\"detail\":\"Ad 33 had a confirmed return rate of 8.74% (limit <= 10%).\",\"source_id\":\"secondary-report_654\"},{\"source_id\":\"outcome-report_1186\",\"detail\":\"Ad 153 produced 138 retained eligible case orders.\"},{\"source_id\":\"secondary-report_655\",\"detail\":\"Ad 153 return rate is pending until 2026-05-19.\"},{\"detail\":\"Comparison isolates opening line of caption.\",\"source_id\":\"ab-test_89\"}]",
+  "rationale": "The proposed creative edit (adding an opening line to the caption) significantly improved the cost per outcome from $8.17 to $4.97. However, the return rate for this edit is pending until 2026-05-19, which is after the May 18 decision deadline. Therefore, the team cannot apply the edit before the next flight, and only the control ad (ad_33) with confirmed secondary metric success is funded."
+ },
+ "loop_log": []
+}

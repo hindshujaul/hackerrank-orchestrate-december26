@@ -1,0 +1,648 @@
+{
+ "case_id": "case_376",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_23",
+    "case_376"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_23",
+    "campaign_briefs/stripe.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_376",
+    "scope_1263",
+    "scope_1264"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_107",
+    "ad_108",
+    "ad_109",
+    "ad_110",
+    "ad_111",
+    "ad_112",
+    "ad_177",
+    "ad_178",
+    "ad_191",
+    "ad_204",
+    "ad_205",
+    "campaign_23"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_839",
+    "ad-limit_841",
+    "ad-limit_843",
+    "ad-limit_844",
+    "ad_204",
+    "ad_205",
+    "scope_1263"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_178",
+    "ad_204",
+    "ad_205",
+    "delivery_2212",
+    "delivery_2213",
+    "delivery_2214",
+    "outcome-report_4648",
+    "outcome-report_4649",
+    "outcome-report_4650",
+    "outcome-report_4651",
+    "outcome-report_4652",
+    "outcome-report_4653",
+    "outcome-report_5242",
+    "outcome-report_5243",
+    "scope_1263",
+    "scope_1264",
+    "secondary-report_2242",
+    "secondary-report_2243",
+    "secondary-report_2244"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_376",
+    "arm_01",
+    "arm_02",
+    "delivery_2212",
+    "delivery_2213"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5242"
+      ],
+      "label": "ad_205_scope_1263",
+      "delivery_ids": [
+       "delivery_2212"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2242"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2243"
+      ],
+      "delivery_ids": [
+       "delivery_2213"
+      ],
+      "label": "ad_204_scope_1263",
+      "outcome_report_ids": [
+       "outcome-report_5243"
+      ]
+     },
+     {
+      "label": "ad_178_scope_1264",
+      "delivery_ids": [
+       "delivery_2214"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4653"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2244"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this video contain a scene showing 'account clearance', a 'readable example checkout', and a 'visible payment-method list'? Please provide timestamps.",
+    "ad_id": "ad_204"
+   },
+   "ms": 89439,
+   "error": null,
+   "result_ids": [
+    "ad_204"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this video contain a scene showing 'account clearance', a 'readable example checkout', and a 'visible payment-method list'? Please provide timestamps.",
+    "ad_id": "ad_205"
+   },
+   "ms": 11713,
+   "error": null,
+   "result_ids": [
+    "ad_205"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2212"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2212",
+    "video-segment_582",
+    "video-segment_583",
+    "video-segment_584"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2213"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2213",
+    "video-segment_579",
+    "video-segment_580",
+    "video-segment_581"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: ad_205_inspect",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_23",
+    "case_376"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_23",
+    "campaign_briefs/stripe.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_376",
+    "scope_1263",
+    "scope_1264"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_107",
+    "ad_108",
+    "ad_109",
+    "ad_110",
+    "ad_111",
+    "ad_112",
+    "ad_177",
+    "ad_178",
+    "ad_191",
+    "ad_204",
+    "ad_205",
+    "campaign_23"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_839",
+    "ad-limit_841",
+    "ad-limit_843",
+    "ad-limit_844",
+    "ad_204",
+    "ad_205",
+    "scope_1263"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_178",
+    "ad_204",
+    "ad_205",
+    "delivery_2212",
+    "delivery_2213",
+    "delivery_2214",
+    "outcome-report_4648",
+    "outcome-report_4649",
+    "outcome-report_4650",
+    "outcome-report_4651",
+    "outcome-report_4652",
+    "outcome-report_4653",
+    "outcome-report_5242",
+    "outcome-report_5243",
+    "scope_1263",
+    "scope_1264",
+    "secondary-report_2242",
+    "secondary-report_2243",
+    "secondary-report_2244"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_376",
+    "arm_01",
+    "arm_02",
+    "delivery_2212",
+    "delivery_2213"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5242"
+      ],
+      "label": "ad_205_scope_1263",
+      "delivery_ids": [
+       "delivery_2212"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2242"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2243"
+      ],
+      "delivery_ids": [
+       "delivery_2213"
+      ],
+      "label": "ad_204_scope_1263",
+      "outcome_report_ids": [
+       "outcome-report_5243"
+      ]
+     },
+     {
+      "label": "ad_178_scope_1264",
+      "delivery_ids": [
+       "delivery_2214"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4653"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2244"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this video contain a scene showing 'account clearance', a 'readable example checkout', and a 'visible payment-method list'? Please provide timestamps.",
+    "ad_id": "ad_204"
+   },
+   "ms": 89439,
+   "error": null,
+   "result_ids": [
+    "ad_204"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this video contain a scene showing 'account clearance', a 'readable example checkout', and a 'visible payment-method list'? Please provide timestamps.",
+    "ad_id": "ad_205"
+   },
+   "ms": 11713,
+   "error": null,
+   "result_ids": [
+    "ad_205"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2212"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2212",
+    "video-segment_582",
+    "video-segment_583",
+    "video-segment_584"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2213"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2213",
+    "video-segment_579",
+    "video-segment_580",
+    "video-segment_581"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: ad_205_inspect",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3381,
+   "output_tokens": 877
+  },
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3381,
+   "output_tokens": 168
+  }
+ ],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 3,
+   "input": 28380,
+   "output": 11501,
+   "cache_read": 2032,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 9216,
+   "output": 6588,
+   "cache_read": 2033,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 3602.9,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "element": "ad copy",
+    "reference": "ad_178 copy",
+    "ad_variant_id": "ad_205",
+    "proposed_change": "Prepend 'Open the assigned Payment Link in test mode before starting checkout.' to the existing copy."
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_376",
+    "detail": "Objective, budget, and secondary metric."
+   },
+   {
+    "detail": "Eligible scope for US Eastern.",
+    "source_id": "scope_1263"
+   },
+   {
+    "source_id": "outcome-report_5242",
+    "detail": "Confirmed 46 outcomes for ad_205."
+   },
+   {
+    "detail": "Confirmed 0.0% misrouting rate for ad_205.",
+    "source_id": "secondary-report_2242"
+   },
+   {
+    "detail": "Confirmed 34 outcomes for ad_204.",
+    "source_id": "outcome-report_5243"
+   },
+   {
+    "source_id": "secondary-report_2243",
+    "detail": "Confirmed 0.0% misrouting rate for ad_204."
+   },
+   {
+    "detail": "A/B test comparing CTA (ad_204 vs ad_205).",
+    "source_id": "ab-test_376"
+   },
+   {
+    "detail": "Readable example checkout at 00:09.65.",
+    "source_id": "ad_205"
+   },
+   {
+    "detail": "6,520 video starts for ad_205.",
+    "source_id": "delivery_2212"
+   },
+   {
+    "detail": "7,660 video starts for ad_178 (account clearance).",
+    "source_id": "delivery_2214"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_205",
+    "scope_id": "scope_1263",
+    "allocation_usd": 140.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "limit": 2,
+     "meets_limit": true,
+     "unit": "percent",
+     "value": 0,
+     "operator": "<=",
+     "name": "live_mode_misrouting_rate",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_1263"
+    },
+    "spend_usd": 362.2,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 10.65,
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "ad_variant_id": "ad_204",
+    "qualifying_outcomes": 34
+   },
+   {
+    "spend_usd": 362.2,
+    "qualifying_outcomes": 46,
+    "secondary": {
+     "name": "live_mode_misrouting_rate",
+     "value": 0,
+     "meets_limit": true,
+     "limit": 2,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<="
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 7.87,
+     "unit": "USD"
+    },
+    "ad_variant_id": "ad_205",
+    "scope": {
+     "scope_id": "scope_1263"
+    }
+   }
+  ],
+  "rationale": "ad_205 is the most efficient arm of the CTA A/B test (ab-test_376) and can go live in the US Eastern scope, featuring a readable checkout at 00:09.65. The account clearance version (ad_178) received more video starts (7,660 vs 6,520), so I propose testing its copy as a follow-up for ad_205.",
+  "comparisons": [
+   {
+    "finding": "Arm 02 (ad_205) with CTA 'Sign Up' was more efficient at $7.87 per outcome compared to Arm 01 (ad_204) with CTA 'Learn More' at $10.65. Both arms passed the 2% misrouting limit with 0.0% rates.",
+    "status": "analyzed",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "CTA"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer",
+     "destination"
+    ],
+    "comparison_id": "ab-test_376"
+   },
+   {
+    "varied": [
+     "ad copy"
+    ],
+    "comparison_id": null,
+    "arms": [
+     "current ad_205 copy",
+     "account clearance copy"
+    ],
+    "decision_rule": "Switch to the 'account clearance' copy if it lowers cost per outcome and maintains the misrouting rate below 2%.",
+    "estimated_cost_usd": 50,
+    "fits_budget": true,
+    "status": "proposed",
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer",
+     "destination",
+     "CTA"
+    ]
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_376",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_205\",\"scope\":{\"scope_id\":\"scope_1263\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"limit\":2,\"meets_limit\":true,\"unit\":\"percent\",\"value\":0,\"operator\":\"<=\",\"name\":\"live_mode_misrouting_rate\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_1263\"},\"spend_usd\":362.2,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.65,\"status\":\"confirmed\",\"unit\":\"USD\"},\"ad_variant_id\":\"ad_204\",\"qualifying_outcomes\":34},{\"spend_usd\":362.2,\"qualifying_outcomes\":46,\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0,\"meets_limit\":true,\"limit\":2,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\"},\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":7.87,\"unit\":\"USD\"},\"ad_variant_id\":\"ad_205\",\"scope\":{\"scope_id\":\"scope_1263\"}}]",
+  "creative_recommendations_json": "[{\"element\":\"ad copy\",\"reference\":\"ad_178 copy\",\"ad_variant_id\":\"ad_205\",\"proposed_change\":\"Prepend 'Open the assigned Payment Link in test mode before starting checkout.' to the existing copy.\"}]",
+  "comparisons_json": "[{\"finding\":\"Arm 02 (ad_205) with CTA 'Sign Up' was more efficient at $7.87 per outcome compared to Arm 01 (ad_204) with CTA 'Learn More' at $10.65. Both arms passed the 2% misrouting limit with 0.0% rates.\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"CTA\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\"],\"comparison_id\":\"ab-test_376\"},{\"varied\":[\"ad copy\"],\"comparison_id\":null,\"arms\":[\"current ad_205 copy\",\"account clearance copy\"],\"decision_rule\":\"Switch to the 'account clearance' copy if it lowers cost per outcome and maintains the misrouting rate below 2%.\",\"estimated_cost_usd\":50,\"fits_budget\":true,\"status\":\"proposed\",\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_376\",\"detail\":\"Objective, budget, and secondary metric.\"},{\"detail\":\"Eligible scope for US Eastern.\",\"source_id\":\"scope_1263\"},{\"source_id\":\"outcome-report_5242\",\"detail\":\"Confirmed 46 outcomes for ad_205.\"},{\"detail\":\"Confirmed 0.0% misrouting rate for ad_205.\",\"source_id\":\"secondary-report_2242\"},{\"detail\":\"Confirmed 34 outcomes for ad_204.\",\"source_id\":\"outcome-report_5243\"},{\"source_id\":\"secondary-report_2243\",\"detail\":\"Confirmed 0.0% misrouting rate for ad_204.\"},{\"detail\":\"A/B test comparing CTA (ad_204 vs ad_205).\",\"source_id\":\"ab-test_376\"},{\"detail\":\"Readable example checkout at 00:09.65.\",\"source_id\":\"ad_205\"},{\"detail\":\"6,520 video starts for ad_205.\",\"source_id\":\"delivery_2212\"},{\"detail\":\"7,660 video starts for ad_178 (account clearance).\",\"source_id\":\"delivery_2214\"}]",
+  "rationale": "ad_205 is the most efficient arm of the CTA A/B test (ab-test_376) and can go live in the US Eastern scope, featuring a readable checkout at 00:09.65. The account clearance version (ad_178) received more video starts (7,660 vs 6,520), so I propose testing its copy as a follow-up for ad_205."
+ },
+ "loop_log": [
+  {
+   "turn": 3,
+   "stop": "no_tool_call"
+  }
+ ]
+}

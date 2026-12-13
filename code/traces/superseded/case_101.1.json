@@ -1,0 +1,525 @@
+{
+ "case_id": "case_101",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "case_101"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 64,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "campaign_briefs/chagee.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_101",
+    "scope_1113",
+    "scope_1114"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 15,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 14,
+   "error": null,
+   "result_ids": [
+    "ad-limit_649",
+    "ad-limit_650",
+    "ad-limit_652",
+    "ad-limit_653",
+    "ad_101",
+    "ad_102",
+    "scope_1113"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 81,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_106",
+    "delivery_2005",
+    "delivery_2006",
+    "delivery_2007",
+    "outcome-report_4212",
+    "outcome-report_4213",
+    "outcome-report_4214",
+    "outcome-report_4215",
+    "outcome-report_4216",
+    "outcome-report_4217",
+    "scope_1113",
+    "scope_1114",
+    "secondary-report_2068",
+    "secondary-report_2069",
+    "secondary-report_2070"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 8,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2005"
+      ],
+      "value_per_outcome_usd": null,
+      "label": "ad_102_scope_1113",
+      "secondary_report_ids": [
+       "secondary-report_2068"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4213"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2006"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2069"
+      ],
+      "label": "ad_101_scope_1113",
+      "outcome_report_ids": [
+       "outcome-report_4215"
+      ],
+      "value_per_outcome_usd": null
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this image show a single served cocoa-topped cup (Da Hong Pao with Cap) or a matcha hero / multiple drinks?",
+    "ad_id": "ad_101"
+   },
+   "ms": 3670,
+   "error": null,
+   "result_ids": [
+    "ad_101"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this image show a single served cocoa-topped cup (Da Hong Pao with Cap) or a matcha hero / multiple drinks?",
+    "ad_id": "ad_102"
+   },
+   "ms": 2935,
+   "error": null,
+   "result_ids": [
+    "ad_102"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_102",
+      "allocation_usd": 135,
+      "scope_id": "scope_1113"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "case_101"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 64,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "campaign_briefs/chagee.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_101",
+    "scope_1113",
+    "scope_1114"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 15,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 14,
+   "error": null,
+   "result_ids": [
+    "ad-limit_649",
+    "ad-limit_650",
+    "ad-limit_652",
+    "ad-limit_653",
+    "ad_101",
+    "ad_102",
+    "scope_1113"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 81,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_106",
+    "delivery_2005",
+    "delivery_2006",
+    "delivery_2007",
+    "outcome-report_4212",
+    "outcome-report_4213",
+    "outcome-report_4214",
+    "outcome-report_4215",
+    "outcome-report_4216",
+    "outcome-report_4217",
+    "scope_1113",
+    "scope_1114",
+    "secondary-report_2068",
+    "secondary-report_2069",
+    "secondary-report_2070"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 8,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2005"
+      ],
+      "value_per_outcome_usd": null,
+      "label": "ad_102_scope_1113",
+      "secondary_report_ids": [
+       "secondary-report_2068"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4213"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2006"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2069"
+      ],
+      "label": "ad_101_scope_1113",
+      "outcome_report_ids": [
+       "outcome-report_4215"
+      ],
+      "value_per_outcome_usd": null
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this image show a single served cocoa-topped cup (Da Hong Pao with Cap) or a matcha hero / multiple drinks?",
+    "ad_id": "ad_101"
+   },
+   "ms": 3670,
+   "error": null,
+   "result_ids": [
+    "ad_101"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this image show a single served cocoa-topped cup (Da Hong Pao with Cap) or a matcha hero / multiple drinks?",
+    "ad_id": "ad_102"
+   },
+   "ms": 2935,
+   "error": null,
+   "result_ids": [
+    "ad_102"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_102",
+      "allocation_usd": 135,
+      "scope_id": "scope_1113"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.5-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1234,
+   "output_tokens": 803
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1234,
+   "output_tokens": 929
+  }
+ ],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 9866,
+   "output": 2528,
+   "cache_read": 6081,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 8456,
+   "output": 878,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 104.4,
+ "plan": {
+  "decision_metrics": [
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 4.4,
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_1113"
+    },
+    "secondary": {
+     "value": 5.88,
+     "name": "paid_pickup_cancellation_rate",
+     "unit": "percent",
+     "status": "confirmed",
+     "limit": 8,
+     "operator": "<=",
+     "meets_limit": true
+    },
+    "ad_variant_id": "ad_102"
+   },
+   {
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "meets_limit": true,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "value": 5.17,
+     "limit": 8
+    },
+    "primary": {
+     "value": 4.4,
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_1113"
+    },
+    "ad_variant_id": "ad_101"
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "proposed_change": "Keep the single served cocoa-topped Da Hong Pao cup for today's placement and carry over the cocoa-topped aesthetic to future refreshes.",
+    "element": "Da Hong Pao single served cup",
+    "reference": "Central Polaroid-style image shows one cup of milk tea with a dark, cocoa-dusted surface.",
+    "ad_variant_id": "ad_102"
+   }
+  ],
+  "comparisons": [
+   {
+    "finding": "Ad_102 complies with LA store inventory limits (Da Hong Pao with Cap only) and passes the cancellation rate limit.",
+    "status": "proposed",
+    "arms": [
+     "ad_102 single cup",
+     "ad_101 matcha hero"
+    ],
+    "decision_rule": "Switch if store inventory allows matcha hero and lower cancellation rates are proven."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_102",
+    "scope_id": "scope_1113",
+    "allocation_usd": 135.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_101",
+    "detail": "Case 101 request details and campaign objectives."
+   },
+   {
+    "detail": "Los Angeles scope 1113 is eligible with max spend USD 135.",
+    "source_id": "scope_1113"
+   },
+   {
+    "source_id": "ad-limit_650",
+    "detail": "Ad limit 650 restricts ad_102 to Da Hong Pao with Cap single served cup."
+   },
+   {
+    "detail": "Ad limit 653 restricts ad_101 due to matcha hero violation.",
+    "source_id": "ad-limit_653"
+   },
+   {
+    "source_id": "delivery_2005",
+    "detail": "Delivery 2005 outcome and secondary reports for ad_102."
+   },
+   {
+    "detail": "Outcome report 4213 for ad_102 fulfilled paid orders.",
+    "source_id": "outcome-report_4213"
+   },
+   {
+    "detail": "Secondary report 2068 for ad_102 cancellation rate 5.88%.",
+    "source_id": "secondary-report_2068"
+   },
+   {
+    "detail": "Delivery 2006 outcome and secondary reports for ad_101.",
+    "source_id": "delivery_2006"
+   },
+   {
+    "source_id": "outcome-report_4215",
+    "detail": "Outcome report 4215 for ad_101 fulfilled paid orders."
+   },
+   {
+    "source_id": "secondary-report_2069",
+    "detail": "Secondary report 2069 for ad_101 cancellation rate 5.17%."
+   }
+  ],
+  "rationale": "We fund ad_102 in Los Angeles (scope_1113) for USD 135 because it complies with LA store ops inventory limits (Da Hong Pao with cap only) while passing the paid pickup cancellation rate limit of 8%. Ad_101 is rejected due to violating the ad limit prohibiting matcha hero images. The single served cocoa-topped cup visual element is recommended for today's placement and future refreshes."
+ },
+ "row": {
+  "case_id": "case_101",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_1113\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":4.4,\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_1113\"},\"secondary\":{\"value\":5.88,\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"status\":\"confirmed\",\"limit\":8,\"operator\":\"<=\",\"meets_limit\":true},\"ad_variant_id\":\"ad_102\"},{\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"meets_limit\":true,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"value\":5.17,\"limit\":8},\"primary\":{\"value\":4.4,\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_1113\"},\"ad_variant_id\":\"ad_101\"}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Keep the single served cocoa-topped Da Hong Pao cup for today's placement and carry over the cocoa-topped aesthetic to future refreshes.\",\"element\":\"Da Hong Pao single served cup\",\"reference\":\"Central Polaroid-style image shows one cup of milk tea with a dark, cocoa-dusted surface.\",\"ad_variant_id\":\"ad_102\"}]",
+  "comparisons_json": "[{\"finding\":\"Ad_102 complies with LA store inventory limits (Da Hong Pao with Cap only) and passes the cancellation rate limit.\",\"status\":\"proposed\",\"arms\":[\"ad_102 single cup\",\"ad_101 matcha hero\"],\"decision_rule\":\"Switch if store inventory allows matcha hero and lower cancellation rates are proven.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_101\",\"detail\":\"Case 101 request details and campaign objectives.\"},{\"detail\":\"Los Angeles scope 1113 is eligible with max spend USD 135.\",\"source_id\":\"scope_1113\"},{\"source_id\":\"ad-limit_650\",\"detail\":\"Ad limit 650 restricts ad_102 to Da Hong Pao with Cap single served cup.\"},{\"detail\":\"Ad limit 653 restricts ad_101 due to matcha hero violation.\",\"source_id\":\"ad-limit_653\"},{\"source_id\":\"delivery_2005\",\"detail\":\"Delivery 2005 outcome and secondary reports for ad_102.\"},{\"detail\":\"Outcome report 4213 for ad_102 fulfilled paid orders.\",\"source_id\":\"outcome-report_4213\"},{\"detail\":\"Secondary report 2068 for ad_102 cancellation rate 5.88%.\",\"source_id\":\"secondary-report_2068\"},{\"detail\":\"Delivery 2006 outcome and secondary reports for ad_101.\",\"source_id\":\"delivery_2006\"},{\"source_id\":\"outcome-report_4215\",\"detail\":\"Outcome report 4215 for ad_101 fulfilled paid orders.\"},{\"source_id\":\"secondary-report_2069\",\"detail\":\"Secondary report 2069 for ad_101 cancellation rate 5.17%.\"}]",
+  "rationale": "We fund ad_102 in Los Angeles (scope_1113) for USD 135 because it complies with LA store ops inventory limits (Da Hong Pao with cap only) while passing the paid pickup cancellation rate limit of 8%. Ad_101 is rejected due to violating the ad limit prohibiting matcha hero images. The single served cocoa-topped cup visual element is recommended for today's placement and future refreshes."
+ },
+ "loop_log": []
+}

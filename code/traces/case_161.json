@@ -1,0 +1,452 @@
+{
+ "case_id": "case_161",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "case_161"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 130,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "campaign_briefs/nike.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_161",
+    "scope_208",
+    "scope_209",
+    "scope_210"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 29,
+   "error": null,
+   "result_ids": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 3,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 120,
+   "error": null,
+   "result_ids": [
+    "ad_173",
+    "ad_92",
+    "ad_93",
+    "delivery_647",
+    "delivery_648",
+    "delivery_649",
+    "delivery_650",
+    "outcome-report_1349",
+    "outcome-report_1350",
+    "outcome-report_1351",
+    "outcome-report_1352",
+    "outcome-report_1353",
+    "outcome-report_1354",
+    "outcome-report_1355",
+    "outcome-report_1356",
+    "outcome-report_5217",
+    "scope_208",
+    "scope_209",
+    "secondary-report_2500",
+    "secondary-report_741",
+    "secondary-report_742",
+    "secondary-report_743",
+    "secondary-report_744"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 13,
+   "error": null,
+   "result_ids": [
+    "ab-test_161",
+    "arm_01",
+    "arm_02",
+    "delivery_647",
+    "delivery_648",
+    "delivery_649"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_647"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_741"
+      ],
+      "label": "Arm 01 (Control)",
+      "outcome_report_ids": [
+       "outcome-report_1350"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_742",
+       "secondary-report_2500"
+      ],
+      "label": "Arm 02 (Treatment)",
+      "outcome_report_ids": [
+       "outcome-report_1352",
+       "outcome-report_5217"
+      ],
+      "delivery_ids": [
+       "delivery_648",
+       "delivery_649"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_161): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "case_161"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 130,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "campaign_briefs/nike.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_161",
+    "scope_208",
+    "scope_209",
+    "scope_210"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 29,
+   "error": null,
+   "result_ids": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 3,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 120,
+   "error": null,
+   "result_ids": [
+    "ad_173",
+    "ad_92",
+    "ad_93",
+    "delivery_647",
+    "delivery_648",
+    "delivery_649",
+    "delivery_650",
+    "outcome-report_1349",
+    "outcome-report_1350",
+    "outcome-report_1351",
+    "outcome-report_1352",
+    "outcome-report_1353",
+    "outcome-report_1354",
+    "outcome-report_1355",
+    "outcome-report_1356",
+    "outcome-report_5217",
+    "scope_208",
+    "scope_209",
+    "secondary-report_2500",
+    "secondary-report_741",
+    "secondary-report_742",
+    "secondary-report_743",
+    "secondary-report_744"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 13,
+   "error": null,
+   "result_ids": [
+    "ab-test_161",
+    "arm_01",
+    "arm_02",
+    "delivery_647",
+    "delivery_648",
+    "delivery_649"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_647"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_741"
+      ],
+      "label": "Arm 01 (Control)",
+      "outcome_report_ids": [
+       "outcome-report_1350"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_742",
+       "secondary-report_2500"
+      ],
+      "label": "Arm 02 (Treatment)",
+      "outcome_report_ids": [
+       "outcome-report_1352",
+       "outcome-report_5217"
+      ],
+      "delivery_ids": [
+       "delivery_648",
+       "delivery_649"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_161): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 3,
+   "input": 18456,
+   "output": 14958,
+   "cache_read": 4073,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 921.0,
+ "plan": {
+  "rationale": "The treatment (ad_173) was more effective at driving sales ($5.65 cost per outcome) but failed the 10% return rate limit (10.46%). Therefore, only the control (ad_92) is funded in scope_208. The test confirms that the new sizing message improves efficiency but increases return risk.",
+  "evidence_refs": [
+   {
+    "detail": "Case details and budget constraints.",
+    "source_id": "case_161"
+   },
+   {
+    "detail": "Eligible California scope with $125 cap.",
+    "source_id": "scope_208"
+   },
+   {
+    "source_id": "secondary-report_741",
+    "detail": "Arm 01 (control) outcome and return rate results."
+   },
+   {
+    "detail": "Arm 02 (treatment) reconciled outcome and return rate results.",
+    "source_id": "secondary-report_2500"
+   },
+   {
+    "source_id": "ab-test_161",
+    "detail": "Results from the sizing message comparison."
+   }
+  ],
+  "comparisons": [
+   {
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "size message copy"
+    ],
+    "comparison_id": "ab-test_161",
+    "finding": "The treatment (Arm 02) improved sales efficiency with a $5.65 cost per retained order, but it resulted in a 10.46% return rate, which exceeded the 10% threshold. The control (Arm 01) had a higher cost per outcome of $9.83 but maintained a safe return rate of 9.35%.",
+    "status": "analyzed",
+    "held_fixed": [
+     "design",
+     "offer",
+     "CTA",
+     "media",
+     "market",
+     "channel",
+     "delivery dates"
+    ]
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 9.83,
+     "status": "confirmed"
+    },
+    "spend_usd": 638.85,
+    "qualifying_outcomes": 65,
+    "scope": {
+     "scope_id": "scope_208"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "value": 9.35,
+     "unit": "percent",
+     "name": "eligible_air_monarch_iv_return_rate",
+     "operator": "<=",
+     "meets_limit": true,
+     "limit": 10
+    },
+    "ad_variant_id": "ad_92"
+   },
+   {
+    "spend_usd": 638.85,
+    "scope": {
+     "scope_id": "scope_208"
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 5.65
+    },
+    "qualifying_outcomes": 113,
+    "secondary": {
+     "meets_limit": false,
+     "name": "eligible_air_monarch_iv_return_rate",
+     "value": 10.46,
+     "unit": "percent",
+     "operator": "<=",
+     "limit": 10,
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_173"
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "proposed_change": "Incorporate a visual size guide or a link to a sizing chart to mitigate the increased return risk.",
+    "ad_variant_id": "ad_173",
+    "element": "sizing information"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_92",
+    "scope_id": "scope_208",
+    "allocation_usd": 125.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_161",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_208\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":9.83,\"status\":\"confirmed\"},\"spend_usd\":638.85,\"qualifying_outcomes\":65,\"scope\":{\"scope_id\":\"scope_208\"},\"secondary\":{\"status\":\"confirmed\",\"value\":9.35,\"unit\":\"percent\",\"name\":\"eligible_air_monarch_iv_return_rate\",\"operator\":\"<=\",\"meets_limit\":true,\"limit\":10},\"ad_variant_id\":\"ad_92\"},{\"spend_usd\":638.85,\"scope\":{\"scope_id\":\"scope_208\"},\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":5.65},\"qualifying_outcomes\":113,\"secondary\":{\"meets_limit\":false,\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":10.46,\"unit\":\"percent\",\"operator\":\"<=\",\"limit\":10,\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_173\"}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Incorporate a visual size guide or a link to a sizing chart to mitigate the increased return risk.\",\"ad_variant_id\":\"ad_173\",\"element\":\"sizing information\"}]",
+  "comparisons_json": "[{\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"size message copy\"],\"comparison_id\":\"ab-test_161\",\"finding\":\"The treatment (Arm 02) improved sales efficiency with a $5.65 cost per retained order, but it resulted in a 10.46% return rate, which exceeded the 10% threshold. The control (Arm 01) had a higher cost per outcome of $9.83 but maintained a safe return rate of 9.35%.\",\"status\":\"analyzed\",\"held_fixed\":[\"design\",\"offer\",\"CTA\",\"media\",\"market\",\"channel\",\"delivery dates\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Case details and budget constraints.\",\"source_id\":\"case_161\"},{\"detail\":\"Eligible California scope with $125 cap.\",\"source_id\":\"scope_208\"},{\"source_id\":\"secondary-report_741\",\"detail\":\"Arm 01 (control) outcome and return rate results.\"},{\"detail\":\"Arm 02 (treatment) reconciled outcome and return rate results.\",\"source_id\":\"secondary-report_2500\"},{\"source_id\":\"ab-test_161\",\"detail\":\"Results from the sizing message comparison.\"}]",
+  "rationale": "The treatment (ad_173) was more effective at driving sales ($5.65 cost per outcome) but failed the 10% return rate limit (10.46%). Therefore, only the control (ad_92) is funded in scope_208. The test confirms that the new sizing message improves efficiency but increases return risk."
+ },
+ "loop_log": []
+}

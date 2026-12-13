@@ -1,0 +1,597 @@
+{
+ "case_id": "case_268",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 5,
+ "repairs": 2,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "case_268"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "campaign_briefs/github.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_268",
+    "scope_1196",
+    "scope_1197"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_827",
+    "ad-limit_829",
+    "ad-limit_831",
+    "ad-limit_832",
+    "ad_202",
+    "ad_203",
+    "scope_1196"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_141",
+    "ad_202",
+    "ad_203",
+    "delivery_2122",
+    "delivery_2123",
+    "delivery_2124",
+    "outcome-report_4456",
+    "outcome-report_4457",
+    "outcome-report_4458",
+    "outcome-report_4459",
+    "outcome-report_4460",
+    "outcome-report_4461",
+    "outcome-report_5238",
+    "outcome-report_5239",
+    "scope_1196",
+    "scope_1197",
+    "secondary-report_2170",
+    "secondary-report_2171",
+    "secondary-report_2172"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_268",
+    "arm_01",
+    "arm_02",
+    "delivery_2122",
+    "delivery_2123"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "arm_01",
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_2171"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5239"
+      ],
+      "delivery_ids": [
+       "delivery_2123"
+      ]
+     },
+     {
+      "value_per_outcome_usd": null,
+      "label": "arm_02",
+      "delivery_ids": [
+       "delivery_2122"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5238"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2170"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_202",
+    "question": "Does the video show the automation setup dialog and its trigger fields, or just the generated notes? Describe the visual content regarding the onboarding/setup process and the output/highlights."
+   },
+   "ms": 26992,
+   "error": null,
+   "result_ids": [
+    "ad_202"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the video show the automation setup dialog and its trigger fields, or just the generated notes? Describe the visual content regarding the onboarding/setup process and the output/highlights.",
+    "ad_id": "ad_203"
+   },
+   "ms": 1223,
+   "error": null,
+   "result_ids": [
+    "ad_203"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1196",
+      "allocation_usd": 130,
+      "ad_id": "ad_203"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: compute_metrics, inspect_creative; comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_268): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0].arms must list the recorded arm ids of ab-test_268 exactly (arm_01, arm_02), not [\"arm_01 (ad_203)\", \"arm_02 (ad_202)\"]; comparisons[2].status must be 'analyzed' or 'proposed'",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "case_268"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "campaign_briefs/github.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_268",
+    "scope_1196",
+    "scope_1197"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_827",
+    "ad-limit_829",
+    "ad-limit_831",
+    "ad-limit_832",
+    "ad_202",
+    "ad_203",
+    "scope_1196"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_141",
+    "ad_202",
+    "ad_203",
+    "delivery_2122",
+    "delivery_2123",
+    "delivery_2124",
+    "outcome-report_4456",
+    "outcome-report_4457",
+    "outcome-report_4458",
+    "outcome-report_4459",
+    "outcome-report_4460",
+    "outcome-report_4461",
+    "outcome-report_5238",
+    "outcome-report_5239",
+    "scope_1196",
+    "scope_1197",
+    "secondary-report_2170",
+    "secondary-report_2171",
+    "secondary-report_2172"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_268",
+    "arm_01",
+    "arm_02",
+    "delivery_2122",
+    "delivery_2123"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "arm_01",
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_2171"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5239"
+      ],
+      "delivery_ids": [
+       "delivery_2123"
+      ]
+     },
+     {
+      "value_per_outcome_usd": null,
+      "label": "arm_02",
+      "delivery_ids": [
+       "delivery_2122"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5238"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2170"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_202",
+    "question": "Does the video show the automation setup dialog and its trigger fields, or just the generated notes? Describe the visual content regarding the onboarding/setup process and the output/highlights."
+   },
+   "ms": 26992,
+   "error": null,
+   "result_ids": [
+    "ad_202"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the video show the automation setup dialog and its trigger fields, or just the generated notes? Describe the visual content regarding the onboarding/setup process and the output/highlights.",
+    "ad_id": "ad_203"
+   },
+   "ms": 1223,
+   "error": null,
+   "result_ids": [
+    "ad_203"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1196",
+      "allocation_usd": 130,
+      "ad_id": "ad_203"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: compute_metrics, inspect_creative; comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_268): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0].arms must list the recorded arm ids of ab-test_268 exactly (arm_01, arm_02), not [\"arm_01 (ad_203)\", \"arm_02 (ad_202)\"]; comparisons[2].status must be 'analyzed' or 'proposed'",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3390,
+   "output_tokens": 332
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 13283,
+   "output": 8000,
+   "cache_read": 4070,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 3,
+   "input": 27638,
+   "output": 8649,
+   "cache_read": 2034,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 3563.8,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "element": "video duration",
+    "proposed_change": "Trim the video to end after the 'Create' button is clicked at 00:05.49, removing the generated notes section (00:06.48–00:11.97) to focus exclusively on the required automation setup dialog and trigger fields.",
+    "reference": "00:03.49 (Setup dialog)",
+    "ad_variant_id": "ad_203"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome, Budget: 130 USD, Cutoff: 2026-11-13",
+    "source_id": "case_268"
+   },
+   {
+    "source_id": "scope_1196",
+    "detail": "Scope 1196 cap: 130.0 USD"
+   },
+   {
+    "source_id": "outcome-report_5239",
+    "detail": "ad_203: 64 outcomes, $6.55 CPO, 8.16% failure rate (meets limit)"
+   },
+   {
+    "source_id": "secondary-report_2171",
+    "detail": "ad_203: 8.16% failure rate (meets limit)"
+   },
+   {
+    "source_id": "outcome-report_5238",
+    "detail": "ad_202: 47 outcomes, $8.92 CPO, 8.2% failure rate (meets limit)"
+   },
+   {
+    "detail": "ad_202: 8.2% failure rate (meets limit)",
+    "source_id": "secondary-report_2170"
+   },
+   {
+    "source_id": "ab-test_268",
+    "detail": "Completed randomized placement pilot comparison."
+   },
+   {
+    "source_id": "ad-limit_832",
+    "detail": "Onboarding slot requires setup dialog and trigger fields."
+   }
+  ],
+  "comparisons": [
+   {
+    "finding": "The randomized placement pilot showed arm_01 (ad_203) was more efficient with a $6.55 cost per verified workflow compared to arm_02 (ad_202) at $8.92. Both arms met the secondary limit of 12% for the workflow verification failure rate (8.16% and 8.2% respectively).",
+    "decision_rule": "N/A (completed)",
+    "comparison_id": "ab-test_268",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "randomized placement presentation"
+    ],
+    "held_fixed": [
+     "copy",
+     "media",
+     "audience",
+     "placement",
+     "offer",
+     "destination",
+     "CTA"
+    ],
+    "status": "analyzed"
+   },
+   {
+    "arms": [
+     "trimmed video",
+     "original video"
+    ],
+    "decision_rule": "Switch to the trimmed version if it maintains or improves the cost per verified workflow and keeps the failure rate at or below 12%.",
+    "available_for_test_usd": 0,
+    "estimated_cost_usd": 50,
+    "fits_deadline": true,
+    "varied": [
+     "video duration/ending"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer",
+     "destination",
+     "CTA",
+     "copy"
+    ],
+    "status": "proposed",
+    "fits_budget": true
+   }
+  ],
+  "rationale": "ad_203 is the most efficient variant from the completed pilot and passes all limits. I recommend trimming the video to focus on the automation setup dialog to comply with the onboarding slot requirements.",
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_203",
+    "scope": {
+     "scope_id": "scope_1196"
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 6.55,
+     "status": "confirmed"
+    },
+    "qualifying_outcomes": 64,
+    "secondary": {
+     "operator": "<=",
+     "status": "confirmed",
+     "meets_limit": true,
+     "unit": "percent",
+     "name": "workflow_verification_failure_rate",
+     "value": 8.16,
+     "limit": 12
+    },
+    "spend_usd": 419.46
+   },
+   {
+    "qualifying_outcomes": 47,
+    "spend_usd": 419.46,
+    "secondary": {
+     "unit": "percent",
+     "operator": "<=",
+     "limit": 12,
+     "status": "confirmed",
+     "value": 8.2,
+     "meets_limit": true,
+     "name": "workflow_verification_failure_rate"
+    },
+    "ad_variant_id": "ad_202",
+    "primary": {
+     "unit": "USD",
+     "value": 8.92,
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "scope": {
+     "scope_id": "scope_1196"
+    }
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_203",
+    "scope_id": "scope_1196",
+    "allocation_usd": 130.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_268",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_203\",\"scope\":{\"scope_id\":\"scope_1196\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_203\",\"scope\":{\"scope_id\":\"scope_1196\"},\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.55,\"status\":\"confirmed\"},\"qualifying_outcomes\":64,\"secondary\":{\"operator\":\"<=\",\"status\":\"confirmed\",\"meets_limit\":true,\"unit\":\"percent\",\"name\":\"workflow_verification_failure_rate\",\"value\":8.16,\"limit\":12},\"spend_usd\":419.46},{\"qualifying_outcomes\":47,\"spend_usd\":419.46,\"secondary\":{\"unit\":\"percent\",\"operator\":\"<=\",\"limit\":12,\"status\":\"confirmed\",\"value\":8.2,\"meets_limit\":true,\"name\":\"workflow_verification_failure_rate\"},\"ad_variant_id\":\"ad_202\",\"primary\":{\"unit\":\"USD\",\"value\":8.92,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"scope\":{\"scope_id\":\"scope_1196\"}}]",
+  "creative_recommendations_json": "[{\"element\":\"video duration\",\"proposed_change\":\"Trim the video to end after the 'Create' button is clicked at 00:05.49, removing the generated notes section (00:06.48–00:11.97) to focus exclusively on the required automation setup dialog and trigger fields.\",\"reference\":\"00:03.49 (Setup dialog)\",\"ad_variant_id\":\"ad_203\"}]",
+  "comparisons_json": "[{\"finding\":\"The randomized placement pilot showed arm_01 (ad_203) was more efficient with a $6.55 cost per verified workflow compared to arm_02 (ad_202) at $8.92. Both arms met the secondary limit of 12% for the workflow verification failure rate (8.16% and 8.2% respectively).\",\"decision_rule\":\"N/A (completed)\",\"comparison_id\":\"ab-test_268\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"randomized placement presentation\"],\"held_fixed\":[\"copy\",\"media\",\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\"],\"status\":\"analyzed\"},{\"arms\":[\"trimmed video\",\"original video\"],\"decision_rule\":\"Switch to the trimmed version if it maintains or improves the cost per verified workflow and keeps the failure rate at or below 12%.\",\"available_for_test_usd\":0,\"estimated_cost_usd\":50,\"fits_deadline\":true,\"varied\":[\"video duration/ending\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"copy\"],\"status\":\"proposed\",\"fits_budget\":true}]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome, Budget: 130 USD, Cutoff: 2026-11-13\",\"source_id\":\"case_268\"},{\"source_id\":\"scope_1196\",\"detail\":\"Scope 1196 cap: 130.0 USD\"},{\"source_id\":\"outcome-report_5239\",\"detail\":\"ad_203: 64 outcomes, $6.55 CPO, 8.16% failure rate (meets limit)\"},{\"source_id\":\"secondary-report_2171\",\"detail\":\"ad_203: 8.16% failure rate (meets limit)\"},{\"source_id\":\"outcome-report_5238\",\"detail\":\"ad_202: 47 outcomes, $8.92 CPO, 8.2% failure rate (meets limit)\"},{\"detail\":\"ad_202: 8.2% failure rate (meets limit)\",\"source_id\":\"secondary-report_2170\"},{\"source_id\":\"ab-test_268\",\"detail\":\"Completed randomized placement pilot comparison.\"},{\"source_id\":\"ad-limit_832\",\"detail\":\"Onboarding slot requires setup dialog and trigger fields.\"}]",
+  "rationale": "ad_203 is the most efficient variant from the completed pilot and passes all limits. I recommend trimming the video to focus on the automation setup dialog to comply with the onboarding slot requirements."
+ },
+ "loop_log": []
+}

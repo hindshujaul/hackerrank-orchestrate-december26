@@ -1,0 +1,440 @@
+{
+ "case_id": "case_347",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "case_347"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "campaign_briefs/apple.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_347",
+    "scope_158",
+    "scope_159"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "campaign_08"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_155",
+    "ad_37",
+    "ad_38",
+    "delivery_570",
+    "delivery_571",
+    "delivery_572",
+    "outcome-report_1195",
+    "outcome-report_1196",
+    "outcome-report_1197",
+    "outcome-report_1198",
+    "outcome-report_1199",
+    "outcome-report_1200",
+    "scope_158",
+    "scope_159",
+    "secondary-report_661",
+    "secondary-report_662",
+    "secondary-report_663"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_347",
+    "arm_01",
+    "arm_02",
+    "delivery_570",
+    "delivery_571"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_661"
+      ],
+      "delivery_ids": [
+       "delivery_570"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1196"
+      ],
+      "label": "ad_37_scope_158"
+     },
+     {
+      "label": "ad_155_scope_158",
+      "outcome_report_ids": [
+       "outcome-report_1198"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_662"
+      ],
+      "delivery_ids": [
+       "delivery_571"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_347): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "case_347"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "campaign_briefs/apple.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_347",
+    "scope_158",
+    "scope_159"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "campaign_08"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_155",
+    "ad_37",
+    "ad_38",
+    "delivery_570",
+    "delivery_571",
+    "delivery_572",
+    "outcome-report_1195",
+    "outcome-report_1196",
+    "outcome-report_1197",
+    "outcome-report_1198",
+    "outcome-report_1199",
+    "outcome-report_1200",
+    "scope_158",
+    "scope_159",
+    "secondary-report_661",
+    "secondary-report_662",
+    "secondary-report_663"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_347",
+    "arm_01",
+    "arm_02",
+    "delivery_570",
+    "delivery_571"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_661"
+      ],
+      "delivery_ids": [
+       "delivery_570"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1196"
+      ],
+      "label": "ad_37_scope_158"
+     },
+     {
+      "label": "ad_155_scope_158",
+      "outcome_report_ids": [
+       "outcome-report_1198"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_662"
+      ],
+      "delivery_ids": [
+       "delivery_571"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_347): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 3,
+   "input": 18971,
+   "output": 7894,
+   "cache_read": 2036,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 523.2,
+ "plan": {
+  "rationale": "Ad 155 is funded in scope 158 as it has the lowest cost per outcome ($3.17) and passes the secondary limit. The improvement cannot be attributed to a single edit because the A/B test varied both the opening line and the CTA. This combined approach should be repeated across other Android-targeted scopes.",
+  "comparisons": [
+   {
+    "finding": "Arm B (ad_155) significantly lowered cost per outcome from $7.21 to $3.17 and maintained a passing invalid estimate rate (6.8% vs 7.02%). However, since Arm B varied both the opening line and the CTA, the improvement cannot be isolated to a single creative edit.",
+    "varied": [
+     "opening line",
+     "CTA"
+    ],
+    "comparison_id": "ab-test_347",
+    "held_fixed": [
+     "audience eligibility",
+     "platform",
+     "placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "total arm spend"
+    ],
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "status": "analyzed"
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_155",
+    "proposed_change": "Maintain the combination of the qualifying check opening line and 'Learn More' CTA for Android-targeted ads, as this combination outperformed the control.",
+    "element": "opening line and CTA combination"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_347",
+    "detail": "Objective: cost_per_outcome; Budget: $155.0; Cutoff: 2026-11-07."
+   },
+   {
+    "source_id": "scope_158",
+    "detail": "Eligible scope with cap of $155.0."
+   },
+   {
+    "source_id": "outcome-report_1196",
+    "detail": "Outcome count 66 for ad_37."
+   },
+   {
+    "detail": "Invalid estimate rate 7.02% for ad_37.",
+    "source_id": "secondary-report_661"
+   },
+   {
+    "source_id": "outcome-report_1198",
+    "detail": "Outcome count 150 for ad_155."
+   },
+   {
+    "detail": "Invalid estimate rate 6.8% for ad_155.",
+    "source_id": "secondary-report_662"
+   },
+   {
+    "detail": "Comparison ab-test_347 varied both opening line and CTA.",
+    "source_id": "ab-test_347"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_155",
+    "scope_id": "scope_158",
+    "allocation_usd": 155.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "spend_usd": 475.92,
+    "primary": {
+     "status": "confirmed",
+     "value": 3.17,
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_158"
+    },
+    "ad_variant_id": "ad_155",
+    "secondary": {
+     "operator": "<=",
+     "value": 6.8,
+     "unit": "percent",
+     "status": "confirmed",
+     "limit": 8,
+     "meets_limit": true,
+     "name": "invalid_estimate_rate"
+    },
+    "qualifying_outcomes": 150
+   },
+   {
+    "spend_usd": 475.92,
+    "ad_variant_id": "ad_37",
+    "primary": {
+     "value": 7.21,
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_158"
+    },
+    "qualifying_outcomes": 66,
+    "secondary": {
+     "meets_limit": true,
+     "value": 7.02,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8,
+     "name": "invalid_estimate_rate"
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_347",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_155\",\"scope\":{\"scope_id\":\"scope_158\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"spend_usd\":475.92,\"primary\":{\"status\":\"confirmed\",\"value\":3.17,\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_158\"},\"ad_variant_id\":\"ad_155\",\"secondary\":{\"operator\":\"<=\",\"value\":6.8,\"unit\":\"percent\",\"status\":\"confirmed\",\"limit\":8,\"meets_limit\":true,\"name\":\"invalid_estimate_rate\"},\"qualifying_outcomes\":150},{\"spend_usd\":475.92,\"ad_variant_id\":\"ad_37\",\"primary\":{\"value\":7.21,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_158\"},\"qualifying_outcomes\":66,\"secondary\":{\"meets_limit\":true,\"value\":7.02,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"name\":\"invalid_estimate_rate\"}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_155\",\"proposed_change\":\"Maintain the combination of the qualifying check opening line and 'Learn More' CTA for Android-targeted ads, as this combination outperformed the control.\",\"element\":\"opening line and CTA combination\"}]",
+  "comparisons_json": "[{\"finding\":\"Arm B (ad_155) significantly lowered cost per outcome from $7.21 to $3.17 and maintained a passing invalid estimate rate (6.8% vs 7.02%). However, since Arm B varied both the opening line and the CTA, the improvement cannot be isolated to a single creative edit.\",\"varied\":[\"opening line\",\"CTA\"],\"comparison_id\":\"ab-test_347\",\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"total arm spend\"],\"arms\":[\"arm_01\",\"arm_02\"],\"status\":\"analyzed\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_347\",\"detail\":\"Objective: cost_per_outcome; Budget: $155.0; Cutoff: 2026-11-07.\"},{\"source_id\":\"scope_158\",\"detail\":\"Eligible scope with cap of $155.0.\"},{\"source_id\":\"outcome-report_1196\",\"detail\":\"Outcome count 66 for ad_37.\"},{\"detail\":\"Invalid estimate rate 7.02% for ad_37.\",\"source_id\":\"secondary-report_661\"},{\"source_id\":\"outcome-report_1198\",\"detail\":\"Outcome count 150 for ad_155.\"},{\"detail\":\"Invalid estimate rate 6.8% for ad_155.\",\"source_id\":\"secondary-report_662\"},{\"detail\":\"Comparison ab-test_347 varied both opening line and CTA.\",\"source_id\":\"ab-test_347\"}]",
+  "rationale": "Ad 155 is funded in scope 158 as it has the lowest cost per outcome ($3.17) and passes the secondary limit. The improvement cannot be attributed to a single edit because the A/B test varied both the opening line and the CTA. This combined approach should be repeated across other Android-targeted scopes."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,545 @@
+{
+ "case_id": "case_627",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "case_627"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "campaign_briefs/github.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_627",
+    "scope_1377",
+    "scope_1378"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_833",
+    "ad-limit_835",
+    "ad-limit_837",
+    "ad-limit_838",
+    "ad_202",
+    "ad_203",
+    "scope_1377"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_141",
+    "ad_202",
+    "ad_203",
+    "delivery_2369",
+    "delivery_2370",
+    "delivery_2371",
+    "outcome-report_4973",
+    "outcome-report_4974",
+    "outcome-report_4975",
+    "outcome-report_4976",
+    "outcome-report_4977",
+    "outcome-report_4978",
+    "outcome-report_5240",
+    "outcome-report_5241",
+    "scope_1377",
+    "scope_1378",
+    "secondary-report_2380",
+    "secondary-report_2381",
+    "secondary-report_2382"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_627",
+    "arm_01",
+    "arm_02",
+    "delivery_2369",
+    "delivery_2370"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2380"
+      ],
+      "delivery_ids": [
+       "delivery_2369"
+      ],
+      "label": "arm_01",
+      "outcome_report_ids": [
+       "outcome-report_5240"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_5241"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2381"
+      ],
+      "delivery_ids": [
+       "delivery_2370"
+      ],
+      "label": "arm_02"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_202",
+    "question": "Does this video show the 'generated draft with its Highlights section visible' or a 'setup modal'? Describe what is shown."
+   },
+   "ms": 10756,
+   "error": null,
+   "result_ids": [
+    "ad_202"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_203",
+    "question": "Does this video show the 'generated draft with its Highlights section visible' or a 'setup modal'? Describe what is shown."
+   },
+   "ms": 828,
+   "error": null,
+   "result_ids": [
+    "ad_203"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "case_627"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "campaign_briefs/github.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_627",
+    "scope_1377",
+    "scope_1378"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_833",
+    "ad-limit_835",
+    "ad-limit_837",
+    "ad-limit_838",
+    "ad_202",
+    "ad_203",
+    "scope_1377"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_141",
+    "ad_202",
+    "ad_203",
+    "delivery_2369",
+    "delivery_2370",
+    "delivery_2371",
+    "outcome-report_4973",
+    "outcome-report_4974",
+    "outcome-report_4975",
+    "outcome-report_4976",
+    "outcome-report_4977",
+    "outcome-report_4978",
+    "outcome-report_5240",
+    "outcome-report_5241",
+    "scope_1377",
+    "scope_1378",
+    "secondary-report_2380",
+    "secondary-report_2381",
+    "secondary-report_2382"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_627",
+    "arm_01",
+    "arm_02",
+    "delivery_2369",
+    "delivery_2370"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2380"
+      ],
+      "delivery_ids": [
+       "delivery_2369"
+      ],
+      "label": "arm_01",
+      "outcome_report_ids": [
+       "outcome-report_5240"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_5241"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2381"
+      ],
+      "delivery_ids": [
+       "delivery_2370"
+      ],
+      "label": "arm_02"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_202",
+    "question": "Does this video show the 'generated draft with its Highlights section visible' or a 'setup modal'? Describe what is shown."
+   },
+   "ms": 10756,
+   "error": null,
+   "result_ids": [
+    "ad_202"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_203",
+    "question": "Does this video show the 'generated draft with its Highlights section visible' or a 'setup modal'? Describe what is shown."
+   },
+   "ms": 828,
+   "error": null,
+   "result_ids": [
+    "ad_203"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3380,
+   "output_tokens": 280
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 11911,
+   "output": 10753,
+   "cache_read": 4071,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 9978,
+   "output": 2691,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 984.1,
+ "plan": {
+  "rationale": "The served ads meet the brief's requirement by showing both the setup and the required 'Highlights' section (at 00:10.47). Arm 2 (ad_203) is the most efficient with a $6.55 cost per outcome and a passing 8.16% failure rate, so it is funded for the full $130 scope cap. I propose a test to shorten the setup to bring the results forward.",
+  "decision_metrics": [
+   {
+    "secondary": {
+     "unit": "percent",
+     "limit": 12,
+     "meets_limit": true,
+     "operator": "<=",
+     "status": "confirmed",
+     "value": 8.16,
+     "name": "workflow_verification_failure_rate"
+    },
+    "qualifying_outcomes": 64,
+    "ad_variant_id": "ad_203",
+    "scope": {
+     "scope_id": "scope_1377"
+    },
+    "spend_usd": 419.46,
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 6.55
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_1377"
+    },
+    "secondary": {
+     "operator": "<=",
+     "unit": "percent",
+     "limit": 12,
+     "meets_limit": true,
+     "status": "confirmed",
+     "value": 8.2,
+     "name": "workflow_verification_failure_rate"
+    },
+    "qualifying_outcomes": 47,
+    "spend_usd": 419.46,
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 8.92,
+     "unit": "USD"
+    },
+    "ad_variant_id": "ad_202"
+   }
+  ],
+  "comparisons": [
+   {
+    "comparison_id": "ab-test_627",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "status": "analyzed",
+    "held_fixed": [
+     "audience",
+     "placement",
+     "delivery dates",
+     "qualifying cohort",
+     "offer",
+     "destination"
+    ],
+    "varied": [
+     "presentation"
+    ],
+    "finding": "Arm 2 (ad_203) was more efficient at $6.55 per outcome compared to Arm 1 (ad_202) at $8.92, while both arms passed the 12% workflow verification failure rate limit (8.16% and 8.2% respectively)."
+   },
+   {
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer",
+     "destination",
+     "CTA",
+     "ad copy"
+    ],
+    "status": "proposed",
+    "decision_rule": "Switch if the shortened setup lowers cost per outcome and workflow verification failure rate stays at or below 12%.",
+    "arms": [
+     "current presentation",
+     "shortened setup"
+    ],
+    "varied": [
+     "video pacing"
+    ]
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_203",
+    "scope_id": "scope_1377",
+    "allocation_usd": 130.0
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "element": "video pacing",
+    "reference": "00:03.49–00:10.47",
+    "proposed_change": "Shorten the setup modal (00:03.49–00:10.47) to show the generated draft and its 'Highlights' section (00:10.47) earlier in the video.",
+    "ad_variant_id": "ad_203"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Campaign objective is cost per first verified completed workflow.",
+    "source_id": "case_627"
+   },
+   {
+    "source_id": "scope_1377",
+    "detail": "Northeast scope cap is $130.0."
+   },
+   {
+    "source_id": "outcome-report_5240",
+    "detail": "ad_202 had 47 qualifying outcomes."
+   },
+   {
+    "detail": "ad_202 had 8.2% failure rate.",
+    "source_id": "secondary-report_2380"
+   },
+   {
+    "source_id": "outcome-report_5241",
+    "detail": "ad_203 had 64 qualifying outcomes."
+   },
+   {
+    "detail": "ad_203 had 8.16% failure rate.",
+    "source_id": "secondary-report_2381"
+   },
+   {
+    "detail": "ad_203 limit for scope_1377 is $130.0.",
+    "source_id": "ad-limit_838"
+   },
+   {
+    "detail": "Comparison showed ad_203 as the more efficient arm.",
+    "source_id": "ab-test_627"
+   },
+   {
+    "detail": "Highlights section visible at 00:10.47, meeting the requirement for the output-verification slot.",
+    "source_id": "ad_203"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_627",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_203\",\"scope\":{\"scope_id\":\"scope_1377\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"unit\":\"percent\",\"limit\":12,\"meets_limit\":true,\"operator\":\"<=\",\"status\":\"confirmed\",\"value\":8.16,\"name\":\"workflow_verification_failure_rate\"},\"qualifying_outcomes\":64,\"ad_variant_id\":\"ad_203\",\"scope\":{\"scope_id\":\"scope_1377\"},\"spend_usd\":419.46,\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.55}},{\"scope\":{\"scope_id\":\"scope_1377\"},\"secondary\":{\"operator\":\"<=\",\"unit\":\"percent\",\"limit\":12,\"meets_limit\":true,\"status\":\"confirmed\",\"value\":8.2,\"name\":\"workflow_verification_failure_rate\"},\"qualifying_outcomes\":47,\"spend_usd\":419.46,\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":8.92,\"unit\":\"USD\"},\"ad_variant_id\":\"ad_202\"}]",
+  "creative_recommendations_json": "[{\"element\":\"video pacing\",\"reference\":\"00:03.49–00:10.47\",\"proposed_change\":\"Shorten the setup modal (00:03.49–00:10.47) to show the generated draft and its 'Highlights' section (00:10.47) earlier in the video.\",\"ad_variant_id\":\"ad_203\"}]",
+  "comparisons_json": "[{\"comparison_id\":\"ab-test_627\",\"arms\":[\"arm_01\",\"arm_02\"],\"status\":\"analyzed\",\"held_fixed\":[\"audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\"],\"varied\":[\"presentation\"],\"finding\":\"Arm 2 (ad_203) was more efficient at $6.55 per outcome compared to Arm 1 (ad_202) at $8.92, while both arms passed the 12% workflow verification failure rate limit (8.16% and 8.2% respectively).\"},{\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"ad copy\"],\"status\":\"proposed\",\"decision_rule\":\"Switch if the shortened setup lowers cost per outcome and workflow verification failure rate stays at or below 12%.\",\"arms\":[\"current presentation\",\"shortened setup\"],\"varied\":[\"video pacing\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Campaign objective is cost per first verified completed workflow.\",\"source_id\":\"case_627\"},{\"source_id\":\"scope_1377\",\"detail\":\"Northeast scope cap is $130.0.\"},{\"source_id\":\"outcome-report_5240\",\"detail\":\"ad_202 had 47 qualifying outcomes.\"},{\"detail\":\"ad_202 had 8.2% failure rate.\",\"source_id\":\"secondary-report_2380\"},{\"source_id\":\"outcome-report_5241\",\"detail\":\"ad_203 had 64 qualifying outcomes.\"},{\"detail\":\"ad_203 had 8.16% failure rate.\",\"source_id\":\"secondary-report_2381\"},{\"detail\":\"ad_203 limit for scope_1377 is $130.0.\",\"source_id\":\"ad-limit_838\"},{\"detail\":\"Comparison showed ad_203 as the more efficient arm.\",\"source_id\":\"ab-test_627\"},{\"detail\":\"Highlights section visible at 00:10.47, meeting the requirement for the output-verification slot.\",\"source_id\":\"ad_203\"}]",
+  "rationale": "The served ads meet the brief's requirement by showing both the setup and the required 'Highlights' section (at 00:10.47). Arm 2 (ad_203) is the most efficient with a $6.55 cost per outcome and a passing 8.16% failure rate, so it is funded for the full $130 scope cap. I propose a test to shorten the setup to bring the results forward."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,530 @@
+{
+ "case_id": "case_411",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 6,
+ "repairs": 2,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_411"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 124,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_411",
+    "scope_202",
+    "scope_203"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 44,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 6,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 62,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_85",
+    "ad_86",
+    "delivery_637",
+    "delivery_638",
+    "delivery_639",
+    "outcome-report_1329",
+    "outcome-report_1330",
+    "outcome-report_1331",
+    "outcome-report_1332",
+    "outcome-report_1333",
+    "outcome-report_1334",
+    "scope_202",
+    "scope_203",
+    "secondary-report_731",
+    "secondary-report_732",
+    "secondary-report_733"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 82,
+   "error": null,
+   "result_ids": [
+    "ab-test_411",
+    "arm_01",
+    "arm_02",
+    "delivery_637",
+    "delivery_638"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "arm_01",
+      "secondary_report_ids": [
+       "secondary-report_731"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1330"
+      ],
+      "delivery_ids": [
+       "delivery_637"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_732"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1332"
+      ],
+      "label": "arm_02",
+      "delivery_ids": [
+       "delivery_638"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the exact text of the opening line in this ad?",
+    "ad_id": "ad_171"
+   },
+   "ms": 183525,
+   "error": null,
+   "result_ids": [
+    "ad_171"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_171",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_411"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 124,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_411",
+    "scope_202",
+    "scope_203"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 44,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 6,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 62,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_85",
+    "ad_86",
+    "delivery_637",
+    "delivery_638",
+    "delivery_639",
+    "outcome-report_1329",
+    "outcome-report_1330",
+    "outcome-report_1331",
+    "outcome-report_1332",
+    "outcome-report_1333",
+    "outcome-report_1334",
+    "scope_202",
+    "scope_203",
+    "secondary-report_731",
+    "secondary-report_732",
+    "secondary-report_733"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 82,
+   "error": null,
+   "result_ids": [
+    "ab-test_411",
+    "arm_01",
+    "arm_02",
+    "delivery_637",
+    "delivery_638"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "arm_01",
+      "secondary_report_ids": [
+       "secondary-report_731"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1330"
+      ],
+      "delivery_ids": [
+       "delivery_637"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_732"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1332"
+      ],
+      "label": "arm_02",
+      "delivery_ids": [
+       "delivery_638"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the exact text of the opening line in this ad?",
+    "ad_id": "ad_171"
+   },
+   "ms": 183525,
+   "error": null,
+   "result_ids": [
+    "ad_171"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_171",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 420,
+   "output_tokens": 311
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 3,
+   "input": 16558,
+   "output": 15745,
+   "cache_read": 6108,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 3,
+   "input": 25380,
+   "output": 3801,
+   "cache_read": 4068,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 2398.8,
+ "plan": {
+  "rationale": "Adding 'Check delivery for your PIN code before browsing the first-order offer.' as an opening line reduced the cost per first paid delivered eligible app order from $7.63 to $3.81 in Hyderabad, while maintaining a delivery failure rate (9.09%) below the 10% limit. We are funding the winning variant (ad_171) in Hyderabad (scope_202) and propose testing this edit in Pune (scope_203).",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_171",
+    "scope_id": "scope_202",
+    "allocation_usd": 120.0
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_171",
+    "proposed_change": "Keep the opening line 'Check delivery for your PIN code before browsing the first-order offer.' as it significantly improves performance.",
+    "reference": "Check delivery for your PIN code before browsing the first-order offer.",
+    "element": "ad copy opening"
+   }
+  ],
+  "comparisons": [
+   {
+    "held_fixed": [
+     "audience",
+     "platform",
+     "placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "CTA label",
+     "total arm spend"
+    ],
+    "status": "analyzed",
+    "finding": "Adding 'Check delivery for your PIN code before browsing the first-order offer.' as an opening line reduced the cost per first paid delivered eligible app order from $7.63 (arm_01) to $3.81 (arm_02). Both arms passed the 10% delivery failure rate limit, both at 9.09%.",
+    "varied": [
+     "opening line in ad copy"
+    ],
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "comparison_id": "ab-test_411"
+   },
+   {
+    "arms": [
+     "current copy",
+     "with new opening line"
+    ],
+    "status": "proposed",
+    "held_fixed": [
+     "Pune audience",
+     "Android platform",
+     "placement",
+     "offer"
+    ],
+    "varied": [
+     "opening line in ad copy"
+    ],
+    "decision_rule": "Switch to the new opening line if it lowers the cost per first paid delivered eligible app order in Pune while keeping the first order delivery failure rate at or below 10% after both arms settle."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_171",
+    "secondary": {
+     "unit": "percent",
+     "status": "confirmed",
+     "meets_limit": true,
+     "limit": 10,
+     "operator": "<=",
+     "name": "first_order_delivery_failure_rate",
+     "value": 9.09
+    },
+    "spend_usd": 640.8,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.81,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_202"
+    },
+    "qualifying_outcomes": 168
+   },
+   {
+    "secondary": {
+     "status": "confirmed",
+     "unit": "percent",
+     "limit": 10,
+     "operator": "<=",
+     "meets_limit": true,
+     "name": "first_order_delivery_failure_rate",
+     "value": 9.09
+    },
+    "spend_usd": 640.8,
+    "ad_variant_id": "ad_85",
+    "scope": {
+     "scope_id": "scope_202"
+    },
+    "primary": {
+     "value": 7.63,
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "cost_per_outcome"
+    },
+    "qualifying_outcomes": 84
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "ab-test_411",
+    "detail": "A/B test in Hyderabad comparing the control and the new opening line."
+   },
+   {
+    "detail": "Control arm (arm_01) performance in Hyderabad.",
+    "source_id": "delivery_637"
+   },
+   {
+    "source_id": "delivery_638",
+    "detail": "Treatment arm (arm_02) performance in Hyderabad."
+   },
+   {
+    "detail": "Arm 01 primary metric report.",
+    "source_id": "outcome-report_1330"
+   },
+   {
+    "source_id": "outcome-report_1332",
+    "detail": "Arm 02 primary metric report."
+   },
+   {
+    "source_id": "secondary-report_731",
+    "detail": "Arm 01 secondary metric report."
+   },
+   {
+    "source_id": "secondary-report_732",
+    "detail": "Arm 02 secondary metric report."
+   },
+   {
+    "source_id": "ad_171",
+    "detail": "Confirmed opening line text for ad_171."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_411",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_171\",\"scope\":{\"scope_id\":\"scope_202\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_171\",\"secondary\":{\"unit\":\"percent\",\"status\":\"confirmed\",\"meets_limit\":true,\"limit\":10,\"operator\":\"<=\",\"name\":\"first_order_delivery_failure_rate\",\"value\":9.09},\"spend_usd\":640.8,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.81,\"unit\":\"USD\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_202\"},\"qualifying_outcomes\":168},{\"secondary\":{\"status\":\"confirmed\",\"unit\":\"percent\",\"limit\":10,\"operator\":\"<=\",\"meets_limit\":true,\"name\":\"first_order_delivery_failure_rate\",\"value\":9.09},\"spend_usd\":640.8,\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_202\"},\"primary\":{\"value\":7.63,\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\"},\"qualifying_outcomes\":84}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_171\",\"proposed_change\":\"Keep the opening line 'Check delivery for your PIN code before browsing the first-order offer.' as it significantly improves performance.\",\"reference\":\"Check delivery for your PIN code before browsing the first-order offer.\",\"element\":\"ad copy opening\"}]",
+  "comparisons_json": "[{\"held_fixed\":[\"audience\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"CTA label\",\"total arm spend\"],\"status\":\"analyzed\",\"finding\":\"Adding 'Check delivery for your PIN code before browsing the first-order offer.' as an opening line reduced the cost per first paid delivered eligible app order from $7.63 (arm_01) to $3.81 (arm_02). Both arms passed the 10% delivery failure rate limit, both at 9.09%.\",\"varied\":[\"opening line in ad copy\"],\"arms\":[\"arm_01\",\"arm_02\"],\"comparison_id\":\"ab-test_411\"},{\"arms\":[\"current copy\",\"with new opening line\"],\"status\":\"proposed\",\"held_fixed\":[\"Pune audience\",\"Android platform\",\"placement\",\"offer\"],\"varied\":[\"opening line in ad copy\"],\"decision_rule\":\"Switch to the new opening line if it lowers the cost per first paid delivered eligible app order in Pune while keeping the first order delivery failure rate at or below 10% after both arms settle.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"ab-test_411\",\"detail\":\"A/B test in Hyderabad comparing the control and the new opening line.\"},{\"detail\":\"Control arm (arm_01) performance in Hyderabad.\",\"source_id\":\"delivery_637\"},{\"source_id\":\"delivery_638\",\"detail\":\"Treatment arm (arm_02) performance in Hyderabad.\"},{\"detail\":\"Arm 01 primary metric report.\",\"source_id\":\"outcome-report_1330\"},{\"source_id\":\"outcome-report_1332\",\"detail\":\"Arm 02 primary metric report.\"},{\"source_id\":\"secondary-report_731\",\"detail\":\"Arm 01 secondary metric report.\"},{\"source_id\":\"secondary-report_732\",\"detail\":\"Arm 02 secondary metric report.\"},{\"source_id\":\"ad_171\",\"detail\":\"Confirmed opening line text for ad_171.\"}]",
+  "rationale": "Adding 'Check delivery for your PIN code before browsing the first-order offer.' as an opening line reduced the cost per first paid delivered eligible app order from $7.63 to $3.81 in Hyderabad, while maintaining a delivery failure rate (9.09%) below the 10% limit. We are funding the winning variant (ad_171) in Hyderabad (scope_202) and propose testing this edit in Pune (scope_203)."
+ },
+ "loop_log": [
+  {
+   "turn": 2,
+   "stop": "no_tool_call"
+  }
+ ]
+}

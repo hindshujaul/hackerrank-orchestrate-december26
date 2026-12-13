@@ -1,0 +1,434 @@
+{
+ "case_id": "case_622",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 4,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "case_622"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "campaign_briefs/puma.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_622",
+    "scope_1070",
+    "scope_1071"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_475",
+    "ad-limit_476",
+    "ad-limit_477",
+    "ad-limit_478",
+    "ad_97",
+    "ad_98",
+    "scope_1070",
+    "scope_1071"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_97",
+    "ad_98",
+    "delivery_1945",
+    "delivery_1946",
+    "outcome-report_4088",
+    "outcome-report_4089",
+    "outcome-report_4090",
+    "outcome-report_4091",
+    "scope_1070",
+    "scope_1071",
+    "secondary-report_2014",
+    "secondary-report_2015"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_97_scope_1070",
+      "delivery_ids": [
+       "delivery_1945"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4089"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2014"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_1946"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2015"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4091"
+      ],
+      "label": "ad_98_scope_1071"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 130,
+      "ad_id": "ad_97",
+      "scope_id": "scope_1070"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "case_622"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "campaign_briefs/puma.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_622",
+    "scope_1070",
+    "scope_1071"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_475",
+    "ad-limit_476",
+    "ad-limit_477",
+    "ad-limit_478",
+    "ad_97",
+    "ad_98",
+    "scope_1070",
+    "scope_1071"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_97",
+    "ad_98",
+    "delivery_1945",
+    "delivery_1946",
+    "outcome-report_4088",
+    "outcome-report_4089",
+    "outcome-report_4090",
+    "outcome-report_4091",
+    "scope_1070",
+    "scope_1071",
+    "secondary-report_2014",
+    "secondary-report_2015"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_97_scope_1070",
+      "delivery_ids": [
+       "delivery_1945"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4089"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2014"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_1946"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2015"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4091"
+      ],
+      "label": "ad_98_scope_1071"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 130,
+      "ad_id": "ad_97",
+      "scope_id": "scope_1070"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 3,
+   "input": 9539,
+   "output": 4023,
+   "cache_read": 10166,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 4387,
+   "output": 3644,
+   "cache_read": 2032,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 685.3,
+ "plan": {
+  "creative_recommendations": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_97",
+    "scope_id": "scope_1070",
+    "allocation_usd": 130.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "value": 5.21,
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_97",
+    "spend_usd": 1642.35,
+    "scope": {
+     "scope_id": "scope_1070"
+    },
+    "secondary": {
+     "value": 6.12,
+     "name": "seven_day_uninstall_rate",
+     "operator": "<=",
+     "meets_limit": true,
+     "limit": 10,
+     "unit": "percent",
+     "status": "confirmed"
+    },
+    "qualifying_outcomes": 315
+   },
+   {
+    "ad_variant_id": "ad_98",
+    "scope": {
+     "scope_id": "scope_1071"
+    },
+    "secondary": {
+     "operator": "<=",
+     "name": "seven_day_uninstall_rate",
+     "limit": 10,
+     "status": "confirmed",
+     "value": 6.45,
+     "unit": "percent",
+     "meets_limit": true
+    },
+    "spend_usd": 1642.35,
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 7.3
+    },
+    "qualifying_outcomes": 225
+   }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_622",
+    "detail": "Request for additional spend for fulfilled first app orders with a $130 budget and 10% uninstall rate limit."
+   },
+   {
+    "source_id": "scope_1070",
+    "detail": "Scope cap of $130.0."
+   },
+   {
+    "source_id": "scope_1071",
+    "detail": "detail: Scope cap of $115.0."
+   },
+   {
+    "source_id": "ad-limit_476",
+    "detail": "Updated operations approval for eligible first-order stock in scope_1070 for ad_97."
+   },
+   {
+    "detail": "Approved local backup capacity for ad_98 in scope_1071.",
+    "source_id": "ad-limit_478"
+   },
+   {
+    "detail": "315 fulfilled first app orders from new install.",
+    "source_id": "outcome-report_4089"
+   },
+   {
+    "source_id": "secondary-report_2014",
+    "detail": "6.12% seven-day uninstall rate (45/735)."
+   },
+   {
+    "source_id": "outcome-report_4091",
+    "detail": "s2: 225 fulfilled first app orders from new install."
+   },
+   {
+    "detail": "secondary-report_2015: 6.45% seven-day uninstall rate (60/930).",
+    "source_id": "secondary-report_2015"
+   }
+  ],
+  "rationale": "Both candidate ads pass the secondary uninstall rate limit. ad_97 in scope_1070 has the lowest cost per fulfilled first app order ($5.21), and is allocated the full $130 budget, which is constrained by the scope cap and the current ad limit."
+ },
+ "row": {
+  "case_id": "case_622",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1070\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"value\":5.21,\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_97\",\"spend_usd\":1642.35,\"scope\":{\"scope_id\":\"scope_1070\"},\"secondary\":{\"value\":6.12,\"name\":\"seven_day_uninstall_rate\",\"operator\":\"<=\",\"meets_limit\":true,\"limit\":10,\"unit\":\"percent\",\"status\":\"confirmed\"},\"qualifying_outcomes\":315},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1071\"},\"secondary\":{\"operator\":\"<=\",\"name\":\"seven_day_uninstall_rate\",\"limit\":10,\"status\":\"confirmed\",\"value\":6.45,\"unit\":\"percent\",\"meets_limit\":true},\"spend_usd\":1642.35,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":7.3},\"qualifying_outcomes\":225}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_622\",\"detail\":\"Request for additional spend for fulfilled first app orders with a $130 budget and 10% uninstall rate limit.\"},{\"source_id\":\"scope_1070\",\"detail\":\"Scope cap of $130.0.\"},{\"source_id\":\"scope_1071\",\"detail\":\"detail: Scope cap of $115.0.\"},{\"source_id\":\"ad-limit_476\",\"detail\":\"Updated operations approval for eligible first-order stock in scope_1070 for ad_97.\"},{\"detail\":\"Approved local backup capacity for ad_98 in scope_1071.\",\"source_id\":\"ad-limit_478\"},{\"detail\":\"315 fulfilled first app orders from new install.\",\"source_id\":\"outcome-report_4089\"},{\"source_id\":\"secondary-report_2014\",\"detail\":\"6.12% seven-day uninstall rate (45/735).\"},{\"source_id\":\"outcome-report_4091\",\"detail\":\"s2: 225 fulfilled first app orders from new install.\"},{\"detail\":\"secondary-report_2015: 6.45% seven-day uninstall rate (60/930).\",\"source_id\":\"secondary-report_2015\"}]",
+  "rationale": "Both candidate ads pass the secondary uninstall rate limit. ad_97 in scope_1070 has the lowest cost per fulfilled first app order ($5.21), and is allocated the full $130 budget, which is constrained by the scope cap and the current ad limit."
+ },
+ "loop_log": [
+  {
+   "turn": 3,
+   "stop": "no_tool_call"
+  }
+ ]
+}

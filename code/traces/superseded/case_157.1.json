@@ -1,0 +1,492 @@
+{
+ "case_id": "case_157",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 5,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "case_157"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 61,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "campaign_briefs/puma.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_157",
+    "scope_1141",
+    "scope_1142"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 11,
+   "error": null,
+   "result_ids": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 47,
+   "error": null,
+   "result_ids": [
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "delivery_2044",
+    "delivery_2045",
+    "delivery_2046",
+    "outcome-report_4294",
+    "outcome-report_4295",
+    "outcome-report_4296",
+    "outcome-report_4297",
+    "outcome-report_4298",
+    "outcome-report_4299",
+    "scope_1141",
+    "scope_1142",
+    "secondary-report_2101",
+    "secondary-report_2102",
+    "secondary-report_2103"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 46,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2101"
+      ],
+      "delivery_ids": [
+       "delivery_2044"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4295"
+      ],
+      "label": "ad_97"
+     },
+     {
+      "delivery_ids": [
+       "delivery_2045"
+      ],
+      "label": "ad_98",
+      "outcome_report_ids": [
+       "outcome-report_4297"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2102"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_97",
+    "question": "What is shown in the image? Does it show app browsing / first order?"
+   },
+   "ms": 2605,
+   "error": null,
+   "result_ids": [
+    "ad_97"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_98",
+    "question": "What is shown in the image? Does it show app browsing / first order?"
+   },
+   "ms": 2878,
+   "error": null,
+   "result_ids": [
+    "ad_98"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_98",
+      "scope_id": "scope_1141",
+      "allocation_usd": 130
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative, outcome-report_4295, outcome-report_4297, secondary-report_2102, secondary-report_2101",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "case_157"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 61,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "campaign_briefs/puma.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_157",
+    "scope_1141",
+    "scope_1142"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 11,
+   "error": null,
+   "result_ids": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 47,
+   "error": null,
+   "result_ids": [
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "delivery_2044",
+    "delivery_2045",
+    "delivery_2046",
+    "outcome-report_4294",
+    "outcome-report_4295",
+    "outcome-report_4296",
+    "outcome-report_4297",
+    "outcome-report_4298",
+    "outcome-report_4299",
+    "scope_1141",
+    "scope_1142",
+    "secondary-report_2101",
+    "secondary-report_2102",
+    "secondary-report_2103"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 46,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2101"
+      ],
+      "delivery_ids": [
+       "delivery_2044"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4295"
+      ],
+      "label": "ad_97"
+     },
+     {
+      "delivery_ids": [
+       "delivery_2045"
+      ],
+      "label": "ad_98",
+      "outcome_report_ids": [
+       "outcome-report_4297"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2102"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_97",
+    "question": "What is shown in the image? Does it show app browsing / first order?"
+   },
+   "ms": 2605,
+   "error": null,
+   "result_ids": [
+    "ad_97"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_98",
+    "question": "What is shown in the image? Does it show app browsing / first order?"
+   },
+   "ms": 2878,
+   "error": null,
+   "result_ids": [
+    "ad_98"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_98",
+      "scope_id": "scope_1141",
+      "allocation_usd": 130
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative, outcome-report_4295, outcome-report_4297, secondary-report_2102, secondary-report_2101",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1252,
+   "output_tokens": 621
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1248,
+   "output_tokens": 886
+  }
+ ],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 4,
+   "input": 15283,
+   "output": 3011,
+   "cache_read": 14178,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 8182,
+   "output": 1574,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 159.8,
+ "plan": {
+  "decision_metrics": [
+   {
+    "secondary": {
+     "limit": 10,
+     "unit": "percent",
+     "meets_limit": true,
+     "name": "seven_day_uninstall_rate",
+     "operator": "<=",
+     "value": 7.41,
+     "status": "confirmed"
+    },
+    "primary": {
+     "unit": "USD",
+     "value": 4.5,
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "scope": {
+     "scope_id": "scope_1141"
+    },
+    "ad_variant_id": "ad_97"
+   },
+   {
+    "scope": {
+     "scope_id": "scope_1141"
+    },
+    "ad_variant_id": "ad_98",
+    "secondary": {
+     "unit": "percent",
+     "value": 7.02,
+     "name": "seven_day_uninstall_rate",
+     "operator": "<=",
+     "limit": 10,
+     "status": "confirmed",
+     "meets_limit": true
+    },
+    "primary": {
+     "value": 4.5,
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD"
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "element": "creative visual",
+    "proposed_change": "Update the visual to include a clear screenshot of the PUMA app interface browsing products to meet the first app order browsing requirement.",
+    "reference": "Inspection of ad_98 shows a dark, reflective phone screen with no app interface visible.",
+    "ad_variant_id": "ad_98"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_98",
+    "scope_id": "scope_1141",
+    "allocation_usd": 130.0
+   }
+  ],
+  "comparisons": [
+   {
+    "held_fixed": [
+     "audience (Colorado)",
+     "placement (Instagram Feed)",
+     "budget (Testing allowance)",
+     "creative style"
+    ],
+    "varied": [
+     "position of first-order cue in ad copy"
+    ],
+    "arms": [
+     "current_ad_98",
+     "test_ad_with_cue_earlier"
+    ],
+    "decision_rule": "Switch if moving the first-order cue earlier reduces the seven-day uninstall rate below the 10% limit while maintaining a competitive cost per fulfilled first app order.",
+    "finding": "Proposed test to determine if moving the first-order cue earlier in the creative improves intent and reduces uninstall rates.",
+    "status": "proposed"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "scope_1141",
+    "detail": "ad_97 and ad_98 both performed at a cost per fulfilled first app order of $4.50 in scope_1141."
+   },
+   {
+    "detail": "ad_98 had a lower seven-day uninstall rate of 7.02% (secondary-report_2102) compared to ad_97's 7.41% (secondary-report_2101).",
+    "source_id": "delivery_2045"
+   }
+  ],
+  "rationale": "I am funding ad_98 for the Colorado scope because it shares the same primary performance metric as ad_97 but has a lower seven-day uninstall rate. I have proposed a test to evaluate if moving the first-order cue earlier in the ad copy reduces low-intent installs and I am recommending a creative update to include a clear PUMA app interface visual to meet campaign requirements."
+ },
+ "row": {
+  "case_id": "case_157",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1141\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"limit\":10,\"unit\":\"percent\",\"meets_limit\":true,\"name\":\"seven_day_uninstall_rate\",\"operator\":\"<=\",\"value\":7.41,\"status\":\"confirmed\"},\"primary\":{\"unit\":\"USD\",\"value\":4.5,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"scope\":{\"scope_id\":\"scope_1141\"},\"ad_variant_id\":\"ad_97\"},{\"scope\":{\"scope_id\":\"scope_1141\"},\"ad_variant_id\":\"ad_98\",\"secondary\":{\"unit\":\"percent\",\"value\":7.02,\"name\":\"seven_day_uninstall_rate\",\"operator\":\"<=\",\"limit\":10,\"status\":\"confirmed\",\"meets_limit\":true},\"primary\":{\"value\":4.5,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\"}}]",
+  "creative_recommendations_json": "[{\"element\":\"creative visual\",\"proposed_change\":\"Update the visual to include a clear screenshot of the PUMA app interface browsing products to meet the first app order browsing requirement.\",\"reference\":\"Inspection of ad_98 shows a dark, reflective phone screen with no app interface visible.\",\"ad_variant_id\":\"ad_98\"}]",
+  "comparisons_json": "[{\"held_fixed\":[\"audience (Colorado)\",\"placement (Instagram Feed)\",\"budget (Testing allowance)\",\"creative style\"],\"varied\":[\"position of first-order cue in ad copy\"],\"arms\":[\"current_ad_98\",\"test_ad_with_cue_earlier\"],\"decision_rule\":\"Switch if moving the first-order cue earlier reduces the seven-day uninstall rate below the 10% limit while maintaining a competitive cost per fulfilled first app order.\",\"finding\":\"Proposed test to determine if moving the first-order cue earlier in the creative improves intent and reduces uninstall rates.\",\"status\":\"proposed\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"scope_1141\",\"detail\":\"ad_97 and ad_98 both performed at a cost per fulfilled first app order of $4.50 in scope_1141.\"},{\"detail\":\"ad_98 had a lower seven-day uninstall rate of 7.02% (secondary-report_2102) compared to ad_97's 7.41% (secondary-report_2101).\",\"source_id\":\"delivery_2045\"}]",
+  "rationale": "I am funding ad_98 for the Colorado scope because it shares the same primary performance metric as ad_97 but has a lower seven-day uninstall rate. I have proposed a test to evaluate if moving the first-order cue earlier in the ad copy reduces low-intent installs and I am recommending a creative update to include a clear PUMA app interface visual to meet campaign requirements."
+ },
+ "loop_log": []
+}

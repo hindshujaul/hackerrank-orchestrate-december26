@@ -1,0 +1,455 @@
+{
+ "case_id": "case_318",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 4,
+ "repairs": 2,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "case_318"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "campaign_briefs/apple.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_318",
+    "scope_156",
+    "scope_157"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "campaign_08"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_154",
+    "ad_37",
+    "ad_38",
+    "delivery_567",
+    "delivery_568",
+    "delivery_569",
+    "outcome-report_1189",
+    "outcome-report_1190",
+    "outcome-report_1191",
+    "outcome-report_1192",
+    "outcome-report_1193",
+    "outcome-report_1194",
+    "scope_156",
+    "scope_157",
+    "secondary-report_658",
+    "secondary-report_659",
+    "secondary-report_660"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_318",
+    "arm_01",
+    "arm_02",
+    "delivery_567",
+    "delivery_568"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_658"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1190"
+      ],
+      "label": "ad_37_control",
+      "delivery_ids": [
+       "delivery_567"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_568"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1192"
+      ],
+      "label": "ad_154_treatment",
+      "secondary_report_ids": [
+       "secondary-report_659"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty; decision_metrics for ad_154 in scope_156: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_37 in scope_156: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "decision_metrics for ad_154 in scope_156: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_37 in scope_156: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "case_318"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "campaign_briefs/apple.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_318",
+    "scope_156",
+    "scope_157"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "campaign_08"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_154",
+    "ad_37",
+    "ad_38",
+    "delivery_567",
+    "delivery_568",
+    "delivery_569",
+    "outcome-report_1189",
+    "outcome-report_1190",
+    "outcome-report_1191",
+    "outcome-report_1192",
+    "outcome-report_1193",
+    "outcome-report_1194",
+    "scope_156",
+    "scope_157",
+    "secondary-report_658",
+    "secondary-report_659",
+    "secondary-report_660"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_318",
+    "arm_01",
+    "arm_02",
+    "delivery_567",
+    "delivery_568"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_658"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1190"
+      ],
+      "label": "ad_37_control",
+      "delivery_ids": [
+       "delivery_567"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_568"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1192"
+      ],
+      "label": "ad_154_treatment",
+      "secondary_report_ids": [
+       "secondary-report_659"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty; decision_metrics for ad_154 in scope_156: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_37 in scope_156: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "decision_metrics for ad_154 in scope_156: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_37 in scope_156: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 4,
+   "input": 24074,
+   "output": 7945,
+   "cache_read": 14242,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 83.2,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_154",
+    "scope_id": "scope_156",
+    "allocation_usd": 155.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 3.83
+    },
+    "scope": {
+     "scope_id": "scope_156"
+    },
+    "ad_variant_id": "ad_154",
+    "secondary": {
+     "meets_limit": true,
+     "status": "confirmed",
+     "name": "invalid_estimate_rate",
+     "unit": "percent",
+     "limit": 8,
+     "value": 6.9,
+     "operator": "<="
+    },
+    "spend_usd": 574.98,
+    "qualifying_outcomes": 150
+   },
+   {
+    "ad_variant_id": "ad_37",
+    "secondary": {
+     "status": "confirmed",
+     "operator": "<=",
+     "unit": "percent",
+     "meets_limit": true,
+     "name": "invalid_estimate_rate",
+     "limit": 8,
+     "value": 7.02
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 8.71
+    },
+    "scope": {
+     "scope_id": "scope_156"
+    },
+    "spend_usd": 574.98,
+    "qualifying_outcomes": 66
+   }
+  ],
+  "comparisons": [
+   {
+    "held_fixed": [
+     "audience eligibility",
+     "platform and placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label",
+     "total arm spend"
+    ],
+    "comparison_id": "ab-test_318",
+    "varied": [
+     "opening line of ad copy"
+    ],
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "finding": "Adding the pre-qualification opening line reduced the cost per completed trade-in estimate from $8.71 to $3.83 while maintaining an invalid estimate rate of 6.9%, which passed the 8% limit.",
+    "status": "analyzed"
+   }
+  ],
+  "rationale": "The creative edit 'Check whether your Android model qualifies before starting an estimate.' reduced the cost per first completed trade-in estimate by 56% (from $8.71 to $3.83) while maintaining a lower invalid estimate rate (6.9% vs 7.02%), both well within the 8% limit. I have funded ad_154 in scope_156 up to its cap and recommend rolling out this edit to all other Android-focused campaign ads.",
+  "evidence_refs": [
+   {
+    "source_id": "ab-test_318",
+    "detail": "AB test ab-test_318 compared control ad_37 to treatment ad_154 in California."
+   },
+   {
+    "source_id": "delivery_567",
+    "detail": "Delivery 567 (ad_37) had 66 outcomes for $574.98 spend and 7.02% invalid rate."
+   },
+   {
+    "detail": "Delivery 568 (ad_154) had 150 outcomes for $574.98 spend and 6.9% invalid rate.",
+    "source_id": "delivery_568"
+   },
+   {
+    "detail": "Outcome report 1190 confirmed 66 first completed estimates for ad_37.",
+    "source_id": "outcome-report_1190"
+   },
+   {
+    "source_id": "outcome-report_1192",
+    "detail": "Outcome report 1192 confirmed 150 first completed estimates for ad_154."
+   },
+   {
+    "detail": "Secondary report 658 confirmed 7.02% invalid estimate rate for ad_37.",
+    "source_id": "secondary-report_658"
+   },
+   {
+    "source_id": "secondary-report_659",
+    "detail": "Secondary report 659 confirmed 6.9% invalid estimate rate for ad_154."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "element": "ad_copy",
+    "ad_variant_id": "ad_154",
+    "proposed_change": "Apply the pre-qualification opening line 'Check whether your Android model qualifies before starting an estimate.' to all Android-focused ads (ad_37, ad_39, ad_155)."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_318",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_154\",\"scope\":{\"scope_id\":\"scope_156\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":3.83},\"scope\":{\"scope_id\":\"scope_156\"},\"ad_variant_id\":\"ad_154\",\"secondary\":{\"meets_limit\":true,\"status\":\"confirmed\",\"name\":\"invalid_estimate_rate\",\"unit\":\"percent\",\"limit\":8,\"value\":6.9,\"operator\":\"<=\"},\"spend_usd\":574.98,\"qualifying_outcomes\":150},{\"ad_variant_id\":\"ad_37\",\"secondary\":{\"status\":\"confirmed\",\"operator\":\"<=\",\"unit\":\"percent\",\"meets_limit\":true,\"name\":\"invalid_estimate_rate\",\"limit\":8,\"value\":7.02},\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":8.71},\"scope\":{\"scope_id\":\"scope_156\"},\"spend_usd\":574.98,\"qualifying_outcomes\":66}]",
+  "creative_recommendations_json": "[{\"element\":\"ad_copy\",\"ad_variant_id\":\"ad_154\",\"proposed_change\":\"Apply the pre-qualification opening line 'Check whether your Android model qualifies before starting an estimate.' to all Android-focused ads (ad_37, ad_39, ad_155).\"}]",
+  "comparisons_json": "[{\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"comparison_id\":\"ab-test_318\",\"varied\":[\"opening line of ad copy\"],\"arms\":[\"arm_01\",\"arm_02\"],\"finding\":\"Adding the pre-qualification opening line reduced the cost per completed trade-in estimate from $8.71 to $3.83 while maintaining an invalid estimate rate of 6.9%, which passed the 8% limit.\",\"status\":\"analyzed\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"ab-test_318\",\"detail\":\"AB test ab-test_318 compared control ad_37 to treatment ad_154 in California.\"},{\"source_id\":\"delivery_567\",\"detail\":\"Delivery 567 (ad_37) had 66 outcomes for $574.98 spend and 7.02% invalid rate.\"},{\"detail\":\"Delivery 568 (ad_154) had 150 outcomes for $574.98 spend and 6.9% invalid rate.\",\"source_id\":\"delivery_568\"},{\"detail\":\"Outcome report 1190 confirmed 66 first completed estimates for ad_37.\",\"source_id\":\"outcome-report_1190\"},{\"source_id\":\"outcome-report_1192\",\"detail\":\"Outcome report 1192 confirmed 150 first completed estimates for ad_154.\"},{\"detail\":\"Secondary report 658 confirmed 7.02% invalid estimate rate for ad_37.\",\"source_id\":\"secondary-report_658\"},{\"source_id\":\"secondary-report_659\",\"detail\":\"Secondary report 659 confirmed 6.9% invalid estimate rate for ad_154.\"}]",
+  "rationale": "The creative edit 'Check whether your Android model qualifies before starting an estimate.' reduced the cost per first completed trade-in estimate by 56% (from $8.71 to $3.83) while maintaining a lower invalid estimate rate (6.9% vs 7.02%), both well within the 8% limit. I have funded ad_154 in scope_156 up to its cap and recommend rolling out this edit to all other Android-focused campaign ads."
+ },
+ "loop_log": []
+}

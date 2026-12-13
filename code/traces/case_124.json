@@ -1,0 +1,473 @@
+{
+ "case_id": "case_124",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "case_124"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "campaign_briefs/lovable.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_124",
+    "scope_381",
+    "scope_382"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "campaign_24"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_83",
+    "ad_114",
+    "scope_381"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "delivery_893",
+    "delivery_894",
+    "delivery_895",
+    "outcome-report_1809",
+    "outcome-report_1810",
+    "outcome-report_1811",
+    "outcome-report_1812",
+    "outcome-report_1813",
+    "outcome-report_1814",
+    "outcome-report_1815",
+    "outcome-report_1816",
+    "scope_381",
+    "scope_382",
+    "secondary-report_962",
+    "secondary-report_963",
+    "secondary-report_964"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_893"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1813"
+      ],
+      "label": "ad_113 in scope_381",
+      "secondary_report_ids": [
+       "secondary-report_962"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1811"
+      ],
+      "label": "ad_114 in scope_381",
+      "secondary_report_ids": [
+       "secondary-report_963"
+      ],
+      "delivery_ids": [
+       "delivery_894"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_113",
+    "question": "What is the main visual focus and the sequence of actions shown in the video?"
+   },
+   "ms": 67092,
+   "error": null,
+   "result_ids": [
+    "ad_113"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: ad_113_inspect",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "case_124"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "campaign_briefs/lovable.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_124",
+    "scope_381",
+    "scope_382"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "campaign_24"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_83",
+    "ad_114",
+    "scope_381"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "delivery_893",
+    "delivery_894",
+    "delivery_895",
+    "outcome-report_1809",
+    "outcome-report_1810",
+    "outcome-report_1811",
+    "outcome-report_1812",
+    "outcome-report_1813",
+    "outcome-report_1814",
+    "outcome-report_1815",
+    "outcome-report_1816",
+    "scope_381",
+    "scope_382",
+    "secondary-report_962",
+    "secondary-report_963",
+    "secondary-report_964"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_893"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1813"
+      ],
+      "label": "ad_113 in scope_381",
+      "secondary_report_ids": [
+       "secondary-report_962"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1811"
+      ],
+      "label": "ad_114 in scope_381",
+      "secondary_report_ids": [
+       "secondary-report_963"
+      ],
+      "delivery_ids": [
+       "delivery_894"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_113",
+    "question": "What is the main visual focus and the sequence of actions shown in the video?"
+   },
+   "ms": 67092,
+   "error": null,
+   "result_ids": [
+    "ad_113"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: ad_113_inspect",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3374,
+   "output_tokens": 308
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 10966,
+   "output": 5317,
+   "cache_read": 2036,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 13706,
+   "output": 4089,
+   "cache_read": 2034,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1931.6,
+ "plan": {
+  "comparisons": [
+   {
+    "varied": [
+     "copy tone (direct prompt vs. instructional guidance)"
+    ],
+    "decision_rule": "Switch if the new copy variant for ad_113 lowers cost per verified project and the verification failure rate stays <= 10% after the results settle.",
+    "arms": [
+     "ad_113 copy",
+     "ad_114 copy"
+    ],
+    "status": "proposed",
+    "held_fixed": [
+     "video",
+     "scope_381 audience",
+     "placement"
+    ]
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_113",
+    "element": "ad copy",
+    "proposed_change": "Change the copy from a \"ready to share\" prompt to an instructional guide that encourages starting with the example brief, similar to the successful ad_114 approach."
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome, Budget: 145 USD, Cutoff: 2026-02-04",
+    "source_id": "case_124"
+   },
+   {
+    "source_id": "scope_381",
+    "detail": "Scope 381 is eligible with a max spend of 145 USD."
+   },
+   {
+    "source_id": "outcome-report_1811",
+    "detail": "Ad 114 had 50 verified first published working projects."
+   },
+   {
+    "detail": "Ad 114 post-publish verification failure rate was 7.48%.",
+    "source_id": "secondary-report_963"
+   },
+   {
+    "detail": "Ad 114 spend limit for scope 381 is 72 USD.",
+    "source_id": "ad-limit_83"
+   },
+   {
+    "source_id": "outcome-report_1813",
+    "detail": "Ad 113 had a settled count of 0 verified first published working projects."
+   },
+   {
+    "source_id": "secondary-report_962",
+    "detail": "Ad 113 post-publish verification failure rate was 7.41%."
+   },
+   {
+    "detail": "Ad 113 video shows a transition from group chat to shift schedule dashboard.",
+    "source_id": "ad_113"
+   }
+  ],
+  "rationale": "Ad 114 is funded in scope 381 as it is the only candidate with confirmed outcomes that meets the secondary limit, capped at 72 USD by an ad limit. Ad 113 produced zero outcomes, triggering the client's condition for a follow-up creative test. The remaining budget is unallocated due to the ad limit on the only viable ad.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_114",
+    "scope_id": "scope_381",
+    "allocation_usd": 72.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_381"
+    },
+    "ad_variant_id": "ad_114",
+    "qualifying_outcomes": 50,
+    "primary": {
+     "value": 9.1,
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "spend_usd": 454.85,
+    "secondary": {
+     "operator": "<=",
+     "value": 7.48,
+     "status": "confirmed",
+     "unit": "percent",
+     "meets_limit": true,
+     "limit": 10,
+     "name": "post_publish_verification_failure_rate"
+    }
+   },
+   {
+    "ad_variant_id": "ad_113",
+    "scope": {
+     "scope_id": "scope_381"
+    },
+    "spend_usd": 383.05,
+    "qualifying_outcomes": 0,
+    "secondary": {
+     "operator": "<=",
+     "value": 7.41,
+     "name": "post_publish_verification_failure_rate",
+     "status": "confirmed",
+     "meets_limit": true,
+     "unit": "percent",
+     "limit": 10
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": null
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_124",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_381\"},\"allocation_usd\":72}]",
+  "unallocated_budget_usd": "73",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_381\"},\"ad_variant_id\":\"ad_114\",\"qualifying_outcomes\":50,\"primary\":{\"value\":9.1,\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"spend_usd\":454.85,\"secondary\":{\"operator\":\"<=\",\"value\":7.48,\"status\":\"confirmed\",\"unit\":\"percent\",\"meets_limit\":true,\"limit\":10,\"name\":\"post_publish_verification_failure_rate\"}},{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_381\"},\"spend_usd\":383.05,\"qualifying_outcomes\":0,\"secondary\":{\"operator\":\"<=\",\"value\":7.41,\"name\":\"post_publish_verification_failure_rate\",\"status\":\"confirmed\",\"meets_limit\":true,\"unit\":\"percent\",\"limit\":10},\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":null}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_113\",\"element\":\"ad copy\",\"proposed_change\":\"Change the copy from a \\\"ready to share\\\" prompt to an instructional guide that encourages starting with the example brief, similar to the successful ad_114 approach.\"}]",
+  "comparisons_json": "[{\"varied\":[\"copy tone (direct prompt vs. instructional guidance)\"],\"decision_rule\":\"Switch if the new copy variant for ad_113 lowers cost per verified project and the verification failure rate stays <= 10% after the results settle.\",\"arms\":[\"ad_113 copy\",\"ad_114 copy\"],\"status\":\"proposed\",\"held_fixed\":[\"video\",\"scope_381 audience\",\"placement\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome, Budget: 145 USD, Cutoff: 2026-02-04\",\"source_id\":\"case_124\"},{\"source_id\":\"scope_381\",\"detail\":\"Scope 381 is eligible with a max spend of 145 USD.\"},{\"source_id\":\"outcome-report_1811\",\"detail\":\"Ad 114 had 50 verified first published working projects.\"},{\"detail\":\"Ad 114 post-publish verification failure rate was 7.48%.\",\"source_id\":\"secondary-report_963\"},{\"detail\":\"Ad 114 spend limit for scope 381 is 72 USD.\",\"source_id\":\"ad-limit_83\"},{\"source_id\":\"outcome-report_1813\",\"detail\":\"Ad 113 had a settled count of 0 verified first published working projects.\"},{\"source_id\":\"secondary-report_962\",\"detail\":\"Ad 113 post-publish verification failure rate was 7.41%.\"},{\"detail\":\"Ad 113 video shows a transition from group chat to shift schedule dashboard.\",\"source_id\":\"ad_113\"}]",
+  "rationale": "Ad 114 is funded in scope 381 as it is the only candidate with confirmed outcomes that meets the secondary limit, capped at 72 USD by an ad limit. Ad 113 produced zero outcomes, triggering the client's condition for a follow-up creative test. The remaining budget is unallocated due to the ad limit on the only viable ad."
+ },
+ "loop_log": []
+}

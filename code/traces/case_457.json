@@ -1,0 +1,471 @@
+{
+ "case_id": "case_457",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "case_457"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "campaign_briefs/amul.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_457",
+    "scope_189",
+    "scope_190"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_705",
+    "ad-limit_706",
+    "ad_167",
+    "ad_71",
+    "scope_189"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_71",
+    "ad_72",
+    "delivery_617",
+    "delivery_618",
+    "delivery_619",
+    "delivery_620",
+    "outcome-report_1289",
+    "outcome-report_1290",
+    "outcome-report_1291",
+    "outcome-report_1292",
+    "outcome-report_1293",
+    "outcome-report_1294",
+    "outcome-report_1295",
+    "outcome-report_1296",
+    "scope_189",
+    "scope_190",
+    "secondary-report_710",
+    "secondary-report_711",
+    "secondary-report_712",
+    "secondary-report_713"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_457",
+    "arm_01",
+    "arm_02",
+    "delivery_617",
+    "delivery_618",
+    "delivery_619"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_710"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1290"
+      ],
+      "label": "arm_01",
+      "delivery_ids": [
+       "delivery_617"
+      ]
+     },
+     {
+      "label": "arm_02",
+      "delivery_ids": [
+       "delivery_618",
+       "delivery_619"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_711",
+       "secondary-report_712"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1292",
+       "outcome-report_1294"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_457): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "case_457"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "campaign_briefs/amul.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_457",
+    "scope_189",
+    "scope_190"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_705",
+    "ad-limit_706",
+    "ad_167",
+    "ad_71",
+    "scope_189"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_71",
+    "ad_72",
+    "delivery_617",
+    "delivery_618",
+    "delivery_619",
+    "delivery_620",
+    "outcome-report_1289",
+    "outcome-report_1290",
+    "outcome-report_1291",
+    "outcome-report_1292",
+    "outcome-report_1293",
+    "outcome-report_1294",
+    "outcome-report_1295",
+    "outcome-report_1296",
+    "scope_189",
+    "scope_190",
+    "secondary-report_710",
+    "secondary-report_711",
+    "secondary-report_712",
+    "secondary-report_713"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_457",
+    "arm_01",
+    "arm_02",
+    "delivery_617",
+    "delivery_618",
+    "delivery_619"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_710"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1290"
+      ],
+      "label": "arm_01",
+      "delivery_ids": [
+       "delivery_617"
+      ]
+     },
+     {
+      "label": "arm_02",
+      "delivery_ids": [
+       "delivery_618",
+       "delivery_619"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_711",
+       "secondary-report_712"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1292",
+       "outcome-report_1294"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_457): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 3,
+   "input": 16235,
+   "output": 18543,
+   "cache_read": 6106,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 2364.3,
+ "plan": {
+  "rationale": "The Nashik pilot (ab-test_457) shows that the new opening line in ad_167 significantly reduced cost per outcome from $7.34 to $4.35 and contributed an extra 33 verified purchases. The assignment audit is clean. We will fund ad_167 in scope_189 with the available $150, ensuring only the top 76% of the storefront photo is displayed and no other store addresses are shown, as per the artwork clearance.",
+  "comparisons": [
+   {
+    "comparison_id": "ab-test_457",
+    "finding": "The addition of the opening line 'Visit the Panchvati parlour in Nashik for this campaign.' in arm_02 (ad_167) reduced the cost per outcome from $7.34 (arm_01) to $4.35, while both arms maintained an invalid campaign code rate below the 10% limit (9.17% vs 8.41%).",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "held_fixed": [
+     "offer",
+     "CTA",
+     "media",
+     "body copy",
+     "market",
+     "channel",
+     "delivery dates",
+     "assignment roster",
+     "audit window"
+    ],
+    "status": "analyzed",
+    "varied": [
+     "opening line (added 'Visit the Panchvati parlour in Nashik for this campaign.')"
+    ]
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_id": "ad_167",
+    "reference": null,
+    "element": "opening line",
+    "proposed_change": "Keep the added opening line 'Visit the Panchvati parlour in Nashik for this campaign.' as it drove higher efficiency and more verified purchases."
+   },
+   {
+    "element": "artwork",
+    "reference": null,
+    "ad_id": "ad_167",
+    "proposed_change": "Display only the top 76% of the storefront photo and ensure no other store addresses are visible."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_167",
+    "scope_id": "scope_189",
+    "allocation_usd": 150.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 4.35,
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_189"
+    },
+    "ad_variant_id": "ad_167",
+    "spend_usd": 352.23,
+    "secondary": {
+     "value": 8.41,
+     "name": "invalid_campaign_code_rate",
+     "meets_limit": true,
+     "status": "confirmed",
+     "limit": 10,
+     "unit": "percent",
+     "operator": "<="
+    },
+    "qualifying_outcomes": 81
+   },
+   {
+    "secondary": {
+     "value": 9.17,
+     "name": "invalid_campaign_code_rate",
+     "operator": "<=",
+     "status": "confirmed",
+     "unit": "percent",
+     "meets_limit": true,
+     "limit": 10
+    },
+    "spend_usd": 352.23,
+    "qualifying_outcomes": 48,
+    "ad_variant_id": "ad_71",
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 7.34,
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_189"
+    }
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_457",
+    "detail": "Budget for this request is 150 USD."
+   },
+   {
+    "source_id": "ab-test_457",
+    "detail": "The assignment audit found one eligible assignment per subject across both arms."
+   },
+   {
+    "source_id": "delivery_617",
+    "detail": "Arm 01 (ad_71) had 48 outcomes and 30 invalid codes."
+   },
+   {
+    "detail": "Arm 02 (ad_167) had 81 outcomes and 27 invalid codes.",
+    "source_id": "delivery_618"
+   },
+   {
+    "detail": "Arm 02 (ad_167) had 81 outcomes and 27 invalid codes.",
+    "source_id": "delivery_619"
+   },
+   {
+    "source_id": "ad-limit_706",
+    "detail": "Ad_167 in scope_189 has a $150 spend limit and requires the top 76% of the image to be used without other addresses."
+   },
+   {
+    "source_id": "scope_189",
+    "detail": "Scope_189 has a $150 cap."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_457",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_167\",\"scope\":{\"scope_id\":\"scope_189\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.35,\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_189\"},\"ad_variant_id\":\"ad_167\",\"spend_usd\":352.23,\"secondary\":{\"value\":8.41,\"name\":\"invalid_campaign_code_rate\",\"meets_limit\":true,\"status\":\"confirmed\",\"limit\":10,\"unit\":\"percent\",\"operator\":\"<=\"},\"qualifying_outcomes\":81},{\"secondary\":{\"value\":9.17,\"name\":\"invalid_campaign_code_rate\",\"operator\":\"<=\",\"status\":\"confirmed\",\"unit\":\"percent\",\"meets_limit\":true,\"limit\":10},\"spend_usd\":352.23,\"qualifying_outcomes\":48,\"ad_variant_id\":\"ad_71\",\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.34,\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_189\"}}]",
+  "creative_recommendations_json": "[{\"ad_id\":\"ad_167\",\"reference\":null,\"element\":\"opening line\",\"proposed_change\":\"Keep the added opening line 'Visit the Panchvati parlour in Nashik for this campaign.' as it drove higher efficiency and more verified purchases.\"},{\"element\":\"artwork\",\"reference\":null,\"ad_id\":\"ad_167\",\"proposed_change\":\"Display only the top 76% of the storefront photo and ensure no other store addresses are visible.\"}]",
+  "comparisons_json": "[{\"comparison_id\":\"ab-test_457\",\"finding\":\"The addition of the opening line 'Visit the Panchvati parlour in Nashik for this campaign.' in arm_02 (ad_167) reduced the cost per outcome from $7.34 (arm_01) to $4.35, while both arms maintained an invalid campaign code rate below the 10% limit (9.17% vs 8.41%).\",\"arms\":[\"arm_01\",\"arm_02\"],\"held_fixed\":[\"offer\",\"CTA\",\"media\",\"body copy\",\"market\",\"channel\",\"delivery dates\",\"assignment roster\",\"audit window\"],\"status\":\"analyzed\",\"varied\":[\"opening line (added 'Visit the Panchvati parlour in Nashik for this campaign.')\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_457\",\"detail\":\"Budget for this request is 150 USD.\"},{\"source_id\":\"ab-test_457\",\"detail\":\"The assignment audit found one eligible assignment per subject across both arms.\"},{\"source_id\":\"delivery_617\",\"detail\":\"Arm 01 (ad_71) had 48 outcomes and 30 invalid codes.\"},{\"detail\":\"Arm 02 (ad_167) had 81 outcomes and 27 invalid codes.\",\"source_id\":\"delivery_618\"},{\"detail\":\"Arm 02 (ad_167) had 81 outcomes and 27 invalid codes.\",\"source_id\":\"delivery_619\"},{\"source_id\":\"ad-limit_706\",\"detail\":\"Ad_167 in scope_189 has a $150 spend limit and requires the top 76% of the image to be used without other addresses.\"},{\"source_id\":\"scope_189\",\"detail\":\"Scope_189 has a $150 cap.\"}]",
+  "rationale": "The Nashik pilot (ab-test_457) shows that the new opening line in ad_167 significantly reduced cost per outcome from $7.34 to $4.35 and contributed an extra 33 verified purchases. The assignment audit is clean. We will fund ad_167 in scope_189 with the available $150, ensuring only the top 76% of the storefront photo is displayed and no other store addresses are shown, as per the artwork clearance."
+ },
+ "loop_log": []
+}

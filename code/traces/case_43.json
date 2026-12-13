@@ -1,0 +1,498 @@
+{
+ "case_id": "case_43",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 4,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "case_43"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 125,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "campaign_briefs/samsung.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_43",
+    "scope_333"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 33,
+   "error": null,
+   "result_ids": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 7,
+   "error": null,
+   "result_ids": [
+    "ad-limit_71",
+    "ad_42",
+    "scope_333"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 38,
+   "error": null,
+   "result_ids": [
+    "ad_41",
+    "ad_42",
+    "delivery_820",
+    "delivery_821",
+    "outcome-report_1639",
+    "outcome-report_1640",
+    "outcome-report_1641",
+    "outcome-report_1642",
+    "outcome-report_1643",
+    "scope_333",
+    "secondary-report_889",
+    "secondary-report_890"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 68,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_889"
+      ],
+      "delivery_ids": [
+       "delivery_820"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1643"
+      ],
+      "label": "ad_41"
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1641"
+      ],
+      "label": "ad_42",
+      "delivery_ids": [
+       "delivery_821"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_890"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_333",
+      "allocation_usd": 160,
+      "ad_id": "ad_41"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_41",
+    "question": "What is the main visual theme and any specific text shown?"
+   },
+   "ms": 65204,
+   "error": null,
+   "result_ids": [
+    "ad_41"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the main visual theme and any specific text shown?",
+    "ad_id": "ad_42"
+   },
+   "ms": 76427,
+   "error": null,
+   "result_ids": [
+    "ad_42"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "case_43"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 125,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "campaign_briefs/samsung.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_43",
+    "scope_333"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 33,
+   "error": null,
+   "result_ids": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 7,
+   "error": null,
+   "result_ids": [
+    "ad-limit_71",
+    "ad_42",
+    "scope_333"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 38,
+   "error": null,
+   "result_ids": [
+    "ad_41",
+    "ad_42",
+    "delivery_820",
+    "delivery_821",
+    "outcome-report_1639",
+    "outcome-report_1640",
+    "outcome-report_1641",
+    "outcome-report_1642",
+    "outcome-report_1643",
+    "scope_333",
+    "secondary-report_889",
+    "secondary-report_890"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 68,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_889"
+      ],
+      "delivery_ids": [
+       "delivery_820"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1643"
+      ],
+      "label": "ad_41"
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1641"
+      ],
+      "label": "ad_42",
+      "delivery_ids": [
+       "delivery_821"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_890"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_333",
+      "allocation_usd": 160,
+      "ad_id": "ad_41"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_41",
+    "question": "What is the main visual theme and any specific text shown?"
+   },
+   "ms": 65204,
+   "error": null,
+   "result_ids": [
+    "ad_41"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the main visual theme and any specific text shown?",
+    "ad_id": "ad_42"
+   },
+   "ms": 76427,
+   "error": null,
+   "result_ids": [
+    "ad_42"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3373,
+   "output_tokens": 1430
+  },
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3370,
+   "output_tokens": 1079
+  }
+ ],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 12637,
+   "output": 2318,
+   "cache_read": 2035,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 9933,
+   "output": 17799,
+   "cache_read": 4064,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 2116.2,
+ "plan": {
+  "decision_metrics": [
+   {
+    "primary": {
+     "unit": "USD",
+     "value": 4.15,
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "qualifying_outcomes": 20,
+    "spend_usd": 82.98,
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_333"
+    },
+    "secondary": {
+     "value": 7.14,
+     "unit": "percent",
+     "meets_limit": true,
+     "status": "confirmed",
+     "limit": 10,
+     "operator": "<=",
+     "name": "eligible_fold8_return_rate"
+    }
+   },
+   {
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 7.54
+    },
+    "qualifying_outcomes": 11,
+    "spend_usd": 82.98,
+    "scope": {
+     "scope_id": "scope_333"
+    },
+    "ad_variant_id": "ad_42",
+    "secondary": {
+     "value": 7.41,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10,
+     "meets_limit": true,
+     "name": "eligible_fold8_return_rate"
+    }
+   }
+  ],
+  "rationale": "Ad_41 is the most efficient ad in scope_333, delivering a cost per outcome of $4.15 with a 7.14% return rate, both of which satisfy the client's requirements. Ad_42 is rejected as its cost per outcome is higher ($7.54). The full $160 budget is allocated to ad_41 as it is the top performer and respects the scope and budget limits.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope_id": "scope_333",
+    "allocation_usd": 160.0
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [
+   {
+    "status": "proposed",
+    "arms": [
+     "Group Chat/RCS theme",
+     "Quick Share theme"
+    ],
+    "varied": [
+     "Creative theme"
+    ],
+    "decision_rule": "Switch if the alternative theme provides a lower cost per outcome while maintaining an eligible Fold8 return rate of 10% or less.",
+    "held_fixed": [
+     "Audience (scope_333)",
+     "Placement (Instagram Feed)",
+     "CTA (Learn More)"
+    ]
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Request to commit $160 for retained Fold8 switcher orders.",
+    "source_id": "case_43"
+   },
+   {
+    "detail": "Scope cap of $160.0.",
+    "source_id": "scope_333"
+   },
+   {
+    "source_id": "outcome-report_1643",
+    "detail": "Ad_41 had 20 confirmed outcomes."
+   },
+   {
+    "detail": "Ad_41 return rate was 7.14%.",
+    "source_id": "secondary-report_889"
+   },
+   {
+    "detail": "Ad_42 had 11 confirmed outcomes.",
+    "source_id": "outcome-report_1641"
+   },
+   {
+    "detail": "Ad_42 return rate was 7.41%.",
+    "source_id": "secondary-report_890"
+   },
+   {
+    "source_id": "ad-limit_71",
+    "detail": "Ad_42 has a spend limit of $80.0 in scope_333."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_43",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_333\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"unit\":\"USD\",\"value\":4.15,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"qualifying_outcomes\":20,\"spend_usd\":82.98,\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_333\"},\"secondary\":{\"value\":7.14,\"unit\":\"percent\",\"meets_limit\":true,\"status\":\"confirmed\",\"limit\":10,\"operator\":\"<=\",\"name\":\"eligible_fold8_return_rate\"}},{\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":7.54},\"qualifying_outcomes\":11,\"spend_usd\":82.98,\"scope\":{\"scope_id\":\"scope_333\"},\"ad_variant_id\":\"ad_42\",\"secondary\":{\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true,\"name\":\"eligible_fold8_return_rate\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"arms\":[\"Group Chat/RCS theme\",\"Quick Share theme\"],\"varied\":[\"Creative theme\"],\"decision_rule\":\"Switch if the alternative theme provides a lower cost per outcome while maintaining an eligible Fold8 return rate of 10% or less.\",\"held_fixed\":[\"Audience (scope_333)\",\"Placement (Instagram Feed)\",\"CTA (Learn More)\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Request to commit $160 for retained Fold8 switcher orders.\",\"source_id\":\"case_43\"},{\"detail\":\"Scope cap of $160.0.\",\"source_id\":\"scope_333\"},{\"source_id\":\"outcome-report_1643\",\"detail\":\"Ad_41 had 20 confirmed outcomes.\"},{\"detail\":\"Ad_41 return rate was 7.14%.\",\"source_id\":\"secondary-report_889\"},{\"detail\":\"Ad_42 had 11 confirmed outcomes.\",\"source_id\":\"outcome-report_1641\"},{\"detail\":\"Ad_42 return rate was 7.41%.\",\"source_id\":\"secondary-report_890\"},{\"source_id\":\"ad-limit_71\",\"detail\":\"Ad_42 has a spend limit of $80.0 in scope_333.\"}]",
+  "rationale": "Ad_41 is the most efficient ad in scope_333, delivering a cost per outcome of $4.15 with a 7.14% return rate, both of which satisfy the client's requirements. Ad_42 is rejected as its cost per outcome is higher ($7.54). The full $160 budget is allocated to ad_41 as it is the top performer and respects the scope and budget limits."
+ },
+ "loop_log": [
+  {
+   "turn": 3,
+   "stop": "no_tool_call"
+  }
+ ]
+}

@@ -1,0 +1,401 @@
+{
+ "case_id": "case_149",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "case_149"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "campaign_briefs/linkedin.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_149",
+    "scope_393"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "campaign_28"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_86",
+    "ad_132",
+    "scope_393"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "delivery_912",
+    "delivery_913",
+    "outcome-report_1853",
+    "outcome-report_1854",
+    "outcome-report_1855",
+    "outcome-report_1856",
+    "outcome-report_1857",
+    "scope_393",
+    "secondary-report_981",
+    "secondary-report_982"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_912"
+      ],
+      "label": "ad_131",
+      "secondary_report_ids": [
+       "secondary-report_981"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1857"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_982"
+      ],
+      "label": "ad_132",
+      "outcome_report_ids": [
+       "outcome-report_1855"
+      ],
+      "delivery_ids": [
+       "delivery_913"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 120,
+      "scope_id": "scope_393",
+      "ad_id": "ad_131"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "case_149"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "campaign_briefs/linkedin.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_149",
+    "scope_393"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "campaign_28"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_86",
+    "ad_132",
+    "scope_393"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "delivery_912",
+    "delivery_913",
+    "outcome-report_1853",
+    "outcome-report_1854",
+    "outcome-report_1855",
+    "outcome-report_1856",
+    "outcome-report_1857",
+    "scope_393",
+    "secondary-report_981",
+    "secondary-report_982"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_912"
+      ],
+      "label": "ad_131",
+      "secondary_report_ids": [
+       "secondary-report_981"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1857"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_982"
+      ],
+      "label": "ad_132",
+      "outcome_report_ids": [
+       "outcome-report_1855"
+      ],
+      "delivery_ids": [
+       "delivery_913"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 120,
+      "scope_id": "scope_393",
+      "ad_id": "ad_131"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 5207,
+   "output": 961,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 9474,
+   "output": 1844,
+   "cache_read": 4056,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 116.2,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope_id": "scope_393",
+    "allocation_usd": 120.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Case 149 budget and objectives.",
+    "source_id": "case_149"
+   },
+   {
+    "detail": "Confirmed 19 outcomes for ad_131.",
+    "source_id": "outcome-report_1857"
+   },
+   {
+    "source_id": "secondary-report_981",
+    "detail": "Confirmed 7.28% failure rate for ad_131."
+   },
+   {
+    "source_id": "outcome-report_1855",
+    "detail": "Confirmed 10 outcomes for ad_132."
+   },
+   {
+    "source_id": "secondary-report_982",
+    "detail": "Confirmed 8.14% failure rate for ad_132."
+   },
+   {
+    "detail": "Scope 393 and ad_132 limit.",
+    "source_id": "ad-limit_86"
+   }
+  ],
+  "rationale": "Ad 131 is the best performer with a cost per outcome of $5.82 compared to Ad 132's $11.05, and both passed the failure rate limit of 10%. Funding 120 USD in Ad 131 fills the remaining budget and scope cap, and it has already surpassed the 8-outcome threshold for proven performance.",
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope": {
+     "scope_id": "scope_393"
+    },
+    "secondary": {
+     "unit": "percent",
+     "name": "first_sandbox_publish_failure_rate",
+     "status": "confirmed",
+     "value": 7.28,
+     "operator": "<=",
+     "limit": 10,
+     "meets_limit": true
+    },
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 5.82,
+     "status": "confirmed"
+    }
+   },
+   {
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 11.05,
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_393"
+    },
+    "secondary": {
+     "unit": "percent",
+     "name": "first_sandbox_publish_failure_rate",
+     "limit": 10,
+     "value": 8.14,
+     "operator": "<=",
+     "status": "confirmed",
+     "meets_limit": true
+    },
+    "ad_variant_id": "ad_132"
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": []
+ },
+ "row": {
+  "case_id": "case_149",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_393\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_393\"},\"secondary\":{\"unit\":\"percent\",\"name\":\"first_sandbox_publish_failure_rate\",\"status\":\"confirmed\",\"value\":7.28,\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":5.82,\"status\":\"confirmed\"}},{\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":11.05,\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_393\"},\"secondary\":{\"unit\":\"percent\",\"name\":\"first_sandbox_publish_failure_rate\",\"limit\":10,\"value\":8.14,\"operator\":\"<=\",\"status\":\"confirmed\",\"meets_limit\":true},\"ad_variant_id\":\"ad_132\"}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Case 149 budget and objectives.\",\"source_id\":\"case_149\"},{\"detail\":\"Confirmed 19 outcomes for ad_131.\",\"source_id\":\"outcome-report_1857\"},{\"source_id\":\"secondary-report_981\",\"detail\":\"Confirmed 7.28% failure rate for ad_131.\"},{\"source_id\":\"outcome-report_1855\",\"detail\":\"Confirmed 10 outcomes for ad_132.\"},{\"source_id\":\"secondary-report_982\",\"detail\":\"Confirmed 8.14% failure rate for ad_132.\"},{\"detail\":\"Scope 393 and ad_132 limit.\",\"source_id\":\"ad-limit_86\"}]",
+  "rationale": "Ad 131 is the best performer with a cost per outcome of $5.82 compared to Ad 132's $11.05, and both passed the failure rate limit of 10%. Funding 120 USD in Ad 131 fills the remaining budget and scope cap, and it has already surpassed the 8-outcome threshold for proven performance."
+ },
+ "loop_log": []
+}

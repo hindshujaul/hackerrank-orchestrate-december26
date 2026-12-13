@@ -1,0 +1,407 @@
+{
+ "case_id": "case_545",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "case_545"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "campaign_briefs/puma.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_545",
+    "scope_608"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_119",
+    "ad_98",
+    "scope_608"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_97",
+    "ad_98",
+    "delivery_1240",
+    "delivery_1241",
+    "outcome-report_2598",
+    "outcome-report_2599",
+    "outcome-report_2600",
+    "outcome-report_2601",
+    "scope_608",
+    "secondary-report_1309",
+    "secondary-report_1310"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1309"
+      ],
+      "label": "ad_97",
+      "delivery_ids": [
+       "delivery_1240"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2601"
+      ]
+     },
+     {
+      "label": "ad_98",
+      "delivery_ids": [
+       "delivery_1241"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2600"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1310"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 65,
+      "ad_id": "ad_98",
+      "scope_id": "scope_608"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "case_545"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "campaign_briefs/puma.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_545",
+    "scope_608"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_119",
+    "ad_98",
+    "scope_608"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_97",
+    "ad_98",
+    "delivery_1240",
+    "delivery_1241",
+    "outcome-report_2598",
+    "outcome-report_2599",
+    "outcome-report_2600",
+    "outcome-report_2601",
+    "scope_608",
+    "secondary-report_1309",
+    "secondary-report_1310"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1309"
+      ],
+      "label": "ad_97",
+      "delivery_ids": [
+       "delivery_1240"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2601"
+      ]
+     },
+     {
+      "label": "ad_98",
+      "delivery_ids": [
+       "delivery_1241"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2600"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1310"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 65,
+      "ad_id": "ad_98",
+      "scope_id": "scope_608"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 9457,
+   "output": 8856,
+   "cache_read": 2031,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 3846,
+   "output": 1350,
+   "cache_read": 2033,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 378.8,
+ "plan": {
+  "decision_metrics": [
+   {
+    "secondary": {
+     "status": "confirmed",
+     "value": 7.95,
+     "operator": "<=",
+     "name": "seven_day_uninstall_rate",
+     "meets_limit": true,
+     "limit": 10,
+     "unit": "percent"
+    },
+    "spend_usd": 118.68,
+    "primary": {
+     "value": 10.79,
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "qualifying_outcomes": 11,
+    "ad_variant_id": "ad_98",
+    "scope": {
+     "scope_id": "scope_608"
+    }
+   },
+   {
+    "ad_variant_id": "ad_97",
+    "secondary": {
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10,
+     "unit": "percent",
+     "name": "seven_day_uninstall_rate",
+     "meets_limit": true,
+     "value": 7.25
+    },
+    "primary": {
+     "value": null,
+     "status": "pending",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_608"
+    },
+    "spend_usd": 118.68,
+    "qualifying_outcomes": 0
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_98",
+    "scope_id": "scope_608",
+    "allocation_usd": 65.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_545",
+    "detail": "Objective is cost per outcome, budget $130, and requires at least 9 confirmed outcomes."
+   },
+   {
+    "source_id": "scope_608",
+    "detail": "Scope cap is $130."
+   },
+   {
+    "detail": "Ad limit for ad_98 in scope_608 is $65.",
+    "source_id": "ad-limit_119"
+   },
+   {
+    "detail": "ad_98 has 11 confirmed outcomes.",
+    "source_id": "outcome-report_2600"
+   },
+   {
+    "detail": "ad_98 has a 7.95% seven-day uninstall rate.",
+    "source_id": "secondary-report_1310"
+   },
+   {
+    "source_id": "outcome-report_2601",
+    "detail": "ad_97 outcomes are pending."
+   },
+   {
+    "detail": "ad_97 has a 7.25% seven-day uninstall rate.",
+    "source_id": "secondary-report_1309"
+   }
+  ],
+  "comparisons": [],
+  "creative_recommendations": [],
+  "rationale": "We can only commit $65 of the $130 budget because ad_98 is capped at $65 for this scope. ad_98 is the only eligible ad as ad_97 has no confirmed outcomes and thus does not meet the 9-outcome threshold for unproven options."
+ },
+ "row": {
+  "case_id": "case_545",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_608\"},\"allocation_usd\":65}]",
+  "unallocated_budget_usd": "65",
+  "decision_metrics_json": "[{\"secondary\":{\"status\":\"confirmed\",\"value\":7.95,\"operator\":\"<=\",\"name\":\"seven_day_uninstall_rate\",\"meets_limit\":true,\"limit\":10,\"unit\":\"percent\"},\"spend_usd\":118.68,\"primary\":{\"value\":10.79,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\"},\"qualifying_outcomes\":11,\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_608\"}},{\"ad_variant_id\":\"ad_97\",\"secondary\":{\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"unit\":\"percent\",\"name\":\"seven_day_uninstall_rate\",\"meets_limit\":true,\"value\":7.25},\"primary\":{\"value\":null,\"status\":\"pending\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_608\"},\"spend_usd\":118.68,\"qualifying_outcomes\":0}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_545\",\"detail\":\"Objective is cost per outcome, budget $130, and requires at least 9 confirmed outcomes.\"},{\"source_id\":\"scope_608\",\"detail\":\"Scope cap is $130.\"},{\"detail\":\"Ad limit for ad_98 in scope_608 is $65.\",\"source_id\":\"ad-limit_119\"},{\"detail\":\"ad_98 has 11 confirmed outcomes.\",\"source_id\":\"outcome-report_2600\"},{\"detail\":\"ad_98 has a 7.95% seven-day uninstall rate.\",\"source_id\":\"secondary-report_1310\"},{\"source_id\":\"outcome-report_2601\",\"detail\":\"ad_97 outcomes are pending.\"},{\"detail\":\"ad_97 has a 7.25% seven-day uninstall rate.\",\"source_id\":\"secondary-report_1309\"}]",
+  "rationale": "We can only commit $65 of the $130 budget because ad_98 is capped at $65 for this scope. ad_98 is the only eligible ad as ad_97 has no confirmed outcomes and thus does not meet the 9-outcome threshold for unproven options."
+ },
+ "loop_log": []
+}

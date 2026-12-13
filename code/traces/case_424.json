@@ -1,0 +1,547 @@
+{
+ "case_id": "case_424",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "case_424"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "campaign_briefs/nvidia.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_424",
+    "scope_165",
+    "scope_166"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_157",
+    "ad_46",
+    "ad_47",
+    "delivery_581",
+    "delivery_582",
+    "delivery_583",
+    "outcome-report_1217",
+    "outcome-report_1218",
+    "outcome-report_1219",
+    "outcome-report_1220",
+    "outcome-report_1221",
+    "outcome-report_1222",
+    "scope_165",
+    "scope_166",
+    "secondary-report_672",
+    "secondary-report_673",
+    "secondary-report_674"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_424",
+    "arm_01",
+    "arm_02",
+    "delivery_581",
+    "delivery_582"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_46_scope_165",
+      "outcome_report_ids": [
+       "outcome-report_1218"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_672"
+      ],
+      "delivery_ids": [
+       "delivery_581"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_673"
+      ],
+      "delivery_ids": [
+       "delivery_582"
+      ],
+      "label": "ad_157_scope_165",
+      "outcome_report_ids": [
+       "outcome-report_1220"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_157",
+      "allocation_usd": 120,
+      "scope_id": "scope_165"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the text in the ad copy?",
+    "ad_id": "ad_157"
+   },
+   "ms": 38198,
+   "error": null,
+   "result_ids": [
+    "ad_157"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "case_424"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "campaign_briefs/nvidia.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_424",
+    "scope_165",
+    "scope_166"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_157",
+    "ad_46",
+    "ad_47",
+    "delivery_581",
+    "delivery_582",
+    "delivery_583",
+    "outcome-report_1217",
+    "outcome-report_1218",
+    "outcome-report_1219",
+    "outcome-report_1220",
+    "outcome-report_1221",
+    "outcome-report_1222",
+    "scope_165",
+    "scope_166",
+    "secondary-report_672",
+    "secondary-report_673",
+    "secondary-report_674"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_424",
+    "arm_01",
+    "arm_02",
+    "delivery_581",
+    "delivery_582"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_46_scope_165",
+      "outcome_report_ids": [
+       "outcome-report_1218"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_672"
+      ],
+      "delivery_ids": [
+       "delivery_581"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_673"
+      ],
+      "delivery_ids": [
+       "delivery_582"
+      ],
+      "label": "ad_157_scope_165",
+      "outcome_report_ids": [
+       "outcome-report_1220"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_157",
+      "allocation_usd": 120,
+      "scope_id": "scope_165"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the text in the ad copy?",
+    "ad_id": "ad_157"
+   },
+   "ms": 38198,
+   "error": null,
+   "result_ids": [
+    "ad_157"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 414,
+   "output_tokens": 473
+  }
+ ],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 3,
+   "input": 19011,
+   "output": 5330,
+   "cache_read": 2035,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 5751,
+   "output": 705,
+   "cache_read": 2031,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 2586.2,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_157",
+    "reference": "Start here if you are planning AI factory infrastructure.",
+    "element": "opening line",
+    "proposed_change": "Keep the 'Start here if you are planning AI factory infrastructure' hook as it significantly improves efficiency."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 108,
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 5.04,
+     "unit": "USD"
+    },
+    "ad_variant_id": "ad_157",
+    "spend_usd": 544.24,
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "limit": 8,
+     "value": 7.07,
+     "status": "confirmed",
+     "operator": "<=",
+     "meets_limit": true,
+     "unit": "percent"
+    },
+    "scope": {
+     "scope_id": "scope_165"
+    }
+   },
+   {
+    "secondary": {
+     "value": 7.14,
+     "limit": 8,
+     "unit": "percent",
+     "operator": "<=",
+     "status": "confirmed",
+     "meets_limit": true,
+     "name": "failed_guide_delivery_rate"
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 10.47,
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "spend_usd": 544.24,
+    "ad_variant_id": "ad_46",
+    "qualifying_outcomes": 52,
+    "scope": {
+     "scope_id": "scope_165"
+    }
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_424",
+    "detail": "Case objective: cost_per_outcome; budget: $120; cutoff: 2026-08-22."
+   },
+   {
+    "detail": "Eligible scope with cap of $120.00.",
+    "source_id": "scope_165"
+   },
+   {
+    "source_id": "outcome-report_1218",
+    "detail": "Ad 46 outcomes: 52 downloads."
+   },
+   {
+    "source_id": "secondary-report_672",
+    "detail": "Ad 46 failed delivery rate: 7.14%."
+   },
+   {
+    "source_id": "outcome-report_1220",
+    "detail": "Ad 157 outcomes: 108 downloads."
+   },
+   {
+    "source_id": "secondary-report_673",
+    "detail": "Ad 157 failed delivery rate: 7.07%."
+   },
+   {
+    "source_id": "ab-test_424",
+    "detail": "A/B test isolating the opening line 'Start here if you are planning AI factory infrastructure.'"
+   },
+   {
+    "source_id": "ad_157",
+    "detail": "Confirmed ad copy: 'Start here if you are planning AI factory infrastructure.'"
+   }
+  ],
+  "rationale": "Ad 157 is funded in scope 165 as it is the most efficient variant passing the secondary limit. The improvement is credited to the addition of the 'Start here...' opening line, which we recommend repeating across other guide-download ads.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_157",
+    "scope_id": "scope_165",
+    "allocation_usd": 120.0
+   }
+  ],
+  "comparisons": [
+   {
+    "finding": "Adding the opening line 'Start here if you are planning AI factory infrastructure' reduced the cost per unique confirmed download from $10.47 (Arm 01) to $5.04 (Arm 02), while both maintained a failed delivery rate below the 8% limit (7.14% vs 7.07%).",
+    "comparison_id": "ab-test_424",
+    "varied": [
+     "opening line of caption"
+    ],
+    "held_fixed": [
+     "audience eligibility",
+     "platform",
+     "placement",
+     "delivery dates",
+     "media asset",
+     "original body copy",
+     "CTA label",
+     "total arm spend"
+    ],
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "status": "analyzed"
+   },
+   {
+    "varied": [
+     "opening line of caption"
+    ],
+    "fits_budget": true,
+    "estimated_cost_usd": 100,
+    "arms": [
+     "ad_47 current copy",
+     "ad_47 with 'Start here...' hook"
+    ],
+    "status": "proposed",
+    "decision_rule": "Switch to the 'Start here...' hook if it lowers cost per unique confirmed download in the West Coast scope while keeping the failed delivery rate <= 8%.",
+    "held_fixed": [
+     "audience",
+     "media asset",
+     "CTA",
+     "placement"
+    ]
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_424",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_157\",\"scope\":{\"scope_id\":\"scope_165\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":108,\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":5.04,\"unit\":\"USD\"},\"ad_variant_id\":\"ad_157\",\"spend_usd\":544.24,\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"limit\":8,\"value\":7.07,\"status\":\"confirmed\",\"operator\":\"<=\",\"meets_limit\":true,\"unit\":\"percent\"},\"scope\":{\"scope_id\":\"scope_165\"}},{\"secondary\":{\"value\":7.14,\"limit\":8,\"unit\":\"percent\",\"operator\":\"<=\",\"status\":\"confirmed\",\"meets_limit\":true,\"name\":\"failed_guide_delivery_rate\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.47,\"status\":\"confirmed\",\"unit\":\"USD\"},\"spend_usd\":544.24,\"ad_variant_id\":\"ad_46\",\"qualifying_outcomes\":52,\"scope\":{\"scope_id\":\"scope_165\"}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_157\",\"reference\":\"Start here if you are planning AI factory infrastructure.\",\"element\":\"opening line\",\"proposed_change\":\"Keep the 'Start here if you are planning AI factory infrastructure' hook as it significantly improves efficiency.\"}]",
+  "comparisons_json": "[{\"finding\":\"Adding the opening line 'Start here if you are planning AI factory infrastructure' reduced the cost per unique confirmed download from $10.47 (Arm 01) to $5.04 (Arm 02), while both maintained a failed delivery rate below the 8% limit (7.14% vs 7.07%).\",\"comparison_id\":\"ab-test_424\",\"varied\":[\"opening line of caption\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"arms\":[\"arm_01\",\"arm_02\"],\"status\":\"analyzed\"},{\"varied\":[\"opening line of caption\"],\"fits_budget\":true,\"estimated_cost_usd\":100,\"arms\":[\"ad_47 current copy\",\"ad_47 with 'Start here...' hook\"],\"status\":\"proposed\",\"decision_rule\":\"Switch to the 'Start here...' hook if it lowers cost per unique confirmed download in the West Coast scope while keeping the failed delivery rate <= 8%.\",\"held_fixed\":[\"audience\",\"media asset\",\"CTA\",\"placement\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_424\",\"detail\":\"Case objective: cost_per_outcome; budget: $120; cutoff: 2026-08-22.\"},{\"detail\":\"Eligible scope with cap of $120.00.\",\"source_id\":\"scope_165\"},{\"source_id\":\"outcome-report_1218\",\"detail\":\"Ad 46 outcomes: 52 downloads.\"},{\"source_id\":\"secondary-report_672\",\"detail\":\"Ad 46 failed delivery rate: 7.14%.\"},{\"source_id\":\"outcome-report_1220\",\"detail\":\"Ad 157 outcomes: 108 downloads.\"},{\"source_id\":\"secondary-report_673\",\"detail\":\"Ad 157 failed delivery rate: 7.07%.\"},{\"source_id\":\"ab-test_424\",\"detail\":\"A/B test isolating the opening line 'Start here if you are planning AI factory infrastructure.'\"},{\"source_id\":\"ad_157\",\"detail\":\"Confirmed ad copy: 'Start here if you are planning AI factory infrastructure.'\"}]",
+  "rationale": "Ad 157 is funded in scope 165 as it is the most efficient variant passing the secondary limit. The improvement is credited to the addition of the 'Start here...' opening line, which we recommend repeating across other guide-download ads."
+ },
+ "loop_log": []
+}

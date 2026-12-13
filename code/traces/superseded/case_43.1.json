@@ -1,0 +1,403 @@
+{
+ "case_id": "case_43",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "case_43"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 39,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "campaign_briefs/samsung.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_43",
+    "scope_333"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 7,
+   "error": null,
+   "result_ids": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad-limit_71",
+    "ad_42",
+    "scope_333"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 7,
+   "error": null,
+   "result_ids": [
+    "ad_41",
+    "ad_42",
+    "delivery_820",
+    "delivery_821",
+    "outcome-report_1639",
+    "outcome-report_1640",
+    "outcome-report_1641",
+    "outcome-report_1642",
+    "outcome-report_1643",
+    "scope_333",
+    "secondary-report_889",
+    "secondary-report_890"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 37,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_41",
+      "outcome_report_ids": [
+       "outcome-report_1643"
+      ],
+      "delivery_ids": [
+       "delivery_820"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_889"
+      ]
+     },
+     {
+      "label": "ad_42",
+      "delivery_ids": [
+       "delivery_821"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1641"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_890"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 0
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "case_43"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 39,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "campaign_briefs/samsung.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_43",
+    "scope_333"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 7,
+   "error": null,
+   "result_ids": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad-limit_71",
+    "ad_42",
+    "scope_333"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 7,
+   "error": null,
+   "result_ids": [
+    "ad_41",
+    "ad_42",
+    "delivery_820",
+    "delivery_821",
+    "outcome-report_1639",
+    "outcome-report_1640",
+    "outcome-report_1641",
+    "outcome-report_1642",
+    "outcome-report_1643",
+    "scope_333",
+    "secondary-report_889",
+    "secondary-report_890"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 37,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_41",
+      "outcome_report_ids": [
+       "outcome-report_1643"
+      ],
+      "delivery_ids": [
+       "delivery_820"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_889"
+      ]
+     },
+     {
+      "label": "ad_42",
+      "delivery_ids": [
+       "delivery_821"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1641"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_890"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 0
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 3,
+   "input": 18382,
+   "output": 13547,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 458.7,
+ "plan": {
+  "rationale": "We cannot commit the $160 because the only eligible scope (scope_333) has a $160.0 cap and has already exceeded it with a total spend of $165.96 across ad_41 and ad_42. While ad_41 is the most efficient proven option at $4.15 per outcome, no further allocation is possible within the scope cap.",
+  "decision_metrics": [
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 4.15
+    },
+    "scope": {
+     "scope_id": "scope_333"
+    },
+    "ad_variant_id": "ad_41",
+    "secondary": {
+     "unit": "percent",
+     "operator": "<=",
+     "status": "confirmed",
+     "meets_limit": true,
+     "value": 7.14,
+     "name": "eligible_fold8_return_rate",
+     "limit": 10
+    }
+   },
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 7.54,
+     "status": "confirmed"
+    },
+    "secondary": {
+     "unit": "percent",
+     "operator": "<=",
+     "meets_limit": true,
+     "value": 7.41,
+     "limit": 10,
+     "name": "eligible_fold8_return_rate",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_333"
+    },
+    "ad_variant_id": "ad_42"
+   }
+  ],
+  "allocations": [],
+  "evidence_refs": [
+   {
+    "source_id": "scope_333",
+    "detail": "Scope cap is $160.0"
+   },
+   {
+    "source_id": "delivery_820",
+    "detail": "ad_41 spend is $82.98"
+   },
+   {
+    "detail": "ad_42 spend is $82.98",
+    "source_id": "delivery_821"
+   },
+   {
+    "detail": "ad_41 has 20 confirmed outcomes",
+    "source_id": "outcome-report_1643"
+   },
+   {
+    "detail": "ad_42 has 11 confirmed outcomes",
+    "source_id": "outcome-report_1641"
+   },
+   {
+    "source_id": "secondary-report_889",
+    "detail": "ad_41 return rate is 7.14%"
+   },
+   {
+    "detail": "ad_42 return rate is 7.41%",
+    "source_id": "secondary-report_890"
+   },
+   {
+    "detail": "ad_42 in scope_333 is capped at $80.0",
+    "source_id": "ad-limit_71"
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "proposed_change": "Test the 'group chat' video concept against the 'quick share' concept to see if the engagement/conversion advantage holds.",
+    "reference": "ad_41 vs ad_42",
+    "ad_variant_id": null,
+    "element": "video creative"
+   }
+  ],
+  "comparisons": [
+   {
+    "arms": [
+     "group chat video",
+     "quick share video"
+    ],
+    "status": "proposed",
+    "held_fixed": [
+     "audience",
+     "copy",
+     "CTA",
+     "offer",
+     "placement"
+    ],
+    "varied": [
+     "video creative"
+    ],
+    "decision_rule": "Switch if the group chat video maintains a lower cost per outcome and the return rate stays below 10% after both arms settle."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_43",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "160",
+  "decision_metrics_json": "[{\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":4.15},\"scope\":{\"scope_id\":\"scope_333\"},\"ad_variant_id\":\"ad_41\",\"secondary\":{\"unit\":\"percent\",\"operator\":\"<=\",\"status\":\"confirmed\",\"meets_limit\":true,\"value\":7.14,\"name\":\"eligible_fold8_return_rate\",\"limit\":10}},{\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.54,\"status\":\"confirmed\"},\"secondary\":{\"unit\":\"percent\",\"operator\":\"<=\",\"meets_limit\":true,\"value\":7.41,\"limit\":10,\"name\":\"eligible_fold8_return_rate\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_333\"},\"ad_variant_id\":\"ad_42\"}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Test the 'group chat' video concept against the 'quick share' concept to see if the engagement/conversion advantage holds.\",\"reference\":\"ad_41 vs ad_42\",\"ad_variant_id\":null,\"element\":\"video creative\"}]",
+  "comparisons_json": "[{\"arms\":[\"group chat video\",\"quick share video\"],\"status\":\"proposed\",\"held_fixed\":[\"audience\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"varied\":[\"video creative\"],\"decision_rule\":\"Switch if the group chat video maintains a lower cost per outcome and the return rate stays below 10% after both arms settle.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"scope_333\",\"detail\":\"Scope cap is $160.0\"},{\"source_id\":\"delivery_820\",\"detail\":\"ad_41 spend is $82.98\"},{\"detail\":\"ad_42 spend is $82.98\",\"source_id\":\"delivery_821\"},{\"detail\":\"ad_41 has 20 confirmed outcomes\",\"source_id\":\"outcome-report_1643\"},{\"detail\":\"ad_42 has 11 confirmed outcomes\",\"source_id\":\"outcome-report_1641\"},{\"source_id\":\"secondary-report_889\",\"detail\":\"ad_41 return rate is 7.14%\"},{\"detail\":\"ad_42 return rate is 7.41%\",\"source_id\":\"secondary-report_890\"},{\"detail\":\"ad_42 in scope_333 is capped at $80.0\",\"source_id\":\"ad-limit_71\"}]",
+  "rationale": "We cannot commit the $160 because the only eligible scope (scope_333) has a $160.0 cap and has already exceeded it with a total spend of $165.96 across ad_41 and ad_42. While ad_41 is the most efficient proven option at $4.15 per outcome, no further allocation is possible within the scope cap."
+ },
+ "loop_log": [
+  {
+   "turn": 2,
+   "stop": "no_tool_call"
+  }
+ ]
+}

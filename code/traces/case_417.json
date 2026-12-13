@@ -1,0 +1,410 @@
+{
+ "case_id": "case_417",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "case_417"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 118,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "campaign_briefs/postman.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_417",
+    "scope_540",
+    "scope_541"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 38,
+   "error": null,
+   "result_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 7,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 51,
+   "error": null,
+   "result_ids": [
+    "ad_24",
+    "ad_25",
+    "delivery_1136",
+    "delivery_1137",
+    "delivery_1138",
+    "outcome-report_2367",
+    "outcome-report_2368",
+    "outcome-report_2369",
+    "outcome-report_2370",
+    "outcome-report_2371",
+    "outcome-report_2372",
+    "scope_540",
+    "scope_541",
+    "secondary-report_1205",
+    "secondary-report_1206",
+    "secondary-report_1207"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 99,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1136"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1205"
+      ],
+      "label": "ad_24_scope_540",
+      "outcome_report_ids": [
+       "outcome-report_2368"
+      ],
+      "value_per_outcome_usd": null
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_2370"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1206"
+      ],
+      "label": "ad_25_scope_540",
+      "delivery_ids": [
+       "delivery_1137"
+      ],
+      "value_per_outcome_usd": null
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "case_417"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 118,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "campaign_briefs/postman.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_417",
+    "scope_540",
+    "scope_541"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 38,
+   "error": null,
+   "result_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 7,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 51,
+   "error": null,
+   "result_ids": [
+    "ad_24",
+    "ad_25",
+    "delivery_1136",
+    "delivery_1137",
+    "delivery_1138",
+    "outcome-report_2367",
+    "outcome-report_2368",
+    "outcome-report_2369",
+    "outcome-report_2370",
+    "outcome-report_2371",
+    "outcome-report_2372",
+    "scope_540",
+    "scope_541",
+    "secondary-report_1205",
+    "secondary-report_1206",
+    "secondary-report_1207"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 99,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1136"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1205"
+      ],
+      "label": "ad_24_scope_540",
+      "outcome_report_ids": [
+       "outcome-report_2368"
+      ],
+      "value_per_outcome_usd": null
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_2370"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1206"
+      ],
+      "label": "ad_25_scope_540",
+      "delivery_ids": [
+       "delivery_1137"
+      ],
+      "value_per_outcome_usd": null
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 12445,
+   "output": 3695,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 340.7,
+ "plan": {
+  "rationale": "ad_24 is funded in scope_540 as it achieved the lowest cost per unique confirmed guide download ($4.00) among eligible ads that met the failed guide delivery rate limit of 8%.",
+  "creative_recommendations": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_417",
+    "detail": "Budget $140, objective cost_per_outcome, failed guide delivery rate limit <= 8%."
+   },
+   {
+    "source_id": "scope_540",
+    "detail": "Eligible scope for campaign_05."
+   },
+   {
+    "detail": "Ineligible scope.",
+    "source_id": "scope_541"
+   },
+   {
+    "detail": "ad_24 cost per outcome $4.00, failed delivery rate 8.0% (20/250).",
+    "source_id": "delivery_1136"
+   },
+   {
+    "detail": "ad_24 qualifying downloads: 84.",
+    "source_id": "outcome-report_2368"
+   },
+   {
+    "source_id": "secondary-report_1205",
+    "detail": "ad_24 failed guide delivery rate: 8.0%."
+   },
+   {
+    "detail": "ad_25 cost per outcome $5.25, failed delivery rate 6.0% (9/150).",
+    "source_id": "delivery_1137"
+   },
+   {
+    "source_id": "outcome-report_2370",
+    "detail": "ad_25 qualifying downloads: 64."
+   },
+   {
+    "source_id": "secondary-report_1206",
+    "detail": "ad_25 failed guide delivery rate: 6.0%."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "unit": "percent",
+     "status": "confirmed",
+     "meets_limit": true,
+     "limit": 8,
+     "name": "failed_guide_delivery_rate",
+     "operator": "<=",
+     "value": 8
+    },
+    "ad_variant_id": "ad_24",
+    "spend_usd": 335.84,
+    "scope": {
+     "scope_id": "scope_540"
+    },
+    "qualifying_outcomes": 84,
+    "primary": {
+     "value": 4,
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD"
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_540"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "limit": 8,
+     "meets_limit": true,
+     "value": 6,
+     "name": "failed_guide_delivery_rate",
+     "operator": "<=",
+     "unit": "percent"
+    },
+    "qualifying_outcomes": 64,
+    "primary": {
+     "unit": "USD",
+     "value": 5.25,
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "spend_usd": 335.84,
+    "ad_variant_id": "ad_25"
+   }
+  ],
+  "comparisons": [
+   {
+    "held_fixed": [
+     "scope_540 audience",
+     "placement",
+     "offer",
+     "media"
+    ],
+    "varied": [
+     "inclusion of introductory sentence 'Find out who owns each API before your next platform review.'"
+    ],
+    "status": "proposed",
+    "arms": [
+     "ad_24",
+     "ad_149"
+    ],
+    "decision_rule": "Switch if ad_149 lowers cost per unique confirmed guide download and the failed guide delivery rate remains at or below 8% after both arms settle."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_24",
+    "scope_id": "scope_540",
+    "allocation_usd": 140.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_417",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_540\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"unit\":\"percent\",\"status\":\"confirmed\",\"meets_limit\":true,\"limit\":8,\"name\":\"failed_guide_delivery_rate\",\"operator\":\"<=\",\"value\":8},\"ad_variant_id\":\"ad_24\",\"spend_usd\":335.84,\"scope\":{\"scope_id\":\"scope_540\"},\"qualifying_outcomes\":84,\"primary\":{\"value\":4,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\"}},{\"scope\":{\"scope_id\":\"scope_540\"},\"secondary\":{\"status\":\"confirmed\",\"limit\":8,\"meets_limit\":true,\"value\":6,\"name\":\"failed_guide_delivery_rate\",\"operator\":\"<=\",\"unit\":\"percent\"},\"qualifying_outcomes\":64,\"primary\":{\"unit\":\"USD\",\"value\":5.25,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"spend_usd\":335.84,\"ad_variant_id\":\"ad_25\"}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"held_fixed\":[\"scope_540 audience\",\"placement\",\"offer\",\"media\"],\"varied\":[\"inclusion of introductory sentence 'Find out who owns each API before your next platform review.'\"],\"status\":\"proposed\",\"arms\":[\"ad_24\",\"ad_149\"],\"decision_rule\":\"Switch if ad_149 lowers cost per unique confirmed guide download and the failed guide delivery rate remains at or below 8% after both arms settle.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_417\",\"detail\":\"Budget $140, objective cost_per_outcome, failed guide delivery rate limit <= 8%.\"},{\"source_id\":\"scope_540\",\"detail\":\"Eligible scope for campaign_05.\"},{\"detail\":\"Ineligible scope.\",\"source_id\":\"scope_541\"},{\"detail\":\"ad_24 cost per outcome $4.00, failed delivery rate 8.0% (20/250).\",\"source_id\":\"delivery_1136\"},{\"detail\":\"ad_24 qualifying downloads: 84.\",\"source_id\":\"outcome-report_2368\"},{\"source_id\":\"secondary-report_1205\",\"detail\":\"ad_24 failed guide delivery rate: 8.0%.\"},{\"detail\":\"ad_25 cost per outcome $5.25, failed delivery rate 6.0% (9/150).\",\"source_id\":\"delivery_1137\"},{\"source_id\":\"outcome-report_2370\",\"detail\":\"ad_25 qualifying downloads: 64.\"},{\"source_id\":\"secondary-report_1206\",\"detail\":\"ad_25 failed guide delivery rate: 6.0%.\"}]",
+  "rationale": "ad_24 is funded in scope_540 as it achieved the lowest cost per unique confirmed guide download ($4.00) among eligible ads that met the failed guide delivery rate limit of 8%."
+ },
+ "loop_log": []
+}

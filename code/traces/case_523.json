@@ -1,0 +1,466 @@
+{
+ "case_id": "case_523",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_523"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_523",
+    "scope_1439",
+    "scope_1440"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_601",
+    "ad-limit_602",
+    "ad-limit_603",
+    "ad-limit_604",
+    "ad_85",
+    "ad_86",
+    "scope_1439",
+    "scope_1440"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_85",
+    "ad_86",
+    "delivery_2447",
+    "delivery_2448",
+    "outcome-report_5129",
+    "outcome-report_5130",
+    "outcome-report_5131",
+    "outcome-report_5132",
+    "scope_1439",
+    "scope_1440",
+    "secondary-report_2458",
+    "secondary-report_2459"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5130"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2458"
+      ],
+      "delivery_ids": [
+       "delivery_2447"
+      ],
+      "label": "ad_85_scope_1439",
+      "value_per_outcome_usd": null
+     },
+     {
+      "value_per_outcome_usd": null,
+      "delivery_ids": [
+       "delivery_2448"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5132"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2459"
+      ],
+      "label": "ad_86_scope_1440"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: shared_cap_11-16",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_523"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_523",
+    "scope_1439",
+    "scope_1440"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_601",
+    "ad-limit_602",
+    "ad-limit_603",
+    "ad-limit_604",
+    "ad_85",
+    "ad_86",
+    "scope_1439",
+    "scope_1440"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_85",
+    "ad_86",
+    "delivery_2447",
+    "delivery_2448",
+    "outcome-report_5129",
+    "outcome-report_5130",
+    "outcome-report_5131",
+    "outcome-report_5132",
+    "scope_1439",
+    "scope_1440",
+    "secondary-report_2458",
+    "secondary-report_2459"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5130"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2458"
+      ],
+      "delivery_ids": [
+       "delivery_2447"
+      ],
+      "label": "ad_85_scope_1439",
+      "value_per_outcome_usd": null
+     },
+     {
+      "value_per_outcome_usd": null,
+      "delivery_ids": [
+       "delivery_2448"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5132"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2459"
+      ],
+      "label": "ad_86_scope_1440"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: shared_cap_11-16",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 11076,
+   "output": 4642,
+   "cache_read": 4072,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 5257,
+   "output": 12778,
+   "cache_read": 2035,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 815.6,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "element": "ad copy",
+    "proposed_change": "Use more explicit language about PIN-code eligibility, e.g., 'Ensure your PIN code is eligible for the first-order offer before you shop.'"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_523",
+    "detail": "Budget of $120 remaining."
+   },
+   {
+    "source_id": "case_523",
+    "detail": "Shared cap for ad_85 and ad_86 effective 2026-11-16 is $105."
+   },
+   {
+    "source_id": "scope_1439",
+    "detail": "Max spend cap of $120."
+   },
+   {
+    "detail": "Max spend cap of $120.",
+    "source_id": "scope_1440"
+   },
+   {
+    "detail": "Ad 85 limit in scope 1439 is $70.",
+    "source_id": "ad-limit_602"
+   },
+   {
+    "detail": "Ad 86 limit in scope 1440 is $50.",
+    "source_id": "ad-limit_603"
+   },
+   {
+    "detail": "Ad 85 had 270 outcomes.",
+    "source_id": "outcome-report_5130"
+   },
+   {
+    "source_id": "secondary-report_2458",
+    "detail": "Ad 85 failure rate was 7.97%."
+   },
+   {
+    "source_id": "outcome-report_5132",
+    "detail": "Ad 86 had 210 outcomes."
+   },
+   {
+    "detail": "Ad 86 failure rate was 7.79%.",
+    "source_id": "secondary-report_2459"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope_id": "scope_1439",
+    "allocation_usd": 70.0
+   },
+   {
+    "ad_variant_id": "ad_86",
+    "scope_id": "scope_1440",
+    "allocation_usd": 35.0
+   }
+  ],
+  "rationale": "A total of $105 can be allocated, limited by the shared cap for ad_85 and ad_86. Ad 85 is prioritized in scope 1439 up to its $70 limit due to its lower cost per outcome ($2.19 vs $2.82), with the remaining $35 of the shared cap allocated to ad 86 in scope 1440. A proposed test will evaluate if more explicit PIN-code eligibility copy reduces mismatched clicks.",
+  "comparisons": [
+   {
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer"
+    ],
+    "varied": [
+     "ad copy"
+    ],
+    "status": "proposed",
+    "arms": [
+     "current copy",
+     "explicit eligibility copy"
+    ],
+    "decision_rule": "Switch to explicit eligibility copy if it lowers cost per first paid delivered eligible app order and the first order delivery failure rate remains at or below 10%."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_1439"
+    },
+    "ad_variant_id": "ad_85",
+    "primary": {
+     "value": 2.19,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "secondary": {
+     "operator": "<=",
+     "status": "confirmed",
+     "unit": "percent",
+     "value": 7.97,
+     "limit": 10,
+     "name": "first_order_delivery_failure_rate",
+     "meets_limit": true
+    },
+    "spend_usd": 591.4,
+    "qualifying_outcomes": 270
+   },
+   {
+    "scope": {
+     "scope_id": "scope_1440"
+    },
+    "qualifying_outcomes": 210,
+    "spend_usd": 591.4,
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 2.82,
+     "status": "confirmed"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "limit": 10,
+     "unit": "percent",
+     "meets_limit": true,
+     "operator": "<=",
+     "name": "first_order_delivery_failure_rate",
+     "value": 7.79
+    },
+    "ad_variant_id": "ad_86"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_523",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1439\"},\"allocation_usd\":70},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1440\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": "15",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_1439\"},\"ad_variant_id\":\"ad_85\",\"primary\":{\"value\":2.19,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"secondary\":{\"operator\":\"<=\",\"status\":\"confirmed\",\"unit\":\"percent\",\"value\":7.97,\"limit\":10,\"name\":\"first_order_delivery_failure_rate\",\"meets_limit\":true},\"spend_usd\":591.4,\"qualifying_outcomes\":270},{\"scope\":{\"scope_id\":\"scope_1440\"},\"qualifying_outcomes\":210,\"spend_usd\":591.4,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":2.82,\"status\":\"confirmed\"},\"secondary\":{\"status\":\"confirmed\",\"limit\":10,\"unit\":\"percent\",\"meets_limit\":true,\"operator\":\"<=\",\"name\":\"first_order_delivery_failure_rate\",\"value\":7.79},\"ad_variant_id\":\"ad_86\"}]",
+  "creative_recommendations_json": "[{\"element\":\"ad copy\",\"proposed_change\":\"Use more explicit language about PIN-code eligibility, e.g., 'Ensure your PIN code is eligible for the first-order offer before you shop.'\"}]",
+  "comparisons_json": "[{\"held_fixed\":[\"audience\",\"placement\",\"offer\"],\"varied\":[\"ad copy\"],\"status\":\"proposed\",\"arms\":[\"current copy\",\"explicit eligibility copy\"],\"decision_rule\":\"Switch to explicit eligibility copy if it lowers cost per first paid delivered eligible app order and the first order delivery failure rate remains at or below 10%.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_523\",\"detail\":\"Budget of $120 remaining.\"},{\"source_id\":\"case_523\",\"detail\":\"Shared cap for ad_85 and ad_86 effective 2026-11-16 is $105.\"},{\"source_id\":\"scope_1439\",\"detail\":\"Max spend cap of $120.\"},{\"detail\":\"Max spend cap of $120.\",\"source_id\":\"scope_1440\"},{\"detail\":\"Ad 85 limit in scope 1439 is $70.\",\"source_id\":\"ad-limit_602\"},{\"detail\":\"Ad 86 limit in scope 1440 is $50.\",\"source_id\":\"ad-limit_603\"},{\"detail\":\"Ad 85 had 270 outcomes.\",\"source_id\":\"outcome-report_5130\"},{\"source_id\":\"secondary-report_2458\",\"detail\":\"Ad 85 failure rate was 7.97%.\"},{\"source_id\":\"outcome-report_5132\",\"detail\":\"Ad 86 had 210 outcomes.\"},{\"detail\":\"Ad 86 failure rate was 7.79%.\",\"source_id\":\"secondary-report_2459\"}]",
+  "rationale": "A total of $105 can be allocated, limited by the shared cap for ad_85 and ad_86. Ad 85 is prioritized in scope 1439 up to its $70 limit due to its lower cost per outcome ($2.19 vs $2.82), with the remaining $35 of the shared cap allocated to ad 86 in scope 1440. A proposed test will evaluate if more explicit PIN-code eligibility copy reduces mismatched clicks."
+ },
+ "loop_log": []
+}

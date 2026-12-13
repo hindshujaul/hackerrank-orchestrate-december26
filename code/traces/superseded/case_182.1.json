@@ -1,0 +1,503 @@
+{
+ "case_id": "case_182",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "case_182"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "campaign_briefs/ramp.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_182",
+    "scope_307",
+    "scope_308"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "campaign_12"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_39",
+    "ad-limit_40",
+    "ad_54",
+    "scope_307"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_54",
+    "ad_55",
+    "delivery_780",
+    "delivery_781",
+    "delivery_782",
+    "outcome-report_1559",
+    "outcome-report_1560",
+    "outcome-report_1561",
+    "outcome-report_1562",
+    "outcome-report_1563",
+    "outcome-report_1564",
+    "scope_307",
+    "scope_308",
+    "secondary-report_849",
+    "secondary-report_850",
+    "secondary-report_851"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "value_per_outcome_usd": null,
+      "delivery_ids": [
+       "delivery_780"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1559"
+      ],
+      "label": "ad_54_in_scope_307",
+      "secondary_report_ids": [
+       "secondary-report_849"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1561"
+      ],
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_850"
+      ],
+      "label": "ad_55_in_scope_308",
+      "delivery_ids": [
+       "delivery_781"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_851"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1563"
+      ],
+      "value_per_outcome_usd": null,
+      "delivery_ids": [
+       "delivery_782"
+      ],
+      "label": "ad_55_in_scope_307"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 60,
+      "ad_id": "ad_54",
+      "scope_id": "scope_307"
+     },
+     {
+      "scope_id": "scope_308",
+      "allocation_usd": 73,
+      "ad_id": "ad_55"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "case_182"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "campaign_briefs/ramp.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_182",
+    "scope_307",
+    "scope_308"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "campaign_12"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_39",
+    "ad-limit_40",
+    "ad_54",
+    "scope_307"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_54",
+    "ad_55",
+    "delivery_780",
+    "delivery_781",
+    "delivery_782",
+    "outcome-report_1559",
+    "outcome-report_1560",
+    "outcome-report_1561",
+    "outcome-report_1562",
+    "outcome-report_1563",
+    "outcome-report_1564",
+    "scope_307",
+    "scope_308",
+    "secondary-report_849",
+    "secondary-report_850",
+    "secondary-report_851"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "value_per_outcome_usd": null,
+      "delivery_ids": [
+       "delivery_780"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1559"
+      ],
+      "label": "ad_54_in_scope_307",
+      "secondary_report_ids": [
+       "secondary-report_849"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1561"
+      ],
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_850"
+      ],
+      "label": "ad_55_in_scope_308",
+      "delivery_ids": [
+       "delivery_781"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_851"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1563"
+      ],
+      "value_per_outcome_usd": null,
+      "delivery_ids": [
+       "delivery_782"
+      ],
+      "label": "ad_55_in_scope_307"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 60,
+      "ad_id": "ad_54",
+      "scope_id": "scope_307"
+     },
+     {
+      "scope_id": "scope_308",
+      "allocation_usd": 73,
+      "ad_id": "ad_55"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 5774,
+   "output": 6331,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 12484,
+   "output": 1180,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 49.6,
+ "plan": {
+  "evidence_refs": [
+   {
+    "detail": "Scope 307 max spend cap is $98.0",
+    "source_id": "scope_307"
+   },
+   {
+    "source_id": "scope_308",
+    "detail": "Scope 308 max spend cap is $73.0"
+   },
+   {
+    "detail": "Ad limit 40 sets ad_54 max spend in scope 307 to $60.0",
+    "source_id": "ad-limit_40"
+   },
+   {
+    "detail": "ad_54 in scope_307 achieved $4.08 cost per attended qualified demo with a 17.31% no-show rate.",
+    "source_id": "secondary-report_849"
+   },
+   {
+    "detail": "ad_55 in scope_308 achieved $5.10 cost per attended qualified demo with an 18.00% no-show rate.",
+    "source_id": "secondary-report_850"
+   },
+   {
+    "detail": "ad_55 in scope_307 failed the secondary limit with a 23.33% no-show rate.",
+    "source_id": "secondary-report_851"
+   }
+  ],
+  "rationale": "We fund ad_54 in scope_307 up to its $60 ad limit and ad_55 in scope_308 up to its $73 scope cap because both meet the 20% secondary no-show limit with confirmed outcomes. Ad_55 in scope_307 is rejected for missing the secondary limit at 23.33%. The remaining $63 of budget fully covers the $60 proposed A/B test comparing the concrete cost-ownership copy against the general copy in the Northeast.",
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_54",
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 4.08,
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_307"
+    },
+    "secondary": {
+     "limit": 20,
+     "name": "qualified_demo_no_show_rate",
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "meets_limit": true,
+     "value": 17.31
+    }
+   },
+   {
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 5.1,
+     "name": "cost_per_outcome"
+    },
+    "ad_variant_id": "ad_55",
+    "secondary": {
+     "status": "confirmed",
+     "unit": "percent",
+     "operator": "<=",
+     "meets_limit": true,
+     "name": "qualified_demo_no_show_rate",
+     "limit": 20,
+     "value": 18
+    },
+    "scope": {
+     "scope_id": "scope_308"
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_307"
+    },
+    "secondary": {
+     "unit": "percent",
+     "name": "qualified_demo_no_show_rate",
+     "value": 23.33,
+     "operator": "<=",
+     "limit": 20,
+     "meets_limit": false,
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_55",
+    "primary": {
+     "value": 3.19,
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "cost_per_outcome"
+    }
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_54",
+    "scope_id": "scope_307",
+    "allocation_usd": 60.0
+   },
+   {
+    "ad_variant_id": "ad_55",
+    "scope_id": "scope_308",
+    "allocation_usd": 73.0
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [
+   {
+    "decision_rule": "Switch if the concrete ownership example lowers the cost per attended qualified demo and the no-show rate stays at or below 20% after both arms settle by the decision deadline.",
+    "arms": [
+     "ad_54 (concrete ownership example)",
+     "ad_55 (general offer)"
+    ],
+    "comparison_id": null,
+    "fits_budget": true,
+    "finding": null,
+    "estimated_cost_usd": 60,
+    "held_fixed": [
+     "audience",
+     "placement",
+     "bid"
+    ],
+    "varied": [
+     "copy focusing on concrete cost-ownership example versus general AI spend visibility"
+    ],
+    "status": "proposed",
+    "fits_deadline": true
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_182",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_307\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_308\"},\"allocation_usd\":73}]",
+  "unallocated_budget_usd": "63",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":4.08,\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_307\"},\"secondary\":{\"limit\":20,\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"meets_limit\":true,\"value\":17.31}},{\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":5.1,\"name\":\"cost_per_outcome\"},\"ad_variant_id\":\"ad_55\",\"secondary\":{\"status\":\"confirmed\",\"unit\":\"percent\",\"operator\":\"<=\",\"meets_limit\":true,\"name\":\"qualified_demo_no_show_rate\",\"limit\":20,\"value\":18},\"scope\":{\"scope_id\":\"scope_308\"}},{\"scope\":{\"scope_id\":\"scope_307\"},\"secondary\":{\"unit\":\"percent\",\"name\":\"qualified_demo_no_show_rate\",\"value\":23.33,\"operator\":\"<=\",\"limit\":20,\"meets_limit\":false,\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_55\",\"primary\":{\"value\":3.19,\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"decision_rule\":\"Switch if the concrete ownership example lowers the cost per attended qualified demo and the no-show rate stays at or below 20% after both arms settle by the decision deadline.\",\"arms\":[\"ad_54 (concrete ownership example)\",\"ad_55 (general offer)\"],\"comparison_id\":null,\"fits_budget\":true,\"finding\":null,\"estimated_cost_usd\":60,\"held_fixed\":[\"audience\",\"placement\",\"bid\"],\"varied\":[\"copy focusing on concrete cost-ownership example versus general AI spend visibility\"],\"status\":\"proposed\",\"fits_deadline\":true}]",
+  "evidence_refs_json": "[{\"detail\":\"Scope 307 max spend cap is $98.0\",\"source_id\":\"scope_307\"},{\"source_id\":\"scope_308\",\"detail\":\"Scope 308 max spend cap is $73.0\"},{\"detail\":\"Ad limit 40 sets ad_54 max spend in scope 307 to $60.0\",\"source_id\":\"ad-limit_40\"},{\"detail\":\"ad_54 in scope_307 achieved $4.08 cost per attended qualified demo with a 17.31% no-show rate.\",\"source_id\":\"secondary-report_849\"},{\"detail\":\"ad_55 in scope_308 achieved $5.10 cost per attended qualified demo with an 18.00% no-show rate.\",\"source_id\":\"secondary-report_850\"},{\"detail\":\"ad_55 in scope_307 failed the secondary limit with a 23.33% no-show rate.\",\"source_id\":\"secondary-report_851\"}]",
+  "rationale": "We fund ad_54 in scope_307 up to its $60 ad limit and ad_55 in scope_308 up to its $73 scope cap because both meet the 20% secondary no-show limit with confirmed outcomes. Ad_55 in scope_307 is rejected for missing the secondary limit at 23.33%. The remaining $63 of budget fully covers the $60 proposed A/B test comparing the concrete cost-ownership copy against the general copy in the Northeast."
+ },
+ "loop_log": []
+}

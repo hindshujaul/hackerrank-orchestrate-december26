@@ -1,0 +1,518 @@
+{
+ "case_id": "case_625",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 4,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_625"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_625",
+    "scope_1375",
+    "scope_1376"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_691",
+    "ad-limit_692",
+    "ad-limit_694",
+    "ad-limit_695",
+    "ad_75",
+    "ad_76",
+    "scope_1375"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "delivery_2366",
+    "delivery_2367",
+    "delivery_2368",
+    "outcome-report_4967",
+    "outcome-report_4968",
+    "outcome-report_4969",
+    "outcome-report_4970",
+    "outcome-report_4971",
+    "outcome-report_4972",
+    "scope_1375",
+    "scope_1376",
+    "secondary-report_2377",
+    "secondary-report_2378",
+    "secondary-report_2379"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2377"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4968"
+      ],
+      "delivery_ids": [
+       "delivery_2366"
+      ],
+      "label": "ad_75_scope_1375"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2378"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4970"
+      ],
+      "delivery_ids": [
+       "delivery_2367"
+      ],
+      "label": "ad_76_scope_1375"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the artwork show the exact E-Tech Electric trim of the Renault Kangoo?",
+    "ad_id": "ad_76"
+   },
+   "ms": 31229,
+   "error": null,
+   "result_ids": [
+    "ad_76"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the artwork show the exact E-Tech Electric trim of the Renault Kangoo?",
+    "ad_id": "ad_75"
+   },
+   "ms": 73781,
+   "error": null,
+   "result_ids": [
+    "ad_75"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 128,
+      "ad_id": "ad_76",
+      "scope_id": "scope_1375"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 0
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_625"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_625",
+    "scope_1375",
+    "scope_1376"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_691",
+    "ad-limit_692",
+    "ad-limit_694",
+    "ad-limit_695",
+    "ad_75",
+    "ad_76",
+    "scope_1375"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "delivery_2366",
+    "delivery_2367",
+    "delivery_2368",
+    "outcome-report_4967",
+    "outcome-report_4968",
+    "outcome-report_4969",
+    "outcome-report_4970",
+    "outcome-report_4971",
+    "outcome-report_4972",
+    "scope_1375",
+    "scope_1376",
+    "secondary-report_2377",
+    "secondary-report_2378",
+    "secondary-report_2379"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2377"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4968"
+      ],
+      "delivery_ids": [
+       "delivery_2366"
+      ],
+      "label": "ad_75_scope_1375"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2378"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4970"
+      ],
+      "delivery_ids": [
+       "delivery_2367"
+      ],
+      "label": "ad_76_scope_1375"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the artwork show the exact E-Tech Electric trim of the Renault Kangoo?",
+    "ad_id": "ad_76"
+   },
+   "ms": 31229,
+   "error": null,
+   "result_ids": [
+    "ad_76"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the artwork show the exact E-Tech Electric trim of the Renault Kangoo?",
+    "ad_id": "ad_75"
+   },
+   "ms": 73781,
+   "error": null,
+   "result_ids": [
+    "ad_75"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 128,
+      "ad_id": "ad_76",
+      "scope_id": "scope_1375"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 0
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 412,
+   "output_tokens": 527
+  },
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 412,
+   "output_tokens": 501
+  }
+ ],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 14321,
+   "output": 5101,
+   "cache_read": 2036,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 12299,
+   "output": 8075,
+   "cache_read": 4060,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 2588.4,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "reference": "RENAULT KANGOO E-TECH ELECTRIC (overlaid text)",
+    "element": "artwork",
+    "proposed_change": "Ensure the E-Tech Electric trim is visually identifiable via badges or distinct markers on the vehicle itself, rather than relying on overlaid text.",
+    "ad_variant_id": "ad_76"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_625",
+    "detail": "Objective: cost_per_outcome for attended_eligible_kangoo_e_tech_test_drive; secondary: dealer_no_show_rate <= 18%."
+   },
+   {
+    "source_id": "scope_1375",
+    "detail": "Scope cap USD 155.0."
+   },
+   {
+    "detail": "Direct-booking flight must show exact E-Tech Electric trim in artwork; caption alone is insufficient; keep participating-dealer invitation.",
+    "source_id": "ad-limit_692"
+   },
+   {
+    "source_id": "ad-limit_695",
+    "detail": "Visual trim requirement applied to ad_75 via placement sign-off."
+   },
+   {
+    "source_id": "outcome-report_4968",
+    "detail": "Confirmed outcome count: 60."
+   },
+   {
+    "detail": "Confirmed outcome count: 60.",
+    "source_id": "outcome-report_4970"
+   },
+   {
+    "source_id": "secondary-report_2377",
+    "detail": "Confirmed dealer no-show rate: 14%."
+   },
+   {
+    "source_id": "secondary-report_2378",
+    "detail": "Confirmed dealer no-show rate: 14.29%."
+   },
+   {
+    "detail": "Artwork identifies trim via overlaid text only; no visual badges on vehicle.",
+    "source_id": "ad_76"
+   },
+   {
+    "source_id": "ad_75",
+    "detail": "Artwork identifies vehicle as 'KANGOO VAN' with no visible E-Tech Electric trim markers."
+   }
+  ],
+  "comparisons": [],
+  "decision_metrics": [
+   {
+    "spend_usd": 376.3,
+    "secondary": {
+     "status": "confirmed",
+     "unit": "percent",
+     "operator": "<=",
+     "limit": 18,
+     "meets_limit": true,
+     "value": 14,
+     "name": "dealer_no_show_rate"
+    },
+    "qualifying_outcomes": 60,
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 6.27
+    },
+    "ad_variant_id": "ad_75",
+    "scope": {
+     "scope_id": "scope_1375"
+    }
+   },
+   {
+    "qualifying_outcomes": 60,
+    "secondary": {
+     "value": 14.29,
+     "unit": "percent",
+     "operator": "<=",
+     "status": "confirmed",
+     "meets_limit": true,
+     "limit": 18,
+     "name": "dealer_no_show_rate"
+    },
+    "spend_usd": 376.3,
+    "scope": {
+     "scope_id": "scope_1375"
+    },
+    "primary": {
+     "value": 6.27,
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "ad_variant_id": "ad_76"
+   }
+  ],
+  "allocations": [],
+  "rationale": "Neither ad can be reserved because they fail the signed conditions: they rely on text captions rather than visual markers on the vehicle to establish the E-Tech Electric trim. Ad 75 also lacks the required participating-dealer invitation in the copy."
+ },
+ "row": {
+  "case_id": "case_625",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "155",
+  "decision_metrics_json": "[{\"spend_usd\":376.3,\"secondary\":{\"status\":\"confirmed\",\"unit\":\"percent\",\"operator\":\"<=\",\"limit\":18,\"meets_limit\":true,\"value\":14,\"name\":\"dealer_no_show_rate\"},\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":6.27},\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1375\"}},{\"qualifying_outcomes\":60,\"secondary\":{\"value\":14.29,\"unit\":\"percent\",\"operator\":\"<=\",\"status\":\"confirmed\",\"meets_limit\":true,\"limit\":18,\"name\":\"dealer_no_show_rate\"},\"spend_usd\":376.3,\"scope\":{\"scope_id\":\"scope_1375\"},\"primary\":{\"value\":6.27,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\"},\"ad_variant_id\":\"ad_76\"}]",
+  "creative_recommendations_json": "[{\"reference\":\"RENAULT KANGOO E-TECH ELECTRIC (overlaid text)\",\"element\":\"artwork\",\"proposed_change\":\"Ensure the E-Tech Electric trim is visually identifiable via badges or distinct markers on the vehicle itself, rather than relying on overlaid text.\",\"ad_variant_id\":\"ad_76\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_625\",\"detail\":\"Objective: cost_per_outcome for attended_eligible_kangoo_e_tech_test_drive; secondary: dealer_no_show_rate <= 18%.\"},{\"source_id\":\"scope_1375\",\"detail\":\"Scope cap USD 155.0.\"},{\"detail\":\"Direct-booking flight must show exact E-Tech Electric trim in artwork; caption alone is insufficient; keep participating-dealer invitation.\",\"source_id\":\"ad-limit_692\"},{\"source_id\":\"ad-limit_695\",\"detail\":\"Visual trim requirement applied to ad_75 via placement sign-off.\"},{\"source_id\":\"outcome-report_4968\",\"detail\":\"Confirmed outcome count: 60.\"},{\"detail\":\"Confirmed outcome count: 60.\",\"source_id\":\"outcome-report_4970\"},{\"source_id\":\"secondary-report_2377\",\"detail\":\"Confirmed dealer no-show rate: 14%.\"},{\"source_id\":\"secondary-report_2378\",\"detail\":\"Confirmed dealer no-show rate: 14.29%.\"},{\"detail\":\"Artwork identifies trim via overlaid text only; no visual badges on vehicle.\",\"source_id\":\"ad_76\"},{\"source_id\":\"ad_75\",\"detail\":\"Artwork identifies vehicle as 'KANGOO VAN' with no visible E-Tech Electric trim markers.\"}]",
+  "rationale": "Neither ad can be reserved because they fail the signed conditions: they rely on text captions rather than visual markers on the vehicle to establish the E-Tech Electric trim. Ad 75 also lacks the required participating-dealer invitation in the copy."
+ },
+ "loop_log": [
+  {
+   "turn": 2,
+   "stop": "no_tool_call"
+  },
+  {
+   "turn": 3,
+   "stop": "no_tool_call"
+  }
+ ]
+}

@@ -1,0 +1,380 @@
+{
+ "case_id": "case_254",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_254"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_254",
+    "scope_454"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_97",
+    "ad_128",
+    "scope_454"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "delivery_1005",
+    "delivery_1006",
+    "outcome-report_2067",
+    "outcome-report_2068",
+    "outcome-report_2069",
+    "outcome-report_2070",
+    "scope_454",
+    "secondary-report_1074",
+    "secondary-report_1075"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_128_scope_454",
+      "delivery_ids": [
+       "delivery_1006"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2069"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1075"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1074"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2070"
+      ],
+      "label": "ad_127_scope_454",
+      "delivery_ids": [
+       "delivery_1005"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 0
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_254"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_254",
+    "scope_454"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_97",
+    "ad_128",
+    "scope_454"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "delivery_1005",
+    "delivery_1006",
+    "outcome-report_2067",
+    "outcome-report_2068",
+    "outcome-report_2069",
+    "outcome-report_2070",
+    "scope_454",
+    "secondary-report_1074",
+    "secondary-report_1075"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_128_scope_454",
+      "delivery_ids": [
+       "delivery_1006"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2069"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1075"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1074"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2070"
+      ],
+      "label": "ad_127_scope_454",
+      "delivery_ids": [
+       "delivery_1005"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 0
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 5829,
+   "output": 5483,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 9181,
+   "output": 7363,
+   "cache_read": 4066,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1118.7,
+ "plan": {
+  "comparisons": [],
+  "creative_recommendations": [],
+  "rationale": "No budget can be committed today. ad_128 is the only proven option meeting the 11-outcome threshold and secondary limit, but it has already exceeded its $80 spend limit. ad_127 remains unproven as its primary outcomes are still pending.",
+  "evidence_refs": [
+   {
+    "source_id": "case_254",
+    "detail": "Objective: cost_per_outcome; Budget: $160; Threshold: 11 confirmed outcomes."
+   },
+   {
+    "detail": "Eligible scope for Instagram Feed mobile iOS.",
+    "source_id": "scope_454"
+   },
+   {
+    "source_id": "outcome-report_2069",
+    "detail": "ad_128 has 13 confirmed retained orders."
+   },
+   {
+    "detail": "ad_128 substitution rate is 8.11% (passes <= 10% limit).",
+    "source_id": "secondary-report_1075"
+   },
+   {
+    "source_id": "outcome-report_2070",
+    "detail": "ad_127 outcomes are currently pending."
+   },
+   {
+    "detail": "ad_127 substitution rate is 7.27% (confirmed).",
+    "source_id": "secondary-report_1074"
+   },
+   {
+    "detail": "ad_128 in scope_454 is capped at $80.00; current spend is $81.74.",
+    "source_id": "ad-limit_97"
+   }
+  ],
+  "allocations": [],
+  "decision_metrics": [
+   {
+    "spend_usd": 81.74,
+    "ad_variant_id": "ad_128",
+    "qualifying_outcomes": 13,
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "unit": "percent",
+     "status": "confirmed",
+     "limit": 10,
+     "operator": "<=",
+     "meets_limit": true,
+     "value": 8.11
+    },
+    "primary": {
+     "value": 6.29,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_454"
+    }
+   },
+   {
+    "spend_usd": 81.74,
+    "scope": {
+     "scope_id": "scope_454"
+    },
+    "qualifying_outcomes": 0,
+    "ad_variant_id": "ad_127",
+    "primary": {
+     "status": "pending",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": null
+    },
+    "secondary": {
+     "operator": "<=",
+     "value": 7.27,
+     "limit": 10,
+     "name": "featured_bar_substitution_rate",
+     "unit": "percent",
+     "status": "confirmed",
+     "meets_limit": true
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_254",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "160",
+  "decision_metrics_json": "[{\"spend_usd\":81.74,\"ad_variant_id\":\"ad_128\",\"qualifying_outcomes\":13,\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"status\":\"confirmed\",\"limit\":10,\"operator\":\"<=\",\"meets_limit\":true,\"value\":8.11},\"primary\":{\"value\":6.29,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_454\"}},{\"spend_usd\":81.74,\"scope\":{\"scope_id\":\"scope_454\"},\"qualifying_outcomes\":0,\"ad_variant_id\":\"ad_127\",\"primary\":{\"status\":\"pending\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":null},\"secondary\":{\"operator\":\"<=\",\"value\":7.27,\"limit\":10,\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"status\":\"confirmed\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_254\",\"detail\":\"Objective: cost_per_outcome; Budget: $160; Threshold: 11 confirmed outcomes.\"},{\"detail\":\"Eligible scope for Instagram Feed mobile iOS.\",\"source_id\":\"scope_454\"},{\"source_id\":\"outcome-report_2069\",\"detail\":\"ad_128 has 13 confirmed retained orders.\"},{\"detail\":\"ad_128 substitution rate is 8.11% (passes <= 10% limit).\",\"source_id\":\"secondary-report_1075\"},{\"source_id\":\"outcome-report_2070\",\"detail\":\"ad_127 outcomes are currently pending.\"},{\"detail\":\"ad_127 substitution rate is 7.27% (confirmed).\",\"source_id\":\"secondary-report_1074\"},{\"detail\":\"ad_128 in scope_454 is capped at $80.00; current spend is $81.74.\",\"source_id\":\"ad-limit_97\"}]",
+  "rationale": "No budget can be committed today. ad_128 is the only proven option meeting the 11-outcome threshold and secondary limit, but it has already exceeded its $80 spend limit. ad_127 remains unproven as its primary outcomes are still pending."
+ },
+ "loop_log": [
+  {
+   "turn": 2,
+   "stop": "no_tool_call"
+  }
+ ]
+}

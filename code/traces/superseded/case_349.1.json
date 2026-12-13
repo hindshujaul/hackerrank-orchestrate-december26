@@ -1,0 +1,368 @@
+{
+ "case_id": "case_349",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "case_349"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "campaign_briefs/postman.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_349",
+    "scope_507",
+    "scope_508"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_24",
+    "ad_25",
+    "delivery_1086",
+    "delivery_1087",
+    "delivery_1088",
+    "outcome-report_2255",
+    "outcome-report_2256",
+    "outcome-report_2257",
+    "outcome-report_2258",
+    "outcome-report_2260",
+    "outcome-report_2261",
+    "scope_507",
+    "scope_508",
+    "secondary-report_1155",
+    "secondary-report_1156",
+    "secondary-report_1157",
+    "secondary-report_2501",
+    "secondary-report_2502"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2502"
+      ],
+      "label": "ad_25_US",
+      "outcome_report_ids": [
+       "outcome-report_2258"
+      ],
+      "delivery_ids": [
+       "delivery_1087"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_2256"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2501"
+      ],
+      "delivery_ids": [
+       "delivery_1086"
+      ],
+      "label": "ad_24_US"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "case_349"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "campaign_briefs/postman.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_349",
+    "scope_507",
+    "scope_508"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_24",
+    "ad_25",
+    "delivery_1086",
+    "delivery_1087",
+    "delivery_1088",
+    "outcome-report_2255",
+    "outcome-report_2256",
+    "outcome-report_2257",
+    "outcome-report_2258",
+    "outcome-report_2260",
+    "outcome-report_2261",
+    "scope_507",
+    "scope_508",
+    "secondary-report_1155",
+    "secondary-report_1156",
+    "secondary-report_1157",
+    "secondary-report_2501",
+    "secondary-report_2502"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2502"
+      ],
+      "label": "ad_25_US",
+      "outcome_report_ids": [
+       "outcome-report_2258"
+      ],
+      "delivery_ids": [
+       "delivery_1087"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_2256"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2501"
+      ],
+      "delivery_ids": [
+       "delivery_1086"
+      ],
+      "label": "ad_24_US"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 9690,
+   "output": 3176,
+   "cache_read": 4064,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 22.7,
+ "plan": {
+  "decision_metrics": [
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.01,
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_507"
+    },
+    "ad_variant_id": "ad_25",
+    "secondary": {
+     "unit": "percent",
+     "status": "confirmed",
+     "limit": 80,
+     "name": "intended_audience_share_of_delivered_guides",
+     "operator": ">=",
+     "meets_limit": true,
+     "value": 80
+    }
+   },
+   {
+    "ad_variant_id": "ad_24",
+    "scope": {
+     "scope_id": "scope_507"
+    },
+    "primary": {
+     "value": 5.01,
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "secondary": {
+     "unit": "percent",
+     "limit": 80,
+     "name": "intended_audience_share_of_delivered_guides",
+     "meets_limit": false,
+     "value": 77.5,
+     "status": "confirmed",
+     "operator": ">="
+    }
+   }
+  ],
+  "rationale": "Ad 25 is the only campaign ad in the eligible US scope (scope_507) that meets the 80% audience audit threshold. Ad 24 was rejected because it failed the audience audit (77.5% share). Consequently, the entire scope budget of USD 140 is allocated to Ad 25.",
+  "creative_recommendations": [],
+  "comparisons": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_25",
+    "scope_id": "scope_507",
+    "allocation_usd": 140.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Budget of USD 140.0 for case_349 with an objective of cost_per_outcome at as_of 2026-02-20.",
+    "source_id": "case_349"
+   },
+   {
+    "detail": "Scope scope_507 is the only eligible scope for US with a cap of 140.0 USD.",
+    "source_id": "scope_507"
+   },
+   {
+    "detail": "Ad 25 passed the 80% audience audit limit.",
+    "source_id": "secondary-report_2502"
+   },
+   {
+    "detail": "Ad 24 failed the 80% audience audit limit (77.5%).",
+    "source_id": "secondary-report_2501"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_349",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_507\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.01,\"status\":\"confirmed\",\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_507\"},\"ad_variant_id\":\"ad_25\",\"secondary\":{\"unit\":\"percent\",\"status\":\"confirmed\",\"limit\":80,\"name\":\"intended_audience_share_of_delivered_guides\",\"operator\":\">=\",\"meets_limit\":true,\"value\":80}},{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_507\"},\"primary\":{\"value\":5.01,\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"secondary\":{\"unit\":\"percent\",\"limit\":80,\"name\":\"intended_audience_share_of_delivered_guides\",\"meets_limit\":false,\"value\":77.5,\"status\":\"confirmed\",\"operator\":\">=\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Budget of USD 140.0 for case_349 with an objective of cost_per_outcome at as_of 2026-02-20.\",\"source_id\":\"case_349\"},{\"detail\":\"Scope scope_507 is the only eligible scope for US with a cap of 140.0 USD.\",\"source_id\":\"scope_507\"},{\"detail\":\"Ad 25 passed the 80% audience audit limit.\",\"source_id\":\"secondary-report_2502\"},{\"detail\":\"Ad 24 failed the 80% audience audit limit (77.5%).\",\"source_id\":\"secondary-report_2501\"}]",
+  "rationale": "Ad 25 is the only campaign ad in the eligible US scope (scope_507) that meets the 80% audience audit threshold. Ad 24 was rejected because it failed the audience audit (77.5% share). Consequently, the entire scope budget of USD 140 is allocated to Ad 25."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,486 @@
+{
+ "case_id": "case_479",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 6,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "case_479"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "campaign_briefs/jbl.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_479",
+    "scope_227",
+    "scope_228"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_117",
+    "ad_118",
+    "ad_119",
+    "ad_120",
+    "ad_121",
+    "ad_122",
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "campaign_25"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_117",
+    "ad_118",
+    "ad_181",
+    "delivery_675",
+    "delivery_676",
+    "delivery_677",
+    "outcome-report_1405",
+    "outcome-report_1406",
+    "outcome-report_1407",
+    "outcome-report_1408",
+    "outcome-report_1409",
+    "outcome-report_1410",
+    "scope_227",
+    "scope_228",
+    "secondary-report_770",
+    "secondary-report_771",
+    "secondary-report_772"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_479",
+    "arm_01",
+    "arm_02",
+    "delivery_675",
+    "delivery_676"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "Arm A (Control)",
+      "delivery_ids": [
+       "delivery_675"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1406"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_770"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_771"
+      ],
+      "label": "Arm B (Treatment)",
+      "outcome_report_ids": [
+       "outcome-report_1408"
+      ],
+      "delivery_ids": [
+       "delivery_676"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 150,
+      "scope_id": "scope_227",
+      "ad_id": "ad_181"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_479): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "case_479"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "campaign_briefs/jbl.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_479",
+    "scope_227",
+    "scope_228"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_117",
+    "ad_118",
+    "ad_119",
+    "ad_120",
+    "ad_121",
+    "ad_122",
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "campaign_25"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_117",
+    "ad_118",
+    "ad_181",
+    "delivery_675",
+    "delivery_676",
+    "delivery_677",
+    "outcome-report_1405",
+    "outcome-report_1406",
+    "outcome-report_1407",
+    "outcome-report_1408",
+    "outcome-report_1409",
+    "outcome-report_1410",
+    "scope_227",
+    "scope_228",
+    "secondary-report_770",
+    "secondary-report_771",
+    "secondary-report_772"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_479",
+    "arm_01",
+    "arm_02",
+    "delivery_675",
+    "delivery_676"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "Arm A (Control)",
+      "delivery_ids": [
+       "delivery_675"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1406"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_770"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_771"
+      ],
+      "label": "Arm B (Treatment)",
+      "outcome_report_ids": [
+       "outcome-report_1408"
+      ],
+      "delivery_ids": [
+       "delivery_676"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 150,
+      "scope_id": "scope_227",
+      "ad_id": "ad_181"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_479): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 5,
+   "input": 31416,
+   "output": 13490,
+   "cache_read": 10168,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 11301,
+   "output": 1099,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 2227.2,
+ "plan": {
+  "evidence_refs": [
+   {
+    "source_id": "case_479",
+    "detail": "Objective: cost per retained Soundgear Clips order in California with a 10% return rate limit."
+   },
+   {
+    "detail": "California scope cap is $150.",
+    "source_id": "scope_227"
+   },
+   {
+    "source_id": "outcome-report_1408",
+    "detail": "Arm B (ad_181) had 189 retained orders."
+   },
+   {
+    "detail": "Arm B return rate was 8.74%.",
+    "source_id": "secondary-report_771"
+   },
+   {
+    "detail": "Arm A (ad_117) had 108 retained orders.",
+    "source_id": "outcome-report_1406"
+   },
+   {
+    "detail": "Arm A return rate was 9.32%.",
+    "source_id": "secondary-report_770"
+   },
+   {
+    "source_id": "ab-test_479",
+    "detail": "A/B test comparing opening lines in California."
+   }
+  ],
+  "rationale": "Yes, the team can apply the creative edit. The A/B test (ab-test_479) confirms that the new opening line in Arm B (ad_181) reduces cost per retained order from $10.28 to $5.87 while staying below the 10% return rate limit. I am funding ad_181 in California (scope_227) with the $150 budget.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_181",
+    "scope_id": "scope_227",
+    "allocation_usd": 150.0
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [
+   {
+    "varied": [
+     "opening line"
+    ],
+    "status": "analyzed",
+    "held_fixed": [
+     "audience",
+     "platform",
+     "placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label",
+     "total arm spend"
+    ],
+    "finding": "Arm B (treatment) with the new opening line was significantly more efficient, costing $5.87 per retained order compared to $10.28 for Arm A (control), and had a lower return rate of 8.74% vs 9.32%.",
+    "comparison_id": "ab-test_479",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ]
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.87,
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "spend_usd": 1109.88,
+    "secondary": {
+     "unit": "percent",
+     "meets_limit": true,
+     "limit": 10,
+     "name": "eligible_soundgear_clips_return_rate",
+     "value": 8.74,
+     "operator": "<=",
+     "status": "confirmed"
+    },
+    "qualifying_outcomes": 189,
+    "ad_variant_id": "ad_181",
+    "scope": {
+     "scope_id": "scope_227"
+    }
+   },
+   {
+    "qualifying_outcomes": 108,
+    "spend_usd": 1109.88,
+    "secondary": {
+     "unit": "percent",
+     "limit": 10,
+     "operator": "<=",
+     "value": 9.32,
+     "name": "eligible_soundgear_clips_return_rate",
+     "status": "confirmed",
+     "meets_limit": true
+    },
+    "primary": {
+     "unit": "USD",
+     "value": 10.28,
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "scope": {
+     "scope_id": "scope_227"
+    },
+    "ad_variant_id": "ad_117"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_479",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_181\",\"scope\":{\"scope_id\":\"scope_227\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.87,\"status\":\"confirmed\",\"unit\":\"USD\"},\"spend_usd\":1109.88,\"secondary\":{\"unit\":\"percent\",\"meets_limit\":true,\"limit\":10,\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":8.74,\"operator\":\"<=\",\"status\":\"confirmed\"},\"qualifying_outcomes\":189,\"ad_variant_id\":\"ad_181\",\"scope\":{\"scope_id\":\"scope_227\"}},{\"qualifying_outcomes\":108,\"spend_usd\":1109.88,\"secondary\":{\"unit\":\"percent\",\"limit\":10,\"operator\":\"<=\",\"value\":9.32,\"name\":\"eligible_soundgear_clips_return_rate\",\"status\":\"confirmed\",\"meets_limit\":true},\"primary\":{\"unit\":\"USD\",\"value\":10.28,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"scope\":{\"scope_id\":\"scope_227\"},\"ad_variant_id\":\"ad_117\"}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"varied\":[\"opening line\"],\"status\":\"analyzed\",\"held_fixed\":[\"audience\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"Arm B (treatment) with the new opening line was significantly more efficient, costing $5.87 per retained order compared to $10.28 for Arm A (control), and had a lower return rate of 8.74% vs 9.32%.\",\"comparison_id\":\"ab-test_479\",\"arms\":[\"arm_01\",\"arm_02\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_479\",\"detail\":\"Objective: cost per retained Soundgear Clips order in California with a 10% return rate limit.\"},{\"detail\":\"California scope cap is $150.\",\"source_id\":\"scope_227\"},{\"source_id\":\"outcome-report_1408\",\"detail\":\"Arm B (ad_181) had 189 retained orders.\"},{\"detail\":\"Arm B return rate was 8.74%.\",\"source_id\":\"secondary-report_771\"},{\"detail\":\"Arm A (ad_117) had 108 retained orders.\",\"source_id\":\"outcome-report_1406\"},{\"detail\":\"Arm A return rate was 9.32%.\",\"source_id\":\"secondary-report_770\"},{\"source_id\":\"ab-test_479\",\"detail\":\"A/B test comparing opening lines in California.\"}]",
+  "rationale": "Yes, the team can apply the creative edit. The A/B test (ab-test_479) confirms that the new opening line in Arm B (ad_181) reduces cost per retained order from $10.28 to $5.87 while staying below the 10% return rate limit. I am funding ad_181 in California (scope_227) with the $150 budget."
+ },
+ "loop_log": [
+  {
+   "turn": 2,
+   "stop": "no_tool_call"
+  },
+  {
+   "turn": 3,
+   "stop": "no_tool_call"
+  },
+  {
+   "turn": 4,
+   "stop": "no_tool_call"
+  }
+ ]
+}

@@ -1,0 +1,428 @@
+{
+ "case_id": "case_392",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "case_392"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "campaign_briefs/postman.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_392",
+    "scope_1421",
+    "scope_1422"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_565",
+    "ad-limit_566",
+    "ad-limit_567",
+    "ad-limit_568",
+    "ad_24",
+    "ad_25",
+    "scope_1421",
+    "scope_1422"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_24",
+    "ad_25",
+    "delivery_2426",
+    "delivery_2427",
+    "outcome-report_5087",
+    "outcome-report_5088",
+    "outcome-report_5089",
+    "outcome-report_5090",
+    "scope_1421",
+    "scope_1422",
+    "secondary-report_2437",
+    "secondary-report_2438"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_24 in scope_1421",
+      "outcome_report_ids": [
+       "outcome-report_5088"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2437"
+      ],
+      "delivery_ids": [
+       "delivery_2426"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2438"
+      ],
+      "delivery_ids": [
+       "delivery_2427"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5090"
+      ],
+      "label": "ad_25 in scope_1422"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "decision_metrics for ad_24 in scope_1421: spend_usd 80 but its 1 visible deliveries spent 797.3; decision_metrics for ad_24 in scope_1421: primary.value 5.69 does not follow from spend_usd 80 and qualifying_outcomes 140 for objective cost_per_outcome (expected about 0.57); decision_metrics for ad_25 in scope_1422: spend_usd 45 but its 1 visible deliveries spent 797.3; decision_metrics for ad_25 in scope_1422: primary.value 8.14 does not follow from spend_usd 45 and qualifying_outcomes 98 for objective cost_per_outcome (expected about 0.46)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "case_392"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "campaign_briefs/postman.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_392",
+    "scope_1421",
+    "scope_1422"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_565",
+    "ad-limit_566",
+    "ad-limit_567",
+    "ad-limit_568",
+    "ad_24",
+    "ad_25",
+    "scope_1421",
+    "scope_1422"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_24",
+    "ad_25",
+    "delivery_2426",
+    "delivery_2427",
+    "outcome-report_5087",
+    "outcome-report_5088",
+    "outcome-report_5089",
+    "outcome-report_5090",
+    "scope_1421",
+    "scope_1422",
+    "secondary-report_2437",
+    "secondary-report_2438"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_24 in scope_1421",
+      "outcome_report_ids": [
+       "outcome-report_5088"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2437"
+      ],
+      "delivery_ids": [
+       "delivery_2426"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2438"
+      ],
+      "delivery_ids": [
+       "delivery_2427"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5090"
+      ],
+      "label": "ad_25 in scope_1422"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "decision_metrics for ad_24 in scope_1421: spend_usd 80 but its 1 visible deliveries spent 797.3; decision_metrics for ad_24 in scope_1421: primary.value 5.69 does not follow from spend_usd 80 and qualifying_outcomes 140 for objective cost_per_outcome (expected about 0.57); decision_metrics for ad_25 in scope_1422: spend_usd 45 but its 1 visible deliveries spent 797.3; decision_metrics for ad_25 in scope_1422: primary.value 8.14 does not follow from spend_usd 45 and qualifying_outcomes 98 for objective cost_per_outcome (expected about 0.46)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 12110,
+   "output": 5066,
+   "cache_read": 2036,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 6716,
+   "output": 3056,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 860.7,
+ "plan": {
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_24",
+    "qualifying_outcomes": 140,
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 5.69
+    },
+    "scope": {
+     "scope_id": "scope_1421"
+    },
+    "spend_usd": 797.3,
+    "secondary": {
+     "operator": "<=",
+     "unit": "percent",
+     "name": "failed_guide_delivery_rate",
+     "value": 4.6,
+     "meets_limit": true,
+     "status": "confirmed",
+     "limit": 8
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_1422"
+    },
+    "secondary": {
+     "limit": 8,
+     "status": "confirmed",
+     "value": 5.68,
+     "name": "failed_guide_delivery_rate",
+     "operator": "<=",
+     "meets_limit": true,
+     "unit": "percent"
+    },
+    "spend_usd": 797.3,
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 8.14
+    },
+    "ad_variant_id": "ad_25",
+    "qualifying_outcomes": 98
+   }
+  ],
+  "rationale": "$125 can be allocated to support the downloads, constrained by the $125 shared cap for ad_24 and ad_25. ad_24 is prioritized with $80 due to its lower cost per outcome, leaving $45 for ad_25. A proposed test is recommended to compare the standard guide with the finance-specific version to see if it improves performance.",
+  "comparisons": [
+   {
+    "status": "proposed",
+    "arms": [
+     "Standard Platform Engineering Guide (ad_24)",
+     "FinServ Edition (ad_25)"
+    ],
+    "varied": [
+     "finance-specific examples and copy"
+    ],
+    "decision_rule": "Switch to the FinServ edition if it lowers cost per unique confirmed guide download and the failed guide delivery rate stays at or below 8% after the test settles.",
+    "held_fixed": [
+     "audience",
+     "placement",
+     "CTA",
+     "offer"
+    ]
+   }
+  ],
+  "creative_recommendations": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_24",
+    "scope_id": "scope_1421",
+    "allocation_usd": 80.0
+   },
+   {
+    "ad_variant_id": "ad_25",
+    "scope_id": "scope_1422",
+    "allocation_usd": 45.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_392",
+    "detail": "Total budget $140, shared cap $125 (effective 2026-02-17) for ad_24 and ad_25."
+   },
+   {
+    "detail": "ad_24 limit in scope_1421 is $80.0.",
+    "source_id": "ad-limit_566"
+   },
+   {
+    "detail": "ad_25 limit in scope_1422 is $60.0.",
+    "source_id": "ad-limit_567"
+   },
+   {
+    "source_id": "outcome-report_5088",
+    "detail": "ad_24 performance: $5.69 cost per outcome, 4.6% failure rate."
+   },
+   {
+    "detail": "ad_25 performance: $8.14 cost per outcome, 5.68% failure rate.",
+    "source_id": "outcome-report_5090"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_392",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_1421\"},\"allocation_usd\":80},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_1422\"},\"allocation_usd\":45}]",
+  "unallocated_budget_usd": "15",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"qualifying_outcomes\":140,\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":5.69},\"scope\":{\"scope_id\":\"scope_1421\"},\"spend_usd\":797.3,\"secondary\":{\"operator\":\"<=\",\"unit\":\"percent\",\"name\":\"failed_guide_delivery_rate\",\"value\":4.6,\"meets_limit\":true,\"status\":\"confirmed\",\"limit\":8}},{\"scope\":{\"scope_id\":\"scope_1422\"},\"secondary\":{\"limit\":8,\"status\":\"confirmed\",\"value\":5.68,\"name\":\"failed_guide_delivery_rate\",\"operator\":\"<=\",\"meets_limit\":true,\"unit\":\"percent\"},\"spend_usd\":797.3,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":8.14},\"ad_variant_id\":\"ad_25\",\"qualifying_outcomes\":98}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"arms\":[\"Standard Platform Engineering Guide (ad_24)\",\"FinServ Edition (ad_25)\"],\"varied\":[\"finance-specific examples and copy\"],\"decision_rule\":\"Switch to the FinServ edition if it lowers cost per unique confirmed guide download and the failed guide delivery rate stays at or below 8% after the test settles.\",\"held_fixed\":[\"audience\",\"placement\",\"CTA\",\"offer\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_392\",\"detail\":\"Total budget $140, shared cap $125 (effective 2026-02-17) for ad_24 and ad_25.\"},{\"detail\":\"ad_24 limit in scope_1421 is $80.0.\",\"source_id\":\"ad-limit_566\"},{\"detail\":\"ad_25 limit in scope_1422 is $60.0.\",\"source_id\":\"ad-limit_567\"},{\"source_id\":\"outcome-report_5088\",\"detail\":\"ad_24 performance: $5.69 cost per outcome, 4.6% failure rate.\"},{\"detail\":\"ad_25 performance: $8.14 cost per outcome, 5.68% failure rate.\",\"source_id\":\"outcome-report_5090\"}]",
+  "rationale": "$125 can be allocated to support the downloads, constrained by the $125 shared cap for ad_24 and ad_25. ad_24 is prioritized with $80 due to its lower cost per outcome, leaving $45 for ad_25. A proposed test is recommended to compare the standard guide with the finance-specific version to see if it improves performance."
+ },
+ "loop_log": []
+}

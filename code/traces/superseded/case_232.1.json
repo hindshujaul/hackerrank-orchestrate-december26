@@ -1,0 +1,539 @@
+{
+ "case_id": "case_232",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 6,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "case_232"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "campaign_briefs/chagee.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_232",
+    "scope_440",
+    "scope_441"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_93",
+    "ad_101",
+    "scope_440"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "delivery_983",
+    "delivery_984",
+    "delivery_985",
+    "outcome-report_2015",
+    "outcome-report_2016",
+    "outcome-report_2017",
+    "outcome-report_2018",
+    "outcome-report_2020",
+    "outcome-report_2021",
+    "outcome-report_2022",
+    "scope_440",
+    "scope_441",
+    "secondary-report_1052",
+    "secondary-report_1053",
+    "secondary-report_1054"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_101_scope_440",
+      "delivery_ids": [
+       "delivery_984"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1053"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2017"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_2018"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1052"
+      ],
+      "delivery_ids": [
+       "delivery_983"
+      ],
+      "label": "ad_102_scope_440"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is in the image?",
+    "ad_id": "ad_101"
+   },
+   "ms": 4307,
+   "error": null,
+   "result_ids": [
+    "ad_101"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is in the image?",
+    "ad_id": "ad_102"
+   },
+   "ms": 33963,
+   "error": null,
+   "result_ids": [
+    "ad_102"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_440",
+      "ad_id": "ad_101",
+      "allocation_usd": 67
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "{'scope_id': 'scope_440'} is not a scope of case_232; funded ad_101@{'scope_id': 'scope_440'} has no decision_metrics entry",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "case_232"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "campaign_briefs/chagee.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_232",
+    "scope_440",
+    "scope_441"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_93",
+    "ad_101",
+    "scope_440"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "delivery_983",
+    "delivery_984",
+    "delivery_985",
+    "outcome-report_2015",
+    "outcome-report_2016",
+    "outcome-report_2017",
+    "outcome-report_2018",
+    "outcome-report_2020",
+    "outcome-report_2021",
+    "outcome-report_2022",
+    "scope_440",
+    "scope_441",
+    "secondary-report_1052",
+    "secondary-report_1053",
+    "secondary-report_1054"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_101_scope_440",
+      "delivery_ids": [
+       "delivery_984"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1053"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2017"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_2018"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1052"
+      ],
+      "delivery_ids": [
+       "delivery_983"
+      ],
+      "label": "ad_102_scope_440"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is in the image?",
+    "ad_id": "ad_101"
+   },
+   "ms": 4307,
+   "error": null,
+   "result_ids": [
+    "ad_101"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is in the image?",
+    "ad_id": "ad_102"
+   },
+   "ms": 33963,
+   "error": null,
+   "result_ids": [
+    "ad_102"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_440",
+      "ad_id": "ad_101",
+      "allocation_usd": 67
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "{'scope_id': 'scope_440'} is not a scope of case_232; funded ad_101@{'scope_id': 'scope_440'} has no decision_metrics entry",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1212,
+   "output_tokens": 1037
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1212,
+   "output_tokens": 940
+  }
+ ],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 4,
+   "input": 23211,
+   "output": 3284,
+   "cache_read": 10135,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 13516,
+   "output": 1910,
+   "cache_read": 6087,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 116.7,
+ "plan": {
+  "comparisons": [
+   {
+    "varied": [
+     "featured tea variant in creative imagery"
+    ],
+    "status": "proposed",
+    "held_fixed": [
+     "Los Angeles audience",
+     "copy",
+     "placement"
+    ],
+    "arms": [
+     "ad_101 (Matcha)",
+     "ad_102 (Da Hong Pao)"
+    ],
+    "decision_rule": "Recommend a follow-up creative test for ad_102 since its current settled cohort count is zero, switching if cost per outcome improves while keeping cancellation rate at or below 8%."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "proposed_change": "Revise creative or conduct a follow-up creative test since ad_102 has a settled count of zero.",
+    "element": "creative imagery",
+    "ad_variant_id": "ad_102",
+    "reference": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Ad 101 has 48 confirmed fulfilled paid featured tiramisu drink orders in scope_440.",
+    "source_id": "outcome-report_2017"
+   },
+   {
+    "detail": "Ad 101 cancellation rate is 5.94% across 202 orders, meeting the 8% limit.",
+    "source_id": "secondary-report_1053"
+   },
+   {
+    "source_id": "ad-limit_93",
+    "detail": "Ad 101 in scope_440 is capped at $67.0 by ad-limit_93."
+   },
+   {
+    "source_id": "outcome-report_2018",
+    "detail": "Ad 102 outcome count is pending review until 2026-07-25 with a settled count of zero at cutoff."
+   },
+   {
+    "source_id": "secondary-report_1052",
+    "detail": "Ad 102 cancellation rate is 5.56% across 198 orders."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_101",
+    "scope_id": "scope_440",
+    "allocation_usd": 67.0
+   }
+  ],
+  "rationale": "We fund ad_101 in scope_440 up to the $67.0 ad limit cap because it has 48 confirmed outcomes and meets the cancellation rate limit. Ad_102 has a settled count of zero at the cutoff with pending outcomes, so we leave the remaining $68.0 unallocated and recommend a follow-up creative test for ad_102 as requested.",
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_440"
+    },
+    "primary": {
+     "unit": "USD",
+     "qualifying_outcomes": 48,
+     "spend_usd": 480.52,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 10.01
+    },
+    "ad_variant_id": "ad_101",
+    "secondary": {
+     "operator": "<=",
+     "value": 5.94,
+     "name": "paid_pickup_cancellation_rate",
+     "status": "confirmed",
+     "unit": "percent",
+     "limit": 8,
+     "meets_limit": true
+    }
+   },
+   {
+    "secondary": {
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "meets_limit": true,
+     "limit": 8,
+     "value": 5.56,
+     "name": "paid_pickup_cancellation_rate"
+    },
+    "primary": {
+     "status": "pending",
+     "qualifying_outcomes": 0,
+     "unit": "USD",
+     "spend_usd": 404.64,
+     "name": "cost_per_outcome"
+    },
+    "ad_variant_id": "ad_102",
+    "scope": {
+     "scope_id": "scope_440"
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_232",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_440\"},\"allocation_usd\":67}]",
+  "unallocated_budget_usd": "68",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_440\"},\"primary\":{\"unit\":\"USD\",\"qualifying_outcomes\":48,\"spend_usd\":480.52,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":10.01},\"ad_variant_id\":\"ad_101\",\"secondary\":{\"operator\":\"<=\",\"value\":5.94,\"name\":\"paid_pickup_cancellation_rate\",\"status\":\"confirmed\",\"unit\":\"percent\",\"limit\":8,\"meets_limit\":true}},{\"secondary\":{\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"meets_limit\":true,\"limit\":8,\"value\":5.56,\"name\":\"paid_pickup_cancellation_rate\"},\"primary\":{\"status\":\"pending\",\"qualifying_outcomes\":0,\"unit\":\"USD\",\"spend_usd\":404.64,\"name\":\"cost_per_outcome\"},\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_440\"}}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Revise creative or conduct a follow-up creative test since ad_102 has a settled count of zero.\",\"element\":\"creative imagery\",\"ad_variant_id\":\"ad_102\",\"reference\":\"media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\"}]",
+  "comparisons_json": "[{\"varied\":[\"featured tea variant in creative imagery\"],\"status\":\"proposed\",\"held_fixed\":[\"Los Angeles audience\",\"copy\",\"placement\"],\"arms\":[\"ad_101 (Matcha)\",\"ad_102 (Da Hong Pao)\"],\"decision_rule\":\"Recommend a follow-up creative test for ad_102 since its current settled cohort count is zero, switching if cost per outcome improves while keeping cancellation rate at or below 8%.\"}]",
+  "evidence_refs_json": "[{\"detail\":\"Ad 101 has 48 confirmed fulfilled paid featured tiramisu drink orders in scope_440.\",\"source_id\":\"outcome-report_2017\"},{\"detail\":\"Ad 101 cancellation rate is 5.94% across 202 orders, meeting the 8% limit.\",\"source_id\":\"secondary-report_1053\"},{\"source_id\":\"ad-limit_93\",\"detail\":\"Ad 101 in scope_440 is capped at $67.0 by ad-limit_93.\"},{\"source_id\":\"outcome-report_2018\",\"detail\":\"Ad 102 outcome count is pending review until 2026-07-25 with a settled count of zero at cutoff.\"},{\"source_id\":\"secondary-report_1052\",\"detail\":\"Ad 102 cancellation rate is 5.56% across 198 orders.\"}]",
+  "rationale": "We fund ad_101 in scope_440 up to the $67.0 ad limit cap because it has 48 confirmed outcomes and meets the cancellation rate limit. Ad_102 has a settled count of zero at the cutoff with pending outcomes, so we leave the remaining $68.0 unallocated and recommend a follow-up creative test for ad_102 as requested."
+ },
+ "loop_log": []
+}

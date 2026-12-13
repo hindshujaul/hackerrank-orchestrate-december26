@@ -1,0 +1,411 @@
+{
+ "case_id": "case_604",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "case_604"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "campaign_briefs/amul.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_604",
+    "scope_643",
+    "scope_644",
+    "scope_645"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_71",
+    "ad_72",
+    "delivery_1295",
+    "delivery_1296",
+    "delivery_1297",
+    "outcome-report_2722",
+    "outcome-report_2723",
+    "outcome-report_2724",
+    "outcome-report_2725",
+    "outcome-report_2726",
+    "outcome-report_2727",
+    "outcome-report_2728",
+    "scope_643",
+    "scope_644",
+    "scope_645",
+    "secondary-report_1364",
+    "secondary-report_1365",
+    "secondary-report_1366"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1364"
+      ],
+      "delivery_ids": [
+       "delivery_1295"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2726"
+      ],
+      "label": "ad_72_scope_643"
+     },
+     {
+      "label": "ad_71_scope_644",
+      "secondary_report_ids": [
+       "secondary-report_1365"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2725"
+      ],
+      "delivery_ids": [
+       "delivery_1296"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_644",
+      "allocation_usd": 150,
+      "ad_id": "ad_71"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "case_604"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "campaign_briefs/amul.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_604",
+    "scope_643",
+    "scope_644",
+    "scope_645"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_71",
+    "ad_72",
+    "delivery_1295",
+    "delivery_1296",
+    "delivery_1297",
+    "outcome-report_2722",
+    "outcome-report_2723",
+    "outcome-report_2724",
+    "outcome-report_2725",
+    "outcome-report_2726",
+    "outcome-report_2727",
+    "outcome-report_2728",
+    "scope_643",
+    "scope_644",
+    "scope_645",
+    "secondary-report_1364",
+    "secondary-report_1365",
+    "secondary-report_1366"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1364"
+      ],
+      "delivery_ids": [
+       "delivery_1295"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2726"
+      ],
+      "label": "ad_72_scope_643"
+     },
+     {
+      "label": "ad_71_scope_644",
+      "secondary_report_ids": [
+       "secondary-report_1365"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2725"
+      ],
+      "delivery_ids": [
+       "delivery_1296"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_644",
+      "allocation_usd": 150,
+      "ad_id": "ad_71"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 5997,
+   "output": 2150,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 10831,
+   "output": 6596,
+   "cache_read": 2032,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1538.6,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_71",
+    "scope_id": "scope_644",
+    "allocation_usd": 150.0
+   }
+  ],
+  "creative_recommendations": [],
+  "decision_metrics": [
+   {
+    "spend_usd": 165.21,
+    "ad_variant_id": "ad_71",
+    "qualifying_outcomes": 42,
+    "scope": {
+     "scope_id": "scope_644"
+    },
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 3.93,
+     "unit": "USD"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "operator": "<=",
+     "name": "invalid_campaign_code_rate",
+     "limit": 10,
+     "unit": "percent",
+     "value": 6.67,
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_72",
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 5.51,
+     "unit": "USD"
+    },
+    "secondary": {
+     "operator": "<=",
+     "status": "confirmed",
+     "limit": 10,
+     "name": "invalid_campaign_code_rate",
+     "unit": "percent",
+     "value": 8,
+     "meets_limit": true
+    },
+    "scope": {
+     "scope_id": "scope_643"
+    },
+    "spend_usd": 165.21,
+    "qualifying_outcomes": 30
+   }
+  ],
+  "comparisons": [],
+  "rationale": "The discrepancy in scope 643 is due to report 2726 being a signed review that excludes invalid entries (e.g., repeat codes, missing receipts), correcting the previous count. Scope 644 is the more efficient choice with a cost per outcome of $3.93 compared to $5.51 in scope 643, while both meet the secondary limit.",
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2726",
+    "detail": "Signed review replaces cumulative snapshot to exclude invalid entries (repeat codes, etc.) in scope 643."
+   },
+   {
+    "source_id": "outcome-report_2725",
+    "detail": "42 verified purchases in scope 644."
+   },
+   {
+    "detail": "8% invalid campaign code rate in scope 643.",
+    "source_id": "secondary-report_1364"
+   },
+   {
+    "detail": "6.67% invalid campaign code rate in scope 644.",
+    "source_id": "secondary-report_1365"
+   },
+   {
+    "detail": "Request to allocate $150 based on cost per verified in-store purchase.",
+    "source_id": "case_604"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_604",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_644\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"spend_usd\":165.21,\"ad_variant_id\":\"ad_71\",\"qualifying_outcomes\":42,\"scope\":{\"scope_id\":\"scope_644\"},\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":3.93,\"unit\":\"USD\"},\"secondary\":{\"status\":\"confirmed\",\"operator\":\"<=\",\"name\":\"invalid_campaign_code_rate\",\"limit\":10,\"unit\":\"percent\",\"value\":6.67,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_72\",\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":5.51,\"unit\":\"USD\"},\"secondary\":{\"operator\":\"<=\",\"status\":\"confirmed\",\"limit\":10,\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":8,\"meets_limit\":true},\"scope\":{\"scope_id\":\"scope_643\"},\"spend_usd\":165.21,\"qualifying_outcomes\":30}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"outcome-report_2726\",\"detail\":\"Signed review replaces cumulative snapshot to exclude invalid entries (repeat codes, etc.) in scope 643.\"},{\"source_id\":\"outcome-report_2725\",\"detail\":\"42 verified purchases in scope 644.\"},{\"detail\":\"8% invalid campaign code rate in scope 643.\",\"source_id\":\"secondary-report_1364\"},{\"detail\":\"6.67% invalid campaign code rate in scope 644.\",\"source_id\":\"secondary-report_1365\"},{\"detail\":\"Request to allocate $150 based on cost per verified in-store purchase.\",\"source_id\":\"case_604\"}]",
+  "rationale": "The discrepancy in scope 643 is due to report 2726 being a signed review that excludes invalid entries (e.g., repeat codes, missing receipts), correcting the previous count. Scope 644 is the more efficient choice with a cost per outcome of $3.93 compared to $5.51 in scope 643, while both meet the secondary limit."
+ },
+ "loop_log": []
+}

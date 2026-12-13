@@ -1,0 +1,496 @@
+{
+ "case_id": "case_337",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "case_337"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "campaign_briefs/postman.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_337",
+    "scope_144",
+    "scope_145"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_149",
+    "ad_24",
+    "ad_25",
+    "delivery_549",
+    "delivery_550",
+    "delivery_551",
+    "outcome-report_1153",
+    "outcome-report_1154",
+    "outcome-report_1155",
+    "outcome-report_1156",
+    "outcome-report_1157",
+    "outcome-report_1158",
+    "scope_144",
+    "scope_145",
+    "secondary-report_639",
+    "secondary-report_640",
+    "secondary-report_641"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_337",
+    "arm_01",
+    "arm_02",
+    "delivery_549",
+    "delivery_550"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_639"
+      ],
+      "delivery_ids": [
+       "delivery_549"
+      ],
+      "label": "ad_24",
+      "outcome_report_ids": [
+       "outcome-report_1154"
+      ]
+     },
+     {
+      "label": "ad_149",
+      "outcome_report_ids": [
+       "outcome-report_1156"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_640"
+      ],
+      "delivery_ids": [
+       "delivery_550"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 140,
+      "ad_id": "ad_149",
+      "scope_id": "scope_144"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the first sentence of the ad copy?",
+    "ad_id": "ad_149"
+   },
+   "ms": 9689,
+   "error": null,
+   "result_ids": [
+    "ad_149"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "case_337"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "campaign_briefs/postman.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_337",
+    "scope_144",
+    "scope_145"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_149",
+    "ad_24",
+    "ad_25",
+    "delivery_549",
+    "delivery_550",
+    "delivery_551",
+    "outcome-report_1153",
+    "outcome-report_1154",
+    "outcome-report_1155",
+    "outcome-report_1156",
+    "outcome-report_1157",
+    "outcome-report_1158",
+    "scope_144",
+    "scope_145",
+    "secondary-report_639",
+    "secondary-report_640",
+    "secondary-report_641"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_337",
+    "arm_01",
+    "arm_02",
+    "delivery_549",
+    "delivery_550"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_639"
+      ],
+      "delivery_ids": [
+       "delivery_549"
+      ],
+      "label": "ad_24",
+      "outcome_report_ids": [
+       "outcome-report_1154"
+      ]
+     },
+     {
+      "label": "ad_149",
+      "outcome_report_ids": [
+       "outcome-report_1156"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_640"
+      ],
+      "delivery_ids": [
+       "delivery_550"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 140,
+      "ad_id": "ad_149",
+      "scope_id": "scope_144"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the first sentence of the ad copy?",
+    "ad_id": "ad_149"
+   },
+   "ms": 9689,
+   "error": null,
+   "result_ids": [
+    "ad_149"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1244,
+   "output_tokens": 520
+  }
+ ],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 3,
+   "input": 12542,
+   "output": 3485,
+   "cache_read": 10132,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 9095,
+   "output": 233,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 89.9,
+ "plan": {
+  "evidence_refs": [
+   {
+    "source_id": "case_337",
+    "detail": "Eligible US platform engineering leads scope with $140 cap."
+   },
+   {
+    "detail": "Ad 149 achieved $3.37 cost per confirmed download with 7.26% failed delivery rate.",
+    "source_id": "delivery_550"
+   },
+   {
+    "source_id": "delivery_549",
+    "detail": "Ad 24 achieved $7.30 cost per confirmed download with 7.45% failed delivery rate."
+   },
+   {
+    "source_id": "ab-test_337",
+    "detail": "A/B test isolating the added opening caption line."
+   },
+   {
+    "source_id": "ad_149",
+    "detail": "Inspected creative ad_149 showing opening hook copy."
+   }
+  ],
+  "rationale": "Ad 149 is funded in scope_144 with the full $140 budget because it achieved a lower cost per confirmed guide download ($3.37 vs $7.30) while successfully meeting the failed guide delivery rate secondary limit of <=8.0%. The account team can claim that adding the opening hook line improves performance and can repeat this edit across US platform engineering LinkedIn campaigns.",
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_149",
+    "secondary": {
+     "meets_limit": true,
+     "limit": 8,
+     "status": "confirmed",
+     "unit": "percent",
+     "operator": "<=",
+     "value": 7.26,
+     "name": "failed_guide_delivery_rate"
+    },
+    "primary": {
+     "value": 3.37,
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_144"
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_144"
+    },
+    "ad_variant_id": "ad_24",
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 7.3,
+     "unit": "USD"
+    },
+    "secondary": {
+     "unit": "percent",
+     "operator": "<=",
+     "limit": 8,
+     "status": "confirmed",
+     "name": "failed_guide_delivery_rate",
+     "value": 7.45,
+     "meets_limit": true
+    }
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_149",
+    "scope_id": "scope_144",
+    "allocation_usd": 140.0
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "analyzed",
+    "held_fixed": [
+     "audience eligibility",
+     "platform and placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label",
+     "total arm spend"
+    ],
+    "finding": "Adding the hook line 'Find out who owns each API before your next platform review.' to the caption reduced cost per confirmed guide download from $7.30 to $3.37 while keeping failed guide delivery rate below the 8% limit (7.45% vs 7.26%).",
+    "varied": [
+     "added an opening line to existing ad copy"
+    ],
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "comparison_id": "ab-test_337"
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "element": "caption opening",
+    "proposed_change": "Keep the opening hook line 'Find out who owns each API before your next platform review.' in future ad variants.",
+    "reference": "\"Find out who owns each API before your next platform review.\" — First sentence of the provided ad copy.",
+    "ad_variant_id": "ad_149"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_337",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_149\",\"scope\":{\"scope_id\":\"scope_144\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_149\",\"secondary\":{\"meets_limit\":true,\"limit\":8,\"status\":\"confirmed\",\"unit\":\"percent\",\"operator\":\"<=\",\"value\":7.26,\"name\":\"failed_guide_delivery_rate\"},\"primary\":{\"value\":3.37,\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_144\"}},{\"scope\":{\"scope_id\":\"scope_144\"},\"ad_variant_id\":\"ad_24\",\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":7.3,\"unit\":\"USD\"},\"secondary\":{\"unit\":\"percent\",\"operator\":\"<=\",\"limit\":8,\"status\":\"confirmed\",\"name\":\"failed_guide_delivery_rate\",\"value\":7.45,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"element\":\"caption opening\",\"proposed_change\":\"Keep the opening hook line 'Find out who owns each API before your next platform review.' in future ad variants.\",\"reference\":\"\\\"Find out who owns each API before your next platform review.\\\" — First sentence of the provided ad copy.\",\"ad_variant_id\":\"ad_149\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"Adding the hook line 'Find out who owns each API before your next platform review.' to the caption reduced cost per confirmed guide download from $7.30 to $3.37 while keeping failed guide delivery rate below the 8% limit (7.45% vs 7.26%).\",\"varied\":[\"added an opening line to existing ad copy\"],\"arms\":[\"arm_01\",\"arm_02\"],\"comparison_id\":\"ab-test_337\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_337\",\"detail\":\"Eligible US platform engineering leads scope with $140 cap.\"},{\"detail\":\"Ad 149 achieved $3.37 cost per confirmed download with 7.26% failed delivery rate.\",\"source_id\":\"delivery_550\"},{\"source_id\":\"delivery_549\",\"detail\":\"Ad 24 achieved $7.30 cost per confirmed download with 7.45% failed delivery rate.\"},{\"source_id\":\"ab-test_337\",\"detail\":\"A/B test isolating the added opening caption line.\"},{\"source_id\":\"ad_149\",\"detail\":\"Inspected creative ad_149 showing opening hook copy.\"}]",
+  "rationale": "Ad 149 is funded in scope_144 with the full $140 budget because it achieved a lower cost per confirmed guide download ($3.37 vs $7.30) while successfully meeting the failed guide delivery rate secondary limit of <=8.0%. The account team can claim that adding the opening hook line improves performance and can repeat this edit across US platform engineering LinkedIn campaigns."
+ },
+ "loop_log": []
+}

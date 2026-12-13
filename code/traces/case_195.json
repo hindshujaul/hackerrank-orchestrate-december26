@@ -1,0 +1,537 @@
+{
+ "case_id": "case_195",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_195"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_195",
+    "scope_1390",
+    "scope_1391"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_505",
+    "ad-limit_506",
+    "ad-limit_507",
+    "ad-limit_508",
+    "ad_127",
+    "ad_128",
+    "scope_1390",
+    "scope_1391"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "delivery_2387",
+    "delivery_2388",
+    "delivery_2389",
+    "outcome-report_5009",
+    "outcome-report_5010",
+    "outcome-report_5011",
+    "outcome-report_5012",
+    "outcome-report_5013",
+    "outcome-report_5014",
+    "scope_1390",
+    "scope_1391",
+    "secondary-report_2398",
+    "secondary-report_2399",
+    "secondary-report_2400"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2387"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5010"
+      ],
+      "label": "Ad 127 - Northeast",
+      "secondary_report_ids": [
+       "secondary-report_2398"
+      ]
+     },
+     {
+      "label": "Ad 128 - Midwest",
+      "secondary_report_ids": [
+       "secondary-report_2399"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5012"
+      ],
+      "delivery_ids": [
+       "delivery_2388"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the video start with an isolated shot of a single Creme Bar flavor? Describe the opening.",
+    "ad_id": "ad_127"
+   },
+   "ms": 4654,
+   "error": null,
+   "result_ids": [
+    "ad_127"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the video start with an isolated shot of a single Creme Bar flavor? Describe the opening.",
+    "ad_id": "ad_128"
+   },
+   "ms": 19529,
+   "error": null,
+   "result_ids": [
+    "ad_128"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_195"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_195",
+    "scope_1390",
+    "scope_1391"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_505",
+    "ad-limit_506",
+    "ad-limit_507",
+    "ad-limit_508",
+    "ad_127",
+    "ad_128",
+    "scope_1390",
+    "scope_1391"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "delivery_2387",
+    "delivery_2388",
+    "delivery_2389",
+    "outcome-report_5009",
+    "outcome-report_5010",
+    "outcome-report_5011",
+    "outcome-report_5012",
+    "outcome-report_5013",
+    "outcome-report_5014",
+    "scope_1390",
+    "scope_1391",
+    "secondary-report_2398",
+    "secondary-report_2399",
+    "secondary-report_2400"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2387"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5010"
+      ],
+      "label": "Ad 127 - Northeast",
+      "secondary_report_ids": [
+       "secondary-report_2398"
+      ]
+     },
+     {
+      "label": "Ad 128 - Midwest",
+      "secondary_report_ids": [
+       "secondary-report_2399"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5012"
+      ],
+      "delivery_ids": [
+       "delivery_2388"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the video start with an isolated shot of a single Creme Bar flavor? Describe the opening.",
+    "ad_id": "ad_127"
+   },
+   "ms": 4654,
+   "error": null,
+   "result_ids": [
+    "ad_127"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the video start with an isolated shot of a single Creme Bar flavor? Describe the opening.",
+    "ad_id": "ad_128"
+   },
+   "ms": 19529,
+   "error": null,
+   "result_ids": [
+    "ad_128"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3382,
+   "output_tokens": 93
+  },
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3383,
+   "output_tokens": 135
+  }
+ ],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 12494,
+   "output": 5104,
+   "cache_read": 2036,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 994.7,
+ "plan": {
+  "comparisons": [
+   {
+    "decision_rule": "Switch if the isolated shot lowers cost per retained order with a featured Creme Bar and the substitution rate stays at or below 10% after the test settles.",
+    "status": "proposed",
+    "held_fixed": [
+     "audience",
+     "placement",
+     "copy",
+     "CTA",
+     "offer"
+    ],
+    "arms": [
+     "isolated first-flavor shot",
+     "lifestyle opening shot"
+    ],
+    "varied": [
+     "opening scene"
+    ]
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Budget $160, objective cost_per_outcome, secondary limit <= 10% substitution rate.",
+    "source_id": "case_195"
+   },
+   {
+    "detail": "Northeast scope cap $160.",
+    "source_id": "scope_1390"
+   },
+   {
+    "detail": "Midwest scope cap $160.",
+    "source_id": "scope_1391"
+   },
+   {
+    "source_id": "outcome-report_5010",
+    "detail": "Ad 127 in Northeast spent $1593.44 for 320 outcomes; cost per outcome $4.98."
+   },
+   {
+    "detail": "Ad 127 substitution rate 7.98% passes 10% limit.",
+    "source_id": "secondary-report_2398"
+   },
+   {
+    "source_id": "ad-limit_506",
+    "detail": "Ad 127 Northeast spend limit $60."
+   },
+   {
+    "source_id": "outcome-report_5014",
+    "detail": "Ad 129 in Northeast spent $1593.44 for 448 outcomes; cost per outcome $3.56."
+   },
+   {
+    "detail": "Ad 129 substitution rate 15.38% fails 10% limit.",
+    "source_id": "secondary-report_2400"
+   },
+   {
+    "source_id": "outcome-report_5012",
+    "detail": "Ad 128 in Midwest spent $1593.44 for 208 outcomes; cost per outcome $7.66."
+   },
+   {
+    "source_id": "secondary-report_2399",
+    "detail": "Ad 128 substitution rate 7.62% passes 10% limit."
+   },
+   {
+    "source_id": "ad-limit_507",
+    "detail": "Ad 128 Midwest spend limit $90."
+   },
+   {
+    "source_id": "ad_128",
+    "detail": "Ad 128 opens with a hand holding a Salted Caramel Creme bar."
+   },
+   {
+    "detail": "Ad 127 opens with a woman holding a bar.",
+    "source_id": "ad_127"
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "proposed_change": "Maintain the isolated shot of the Salted Caramel Creme bar to test against lifestyle openings.",
+    "element": "opening shot",
+    "reference": "00:00.25",
+    "ad_variant_id": "ad_128"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_127",
+    "spend_usd": 1593.44,
+    "qualifying_outcomes": 320,
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "unit": "percent",
+     "limit": 10,
+     "operator": "<=",
+     "status": "confirmed",
+     "meets_limit": true,
+     "value": 7.98
+    },
+    "scope": {
+     "scope_id": "scope_1390"
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 4.98,
+     "status": "confirmed"
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_1390"
+    },
+    "qualifying_outcomes": 448,
+    "primary": {
+     "value": 3.56,
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "spend_usd": 1593.44,
+    "secondary": {
+     "meets_limit": false,
+     "name": "featured_bar_substitution_rate",
+     "unit": "percent",
+     "value": 15.38,
+     "status": "confirmed",
+     "limit": 10,
+     "operator": "<="
+    },
+    "ad_variant_id": "ad_129"
+   },
+   {
+    "ad_variant_id": "ad_128",
+    "spend_usd": 1593.44,
+    "scope": {
+     "scope_id": "scope_1391"
+    },
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 7.66
+    },
+    "qualifying_outcomes": 208,
+    "secondary": {
+     "value": 7.62,
+     "limit": 10,
+     "name": "featured_bar_substitution_rate",
+     "unit": "percent",
+     "operator": "<=",
+     "status": "confirmed",
+     "meets_limit": true
+    }
+   }
+  ],
+  "rationale": "In the Northeast, ad_127 is funded at its $60 limit while ad_129 is rejected for exceeding the substitution rate limit. In the Midwest, ad_128 is funded at its $90 limit. The proposed creative test does not affect today's spend and compares the isolated flavor shot (ad_128) against a lifestyle opening (ad_127).",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope_id": "scope_1390",
+    "allocation_usd": 60.0
+   },
+   {
+    "ad_variant_id": "ad_128",
+    "scope_id": "scope_1391",
+    "allocation_usd": 90.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_195",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1390\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_1391\"},\"allocation_usd\":90}]",
+  "unallocated_budget_usd": "10",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"spend_usd\":1593.44,\"qualifying_outcomes\":320,\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"limit\":10,\"operator\":\"<=\",\"status\":\"confirmed\",\"meets_limit\":true,\"value\":7.98},\"scope\":{\"scope_id\":\"scope_1390\"},\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.98,\"status\":\"confirmed\"}},{\"scope\":{\"scope_id\":\"scope_1390\"},\"qualifying_outcomes\":448,\"primary\":{\"value\":3.56,\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\"},\"spend_usd\":1593.44,\"secondary\":{\"meets_limit\":false,\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"value\":15.38,\"status\":\"confirmed\",\"limit\":10,\"operator\":\"<=\"},\"ad_variant_id\":\"ad_129\"},{\"ad_variant_id\":\"ad_128\",\"spend_usd\":1593.44,\"scope\":{\"scope_id\":\"scope_1391\"},\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.66},\"qualifying_outcomes\":208,\"secondary\":{\"value\":7.62,\"limit\":10,\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"operator\":\"<=\",\"status\":\"confirmed\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Maintain the isolated shot of the Salted Caramel Creme bar to test against lifestyle openings.\",\"element\":\"opening shot\",\"reference\":\"00:00.25\",\"ad_variant_id\":\"ad_128\"}]",
+  "comparisons_json": "[{\"decision_rule\":\"Switch if the isolated shot lowers cost per retained order with a featured Creme Bar and the substitution rate stays at or below 10% after the test settles.\",\"status\":\"proposed\",\"held_fixed\":[\"audience\",\"placement\",\"copy\",\"CTA\",\"offer\"],\"arms\":[\"isolated first-flavor shot\",\"lifestyle opening shot\"],\"varied\":[\"opening scene\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Budget $160, objective cost_per_outcome, secondary limit <= 10% substitution rate.\",\"source_id\":\"case_195\"},{\"detail\":\"Northeast scope cap $160.\",\"source_id\":\"scope_1390\"},{\"detail\":\"Midwest scope cap $160.\",\"source_id\":\"scope_1391\"},{\"source_id\":\"outcome-report_5010\",\"detail\":\"Ad 127 in Northeast spent $1593.44 for 320 outcomes; cost per outcome $4.98.\"},{\"detail\":\"Ad 127 substitution rate 7.98% passes 10% limit.\",\"source_id\":\"secondary-report_2398\"},{\"source_id\":\"ad-limit_506\",\"detail\":\"Ad 127 Northeast spend limit $60.\"},{\"source_id\":\"outcome-report_5014\",\"detail\":\"Ad 129 in Northeast spent $1593.44 for 448 outcomes; cost per outcome $3.56.\"},{\"detail\":\"Ad 129 substitution rate 15.38% fails 10% limit.\",\"source_id\":\"secondary-report_2400\"},{\"source_id\":\"outcome-report_5012\",\"detail\":\"Ad 128 in Midwest spent $1593.44 for 208 outcomes; cost per outcome $7.66.\"},{\"source_id\":\"secondary-report_2399\",\"detail\":\"Ad 128 substitution rate 7.62% passes 10% limit.\"},{\"source_id\":\"ad-limit_507\",\"detail\":\"Ad 128 Midwest spend limit $90.\"},{\"source_id\":\"ad_128\",\"detail\":\"Ad 128 opens with a hand holding a Salted Caramel Creme bar.\"},{\"detail\":\"Ad 127 opens with a woman holding a bar.\",\"source_id\":\"ad_127\"}]",
+  "rationale": "In the Northeast, ad_127 is funded at its $60 limit while ad_129 is rejected for exceeding the substitution rate limit. In the Midwest, ad_128 is funded at its $90 limit. The proposed creative test does not affect today's spend and compares the isolated flavor shot (ad_128) against a lifestyle opening (ad_127)."
+ },
+ "loop_log": []
+}

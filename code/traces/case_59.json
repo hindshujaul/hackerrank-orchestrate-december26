@@ -1,0 +1,424 @@
+{
+ "case_id": "case_59",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "case_59"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "campaign_briefs/chagee.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_59",
+    "scope_340",
+    "scope_341"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_737",
+    "ad-limit_739",
+    "ad_101",
+    "ad_102",
+    "scope_340"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "delivery_831",
+    "delivery_832",
+    "delivery_833",
+    "outcome-report_1665",
+    "outcome-report_1666",
+    "outcome-report_1667",
+    "outcome-report_1668",
+    "outcome-report_1670",
+    "outcome-report_1671",
+    "scope_340",
+    "scope_341",
+    "secondary-report_900",
+    "secondary-report_901",
+    "secondary-report_902"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_101_historical",
+      "outcome_report_ids": [
+       "outcome-report_1668"
+      ],
+      "delivery_ids": [
+       "delivery_832"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_901"
+      ]
+     },
+     {
+      "label": "ad_102_historical",
+      "delivery_ids": [
+       "delivery_831"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_900"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1666"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "decision_metrics for ad_101 in scope_340: spend_usd 135 but its 1 visible deliveries spent 1024.2; decision_metrics for ad_102 in scope_340: spend_usd 135 but its 1 visible deliveries spent 1024.2",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "case_59"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "campaign_briefs/chagee.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_59",
+    "scope_340",
+    "scope_341"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_737",
+    "ad-limit_739",
+    "ad_101",
+    "ad_102",
+    "scope_340"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "delivery_831",
+    "delivery_832",
+    "delivery_833",
+    "outcome-report_1665",
+    "outcome-report_1666",
+    "outcome-report_1667",
+    "outcome-report_1668",
+    "outcome-report_1670",
+    "outcome-report_1671",
+    "scope_340",
+    "scope_341",
+    "secondary-report_900",
+    "secondary-report_901",
+    "secondary-report_902"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_101_historical",
+      "outcome_report_ids": [
+       "outcome-report_1668"
+      ],
+      "delivery_ids": [
+       "delivery_832"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_901"
+      ]
+     },
+     {
+      "label": "ad_102_historical",
+      "delivery_ids": [
+       "delivery_831"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_900"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1666"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "decision_metrics for ad_101 in scope_340: spend_usd 135 but its 1 visible deliveries spent 1024.2; decision_metrics for ad_102 in scope_340: spend_usd 135 but its 1 visible deliveries spent 1024.2",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 3,
+   "input": 20774,
+   "output": 14803,
+   "cache_read": 2034,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 8114,
+   "output": 682,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 2028.0,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_101",
+    "scope_id": "scope_340",
+    "allocation_usd": 135.0
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "decision_metrics": [
+   {
+    "spend_usd": 1024.2,
+    "qualifying_outcomes": 160,
+    "ad_variant_id": "ad_101",
+    "primary": {
+     "value": 46.65,
+     "name": "net_value",
+     "unit": "USD",
+     "status": "projected"
+    },
+    "secondary": {
+     "operator": "<=",
+     "status": "confirmed",
+     "value": 6.19,
+     "limit": 8,
+     "meets_limit": true,
+     "name": "paid_pickup_cancellation_rate",
+     "unit": "percent"
+    },
+    "scope": {
+     "scope_id": "scope_340"
+    }
+   },
+   {
+    "secondary": {
+     "status": "confirmed",
+     "limit": 8,
+     "operator": "<=",
+     "unit": "percent",
+     "name": "paid_pickup_cancellation_rate",
+     "value": 5.88,
+     "meets_limit": true
+    },
+    "primary": {
+     "value": 26,
+     "status": "projected",
+     "unit": "USD",
+     "name": "net_value"
+    },
+    "ad_variant_id": "ad_102",
+    "spend_usd": 1024.2,
+    "scope": {
+     "scope_id": "scope_340"
+    },
+    "qualifying_outcomes": 220
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Objective is net_value, budget $135, secondary limit 8% cancellation rate.",
+    "source_id": "case_59"
+   },
+   {
+    "detail": "Eligible Los Angeles scope with $135 cap.",
+    "source_id": "scope_340"
+   },
+   {
+    "source_id": "ad-limit_737",
+    "detail": "ad_101 signed contribution is $9.20 per order; $135 reservation."
+   },
+   {
+    "detail": "ad_101 historical outcomes: 160.",
+    "source_id": "outcome-report_1668"
+   },
+   {
+    "source_id": "secondary-report_901",
+    "detail": "ad_101 historical cancellation rate: 6.19%."
+   },
+   {
+    "detail": "ad_102 signed contribution is $6.30 per order; $135 reservation.",
+    "source_id": "ad-limit_739"
+   },
+   {
+    "source_id": "outcome-report_1666",
+    "detail": "ad_102 historical outcomes: 220."
+   },
+   {
+    "source_id": "secondary-report_900",
+    "detail": "ad_102 historical cancellation rate: 5.88%."
+   }
+  ],
+  "rationale": "Ad 101 is the better economic booking, with a projected net value of $46.65 compared to $26.00 for Ad 102. Both ads pass the 8% cancellation rate ceiling based on confirmed historical performance. Ad 101 is funded for the full $135 reservation as it maximizes net value within the budget."
+ },
+ "row": {
+  "case_id": "case_59",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_340\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"spend_usd\":1024.2,\"qualifying_outcomes\":160,\"ad_variant_id\":\"ad_101\",\"primary\":{\"value\":46.65,\"name\":\"net_value\",\"unit\":\"USD\",\"status\":\"projected\"},\"secondary\":{\"operator\":\"<=\",\"status\":\"confirmed\",\"value\":6.19,\"limit\":8,\"meets_limit\":true,\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\"},\"scope\":{\"scope_id\":\"scope_340\"}},{\"secondary\":{\"status\":\"confirmed\",\"limit\":8,\"operator\":\"<=\",\"unit\":\"percent\",\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.88,\"meets_limit\":true},\"primary\":{\"value\":26,\"status\":\"projected\",\"unit\":\"USD\",\"name\":\"net_value\"},\"ad_variant_id\":\"ad_102\",\"spend_usd\":1024.2,\"scope\":{\"scope_id\":\"scope_340\"},\"qualifying_outcomes\":220}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Objective is net_value, budget $135, secondary limit 8% cancellation rate.\",\"source_id\":\"case_59\"},{\"detail\":\"Eligible Los Angeles scope with $135 cap.\",\"source_id\":\"scope_340\"},{\"source_id\":\"ad-limit_737\",\"detail\":\"ad_101 signed contribution is $9.20 per order; $135 reservation.\"},{\"detail\":\"ad_101 historical outcomes: 160.\",\"source_id\":\"outcome-report_1668\"},{\"source_id\":\"secondary-report_901\",\"detail\":\"ad_101 historical cancellation rate: 6.19%.\"},{\"detail\":\"ad_102 signed contribution is $6.30 per order; $135 reservation.\",\"source_id\":\"ad-limit_739\"},{\"source_id\":\"outcome-report_1666\",\"detail\":\"ad_102 historical outcomes: 220.\"},{\"source_id\":\"secondary-report_900\",\"detail\":\"ad_102 historical cancellation rate: 5.88%.\"}]",
+  "rationale": "Ad 101 is the better economic booking, with a projected net value of $46.65 compared to $26.00 for Ad 102. Both ads pass the 8% cancellation rate ceiling based on confirmed historical performance. Ad 101 is funded for the full $135 reservation as it maximizes net value within the budget."
+ },
+ "loop_log": [
+  {
+   "turn": 2,
+   "stop": "no_tool_call"
+  }
+ ]
+}

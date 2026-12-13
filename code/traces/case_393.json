@@ -1,0 +1,449 @@
+{
+ "case_id": "case_393",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "case_393"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "campaign_briefs/ikea.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_393",
+    "scope_129",
+    "scope_130"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_05",
+    "ad_144",
+    "delivery_526",
+    "delivery_527",
+    "delivery_528",
+    "outcome-report_1107",
+    "outcome-report_1108",
+    "outcome-report_1109",
+    "outcome-report_1110",
+    "outcome-report_1111",
+    "outcome-report_1112",
+    "scope_129",
+    "scope_130",
+    "secondary-report_615",
+    "secondary-report_616",
+    "secondary-report_617"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_393",
+    "arm_01",
+    "arm_02",
+    "delivery_526",
+    "delivery_527"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1108"
+      ],
+      "delivery_ids": [
+       "delivery_526"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_615"
+      ],
+      "label": "ad_01_scope_129",
+      "value_per_outcome_usd": 464.45
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1110"
+      ],
+      "value_per_outcome_usd": 464.45,
+      "label": "ad_144_scope_129",
+      "delivery_ids": [
+       "delivery_527"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_616"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty; comparisons[0].arms must list the recorded arm ids of ab-test_393 exactly (arm_01, arm_02), not [\"ad_01 (control)\", \"ad_144 (treatment)\"]",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "case_393"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "campaign_briefs/ikea.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_393",
+    "scope_129",
+    "scope_130"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_05",
+    "ad_144",
+    "delivery_526",
+    "delivery_527",
+    "delivery_528",
+    "outcome-report_1107",
+    "outcome-report_1108",
+    "outcome-report_1109",
+    "outcome-report_1110",
+    "outcome-report_1111",
+    "outcome-report_1112",
+    "scope_129",
+    "scope_130",
+    "secondary-report_615",
+    "secondary-report_616",
+    "secondary-report_617"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_393",
+    "arm_01",
+    "arm_02",
+    "delivery_526",
+    "delivery_527"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1108"
+      ],
+      "delivery_ids": [
+       "delivery_526"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_615"
+      ],
+      "label": "ad_01_scope_129",
+      "value_per_outcome_usd": 464.45
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1110"
+      ],
+      "value_per_outcome_usd": 464.45,
+      "label": "ad_144_scope_129",
+      "delivery_ids": [
+       "delivery_527"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_616"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty; comparisons[0].arms must list the recorded arm ids of ab-test_393 exactly (arm_01, arm_02), not [\"ad_01 (control)\", \"ad_144 (treatment)\"]",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 6542,
+   "output": 1283,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 11551,
+   "output": 2297,
+   "cache_read": 6092,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 63.0,
+ "plan": {
+  "comparisons": [
+   {
+    "varied": [
+     "opening line added to ad copy",
+     "CTA changed from Learn More to See Details"
+    ],
+    "comparison_id": "ab-test_393",
+    "decision_rule": "Fund the variant with the lowest cost per confirmed eligible kit request that meets the rejection rate limit.",
+    "finding": "Ad 144 achieved a lower cost per outcome ($3.57 vs $7.74) and passed the secondary limit (10.89% <= 12%). However, because the test varied both the copy opening and the CTA simultaneously, a single creative edit cannot be isolated.",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "held_fixed": [
+     "audience",
+     "platform and placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "total arm spend"
+    ],
+    "status": "analyzed"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_129"
+    },
+    "primary": {
+     "status": "confirmed",
+     "value": 7.74,
+     "unit": "USD",
+     "name": "cost_per_outcome"
+    },
+    "qualifying_outcomes": 60,
+    "secondary": {
+     "unit": "percent",
+     "limit": 12,
+     "meets_limit": true,
+     "value": 10.71,
+     "operator": "<=",
+     "status": "confirmed",
+     "name": "kit_eligibility_rejection_rate"
+    },
+    "ad_variant_id": "ad_01",
+    "spend_usd": 464.45
+   },
+   {
+    "spend_usd": 464.45,
+    "ad_variant_id": "ad_144",
+    "qualifying_outcomes": 130,
+    "scope": {
+     "scope_id": "scope_129"
+    },
+    "secondary": {
+     "value": 10.89,
+     "status": "confirmed",
+     "name": "kit_eligibility_rejection_rate",
+     "operator": "<=",
+     "unit": "percent",
+     "meets_limit": true,
+     "limit": 12
+    },
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 3.57
+    }
+   }
+  ],
+  "rationale": "Ad 144 outperformed ad 01 with a lower cost per confirmed eligible kit request ($3.57 vs $7.74) while meeting the rejection rate limit of <= 12% (10.89%). We allocate the full $120 budget to ad_144 in scope_129. Although performance improved, test ab-test_393 varied both the copy opening and CTA simultaneously, so we cannot claim credit for a single isolated creative edit without further testing.",
+  "creative_recommendations": [
+   {
+    "reference": null,
+    "ad_variant_id": "ad_144",
+    "element": "ad copy opening and CTA",
+    "proposed_change": "Repeat the combined copy opening and See Details CTA in eligible scopes where applicable. To isolate a single edit, run a component test."
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Case request 393 with objective cost_per_outcome and budget 120 USD.",
+    "source_id": "case_393"
+   },
+   {
+    "source_id": "scope_129",
+    "detail": "Scope 129 in NYC with max spend 120.0 USD is eligible."
+   },
+   {
+    "source_id": "scope_130",
+    "detail": "Scope 130 in Chicago is ineligible."
+   },
+   {
+    "detail": "Delivery 526 and ad 01 outcome report 1108 and secondary report 615.",
+    "source_id": "outcome-report_1108"
+   },
+   {
+    "source_id": "outcome-report_1110",
+    "detail": "Delivery 527 and ad 144 outcome report 1110 and secondary report 616."
+   },
+   {
+    "detail": "AB test 393 comparing arm_01 and arm_02 with multiple changes.",
+    "source_id": "ab-test_393"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_144",
+    "scope_id": "scope_129",
+    "allocation_usd": 120.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_393",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_144\",\"scope\":{\"scope_id\":\"scope_129\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_129\"},\"primary\":{\"status\":\"confirmed\",\"value\":7.74,\"unit\":\"USD\",\"name\":\"cost_per_outcome\"},\"qualifying_outcomes\":60,\"secondary\":{\"unit\":\"percent\",\"limit\":12,\"meets_limit\":true,\"value\":10.71,\"operator\":\"<=\",\"status\":\"confirmed\",\"name\":\"kit_eligibility_rejection_rate\"},\"ad_variant_id\":\"ad_01\",\"spend_usd\":464.45},{\"spend_usd\":464.45,\"ad_variant_id\":\"ad_144\",\"qualifying_outcomes\":130,\"scope\":{\"scope_id\":\"scope_129\"},\"secondary\":{\"value\":10.89,\"status\":\"confirmed\",\"name\":\"kit_eligibility_rejection_rate\",\"operator\":\"<=\",\"unit\":\"percent\",\"meets_limit\":true,\"limit\":12},\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.57}}]",
+  "creative_recommendations_json": "[{\"reference\":null,\"ad_variant_id\":\"ad_144\",\"element\":\"ad copy opening and CTA\",\"proposed_change\":\"Repeat the combined copy opening and See Details CTA in eligible scopes where applicable. To isolate a single edit, run a component test.\"}]",
+  "comparisons_json": "[{\"varied\":[\"opening line added to ad copy\",\"CTA changed from Learn More to See Details\"],\"comparison_id\":\"ab-test_393\",\"decision_rule\":\"Fund the variant with the lowest cost per confirmed eligible kit request that meets the rejection rate limit.\",\"finding\":\"Ad 144 achieved a lower cost per outcome ($3.57 vs $7.74) and passed the secondary limit (10.89% <= 12%). However, because the test varied both the copy opening and the CTA simultaneously, a single creative edit cannot be isolated.\",\"arms\":[\"arm_01\",\"arm_02\"],\"held_fixed\":[\"audience\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"total arm spend\"],\"status\":\"analyzed\"}]",
+  "evidence_refs_json": "[{\"detail\":\"Case request 393 with objective cost_per_outcome and budget 120 USD.\",\"source_id\":\"case_393\"},{\"source_id\":\"scope_129\",\"detail\":\"Scope 129 in NYC with max spend 120.0 USD is eligible.\"},{\"source_id\":\"scope_130\",\"detail\":\"Scope 130 in Chicago is ineligible.\"},{\"detail\":\"Delivery 526 and ad 01 outcome report 1108 and secondary report 615.\",\"source_id\":\"outcome-report_1108\"},{\"source_id\":\"outcome-report_1110\",\"detail\":\"Delivery 527 and ad 144 outcome report 1110 and secondary report 616.\"},{\"detail\":\"AB test 393 comparing arm_01 and arm_02 with multiple changes.\",\"source_id\":\"ab-test_393\"}]",
+  "rationale": "Ad 144 outperformed ad 01 with a lower cost per confirmed eligible kit request ($3.57 vs $7.74) while meeting the rejection rate limit of <= 12% (10.89%). We allocate the full $120 budget to ad_144 in scope_129. Although performance improved, test ab-test_393 varied both the copy opening and CTA simultaneously, so we cannot claim credit for a single isolated creative edit without further testing."
+ },
+ "loop_log": []
+}

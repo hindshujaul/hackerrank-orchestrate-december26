@@ -1,0 +1,550 @@
+{
+ "case_id": "case_588",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "case_588"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "campaign_briefs/nike.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_588",
+    "scope_1353",
+    "scope_1354"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_929",
+    "ad-limit_931",
+    "ad-limit_933",
+    "ad-limit_934",
+    "ad_218",
+    "ad_219",
+    "scope_1353"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "delivery_2336",
+    "delivery_2337",
+    "delivery_2338",
+    "outcome-report_4905",
+    "outcome-report_4906",
+    "outcome-report_4907",
+    "outcome-report_4908",
+    "outcome-report_4909",
+    "outcome-report_4910",
+    "outcome-report_5272",
+    "outcome-report_5273",
+    "scope_1353",
+    "scope_1354",
+    "secondary-report_2350",
+    "secondary-report_2351",
+    "secondary-report_2352"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_588",
+    "arm_01",
+    "arm_02",
+    "delivery_2336",
+    "delivery_2337"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What color is the Nike Air Monarch IV shoe in this image? Does it have a light upper and a contrasting Swoosh?",
+    "ad_id": "ad_218"
+   },
+   "ms": 3495,
+   "error": null,
+   "result_ids": [
+    "ad_218"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_219",
+    "question": "What color is the Nike Air Monarch IV shoe in this image? Does it have a light upper and a contrasting Swoosh?"
+   },
+   "ms": 2877,
+   "error": null,
+   "result_ids": [
+    "ad_219"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5272"
+      ],
+      "label": "ad_219",
+      "delivery_ids": [
+       "delivery_2336"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2350"
+      ]
+     },
+     {
+      "label": "ad_218",
+      "secondary_report_ids": [
+       "secondary-report_2351"
+      ],
+      "delivery_ids": [
+       "delivery_2337"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5273"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_588): cite one, or make it a 'proposed' test; comparisons[2] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_588): cite one, or make it a 'proposed' test; comparisons[3] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_588): cite one, or make it a 'proposed' test; comparisons[4] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_588): cite one, or make it a 'proposed' test; comparisons[5] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_588): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "case_588"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "campaign_briefs/nike.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_588",
+    "scope_1353",
+    "scope_1354"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_929",
+    "ad-limit_931",
+    "ad-limit_933",
+    "ad-limit_934",
+    "ad_218",
+    "ad_219",
+    "scope_1353"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "delivery_2336",
+    "delivery_2337",
+    "delivery_2338",
+    "outcome-report_4905",
+    "outcome-report_4906",
+    "outcome-report_4907",
+    "outcome-report_4908",
+    "outcome-report_4909",
+    "outcome-report_4910",
+    "outcome-report_5272",
+    "outcome-report_5273",
+    "scope_1353",
+    "scope_1354",
+    "secondary-report_2350",
+    "secondary-report_2351",
+    "secondary-report_2352"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_588",
+    "arm_01",
+    "arm_02",
+    "delivery_2336",
+    "delivery_2337"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What color is the Nike Air Monarch IV shoe in this image? Does it have a light upper and a contrasting Swoosh?",
+    "ad_id": "ad_218"
+   },
+   "ms": 3495,
+   "error": null,
+   "result_ids": [
+    "ad_218"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_219",
+    "question": "What color is the Nike Air Monarch IV shoe in this image? Does it have a light upper and a contrasting Swoosh?"
+   },
+   "ms": 2877,
+   "error": null,
+   "result_ids": [
+    "ad_219"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5272"
+      ],
+      "label": "ad_219",
+      "delivery_ids": [
+       "delivery_2336"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2350"
+      ]
+     },
+     {
+      "label": "ad_218",
+      "secondary_report_ids": [
+       "secondary-report_2351"
+      ],
+      "delivery_ids": [
+       "delivery_2337"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5273"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_588): cite one, or make it a 'proposed' test; comparisons[2] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_588): cite one, or make it a 'proposed' test; comparisons[3] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_588): cite one, or make it a 'proposed' test; comparisons[4] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_588): cite one, or make it a 'proposed' test; comparisons[5] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_588): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 404,
+   "output_tokens": 65
+  },
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 404,
+   "output_tokens": 52
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 11254,
+   "output": 14143,
+   "cache_read": 4070,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 9619,
+   "output": 1882,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 3704.9,
+ "plan": {
+  "evidence_refs": [
+   {
+    "source_id": "case_588",
+    "detail": "Objective: cost_per_outcome. Budget: $125.0. Cutoff: 2026-09-25."
+   },
+   {
+    "detail": "Scope 1353 (California) cap is $125.0.",
+    "source_id": "scope_1353"
+   },
+   {
+    "detail": "The black SKU placement is reserved for the all-black shoe shown in the image; white SKU cannot be used.",
+    "source_id": "ad-limit_934"
+   },
+   {
+    "detail": "Ad 218 (black shoe) had 69 outcomes and a 7.14% return rate.",
+    "source_id": "outcome-report_5273"
+   },
+   {
+    "detail": "Ad 218 (black shoe) return rate: 7.14%.",
+    "source_id": "secondary-report_2351"
+   },
+   {
+    "source_id": "outcome-report_5272",
+    "detail": "Ad 219 (white shoe) had 93 outcomes and a 7.02% return rate."
+   },
+   {
+    "source_id": "secondary-report_2350",
+    "detail": "Ad 219 (white shoe) return rate: 7.02%."
+   },
+   {
+    "source_id": "ab-test_588",
+    "detail": "Analysis of Arm 01 (ad_218) vs Arm 02 (ad_219)."
+   }
+  ],
+  "rationale": "The black shoe (ad_218) is the only approved SKU for this placement per the signed trafficking handoff (ad-limit_934). While the white shoe (ad_219) was more efficient in the pilot (ab-test_588), it is ineligible for this booking. Ad 218 passed the secondary return rate limit (7.14% <= 10%) and is funded to the scope cap.",
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_1353"
+    },
+    "primary": {
+     "status": "confirmed",
+     "value": 7.51,
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "spend_usd": 518.14,
+    "qualifying_outcomes": 69,
+    "ad_variant_id": "ad_218",
+    "secondary": {
+     "meets_limit": true,
+     "operator": "<=",
+     "unit": "percent",
+     "name": "eligible_air_monarch_iv_return_rate",
+     "status": "confirmed",
+     "limit": 10,
+     "value": 7.14
+    }
+   },
+   {
+    "spend_usd": 518.14,
+    "secondary": {
+     "limit": 10,
+     "value": 7.02,
+     "meets_limit": true,
+     "operator": "<=",
+     "status": "confirmed",
+     "unit": "percent",
+     "name": "eligible_air_monarch_iv_return_rate"
+    },
+    "scope": {
+     "scope_id": "scope_1353"
+    },
+    "ad_variant_id": "ad_219",
+    "primary": {
+     "status": "confirmed",
+     "value": 5.57,
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "qualifying_outcomes": 93
+   }
+  ],
+  "comparisons": [
+   {
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer",
+     "destination",
+     "CTA"
+    ],
+    "comparison_id": "ab-test_588",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "shoe presentation (black vs white SKU)"
+    ],
+    "status": "analyzed",
+    "finding": "The white shoe (arm_02, ad_219) was more efficient at $5.57 per retained order vs $7.51 for the black shoe (arm_01, ad_218), with both meeting the 10% return rate limit (7.02% and 7.14% respectively)."
+   },
+   {
+    "comparison_id": null,
+    "estimated_cost_usd": 50,
+    "decision_rule": "Switch if the edit lowers cost per retained order and return rate stays at or below 10% after both arms settle.",
+    "held_fixed": [
+     "black shoe image (SKU)",
+     "audience",
+     "placement",
+     "offer",
+     "destination",
+     "CTA"
+    ],
+    "varied": [
+     "ad copy"
+    ],
+    "status": "proposed",
+    "arms": [
+     "current copy",
+     "hard on and off the field copy"
+    ],
+    "fits_budget": false
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_218",
+    "scope_id": "scope_1353",
+    "allocation_usd": 125.0
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "proposed_change": "Change copy to 'Get the gear that goes hard on and off the field. Nike Air Monarch IV' to test higher engagement.",
+    "ad_variant_id": "ad_218",
+    "element": "ad copy"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_588",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_218\",\"scope\":{\"scope_id\":\"scope_1353\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_1353\"},\"primary\":{\"status\":\"confirmed\",\"value\":7.51,\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"spend_usd\":518.14,\"qualifying_outcomes\":69,\"ad_variant_id\":\"ad_218\",\"secondary\":{\"meets_limit\":true,\"operator\":\"<=\",\"unit\":\"percent\",\"name\":\"eligible_air_monarch_iv_return_rate\",\"status\":\"confirmed\",\"limit\":10,\"value\":7.14}},{\"spend_usd\":518.14,\"secondary\":{\"limit\":10,\"value\":7.02,\"meets_limit\":true,\"operator\":\"<=\",\"status\":\"confirmed\",\"unit\":\"percent\",\"name\":\"eligible_air_monarch_iv_return_rate\"},\"scope\":{\"scope_id\":\"scope_1353\"},\"ad_variant_id\":\"ad_219\",\"primary\":{\"status\":\"confirmed\",\"value\":5.57,\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"qualifying_outcomes\":93}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Change copy to 'Get the gear that goes hard on and off the field. Nike Air Monarch IV' to test higher engagement.\",\"ad_variant_id\":\"ad_218\",\"element\":\"ad copy\"}]",
+  "comparisons_json": "[{\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\"],\"comparison_id\":\"ab-test_588\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"shoe presentation (black vs white SKU)\"],\"status\":\"analyzed\",\"finding\":\"The white shoe (arm_02, ad_219) was more efficient at $5.57 per retained order vs $7.51 for the black shoe (arm_01, ad_218), with both meeting the 10% return rate limit (7.02% and 7.14% respectively).\"},{\"comparison_id\":null,\"estimated_cost_usd\":50,\"decision_rule\":\"Switch if the edit lowers cost per retained order and return rate stays at or below 10% after both arms settle.\",\"held_fixed\":[\"black shoe image (SKU)\",\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\"],\"varied\":[\"ad copy\"],\"status\":\"proposed\",\"arms\":[\"current copy\",\"hard on and off the field copy\"],\"fits_budget\":false}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_588\",\"detail\":\"Objective: cost_per_outcome. Budget: $125.0. Cutoff: 2026-09-25.\"},{\"detail\":\"Scope 1353 (California) cap is $125.0.\",\"source_id\":\"scope_1353\"},{\"detail\":\"The black SKU placement is reserved for the all-black shoe shown in the image; white SKU cannot be used.\",\"source_id\":\"ad-limit_934\"},{\"detail\":\"Ad 218 (black shoe) had 69 outcomes and a 7.14% return rate.\",\"source_id\":\"outcome-report_5273\"},{\"detail\":\"Ad 218 (black shoe) return rate: 7.14%.\",\"source_id\":\"secondary-report_2351\"},{\"source_id\":\"outcome-report_5272\",\"detail\":\"Ad 219 (white shoe) had 93 outcomes and a 7.02% return rate.\"},{\"source_id\":\"secondary-report_2350\",\"detail\":\"Ad 219 (white shoe) return rate: 7.02%.\"},{\"source_id\":\"ab-test_588\",\"detail\":\"Analysis of Arm 01 (ad_218) vs Arm 02 (ad_219).\"}]",
+  "rationale": "The black shoe (ad_218) is the only approved SKU for this placement per the signed trafficking handoff (ad-limit_934). While the white shoe (ad_219) was more efficient in the pilot (ab-test_588), it is ineligible for this booking. Ad 218 passed the secondary return rate limit (7.14% <= 10%) and is funded to the scope cap."
+ },
+ "loop_log": []
+}

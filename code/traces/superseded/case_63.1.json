@@ -1,0 +1,435 @@
+{
+ "case_id": "case_63",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 4,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "case_63"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "campaign_briefs/att.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_63",
+    "scope_345",
+    "scope_346"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_707",
+    "ad-limit_708",
+    "ad-limit_709",
+    "ad_28",
+    "ad_29",
+    "scope_345"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 2,
+   "error": null,
+   "result_ids": [
+    "ad_28",
+    "ad_29",
+    "delivery_837",
+    "delivery_838",
+    "delivery_839",
+    "outcome-report_1678",
+    "outcome-report_1679",
+    "outcome-report_1680",
+    "outcome-report_1681",
+    "outcome-report_1682",
+    "outcome-report_1683",
+    "outcome-report_1684",
+    "scope_345",
+    "scope_346",
+    "secondary-report_906",
+    "secondary-report_907",
+    "secondary-report_908"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "Ad 28 Block",
+      "delivery_ids": [
+       "delivery_837"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1682"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_906"
+      ]
+     },
+     {
+      "label": "Ad 29 Block",
+      "outcome_report_ids": [
+       "outcome-report_1681"
+      ],
+      "delivery_ids": [
+       "delivery_838"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_907"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_345",
+      "allocation_usd": 131
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "case_63"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "campaign_briefs/att.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_63",
+    "scope_345",
+    "scope_346"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_707",
+    "ad-limit_708",
+    "ad-limit_709",
+    "ad_28",
+    "ad_29",
+    "scope_345"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 2,
+   "error": null,
+   "result_ids": [
+    "ad_28",
+    "ad_29",
+    "delivery_837",
+    "delivery_838",
+    "delivery_839",
+    "outcome-report_1678",
+    "outcome-report_1679",
+    "outcome-report_1680",
+    "outcome-report_1681",
+    "outcome-report_1682",
+    "outcome-report_1683",
+    "outcome-report_1684",
+    "scope_345",
+    "scope_346",
+    "secondary-report_906",
+    "secondary-report_907",
+    "secondary-report_908"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "Ad 28 Block",
+      "delivery_ids": [
+       "delivery_837"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1682"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_906"
+      ]
+     },
+     {
+      "label": "Ad 29 Block",
+      "outcome_report_ids": [
+       "outcome-report_1681"
+      ],
+      "delivery_ids": [
+       "delivery_838"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_907"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_28",
+      "scope_id": "scope_345",
+      "allocation_usd": 131
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 4,
+   "input": 15379,
+   "output": 12443,
+   "cache_read": 12203,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 609.3,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope_id": "scope_345",
+    "allocation_usd": 131.0
+   }
+  ],
+  "creative_recommendations": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_63",
+    "detail": "Request for maximizing completed four-line households in Dallas–Fort Worth."
+   },
+   {
+    "detail": "Signed indivisible booking for ad_28 in scope_345 at $131.",
+    "source_id": "ad-limit_707"
+   },
+   {
+    "source_id": "ad-limit_709",
+    "detail": "Signed indivisible booking for ad_29 in scope_345 at $62."
+   },
+   {
+    "source_id": "delivery_837",
+    "detail": "Historical spend of $414.16 for ad_28."
+   },
+   {
+    "source_id": "outcome-report_1682",
+    "detail": "48 historical qualifying outcomes for ad_28."
+   },
+   {
+    "source_id": "secondary-report_906",
+    "detail": "7.69% historical transfer failure rate for ad_28."
+   },
+   {
+    "detail": "Historical spend of $414.16 for ad_29.",
+    "source_id": "delivery_838"
+   },
+   {
+    "detail": "64 historical qualifying outcomes for ad_29.",
+    "source_id": "outcome-report_1681"
+   },
+   {
+    "source_id": "secondary-report_907",
+    "detail": "7.46% historical transfer failure rate for ad_29."
+   }
+  ],
+  "comparisons": [],
+  "rationale": "Ad 28 is projected to produce 15 completed four-line households ($131 quoted budget / $414.16 historical spend * 48 outcomes), while Ad 29 is projected to produce 9 ($62 / $414.16 * 64). Both ads meet the transfer failure rate ceiling of 10% based on settled historical data.",
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_28",
+    "secondary": {
+     "operator": "<=",
+     "unit": "percent",
+     "meets_limit": true,
+     "limit": 10,
+     "status": "confirmed",
+     "value": 7.69,
+     "name": "number_transfer_failure_rate"
+    },
+    "primary": {
+     "value": 15,
+     "unit": "count",
+     "name": "max_confirmed_outcomes",
+     "status": "projected"
+    },
+    "scope": {
+     "scope_id": "scope_345"
+    }
+   },
+   {
+    "secondary": {
+     "unit": "percent",
+     "meets_limit": true,
+     "limit": 10,
+     "status": "confirmed",
+     "name": "number_transfer_failure_rate",
+     "value": 7.46,
+     "operator": "<="
+    },
+    "ad_variant_id": "ad_29",
+    "primary": {
+     "value": 9,
+     "unit": "count",
+     "name": "max_confirmed_outcomes",
+     "status": "projected"
+    },
+    "scope": {
+     "scope_id": "scope_345"
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_63",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_345\"},\"allocation_usd\":131}]",
+  "unallocated_budget_usd": "14",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"secondary\":{\"operator\":\"<=\",\"unit\":\"percent\",\"meets_limit\":true,\"limit\":10,\"status\":\"confirmed\",\"value\":7.69,\"name\":\"number_transfer_failure_rate\"},\"primary\":{\"value\":15,\"unit\":\"count\",\"name\":\"max_confirmed_outcomes\",\"status\":\"projected\"},\"scope\":{\"scope_id\":\"scope_345\"}},{\"secondary\":{\"unit\":\"percent\",\"meets_limit\":true,\"limit\":10,\"status\":\"confirmed\",\"name\":\"number_transfer_failure_rate\",\"value\":7.46,\"operator\":\"<=\"},\"ad_variant_id\":\"ad_29\",\"primary\":{\"value\":9,\"unit\":\"count\",\"name\":\"max_confirmed_outcomes\",\"status\":\"projected\"},\"scope\":{\"scope_id\":\"scope_345\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_63\",\"detail\":\"Request for maximizing completed four-line households in Dallas–Fort Worth.\"},{\"detail\":\"Signed indivisible booking for ad_28 in scope_345 at $131.\",\"source_id\":\"ad-limit_707\"},{\"source_id\":\"ad-limit_709\",\"detail\":\"Signed indivisible booking for ad_29 in scope_345 at $62.\"},{\"source_id\":\"delivery_837\",\"detail\":\"Historical spend of $414.16 for ad_28.\"},{\"source_id\":\"outcome-report_1682\",\"detail\":\"48 historical qualifying outcomes for ad_28.\"},{\"source_id\":\"secondary-report_906\",\"detail\":\"7.69% historical transfer failure rate for ad_28.\"},{\"detail\":\"Historical spend of $414.16 for ad_29.\",\"source_id\":\"delivery_838\"},{\"detail\":\"64 historical qualifying outcomes for ad_29.\",\"source_id\":\"outcome-report_1681\"},{\"source_id\":\"secondary-report_907\",\"detail\":\"7.46% historical transfer failure rate for ad_29.\"}]",
+  "rationale": "Ad 28 is projected to produce 15 completed four-line households ($131 quoted budget / $414.16 historical spend * 48 outcomes), while Ad 29 is projected to produce 9 ($62 / $414.16 * 64). Both ads meet the transfer failure rate ceiling of 10% based on settled historical data."
+ },
+ "loop_log": [
+  {
+   "turn": 3,
+   "stop": "no_tool_call"
+  }
+ ]
+}

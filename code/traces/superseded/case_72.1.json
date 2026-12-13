@@ -1,0 +1,593 @@
+{
+ "case_id": "case_72",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 4,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_72"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 52,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_72",
+    "scope_1097",
+    "scope_1098"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 17,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 2,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 86,
+   "error": null,
+   "result_ids": [
+    "ad_85",
+    "ad_86",
+    "delivery_1981",
+    "delivery_1982",
+    "delivery_1983",
+    "outcome-report_4162",
+    "outcome-report_4163",
+    "outcome-report_4164",
+    "outcome-report_4165",
+    "outcome-report_4166",
+    "outcome-report_4167",
+    "outcome-report_4168",
+    "scope_1097",
+    "scope_1098",
+    "secondary-report_2047",
+    "secondary-report_2048",
+    "secondary-report_2049"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 5,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2047"
+      ],
+      "delivery_ids": [
+       "delivery_1981"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4163"
+      ],
+      "label": "ad_85 in scope_1097"
+     },
+     {
+      "delivery_ids": [
+       "delivery_1982"
+      ],
+      "label": "ad_86 in scope_1097",
+      "secondary_report_ids": [
+       "secondary-report_2048"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4165"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_88",
+    "ad_91",
+    "campaign_19",
+    "delivery_1984",
+    "delivery_2187",
+    "delivery_734",
+    "delivery_735",
+    "delivery_736",
+    "delivery_737",
+    "outcome-report_1069",
+    "outcome-report_1070",
+    "outcome-report_1071",
+    "outcome-report_1072",
+    "outcome-report_1073",
+    "outcome-report_1074",
+    "outcome-report_1075",
+    "outcome-report_1076",
+    "outcome-report_4169",
+    "outcome-report_4170",
+    "outcome-report_4594",
+    "outcome-report_4595",
+    "scope_1096",
+    "scope_1242",
+    "scope_271",
+    "scope_272",
+    "scope_273",
+    "scope_274",
+    "secondary-report_596",
+    "secondary-report_597",
+    "secondary-report_598",
+    "secondary-report_599"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_91",
+    "question": "What specific offers and benefits are mentioned in the ad copy?"
+   },
+   "ms": 10758,
+   "error": null,
+   "result_ids": [
+    "ad_91"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What specific offers and benefits are mentioned in the ad copy?",
+    "ad_id": "ad_88"
+   },
+   "ms": 2628,
+   "error": null,
+   "result_ids": [
+    "ad_88"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 120,
+      "ad_id": "ad_85",
+      "scope_id": "scope_1097"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_72"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 52,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_72",
+    "scope_1097",
+    "scope_1098"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 17,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 2,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 86,
+   "error": null,
+   "result_ids": [
+    "ad_85",
+    "ad_86",
+    "delivery_1981",
+    "delivery_1982",
+    "delivery_1983",
+    "outcome-report_4162",
+    "outcome-report_4163",
+    "outcome-report_4164",
+    "outcome-report_4165",
+    "outcome-report_4166",
+    "outcome-report_4167",
+    "outcome-report_4168",
+    "scope_1097",
+    "scope_1098",
+    "secondary-report_2047",
+    "secondary-report_2048",
+    "secondary-report_2049"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 5,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2047"
+      ],
+      "delivery_ids": [
+       "delivery_1981"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4163"
+      ],
+      "label": "ad_85 in scope_1097"
+     },
+     {
+      "delivery_ids": [
+       "delivery_1982"
+      ],
+      "label": "ad_86 in scope_1097",
+      "secondary_report_ids": [
+       "secondary-report_2048"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4165"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_88",
+    "ad_91",
+    "campaign_19",
+    "delivery_1984",
+    "delivery_2187",
+    "delivery_734",
+    "delivery_735",
+    "delivery_736",
+    "delivery_737",
+    "outcome-report_1069",
+    "outcome-report_1070",
+    "outcome-report_1071",
+    "outcome-report_1072",
+    "outcome-report_1073",
+    "outcome-report_1074",
+    "outcome-report_1075",
+    "outcome-report_1076",
+    "outcome-report_4169",
+    "outcome-report_4170",
+    "outcome-report_4594",
+    "outcome-report_4595",
+    "scope_1096",
+    "scope_1242",
+    "scope_271",
+    "scope_272",
+    "scope_273",
+    "scope_274",
+    "secondary-report_596",
+    "secondary-report_597",
+    "secondary-report_598",
+    "secondary-report_599"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_91",
+    "question": "What specific offers and benefits are mentioned in the ad copy?"
+   },
+   "ms": 10758,
+   "error": null,
+   "result_ids": [
+    "ad_91"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What specific offers and benefits are mentioned in the ad copy?",
+    "ad_id": "ad_88"
+   },
+   "ms": 2628,
+   "error": null,
+   "result_ids": [
+    "ad_88"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 120,
+      "ad_id": "ad_85",
+      "scope_id": "scope_1097"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.6-flash",
+   "purpose": "inspect_creative",
+   "input_tokens": 1263,
+   "output_tokens": 97
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1234,
+   "output_tokens": 502
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 16571,
+   "output": 7156,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 11216,
+   "output": 2258,
+   "cache_read": 10166,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 934.7,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope_id": "scope_1097",
+    "allocation_usd": 120.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 5.23
+    },
+    "scope": {
+     "scope_id": "scope_1097"
+    },
+    "ad_variant_id": "ad_85",
+    "secondary": {
+     "limit": 10,
+     "name": "first_order_delivery_failure_rate",
+     "status": "confirmed",
+     "meets_limit": true,
+     "unit": "percent",
+     "operator": "<=",
+     "value": 6.25
+    }
+   },
+   {
+    "ad_variant_id": "ad_86",
+    "scope": {
+     "scope_id": "scope_1097"
+    },
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 6.46
+    },
+    "secondary": {
+     "status": "confirmed",
+     "meets_limit": true,
+     "value": 6.9,
+     "name": "first_order_delivery_failure_rate",
+     "operator": "<=",
+     "unit": "percent",
+     "limit": 10
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "proposed_change": "Include 'Free Delivery' in the ad copy to match successful peer messaging.",
+    "reference": "ad_91",
+    "ad_variant_id": "ad_85",
+    "element": "ad copy"
+   }
+  ],
+  "comparisons": [
+   {
+    "varied": [
+     "ad copy"
+    ],
+    "arms": [
+     "ad_85 (current copy)",
+     "ad_85 with 'Free Delivery' in copy"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer",
+     "platform",
+     "device",
+     "os",
+     "language"
+    ],
+    "decision_rule": "Switch if the edit lowers cost per first paid delivered eligible app order and first order delivery failure rate stays at or below 10%.",
+    "status": "proposed"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_72",
+    "detail": "Case objective and budget parameters"
+   },
+   {
+    "source_id": "scope_1097",
+    "detail": "Eligible scope with $120 cap"
+   },
+   {
+    "source_id": "delivery_1981",
+    "detail": "ad_85 in scope_1097: $5.23 cost per outcome, 6.25% failure rate"
+   },
+   {
+    "detail": "ad_86 in scope_1097: $6.46 cost per outcome, 6.9% failure rate",
+    "source_id": "delivery_1982"
+   },
+   {
+    "source_id": "delivery_1984",
+    "detail": "Meesho engagement interaction rate of 2.51% (7,868 / 312,970)"
+   },
+   {
+    "detail": "Peer ad featuring 'Free Delivery' in copy",
+    "source_id": "ad_91"
+   }
+  ],
+  "rationale": "Meesho's interaction rate of 2.51% (from delivery_1984) can serve as an engagement target. In the eligible scope_1097, ad_85 is the most efficient option with a $5.23 cost per outcome and a 6.25% failure rate (passing the 10% limit); thus, $120 should be allocated to it. I also propose a test adding 'Free Delivery' to the copy, inspired by peer ad_91."
+ },
+ "row": {
+  "case_id": "case_72",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1097\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":5.23},\"scope\":{\"scope_id\":\"scope_1097\"},\"ad_variant_id\":\"ad_85\",\"secondary\":{\"limit\":10,\"name\":\"first_order_delivery_failure_rate\",\"status\":\"confirmed\",\"meets_limit\":true,\"unit\":\"percent\",\"operator\":\"<=\",\"value\":6.25}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1097\"},\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":6.46},\"secondary\":{\"status\":\"confirmed\",\"meets_limit\":true,\"value\":6.9,\"name\":\"first_order_delivery_failure_rate\",\"operator\":\"<=\",\"unit\":\"percent\",\"limit\":10}}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Include 'Free Delivery' in the ad copy to match successful peer messaging.\",\"reference\":\"ad_91\",\"ad_variant_id\":\"ad_85\",\"element\":\"ad copy\"}]",
+  "comparisons_json": "[{\"varied\":[\"ad copy\"],\"arms\":[\"ad_85 (current copy)\",\"ad_85 with 'Free Delivery' in copy\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"platform\",\"device\",\"os\",\"language\"],\"decision_rule\":\"Switch if the edit lowers cost per first paid delivered eligible app order and first order delivery failure rate stays at or below 10%.\",\"status\":\"proposed\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_72\",\"detail\":\"Case objective and budget parameters\"},{\"source_id\":\"scope_1097\",\"detail\":\"Eligible scope with $120 cap\"},{\"source_id\":\"delivery_1981\",\"detail\":\"ad_85 in scope_1097: $5.23 cost per outcome, 6.25% failure rate\"},{\"detail\":\"ad_86 in scope_1097: $6.46 cost per outcome, 6.9% failure rate\",\"source_id\":\"delivery_1982\"},{\"source_id\":\"delivery_1984\",\"detail\":\"Meesho engagement interaction rate of 2.51% (7,868 / 312,970)\"},{\"detail\":\"Peer ad featuring 'Free Delivery' in copy\",\"source_id\":\"ad_91\"}]",
+  "rationale": "Meesho's interaction rate of 2.51% (from delivery_1984) can serve as an engagement target. In the eligible scope_1097, ad_85 is the most efficient option with a $5.23 cost per outcome and a 6.25% failure rate (passing the 10% limit); thus, $120 should be allocated to it. I also propose a test adding 'Free Delivery' to the copy, inspired by peer ad_91."
+ },
+ "loop_log": [
+  {
+   "turn": 3,
+   "stop": "no_tool_call"
+  }
+ ]
+}

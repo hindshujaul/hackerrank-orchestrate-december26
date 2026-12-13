@@ -1,0 +1,426 @@
+{
+ "case_id": "case_436",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "case_436"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "campaign_briefs/red-bull.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_436",
+    "scope_919",
+    "scope_920"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_340",
+    "ad-limit_341",
+    "ad-limit_342",
+    "ad-limit_343",
+    "ad_67",
+    "ad_68",
+    "scope_919",
+    "scope_920"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_67",
+    "ad_68",
+    "delivery_1720",
+    "delivery_1721",
+    "outcome-report_3614",
+    "outcome-report_3615",
+    "outcome-report_3616",
+    "outcome-report_3617",
+    "scope_919",
+    "scope_920",
+    "secondary-report_1789",
+    "secondary-report_1790"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1720"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3615"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1789"
+      ],
+      "value_per_outcome_usd": null,
+      "label": "scope_919_ad_67"
+     },
+     {
+      "value_per_outcome_usd": null,
+      "label": "scope_920_ad_68",
+      "secondary_report_ids": [
+       "secondary-report_1790"
+      ],
+      "delivery_ids": [
+       "delivery_1721"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3617"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_68",
+      "allocation_usd": 72,
+      "scope_id": "scope_920"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "case_436"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "campaign_briefs/red-bull.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_436",
+    "scope_919",
+    "scope_920"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_340",
+    "ad-limit_341",
+    "ad-limit_342",
+    "ad-limit_343",
+    "ad_67",
+    "ad_68",
+    "scope_919",
+    "scope_920"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_67",
+    "ad_68",
+    "delivery_1720",
+    "delivery_1721",
+    "outcome-report_3614",
+    "outcome-report_3615",
+    "outcome-report_3616",
+    "outcome-report_3617",
+    "scope_919",
+    "scope_920",
+    "secondary-report_1789",
+    "secondary-report_1790"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1720"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3615"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1789"
+      ],
+      "value_per_outcome_usd": null,
+      "label": "scope_919_ad_67"
+     },
+     {
+      "value_per_outcome_usd": null,
+      "label": "scope_920_ad_68",
+      "secondary_report_ids": [
+       "secondary-report_1790"
+      ],
+      "delivery_ids": [
+       "delivery_1721"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3617"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_68",
+      "allocation_usd": 72,
+      "scope_id": "scope_920"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 9267,
+   "output": 2696,
+   "cache_read": 4053,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 40.7,
+ "plan": {
+  "creative_recommendations": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_68",
+    "scope_id": "scope_920",
+    "allocation_usd": 72.0
+   }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_436",
+    "detail": "Case ID case_436 objective and budget."
+   },
+   {
+    "source_id": "scope_919",
+    "detail": "Scope 919 eligibility and cap."
+   },
+   {
+    "source_id": "scope_920",
+    "detail": "Scope 920 eligibility."
+   },
+   {
+    "detail": "Outcome report 3615 for ad 67 in scope 919.",
+    "source_id": "outcome-report_3615"
+   },
+   {
+    "detail": "Secondary report 1789 for ad 67 in scope 919.",
+    "source_id": "secondary-report_1789"
+   },
+   {
+    "source_id": "outcome-report_3617",
+    "detail": "Outcome report 3617 for ad 68 in scope 920."
+   },
+   {
+    "source_id": "secondary-report_1790",
+    "detail": "Secondary report 1790 for ad 68 in scope 920."
+   },
+   {
+    "source_id": "ad-limit_341",
+    "detail": "Ad limit 341 setting max spend to 0 for ad 67 in scope 919 at cutoff."
+   },
+   {
+    "detail": "Ad limit 343 setting max spend to 72 for ad 68 in scope 920 at cutoff.",
+    "source_id": "ad-limit_343"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.75,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "spend_usd": 1344.72,
+    "qualifying_outcomes": 234,
+    "ad_variant_id": "ad_67",
+    "secondary": {
+     "unit": "percent",
+     "status": "confirmed",
+     "value": 5.56,
+     "meets_limit": true,
+     "operator": "<=",
+     "limit": 8,
+     "name": "stock_related_cancellation_rate"
+    },
+    "scope": {
+     "scope_id": "scope_919"
+    }
+   },
+   {
+    "qualifying_outcomes": 156,
+    "ad_variant_id": "ad_68",
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 8.62
+    },
+    "secondary": {
+     "status": "confirmed",
+     "name": "stock_related_cancellation_rate",
+     "meets_limit": true,
+     "operator": "<=",
+     "value": 6.35,
+     "unit": "percent",
+     "limit": 8
+    },
+    "spend_usd": 1344.72,
+    "scope": {
+     "scope_id": "scope_920"
+    }
+   }
+  ],
+  "rationale": "We allocate $72.00 to ad_68 in West Midlands (scope_920) meeting the stock-related cancellation rate limit of 8% with a 6.35% rate and $8.62 cost per outcome, bound by ad-limit_343. Greater London (scope_919) receives $0 because ad-limit_341 set max spend to $0 due to local inventory constraints. The remaining $73.00 of the $145.00 budget stays unallocated."
+ },
+ "row": {
+  "case_id": "case_436",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_920\"},\"allocation_usd\":72}]",
+  "unallocated_budget_usd": "73",
+  "decision_metrics_json": "[{\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"spend_usd\":1344.72,\"qualifying_outcomes\":234,\"ad_variant_id\":\"ad_67\",\"secondary\":{\"unit\":\"percent\",\"status\":\"confirmed\",\"value\":5.56,\"meets_limit\":true,\"operator\":\"<=\",\"limit\":8,\"name\":\"stock_related_cancellation_rate\"},\"scope\":{\"scope_id\":\"scope_919\"}},{\"qualifying_outcomes\":156,\"ad_variant_id\":\"ad_68\",\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":8.62},\"secondary\":{\"status\":\"confirmed\",\"name\":\"stock_related_cancellation_rate\",\"meets_limit\":true,\"operator\":\"<=\",\"value\":6.35,\"unit\":\"percent\",\"limit\":8},\"spend_usd\":1344.72,\"scope\":{\"scope_id\":\"scope_920\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_436\",\"detail\":\"Case ID case_436 objective and budget.\"},{\"source_id\":\"scope_919\",\"detail\":\"Scope 919 eligibility and cap.\"},{\"source_id\":\"scope_920\",\"detail\":\"Scope 920 eligibility.\"},{\"detail\":\"Outcome report 3615 for ad 67 in scope 919.\",\"source_id\":\"outcome-report_3615\"},{\"detail\":\"Secondary report 1789 for ad 67 in scope 919.\",\"source_id\":\"secondary-report_1789\"},{\"source_id\":\"outcome-report_3617\",\"detail\":\"Outcome report 3617 for ad 68 in scope 920.\"},{\"source_id\":\"secondary-report_1790\",\"detail\":\"Secondary report 1790 for ad 68 in scope 920.\"},{\"source_id\":\"ad-limit_341\",\"detail\":\"Ad limit 341 setting max spend to 0 for ad 67 in scope 919 at cutoff.\"},{\"detail\":\"Ad limit 343 setting max spend to 72 for ad 68 in scope 920 at cutoff.\",\"source_id\":\"ad-limit_343\"}]",
+  "rationale": "We allocate $72.00 to ad_68 in West Midlands (scope_920) meeting the stock-related cancellation rate limit of 8% with a 6.35% rate and $8.62 cost per outcome, bound by ad-limit_343. Greater London (scope_919) receives $0 because ad-limit_341 set max spend to $0 due to local inventory constraints. The remaining $73.00 of the $145.00 budget stays unallocated."
+ },
+ "loop_log": []
+}

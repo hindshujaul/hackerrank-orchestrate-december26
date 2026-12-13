@@ -1,0 +1,440 @@
+{
+ "case_id": "case_499",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 4,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "case_499"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "campaign_briefs/samsung.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_499",
+    "scope_970",
+    "scope_971"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_392",
+    "ad-limit_393",
+    "ad-limit_394",
+    "ad-limit_395",
+    "ad_41",
+    "ad_42",
+    "scope_970",
+    "scope_971"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_41",
+    "ad_42",
+    "delivery_1792",
+    "delivery_1793",
+    "outcome-report_3764",
+    "outcome-report_3765",
+    "outcome-report_3766",
+    "outcome-report_3767",
+    "scope_970",
+    "scope_971",
+    "secondary-report_1861",
+    "secondary-report_1862"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_41_scope_970",
+      "outcome_report_ids": [
+       "outcome-report_3765"
+      ],
+      "delivery_ids": [
+       "delivery_1792"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1861"
+      ]
+     },
+     {
+      "label": "ad_42_scope_971",
+      "delivery_ids": [
+       "delivery_1793"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3767"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1862"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_970",
+      "ad_id": "ad_41",
+      "allocation_usd": 160
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "case_499"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "campaign_briefs/samsung.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_499",
+    "scope_970",
+    "scope_971"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_392",
+    "ad-limit_393",
+    "ad-limit_394",
+    "ad-limit_395",
+    "ad_41",
+    "ad_42",
+    "scope_970",
+    "scope_971"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_41",
+    "ad_42",
+    "delivery_1792",
+    "delivery_1793",
+    "outcome-report_3764",
+    "outcome-report_3765",
+    "outcome-report_3766",
+    "outcome-report_3767",
+    "scope_970",
+    "scope_971",
+    "secondary-report_1861",
+    "secondary-report_1862"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_41_scope_970",
+      "outcome_report_ids": [
+       "outcome-report_3765"
+      ],
+      "delivery_ids": [
+       "delivery_1792"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1861"
+      ]
+     },
+     {
+      "label": "ad_42_scope_971",
+      "delivery_ids": [
+       "delivery_1793"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3767"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1862"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_970",
+      "ad_id": "ad_41",
+      "allocation_usd": 160
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 4704,
+   "output": 4539,
+   "cache_read": 8139,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 10377,
+   "output": 4682,
+   "cache_read": 4066,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 536.9,
+ "plan": {
+  "evidence_refs": [
+   {
+    "source_id": "case_499",
+    "detail": "Budget of $160.00 for additional spend."
+   },
+   {
+    "detail": "Scope cap of $160.00.",
+    "source_id": "scope_970"
+   },
+   {
+    "detail": "Scope cap not specified.",
+    "source_id": "scope_971"
+   },
+   {
+    "source_id": "outcome-report_3765",
+    "detail": "ad_41 in scope_970 had 273 retained orders."
+   },
+   {
+    "detail": "ad_41 in scope_970 return rate was 7.94%.",
+    "source_id": "secondary-report_1861"
+   },
+   {
+    "detail": "ad_41 in scope_970 has a spend limit of $160.00.",
+    "source_id": "ad-limit_393"
+   },
+   {
+    "detail": "ad_42 in scope_971 had 195 retained orders.",
+    "source_id": "outcome-report_3767"
+   },
+   {
+    "detail": "ad_42 in scope_971 return rate was 4.88%.",
+    "source_id": "secondary-report_1862"
+   },
+   {
+    "detail": "ad_42 in scope_971 has a spend limit of $80.00.",
+    "source_id": "ad-limit_395"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope_id": "scope_970",
+    "allocation_usd": 160.0
+   }
+  ],
+  "creative_recommendations": [],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "name": "eligible_fold8_return_rate",
+     "meets_limit": true,
+     "unit": "percent",
+     "operator": "<=",
+     "value": 7.94,
+     "limit": 10,
+     "status": "confirmed"
+    },
+    "spend_usd": 1212.64,
+    "ad_variant_id": "ad_41",
+    "qualifying_outcomes": 273,
+    "primary": {
+     "value": 4.44,
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_970"
+    }
+   },
+   {
+    "ad_variant_id": "ad_42",
+    "scope": {
+     "scope_id": "scope_971"
+    },
+    "qualifying_outcomes": 195,
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 6.22,
+     "name": "cost_per_outcome"
+    },
+    "spend_usd": 1212.64,
+    "secondary": {
+     "operator": "<=",
+     "value": 4.88,
+     "limit": 10,
+     "name": "eligible_fold8_return_rate",
+     "unit": "percent",
+     "meets_limit": true,
+     "status": "confirmed"
+    }
+   }
+  ],
+  "comparisons": [],
+  "rationale": "We can use the full $160.00 budget for ad_41 in scope_970, as it has the lowest cost per outcome ($4.44) and its 7.94% return rate is below the 10% limit. ad_42 in scope_971 also passes the return rate limit (4.88%) but is more expensive ($6.22) and the budget is exhausted by the better performing ad."
+ },
+ "row": {
+  "case_id": "case_499",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_970\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"meets_limit\":true,\"unit\":\"percent\",\"operator\":\"<=\",\"value\":7.94,\"limit\":10,\"status\":\"confirmed\"},\"spend_usd\":1212.64,\"ad_variant_id\":\"ad_41\",\"qualifying_outcomes\":273,\"primary\":{\"value\":4.44,\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_970\"}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_971\"},\"qualifying_outcomes\":195,\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":6.22,\"name\":\"cost_per_outcome\"},\"spend_usd\":1212.64,\"secondary\":{\"operator\":\"<=\",\"value\":4.88,\"limit\":10,\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"meets_limit\":true,\"status\":\"confirmed\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_499\",\"detail\":\"Budget of $160.00 for additional spend.\"},{\"detail\":\"Scope cap of $160.00.\",\"source_id\":\"scope_970\"},{\"detail\":\"Scope cap not specified.\",\"source_id\":\"scope_971\"},{\"source_id\":\"outcome-report_3765\",\"detail\":\"ad_41 in scope_970 had 273 retained orders.\"},{\"detail\":\"ad_41 in scope_970 return rate was 7.94%.\",\"source_id\":\"secondary-report_1861\"},{\"detail\":\"ad_41 in scope_970 has a spend limit of $160.00.\",\"source_id\":\"ad-limit_393\"},{\"detail\":\"ad_42 in scope_971 had 195 retained orders.\",\"source_id\":\"outcome-report_3767\"},{\"detail\":\"ad_42 in scope_971 return rate was 4.88%.\",\"source_id\":\"secondary-report_1862\"},{\"detail\":\"ad_42 in scope_971 has a spend limit of $80.00.\",\"source_id\":\"ad-limit_395\"}]",
+  "rationale": "We can use the full $160.00 budget for ad_41 in scope_970, as it has the lowest cost per outcome ($4.44) and its 7.94% return rate is below the 10% limit. ad_42 in scope_971 also passes the return rate limit (4.88%) but is more expensive ($6.22) and the budget is exhausted by the better performing ad."
+ },
+ "loop_log": [
+  {
+   "turn": 3,
+   "stop": "no_tool_call"
+  }
+ ]
+}

@@ -1,0 +1,390 @@
+{
+ "case_id": "case_83",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_83"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_83",
+    "scope_356",
+    "scope_357"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_76",
+    "ad_76",
+    "scope_356"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_75",
+    "ad_76",
+    "delivery_855",
+    "delivery_856",
+    "delivery_857",
+    "outcome-report_1721",
+    "outcome-report_1722",
+    "outcome-report_1723",
+    "outcome-report_1724",
+    "outcome-report_1726",
+    "outcome-report_1727",
+    "outcome-report_1728",
+    "scope_356",
+    "scope_357",
+    "secondary-report_924",
+    "secondary-report_925",
+    "secondary-report_926"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_856"
+      ],
+      "label": "ad_76_scope_356",
+      "secondary_report_ids": [
+       "secondary-report_925"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1723"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_855"
+      ],
+      "label": "ad_75_scope_356",
+      "outcome_report_ids": [
+       "outcome-report_1724"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_924"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_83"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_83",
+    "scope_356",
+    "scope_357"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_76",
+    "ad_76",
+    "scope_356"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_75",
+    "ad_76",
+    "delivery_855",
+    "delivery_856",
+    "delivery_857",
+    "outcome-report_1721",
+    "outcome-report_1722",
+    "outcome-report_1723",
+    "outcome-report_1724",
+    "outcome-report_1726",
+    "outcome-report_1727",
+    "outcome-report_1728",
+    "scope_356",
+    "scope_357",
+    "secondary-report_924",
+    "secondary-report_925",
+    "secondary-report_926"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_856"
+      ],
+      "label": "ad_76_scope_356",
+      "secondary_report_ids": [
+       "secondary-report_925"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1723"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_855"
+      ],
+      "label": "ad_75_scope_356",
+      "outcome_report_ids": [
+       "outcome-report_1724"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_924"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 10912,
+   "output": 3436,
+   "cache_read": 2036,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 252.4,
+ "plan": {
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "detail": "Budget $155.0, objective cost_per_outcome, secondary dealer_no_show_rate <= 18.0%",
+    "source_id": "case_83"
+   },
+   {
+    "detail": "Scope cap $155.0",
+    "source_id": "scope_356"
+   },
+   {
+    "source_id": "ad-limit_76",
+    "detail": "Ad limit for ad_76 in scope_356: $77.0"
+   },
+   {
+    "detail": "ad_76: 66 outcomes, $11.59 cost per outcome, 15.93% no-show rate (confirmed)",
+    "source_id": "outcome-report_1723"
+   },
+   {
+    "detail": "ad_76 no-show rate evidence: 72/452 (confirmed)",
+    "source_id": "secondary-report_925"
+   },
+   {
+    "source_id": "outcome-report_1724",
+    "detail": "ad_75 outcomes pending until 2026-04-27 (not settled at zero)"
+   },
+   {
+    "source_id": "secondary-report_924",
+    "detail": "ad_75 no-show rate evidence: 19/122 = 15.57% (confirmed)"
+   }
+  ],
+  "creative_recommendations": [],
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 66,
+    "spend_usd": 764.64,
+    "secondary": {
+     "status": "confirmed",
+     "meets_limit": true,
+     "unit": "percent",
+     "value": 15.93,
+     "limit": 18,
+     "operator": "<=",
+     "name": "dealer_no_show_rate"
+    },
+    "ad_variant_id": "ad_76",
+    "primary": {
+     "value": 11.59,
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_356"
+    }
+   },
+   {
+    "primary": {
+     "unit": "USD",
+     "status": "pending",
+     "value": null,
+     "name": "cost_per_outcome"
+    },
+    "ad_variant_id": "ad_75",
+    "spend_usd": 643.86,
+    "qualifying_outcomes": 0,
+    "secondary": {
+     "status": "confirmed",
+     "name": "dealer_no_show_rate",
+     "meets_limit": true,
+     "operator": "<=",
+     "value": 15.57,
+     "limit": 18,
+     "unit": "percent"
+    },
+    "scope": {
+     "scope_id": "scope_356"
+    }
+   }
+  ],
+  "rationale": "Fund ad_76 in scope_356 as it is the only variant with confirmed outcomes meeting the secondary limit. The allocation is limited to $77.0 by a specific ad limit. No follow-up test for ad_75 is recommended as its current cohort count is pending, not settled at zero.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_76",
+    "scope_id": "scope_356",
+    "allocation_usd": 77.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_83",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_356\"},\"allocation_usd\":77}]",
+  "unallocated_budget_usd": "78",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":66,\"spend_usd\":764.64,\"secondary\":{\"status\":\"confirmed\",\"meets_limit\":true,\"unit\":\"percent\",\"value\":15.93,\"limit\":18,\"operator\":\"<=\",\"name\":\"dealer_no_show_rate\"},\"ad_variant_id\":\"ad_76\",\"primary\":{\"value\":11.59,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_356\"}},{\"primary\":{\"unit\":\"USD\",\"status\":\"pending\",\"value\":null,\"name\":\"cost_per_outcome\"},\"ad_variant_id\":\"ad_75\",\"spend_usd\":643.86,\"qualifying_outcomes\":0,\"secondary\":{\"status\":\"confirmed\",\"name\":\"dealer_no_show_rate\",\"meets_limit\":true,\"operator\":\"<=\",\"value\":15.57,\"limit\":18,\"unit\":\"percent\"},\"scope\":{\"scope_id\":\"scope_356\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Budget $155.0, objective cost_per_outcome, secondary dealer_no_show_rate <= 18.0%\",\"source_id\":\"case_83\"},{\"detail\":\"Scope cap $155.0\",\"source_id\":\"scope_356\"},{\"source_id\":\"ad-limit_76\",\"detail\":\"Ad limit for ad_76 in scope_356: $77.0\"},{\"detail\":\"ad_76: 66 outcomes, $11.59 cost per outcome, 15.93% no-show rate (confirmed)\",\"source_id\":\"outcome-report_1723\"},{\"detail\":\"ad_76 no-show rate evidence: 72/452 (confirmed)\",\"source_id\":\"secondary-report_925\"},{\"source_id\":\"outcome-report_1724\",\"detail\":\"ad_75 outcomes pending until 2026-04-27 (not settled at zero)\"},{\"source_id\":\"secondary-report_924\",\"detail\":\"ad_75 no-show rate evidence: 19/122 = 15.57% (confirmed)\"}]",
+  "rationale": "Fund ad_76 in scope_356 as it is the only variant with confirmed outcomes meeting the secondary limit. The allocation is limited to $77.0 by a specific ad limit. No follow-up test for ad_75 is recommended as its current cohort count is pending, not settled at zero."
+ },
+ "loop_log": []
+}

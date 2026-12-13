@@ -1,0 +1,428 @@
+{
+ "case_id": "case_516",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "case_516"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "campaign_briefs/target.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_516",
+    "scope_1325",
+    "scope_1326"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_09",
+    "ad_11",
+    "ad_145",
+    "delivery_2298",
+    "delivery_2299",
+    "delivery_2300",
+    "outcome-report_4826",
+    "outcome-report_4827",
+    "outcome-report_4828",
+    "outcome-report_4829",
+    "outcome-report_4830",
+    "outcome-report_4831",
+    "scope_1325",
+    "scope_1326",
+    "secondary-report_2317",
+    "secondary-report_2318",
+    "secondary-report_2319"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_09_scope_1325",
+      "delivery_ids": [
+       "delivery_2298"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2317"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4827"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_4829"
+      ],
+      "label": "ad_11_scope_1325",
+      "delivery_ids": [
+       "delivery_2299"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2318"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What visual elements are in this ad, and does it look like AirPods Max 2?",
+    "ad_id": "ad_11"
+   },
+   "ms": 12047,
+   "error": null,
+   "result_ids": [
+    "ad_11"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "case_516"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "campaign_briefs/target.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_516",
+    "scope_1325",
+    "scope_1326"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_09",
+    "ad_11",
+    "ad_145",
+    "delivery_2298",
+    "delivery_2299",
+    "delivery_2300",
+    "outcome-report_4826",
+    "outcome-report_4827",
+    "outcome-report_4828",
+    "outcome-report_4829",
+    "outcome-report_4830",
+    "outcome-report_4831",
+    "scope_1325",
+    "scope_1326",
+    "secondary-report_2317",
+    "secondary-report_2318",
+    "secondary-report_2319"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_09_scope_1325",
+      "delivery_ids": [
+       "delivery_2298"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2317"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4827"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_4829"
+      ],
+      "label": "ad_11_scope_1325",
+      "delivery_ids": [
+       "delivery_2299"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2318"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What visual elements are in this ad, and does it look like AirPods Max 2?",
+    "ad_id": "ad_11"
+   },
+   "ms": 12047,
+   "error": null,
+   "result_ids": [
+    "ad_11"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 423,
+   "output_tokens": 220
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 8784,
+   "output": 8527,
+   "cache_read": 4067,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 238.0,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_11",
+    "scope_id": "scope_1325",
+    "allocation_usd": 125.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_4829",
+    "detail": "ad_11 in scope_1325 had 170 net fulfilled featured Apple units."
+   },
+   {
+    "detail": "ad_11 in scope_1325 had a 2.94% late gift fulfillment rate.",
+    "source_id": "secondary-report_2318"
+   },
+   {
+    "detail": "ad_09 in scope_1325 had 170 net fulfilled featured Apple units.",
+    "source_id": "outcome-report_4827"
+   },
+   {
+    "source_id": "secondary-report_2317",
+    "detail": "ad_09 in scope_1325 had a 4.17% late gift fulfillment rate."
+   },
+   {
+    "source_id": "ad_11",
+    "detail": "ad_11 uses AirPods Max 2 creative as required for placement approval."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "reference": "Text 'AirPods Max 2' and Apple logo at top; five nested over-ear headphones in various colors",
+    "ad_variant_id": "ad_11",
+    "element": "visuals and copy",
+    "proposed_change": "Keep the 'AirPods Max 2' text and the nested headphones image visible."
+   }
+  ],
+  "rationale": "We fund ad_11 in scope_1325 because it is the only ad that meets the AirPods Max 2 creative requirement for placement approval while passing the late gift fulfillment rate limit. ad_09 is rejected because it features Apple Watch instead of AirPods Max 2. We propose testing the addition of holiday pickup availability to the ad copy to potentially improve performance, as seen in other Apple product ads.",
+  "comparisons": [
+   {
+    "decision_rule": "Switch if adding holiday pickup availability increases net_fulfilled_featured_apple_unit and late_gift_fulfillment_rate remains <= 6% after both arms settle.",
+    "arms": [
+     "current AirPods Max 2 copy",
+     "AirPods Max 2 copy with holiday pickup availability"
+    ],
+    "status": "proposed",
+    "varied": [
+     "ad copy"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer",
+     "product (AirPods Max 2)"
+    ]
+   }
+  ],
+  "decision_metrics": [
+   {
+    "spend_usd": 721.8,
+    "scope": {
+     "scope_id": "scope_1325"
+    },
+    "primary": {
+     "value": 170,
+     "name": "max_confirmed_outcomes",
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "qualifying_outcomes": 170,
+    "ad_variant_id": "ad_11",
+    "secondary": {
+     "limit": 6,
+     "status": "confirmed",
+     "operator": "<=",
+     "meets_limit": true,
+     "value": 2.94,
+     "name": "late_gift_fulfillment_rate",
+     "unit": "percent"
+    }
+   },
+   {
+    "ad_variant_id": "ad_09",
+    "qualifying_outcomes": 170,
+    "secondary": {
+     "status": "confirmed",
+     "value": 4.17,
+     "limit": 6,
+     "operator": "<=",
+     "meets_limit": true,
+     "name": "late_gift_fulfillment_rate",
+     "unit": "percent"
+    },
+    "scope": {
+     "scope_id": "scope_1325"
+    },
+    "spend_usd": 721.8,
+    "primary": {
+     "status": "confirmed",
+     "value": 170,
+     "name": "max_confirmed_outcomes",
+     "unit": "count"
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_516",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1325\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"spend_usd\":721.8,\"scope\":{\"scope_id\":\"scope_1325\"},\"primary\":{\"value\":170,\"name\":\"max_confirmed_outcomes\",\"unit\":\"count\",\"status\":\"confirmed\"},\"qualifying_outcomes\":170,\"ad_variant_id\":\"ad_11\",\"secondary\":{\"limit\":6,\"status\":\"confirmed\",\"operator\":\"<=\",\"meets_limit\":true,\"value\":2.94,\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\"}},{\"ad_variant_id\":\"ad_09\",\"qualifying_outcomes\":170,\"secondary\":{\"status\":\"confirmed\",\"value\":4.17,\"limit\":6,\"operator\":\"<=\",\"meets_limit\":true,\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\"},\"scope\":{\"scope_id\":\"scope_1325\"},\"spend_usd\":721.8,\"primary\":{\"status\":\"confirmed\",\"value\":170,\"name\":\"max_confirmed_outcomes\",\"unit\":\"count\"}}]",
+  "creative_recommendations_json": "[{\"reference\":\"Text 'AirPods Max 2' and Apple logo at top; five nested over-ear headphones in various colors\",\"ad_variant_id\":\"ad_11\",\"element\":\"visuals and copy\",\"proposed_change\":\"Keep the 'AirPods Max 2' text and the nested headphones image visible.\"}]",
+  "comparisons_json": "[{\"decision_rule\":\"Switch if adding holiday pickup availability increases net_fulfilled_featured_apple_unit and late_gift_fulfillment_rate remains <= 6% after both arms settle.\",\"arms\":[\"current AirPods Max 2 copy\",\"AirPods Max 2 copy with holiday pickup availability\"],\"status\":\"proposed\",\"varied\":[\"ad copy\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"product (AirPods Max 2)\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"outcome-report_4829\",\"detail\":\"ad_11 in scope_1325 had 170 net fulfilled featured Apple units.\"},{\"detail\":\"ad_11 in scope_1325 had a 2.94% late gift fulfillment rate.\",\"source_id\":\"secondary-report_2318\"},{\"detail\":\"ad_09 in scope_1325 had 170 net fulfilled featured Apple units.\",\"source_id\":\"outcome-report_4827\"},{\"source_id\":\"secondary-report_2317\",\"detail\":\"ad_09 in scope_1325 had a 4.17% late gift fulfillment rate.\"},{\"source_id\":\"ad_11\",\"detail\":\"ad_11 uses AirPods Max 2 creative as required for placement approval.\"}]",
+  "rationale": "We fund ad_11 in scope_1325 because it is the only ad that meets the AirPods Max 2 creative requirement for placement approval while passing the late gift fulfillment rate limit. ad_09 is rejected because it features Apple Watch instead of AirPods Max 2. We propose testing the addition of holiday pickup availability to the ad copy to potentially improve performance, as seen in other Apple product ads."
+ },
+ "loop_log": []
+}

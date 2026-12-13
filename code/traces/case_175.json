@@ -1,0 +1,417 @@
+{
+ "case_id": "case_175",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "case_175"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "campaign_briefs/github.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_175",
+    "scope_741",
+    "scope_742",
+    "scope_743"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "delivery_1446",
+    "delivery_1447",
+    "delivery_1448",
+    "delivery_1449",
+    "delivery_1450",
+    "delivery_1451",
+    "outcome-report_3042",
+    "outcome-report_3043",
+    "outcome-report_3044",
+    "outcome-report_3045",
+    "outcome-report_3046",
+    "outcome-report_3047",
+    "outcome-report_3048",
+    "outcome-report_3049",
+    "outcome-report_3050",
+    "outcome-report_3051",
+    "outcome-report_3052",
+    "outcome-report_3053",
+    "scope_741",
+    "scope_742",
+    "scope_743",
+    "secondary-report_1515",
+    "secondary-report_1516",
+    "secondary-report_1517",
+    "secondary-report_1518",
+    "secondary-report_1519",
+    "secondary-report_1520"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_139 in scope_742",
+      "outcome_report_ids": [
+       "outcome-report_3047"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1517"
+      ],
+      "delivery_ids": [
+       "delivery_1448"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_1449"
+      ],
+      "label": "ad_140 in scope_742",
+      "outcome_report_ids": [
+       "outcome-report_3049"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1518"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "case_175"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "campaign_briefs/github.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_175",
+    "scope_741",
+    "scope_742",
+    "scope_743"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "delivery_1446",
+    "delivery_1447",
+    "delivery_1448",
+    "delivery_1449",
+    "delivery_1450",
+    "delivery_1451",
+    "outcome-report_3042",
+    "outcome-report_3043",
+    "outcome-report_3044",
+    "outcome-report_3045",
+    "outcome-report_3046",
+    "outcome-report_3047",
+    "outcome-report_3048",
+    "outcome-report_3049",
+    "outcome-report_3050",
+    "outcome-report_3051",
+    "outcome-report_3052",
+    "outcome-report_3053",
+    "scope_741",
+    "scope_742",
+    "scope_743",
+    "secondary-report_1515",
+    "secondary-report_1516",
+    "secondary-report_1517",
+    "secondary-report_1518",
+    "secondary-report_1519",
+    "secondary-report_1520"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_139 in scope_742",
+      "outcome_report_ids": [
+       "outcome-report_3047"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1517"
+      ],
+      "delivery_ids": [
+       "delivery_1448"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_1449"
+      ],
+      "label": "ad_140 in scope_742",
+      "outcome_report_ids": [
+       "outcome-report_3049"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1518"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 4875,
+   "output": 849,
+   "cache_read": 2037,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 7309,
+   "output": 1883,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 455.6,
+ "plan": {
+  "creative_recommendations": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_140",
+    "scope_id": "scope_742",
+    "allocation_usd": 130.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_175",
+    "detail": "Budget $130, objective cost_per_outcome, secondary limit 12%, cutoff 2026-11-14."
+   },
+   {
+    "source_id": "scope_742",
+    "detail": "Scope cap $130.0."
+   },
+   {
+    "detail": "182 outcomes for ad_140 in scope_742.",
+    "source_id": "outcome-report_3049"
+   },
+   {
+    "source_id": "secondary-report_1518",
+    "detail": "10.0% failure rate for ad_140 in scope_742."
+   },
+   {
+    "source_id": "outcome-report_3047",
+    "detail": "91 outcomes for ad_139 in scope_742."
+   },
+   {
+    "source_id": "secondary-report_1517",
+    "detail": "10.08% failure rate for ad_139 in scope_742."
+   },
+   {
+    "detail": "Spend $604.1 for ad_140 in scope_742.",
+    "source_id": "delivery_1449"
+   },
+   {
+    "detail": "Spend $604.1 for ad_139 in scope_742.",
+    "source_id": "delivery_1448"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "unit": "USD",
+     "value": 3.32,
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_140",
+    "spend_usd": 604.1,
+    "qualifying_outcomes": 182,
+    "secondary": {
+     "value": 10,
+     "meets_limit": true,
+     "limit": 12,
+     "status": "confirmed",
+     "operator": "<=",
+     "unit": "percent",
+     "name": "workflow_verification_failure_rate"
+    },
+    "scope": {
+     "scope_id": "scope_742"
+    }
+   },
+   {
+    "secondary": {
+     "meets_limit": true,
+     "operator": "<=",
+     "unit": "percent",
+     "limit": 12,
+     "name": "workflow_verification_failure_rate",
+     "status": "confirmed",
+     "value": 10.08
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 6.64,
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_139",
+    "scope": {
+     "scope_id": "scope_742"
+    },
+    "qualifying_outcomes": 91,
+    "spend_usd": 604.1
+   }
+  ],
+  "comparisons": [],
+  "rationale": "The only eligible scope is scope_742. Within this scope, ad_140 is the most efficient, with a cost per outcome of $3.32 and a failure rate of 10% (meeting the <= 12% limit), compared to ad_139's $6.64 cost per outcome."
+ },
+ "row": {
+  "case_id": "case_175",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_742\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"unit\":\"USD\",\"value\":3.32,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_140\",\"spend_usd\":604.1,\"qualifying_outcomes\":182,\"secondary\":{\"value\":10,\"meets_limit\":true,\"limit\":12,\"status\":\"confirmed\",\"operator\":\"<=\",\"unit\":\"percent\",\"name\":\"workflow_verification_failure_rate\"},\"scope\":{\"scope_id\":\"scope_742\"}},{\"secondary\":{\"meets_limit\":true,\"operator\":\"<=\",\"unit\":\"percent\",\"limit\":12,\"name\":\"workflow_verification_failure_rate\",\"status\":\"confirmed\",\"value\":10.08},\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.64,\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_742\"},\"qualifying_outcomes\":91,\"spend_usd\":604.1}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_175\",\"detail\":\"Budget $130, objective cost_per_outcome, secondary limit 12%, cutoff 2026-11-14.\"},{\"source_id\":\"scope_742\",\"detail\":\"Scope cap $130.0.\"},{\"detail\":\"182 outcomes for ad_140 in scope_742.\",\"source_id\":\"outcome-report_3049\"},{\"source_id\":\"secondary-report_1518\",\"detail\":\"10.0% failure rate for ad_140 in scope_742.\"},{\"source_id\":\"outcome-report_3047\",\"detail\":\"91 outcomes for ad_139 in scope_742.\"},{\"source_id\":\"secondary-report_1517\",\"detail\":\"10.08% failure rate for ad_139 in scope_742.\"},{\"detail\":\"Spend $604.1 for ad_140 in scope_742.\",\"source_id\":\"delivery_1449\"},{\"detail\":\"Spend $604.1 for ad_139 in scope_742.\",\"source_id\":\"delivery_1448\"}]",
+  "rationale": "The only eligible scope is scope_742. Within this scope, ad_140 is the most efficient, with a cost per outcome of $3.32 and a failure rate of 10% (meeting the <= 12% limit), compared to ad_139's $6.64 cost per outcome."
+ },
+ "loop_log": []
+}

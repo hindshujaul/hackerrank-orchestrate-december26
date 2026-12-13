@@ -1,0 +1,460 @@
+{
+ "case_id": "case_77",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "case_77"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "campaign_briefs/nvidia.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_77",
+    "scope_167",
+    "scope_168"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "delivery_584",
+    "delivery_585",
+    "delivery_586",
+    "outcome-report_1223",
+    "outcome-report_1224",
+    "outcome-report_1225",
+    "outcome-report_1226",
+    "outcome-report_1227",
+    "outcome-report_1228",
+    "scope_167",
+    "scope_168",
+    "secondary-report_675",
+    "secondary-report_676",
+    "secondary-report_677"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_77",
+    "arm_01",
+    "arm_02",
+    "delivery_584",
+    "delivery_585"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_675"
+      ],
+      "delivery_ids": [
+       "delivery_584"
+      ],
+      "label": "ad_46",
+      "outcome_report_ids": [
+       "outcome-report_1224"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1226"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_676"
+      ],
+      "delivery_ids": [
+       "delivery_585"
+      ],
+      "label": "ad_158"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 120,
+      "scope_id": "scope_167",
+      "ad_id": "ad_158"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "case_77"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "campaign_briefs/nvidia.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_77",
+    "scope_167",
+    "scope_168"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "delivery_584",
+    "delivery_585",
+    "delivery_586",
+    "outcome-report_1223",
+    "outcome-report_1224",
+    "outcome-report_1225",
+    "outcome-report_1226",
+    "outcome-report_1227",
+    "outcome-report_1228",
+    "scope_167",
+    "scope_168",
+    "secondary-report_675",
+    "secondary-report_676",
+    "secondary-report_677"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_77",
+    "arm_01",
+    "arm_02",
+    "delivery_584",
+    "delivery_585"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_675"
+      ],
+      "delivery_ids": [
+       "delivery_584"
+      ],
+      "label": "ad_46",
+      "outcome_report_ids": [
+       "outcome-report_1224"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1226"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_676"
+      ],
+      "delivery_ids": [
+       "delivery_585"
+      ],
+      "label": "ad_158"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 120,
+      "scope_id": "scope_167",
+      "ad_id": "ad_158"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 9179,
+   "output": 4272,
+   "cache_read": 4053,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 17.7,
+ "plan": {
+  "rationale": "We funded ad_158 in eligible scope_167 up to its $120.00 cap because it achieved a lower cost per outcome ($4.45 vs $9.23) and met the 8.0% failed guide delivery rate limit at 7.14%. Scope_168 is ineligible and cannot be funded. Furthermore, because test ab-test_77 varied both the opening line and the CTA simultaneously, we cannot strictly attribute the performance improvement to a single isolated creative edit.",
+  "creative_recommendations": [
+   {
+    "proposed_change": "Run an isolated A/B test separating the opening line change from the CTA change since ab-test_77 varied both concurrently.",
+    "ad_variant_id": "ad_158",
+    "reference": "ab-test_77",
+    "element": "opening line and CTA"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Case 77 request for campaign_10 with cost_per_outcome objective and 8.0% failed guide delivery rate limit.",
+    "source_id": "case_77"
+   },
+   {
+    "detail": "Scope 167 (Northeast US) is eligible with max spend $120.0.",
+    "source_id": "scope_167"
+   },
+   {
+    "source_id": "scope_168",
+    "detail": "Scope 168 (West Coast US) is ineligible."
+   },
+   {
+    "detail": "Delivery 584 (ad_46) in scope 167.",
+    "source_id": "delivery_584"
+   },
+   {
+    "source_id": "delivery_584",
+    "detail": "Delivery 585 (ad_158) in scope 167."
+   },
+   {
+    "source_id": "outcome-report_1224",
+    "detail": "Outcome report 1224 for ad_46 showing 78 confirmed downloads."
+   },
+   {
+    "source_id": "outcome-report_1226",
+    "detail": "Outcome report 1226 for ad_158 showing 162 confirmed downloads."
+   },
+   {
+    "detail": "Secondary report 675 for delivery 584 showing 7.14% failed guide delivery rate.",
+    "source_id": "secondary-report_675"
+   },
+   {
+    "source_id": "secondary-report_676",
+    "detail": "Secondary report 676 for delivery 585 showing 7.14% failed guide delivery rate."
+   },
+   {
+    "detail": "A/B test 77 comparing ad_46 and ad_158.",
+    "source_id": "ab-test_77"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_158",
+    "scope_id": "scope_167",
+    "allocation_usd": 120.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_46",
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "limit": 8,
+     "value": 7.14,
+     "operator": "<=",
+     "status": "confirmed",
+     "unit": "percent",
+     "meets_limit": true
+    },
+    "primary": {
+     "unit": "USD",
+     "qualifying_outcomes": 78,
+     "spend_usd": 720.12,
+     "name": "cost_per_outcome",
+     "value": 9.23
+    },
+    "scope": {
+     "scope_id": "scope_167"
+    }
+   },
+   {
+    "primary": {
+     "unit": "USD",
+     "spend_usd": 720.12,
+     "qualifying_outcomes": 162,
+     "name": "cost_per_outcome",
+     "value": 4.45
+    },
+    "ad_variant_id": "ad_158",
+    "scope": {
+     "scope_id": "scope_167"
+    },
+    "secondary": {
+     "value": 7.14,
+     "limit": 8,
+     "name": "failed_guide_delivery_rate",
+     "status": "confirmed",
+     "unit": "percent",
+     "meets_limit": true,
+     "operator": "<="
+    }
+   }
+  ],
+  "comparisons": [
+   {
+    "finding": "Arm B (ad_158) achieved a lower cost per outcome ($4.45 vs $9.23) while both arms met the 8.0% failed guide delivery rate limit (7.14%). However, because both the opening line and CTA were varied simultaneously, a single creative edit cannot be isolated.",
+    "status": "analyzed",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "comparison_id": "ab-test_77",
+    "held_fixed": [
+     "audience",
+     "platform and placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "total arm spend"
+    ],
+    "varied": [
+     "opening line in ad copy",
+     "CTA"
+    ]
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_77",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_158\",\"scope\":{\"scope_id\":\"scope_167\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"limit\":8,\"value\":7.14,\"operator\":\"<=\",\"status\":\"confirmed\",\"unit\":\"percent\",\"meets_limit\":true},\"primary\":{\"unit\":\"USD\",\"qualifying_outcomes\":78,\"spend_usd\":720.12,\"name\":\"cost_per_outcome\",\"value\":9.23},\"scope\":{\"scope_id\":\"scope_167\"}},{\"primary\":{\"unit\":\"USD\",\"spend_usd\":720.12,\"qualifying_outcomes\":162,\"name\":\"cost_per_outcome\",\"value\":4.45},\"ad_variant_id\":\"ad_158\",\"scope\":{\"scope_id\":\"scope_167\"},\"secondary\":{\"value\":7.14,\"limit\":8,\"name\":\"failed_guide_delivery_rate\",\"status\":\"confirmed\",\"unit\":\"percent\",\"meets_limit\":true,\"operator\":\"<=\"}}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Run an isolated A/B test separating the opening line change from the CTA change since ab-test_77 varied both concurrently.\",\"ad_variant_id\":\"ad_158\",\"reference\":\"ab-test_77\",\"element\":\"opening line and CTA\"}]",
+  "comparisons_json": "[{\"finding\":\"Arm B (ad_158) achieved a lower cost per outcome ($4.45 vs $9.23) while both arms met the 8.0% failed guide delivery rate limit (7.14%). However, because both the opening line and CTA were varied simultaneously, a single creative edit cannot be isolated.\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"],\"comparison_id\":\"ab-test_77\",\"held_fixed\":[\"audience\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"total arm spend\"],\"varied\":[\"opening line in ad copy\",\"CTA\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Case 77 request for campaign_10 with cost_per_outcome objective and 8.0% failed guide delivery rate limit.\",\"source_id\":\"case_77\"},{\"detail\":\"Scope 167 (Northeast US) is eligible with max spend $120.0.\",\"source_id\":\"scope_167\"},{\"source_id\":\"scope_168\",\"detail\":\"Scope 168 (West Coast US) is ineligible.\"},{\"detail\":\"Delivery 584 (ad_46) in scope 167.\",\"source_id\":\"delivery_584\"},{\"source_id\":\"delivery_584\",\"detail\":\"Delivery 585 (ad_158) in scope 167.\"},{\"source_id\":\"outcome-report_1224\",\"detail\":\"Outcome report 1224 for ad_46 showing 78 confirmed downloads.\"},{\"source_id\":\"outcome-report_1226\",\"detail\":\"Outcome report 1226 for ad_158 showing 162 confirmed downloads.\"},{\"detail\":\"Secondary report 675 for delivery 584 showing 7.14% failed guide delivery rate.\",\"source_id\":\"secondary-report_675\"},{\"source_id\":\"secondary-report_676\",\"detail\":\"Secondary report 676 for delivery 585 showing 7.14% failed guide delivery rate.\"},{\"detail\":\"A/B test 77 comparing ad_46 and ad_158.\",\"source_id\":\"ab-test_77\"}]",
+  "rationale": "We funded ad_158 in eligible scope_167 up to its $120.00 cap because it achieved a lower cost per outcome ($4.45 vs $9.23) and met the 8.0% failed guide delivery rate limit at 7.14%. Scope_168 is ineligible and cannot be funded. Furthermore, because test ab-test_77 varied both the opening line and the CTA simultaneously, we cannot strictly attribute the performance improvement to a single isolated creative edit."
+ },
+ "loop_log": []
+}

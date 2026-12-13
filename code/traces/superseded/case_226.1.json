@@ -1,0 +1,583 @@
+{
+ "case_id": "case_226",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_226"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 76,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_226",
+    "scope_433",
+    "scope_434"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 11,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 2,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 23,
+   "error": null,
+   "result_ids": [
+    "ad_75",
+    "ad_76",
+    "delivery_972",
+    "delivery_973",
+    "delivery_974",
+    "outcome-report_1991",
+    "outcome-report_1992",
+    "outcome-report_1993",
+    "outcome-report_1994",
+    "outcome-report_1995",
+    "outcome-report_1996",
+    "scope_433",
+    "scope_434",
+    "secondary-report_1041",
+    "secondary-report_1042",
+    "secondary-report_1043"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 63,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_75_scope_433",
+      "outcome_report_ids": [
+       "outcome-report_1992"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1041"
+      ],
+      "delivery_ids": [
+       "delivery_972"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1042"
+      ],
+      "delivery_ids": [
+       "delivery_973"
+      ],
+      "label": "ad_76_scope_433",
+      "outcome_report_ids": [
+       "outcome-report_1994"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1043"
+      ],
+      "delivery_ids": [
+       "delivery_974"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1996"
+      ],
+      "label": "ad_75_scope_434"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_76",
+      "allocation_usd": 155,
+      "scope_id": "scope_433"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_77",
+    "ad_78",
+    "campaign_17",
+    "delivery_2211",
+    "delivery_730",
+    "delivery_731",
+    "delivery_732",
+    "delivery_733",
+    "outcome-report_1061",
+    "outcome-report_1062",
+    "outcome-report_1063",
+    "outcome-report_1064",
+    "outcome-report_1065",
+    "outcome-report_1066",
+    "outcome-report_1067",
+    "outcome-report_1068",
+    "outcome-report_4646",
+    "outcome-report_4647",
+    "scope_1260",
+    "scope_267",
+    "scope_268",
+    "scope_269",
+    "scope_270",
+    "secondary-report_592",
+    "secondary-report_593",
+    "secondary-report_594",
+    "secondary-report_595"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_75",
+    "question": "What is shown in the image, and what text is visible on the image?"
+   },
+   "ms": 20207,
+   "error": null,
+   "result_ids": [
+    "ad_75"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is shown in the image, and what text is visible on the image?",
+    "ad_id": "ad_76"
+   },
+   "ms": 37762,
+   "error": null,
+   "result_ids": [
+    "ad_76"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: list_case_scopes; decision_metrics for ad_75 in scope_433: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_76 in scope_433: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_226"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 76,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_226",
+    "scope_433",
+    "scope_434"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 11,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 2,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 23,
+   "error": null,
+   "result_ids": [
+    "ad_75",
+    "ad_76",
+    "delivery_972",
+    "delivery_973",
+    "delivery_974",
+    "outcome-report_1991",
+    "outcome-report_1992",
+    "outcome-report_1993",
+    "outcome-report_1994",
+    "outcome-report_1995",
+    "outcome-report_1996",
+    "scope_433",
+    "scope_434",
+    "secondary-report_1041",
+    "secondary-report_1042",
+    "secondary-report_1043"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 63,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_75_scope_433",
+      "outcome_report_ids": [
+       "outcome-report_1992"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1041"
+      ],
+      "delivery_ids": [
+       "delivery_972"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1042"
+      ],
+      "delivery_ids": [
+       "delivery_973"
+      ],
+      "label": "ad_76_scope_433",
+      "outcome_report_ids": [
+       "outcome-report_1994"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1043"
+      ],
+      "delivery_ids": [
+       "delivery_974"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1996"
+      ],
+      "label": "ad_75_scope_434"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_76",
+      "allocation_usd": 155,
+      "scope_id": "scope_433"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_77",
+    "ad_78",
+    "campaign_17",
+    "delivery_2211",
+    "delivery_730",
+    "delivery_731",
+    "delivery_732",
+    "delivery_733",
+    "outcome-report_1061",
+    "outcome-report_1062",
+    "outcome-report_1063",
+    "outcome-report_1064",
+    "outcome-report_1065",
+    "outcome-report_1066",
+    "outcome-report_1067",
+    "outcome-report_1068",
+    "outcome-report_4646",
+    "outcome-report_4647",
+    "scope_1260",
+    "scope_267",
+    "scope_268",
+    "scope_269",
+    "scope_270",
+    "secondary-report_592",
+    "secondary-report_593",
+    "secondary-report_594",
+    "secondary-report_595"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_75",
+    "question": "What is shown in the image, and what text is visible on the image?"
+   },
+   "ms": 20207,
+   "error": null,
+   "result_ids": [
+    "ad_75"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is shown in the image, and what text is visible on the image?",
+    "ad_id": "ad_76"
+   },
+   "ms": 37762,
+   "error": null,
+   "result_ids": [
+    "ad_76"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: list_case_scopes; decision_metrics for ad_75 in scope_433: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_76 in scope_433: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1253,
+   "output_tokens": 1183
+  },
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 411,
+   "output_tokens": 579
+  }
+ ],
+ "usage": {
+  "gemini-3.7-flash": {
+   "calls": 1,
+   "input": 5726,
+   "output": 1996,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 11547,
+   "output": 1344,
+   "cache_read": 8114,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 135.2,
+ "plan": {
+  "evidence_refs": [
+   {
+    "detail": "scope_433 max spend is 155 USD.",
+    "source_id": "case_226"
+   },
+   {
+    "source_id": "secondary-report_1041",
+    "detail": "ad_75 in scope_433 had a 19% no-show rate exceeding the 18% limit."
+   },
+   {
+    "source_id": "secondary-report_1042",
+    "detail": "ad_76 in scope_433 had a 16% no-show rate passing the 18% limit."
+   },
+   {
+    "detail": "Cost per outcome for ad_76 in scope_433 was 5.71 USD.",
+    "source_id": "delivery_973"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_433"
+    },
+    "secondary": {
+     "value": 19,
+     "meets_limit": false,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "name": "dealer_no_show_rate",
+     "limit": 18
+    },
+    "spend_usd": 485.05,
+    "ad_variant_id": "ad_75",
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 4.41,
+     "name": "cost_per_outcome"
+    },
+    "qualifying_outcomes": 110
+   },
+   {
+    "secondary": {
+     "meets_limit": true,
+     "value": 16,
+     "unit": "percent",
+     "status": "confirmed",
+     "name": "dealer_no_show_rate",
+     "operator": "<=",
+     "limit": 18
+    },
+    "spend_usd": 485.05,
+    "primary": {
+     "status": "confirmed",
+     "value": 5.71,
+     "unit": "USD",
+     "name": "cost_per_outcome"
+    },
+    "ad_variant_id": "ad_76",
+    "qualifying_outcomes": 85,
+    "scope": {
+     "scope_id": "scope_433"
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_75",
+    "element": "dealer_no_show_rate",
+    "proposed_change": "Investigate and address reasons for high no-show rates in Greater London, as ad_75's 19% rate exceeds the 18% limit despite better cost performance.",
+    "reference": "secondary-report_1041 (19% no-show rate)"
+   }
+  ],
+  "rationale": "For scope_433, only ad_76 meets the required dealer no-show rate of <=18%. Although ad_75 has a lower cost per outcome (4.41 USD vs 5.71 USD), it failed the secondary metric check (19% no-show rate). Therefore, ad_76 is the only eligible ad to receive the full remaining budget of 155 USD. Scope_434 is ineligible.",
+  "comparisons": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_76",
+    "scope_id": "scope_433",
+    "allocation_usd": 155.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_226",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_433\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_433\"},\"secondary\":{\"value\":19,\"meets_limit\":false,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"name\":\"dealer_no_show_rate\",\"limit\":18},\"spend_usd\":485.05,\"ad_variant_id\":\"ad_75\",\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":4.41,\"name\":\"cost_per_outcome\"},\"qualifying_outcomes\":110},{\"secondary\":{\"meets_limit\":true,\"value\":16,\"unit\":\"percent\",\"status\":\"confirmed\",\"name\":\"dealer_no_show_rate\",\"operator\":\"<=\",\"limit\":18},\"spend_usd\":485.05,\"primary\":{\"status\":\"confirmed\",\"value\":5.71,\"unit\":\"USD\",\"name\":\"cost_per_outcome\"},\"ad_variant_id\":\"ad_76\",\"qualifying_outcomes\":85,\"scope\":{\"scope_id\":\"scope_433\"}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_75\",\"element\":\"dealer_no_show_rate\",\"proposed_change\":\"Investigate and address reasons for high no-show rates in Greater London, as ad_75's 19% rate exceeds the 18% limit despite better cost performance.\",\"reference\":\"secondary-report_1041 (19% no-show rate)\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"scope_433 max spend is 155 USD.\",\"source_id\":\"case_226\"},{\"source_id\":\"secondary-report_1041\",\"detail\":\"ad_75 in scope_433 had a 19% no-show rate exceeding the 18% limit.\"},{\"source_id\":\"secondary-report_1042\",\"detail\":\"ad_76 in scope_433 had a 16% no-show rate passing the 18% limit.\"},{\"detail\":\"Cost per outcome for ad_76 in scope_433 was 5.71 USD.\",\"source_id\":\"delivery_973\"}]",
+  "rationale": "For scope_433, only ad_76 meets the required dealer no-show rate of <=18%. Although ad_75 has a lower cost per outcome (4.41 USD vs 5.71 USD), it failed the secondary metric check (19% no-show rate). Therefore, ad_76 is the only eligible ad to receive the full remaining budget of 155 USD. Scope_434 is ineligible."
+ },
+ "loop_log": []
+}

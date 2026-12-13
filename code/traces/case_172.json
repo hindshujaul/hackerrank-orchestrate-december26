@@ -1,0 +1,593 @@
+{
+ "case_id": "case_172",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_172"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_172",
+    "scope_406",
+    "scope_407"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 11,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 3,
+   "error": null,
+   "result_ids": [
+    "ad-limit_88",
+    "ad_76",
+    "scope_406"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 17,
+   "error": null,
+   "result_ids": [
+    "ad_75",
+    "ad_76",
+    "delivery_932",
+    "delivery_933",
+    "delivery_934",
+    "outcome-report_1899",
+    "outcome-report_1900",
+    "outcome-report_1901",
+    "outcome-report_1902",
+    "outcome-report_1903",
+    "outcome-report_1904",
+    "outcome-report_1905",
+    "outcome-report_1906",
+    "scope_406",
+    "scope_407",
+    "secondary-report_1001",
+    "secondary-report_1002",
+    "secondary-report_1003"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 15,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1001"
+      ],
+      "label": "ad_75_scope_406",
+      "delivery_ids": [
+       "delivery_932"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1903"
+      ]
+     },
+     {
+      "label": "ad_76_scope_406",
+      "outcome_report_ids": [
+       "outcome-report_1901"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1002"
+      ],
+      "delivery_ids": [
+       "delivery_933"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_406",
+      "ad_id": "ad_76",
+      "allocation_usd": 77
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Describe the visual content, text overlays, and call to action shown in this image.",
+    "ad_id": "ad_75"
+   },
+   "ms": 33111,
+   "error": null,
+   "result_ids": [
+    "ad_75"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_76",
+    "question": "Describe the visual content, text overlays, and call to action shown in this image."
+   },
+   "ms": 43280,
+   "error": null,
+   "result_ids": [
+    "ad_76"
+   ]
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_77",
+    "ad_78",
+    "campaign_17",
+    "delivery_2211",
+    "delivery_730",
+    "delivery_731",
+    "delivery_732",
+    "delivery_733",
+    "outcome-report_1061",
+    "outcome-report_1062",
+    "outcome-report_1063",
+    "outcome-report_1064",
+    "outcome-report_1065",
+    "outcome-report_1066",
+    "outcome-report_1067",
+    "outcome-report_1068",
+    "outcome-report_4646",
+    "outcome-report_4647",
+    "scope_1260",
+    "scope_267",
+    "scope_268",
+    "scope_269",
+    "scope_270",
+    "secondary-report_592",
+    "secondary-report_593",
+    "secondary-report_594",
+    "secondary-report_595"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_172"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_172",
+    "scope_406",
+    "scope_407"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 11,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 3,
+   "error": null,
+   "result_ids": [
+    "ad-limit_88",
+    "ad_76",
+    "scope_406"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 17,
+   "error": null,
+   "result_ids": [
+    "ad_75",
+    "ad_76",
+    "delivery_932",
+    "delivery_933",
+    "delivery_934",
+    "outcome-report_1899",
+    "outcome-report_1900",
+    "outcome-report_1901",
+    "outcome-report_1902",
+    "outcome-report_1903",
+    "outcome-report_1904",
+    "outcome-report_1905",
+    "outcome-report_1906",
+    "scope_406",
+    "scope_407",
+    "secondary-report_1001",
+    "secondary-report_1002",
+    "secondary-report_1003"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 15,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1001"
+      ],
+      "label": "ad_75_scope_406",
+      "delivery_ids": [
+       "delivery_932"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1903"
+      ]
+     },
+     {
+      "label": "ad_76_scope_406",
+      "outcome_report_ids": [
+       "outcome-report_1901"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1002"
+      ],
+      "delivery_ids": [
+       "delivery_933"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_406",
+      "ad_id": "ad_76",
+      "allocation_usd": 77
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Describe the visual content, text overlays, and call to action shown in this image.",
+    "ad_id": "ad_75"
+   },
+   "ms": 33111,
+   "error": null,
+   "result_ids": [
+    "ad_75"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_76",
+    "question": "Describe the visual content, text overlays, and call to action shown in this image."
+   },
+   "ms": 43280,
+   "error": null,
+   "result_ids": [
+    "ad_76"
+   ]
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_77",
+    "ad_78",
+    "campaign_17",
+    "delivery_2211",
+    "delivery_730",
+    "delivery_731",
+    "delivery_732",
+    "delivery_733",
+    "outcome-report_1061",
+    "outcome-report_1062",
+    "outcome-report_1063",
+    "outcome-report_1064",
+    "outcome-report_1065",
+    "outcome-report_1066",
+    "outcome-report_1067",
+    "outcome-report_1068",
+    "outcome-report_4646",
+    "outcome-report_4647",
+    "scope_1260",
+    "scope_267",
+    "scope_268",
+    "scope_269",
+    "scope_270",
+    "secondary-report_592",
+    "secondary-report_593",
+    "secondary-report_594",
+    "secondary-report_595"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.7-flash",
+   "purpose": "inspect_creative",
+   "input_tokens": 1254,
+   "output_tokens": 197
+  },
+  {
+   "model": "gemini-3.7-flash",
+   "purpose": "inspect_creative",
+   "input_tokens": 1254,
+   "output_tokens": 200
+  }
+ ],
+ "usage": {
+  "gemini-3.7-flash": {
+   "calls": 1,
+   "input": 6409,
+   "output": 1978,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash": {
+   "calls": 1,
+   "input": 11702,
+   "output": 5430,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 127.5,
+ "plan": {
+  "comparisons": [
+   {
+    "status": "proposed",
+    "varied": [
+     "image text overlay and CTA label"
+    ],
+    "arms": [
+     "ad_75 baseline",
+     "ad_75 E-Tech overlay & Book Now CTA"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "budget",
+     "underlying vehicle visual"
+    ],
+    "decision_rule": "Adopt the revised creative if cost per attended eligible test drive is lower than ad_76 ($12.11) while maintaining dealer no-show rate <= 18.0%."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_76",
+    "scope_id": "scope_406",
+    "allocation_usd": 77.0
+   }
+  ],
+  "rationale": "We allocate $77.00 to ad_76 in eligible scope_406, which achieved a confirmed cost per outcome of $12.11 (44 outcomes) and a dealer no-show rate of 15.93% (passing the <= 18.0% limit), capped tightest by ad-limit_88 at $77.00. The remaining $78.00 remains unallocated as ad_76 is spend-capped and ad_75 produced zero qualifying test drives ($448.88 spend). Because ad_75's settled cohort count is confirmed at zero (outcome-report_1903), per the account note we propose a follow-up creative test updating ad_75's overlay to 'RENAULT KANGOO E-TECH ELECTRIC' and CTA to 'Book Now'.",
+  "decision_metrics": [
+   {
+    "spend_usd": 533.04,
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 12.11,
+     "status": "confirmed"
+    },
+    "secondary": {
+     "operator": "<=",
+     "meets_limit": true,
+     "name": "dealer_no_show_rate",
+     "status": "confirmed",
+     "unit": "percent",
+     "value": 15.93,
+     "limit": 18
+    },
+    "scope": {
+     "scope_id": "scope_406"
+    },
+    "ad_variant_id": "ad_76",
+    "qualifying_outcomes": 44
+   },
+   {
+    "qualifying_outcomes": 0,
+    "ad_variant_id": "ad_75",
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": null
+    },
+    "spend_usd": 448.88,
+    "scope": {
+     "scope_id": "scope_406"
+    },
+    "secondary": {
+     "limit": 18,
+     "value": 15.57,
+     "unit": "percent",
+     "name": "dealer_no_show_rate",
+     "operator": "<=",
+     "meets_limit": true,
+     "status": "confirmed"
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_75",
+    "element": "image text overlay and CTA",
+    "proposed_change": "Update top-left text overlay from 'RENAULT KANGOO VAN' to 'RENAULT KANGOO E-TECH ELECTRIC' and change CTA from 'Learn More' to 'Book Now' to explicitly align with test drive intent.",
+    "reference": "Top-left text overlay 'RENAULT KANGOO VAN' and CTA 'Learn More' in media/renault/discover-kangoo-28046608111677272.jpg"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_172",
+    "detail": "Case case_172 with $155.00 budget, as_of cutoff 2026-04-22, primary objective cost_per_outcome, and secondary limit dealer_no_show_rate <= 18.0%."
+   },
+   {
+    "source_id": "scope_406",
+    "detail": "Eligible scope in Greater London on Instagram Stories (iOS) with max_spend_usd cap of $155.00."
+   },
+   {
+    "detail": "Ineligible scope in West Midlands on Instagram Stories (Android).",
+    "source_id": "scope_407"
+   },
+   {
+    "source_id": "ad-limit_88",
+    "detail": "Ad limit capping ad_76 spend in scope_406 to $77.00 effective 2026-04-21."
+   },
+   {
+    "source_id": "outcome-report_1901",
+    "detail": "Confirmed outcome report for ad_76 in delivery_933 recording 44 attended test drives for $533.04 spend ($12.11 cost per outcome)."
+   },
+   {
+    "source_id": "secondary-report_1002",
+    "detail": "Confirmed secondary report for ad_76 in delivery_933 showing a dealer no-show rate of 15.93% (72/452), passing the 18.0% limit."
+   },
+   {
+    "source_id": "outcome-report_1903",
+    "detail": "Confirmed outcome report for ad_75 in delivery_932 recording 0 qualifying test drives for $448.88 spend."
+   },
+   {
+    "detail": "Confirmed secondary report for ad_75 in delivery_932 showing a dealer no-show rate of 15.57% (38/244), passing the 18.0% limit.",
+    "source_id": "secondary-report_1001"
+   },
+   {
+    "source_id": "ad_75",
+    "detail": "Creative inspection of ad_75 media/renault/discover-kangoo-28046608111677272.jpg showing overlay text 'RENAULT KANGOO VAN' and CTA 'Learn More'."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_172",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_406\"},\"allocation_usd\":77}]",
+  "unallocated_budget_usd": "78",
+  "decision_metrics_json": "[{\"spend_usd\":533.04,\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":12.11,\"status\":\"confirmed\"},\"secondary\":{\"operator\":\"<=\",\"meets_limit\":true,\"name\":\"dealer_no_show_rate\",\"status\":\"confirmed\",\"unit\":\"percent\",\"value\":15.93,\"limit\":18},\"scope\":{\"scope_id\":\"scope_406\"},\"ad_variant_id\":\"ad_76\",\"qualifying_outcomes\":44},{\"qualifying_outcomes\":0,\"ad_variant_id\":\"ad_75\",\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":null},\"spend_usd\":448.88,\"scope\":{\"scope_id\":\"scope_406\"},\"secondary\":{\"limit\":18,\"value\":15.57,\"unit\":\"percent\",\"name\":\"dealer_no_show_rate\",\"operator\":\"<=\",\"meets_limit\":true,\"status\":\"confirmed\"}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_75\",\"element\":\"image text overlay and CTA\",\"proposed_change\":\"Update top-left text overlay from 'RENAULT KANGOO VAN' to 'RENAULT KANGOO E-TECH ELECTRIC' and change CTA from 'Learn More' to 'Book Now' to explicitly align with test drive intent.\",\"reference\":\"Top-left text overlay 'RENAULT KANGOO VAN' and CTA 'Learn More' in media/renault/discover-kangoo-28046608111677272.jpg\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"varied\":[\"image text overlay and CTA label\"],\"arms\":[\"ad_75 baseline\",\"ad_75 E-Tech overlay & Book Now CTA\"],\"held_fixed\":[\"audience\",\"placement\",\"budget\",\"underlying vehicle visual\"],\"decision_rule\":\"Adopt the revised creative if cost per attended eligible test drive is lower than ad_76 ($12.11) while maintaining dealer no-show rate <= 18.0%.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_172\",\"detail\":\"Case case_172 with $155.00 budget, as_of cutoff 2026-04-22, primary objective cost_per_outcome, and secondary limit dealer_no_show_rate <= 18.0%.\"},{\"source_id\":\"scope_406\",\"detail\":\"Eligible scope in Greater London on Instagram Stories (iOS) with max_spend_usd cap of $155.00.\"},{\"detail\":\"Ineligible scope in West Midlands on Instagram Stories (Android).\",\"source_id\":\"scope_407\"},{\"source_id\":\"ad-limit_88\",\"detail\":\"Ad limit capping ad_76 spend in scope_406 to $77.00 effective 2026-04-21.\"},{\"source_id\":\"outcome-report_1901\",\"detail\":\"Confirmed outcome report for ad_76 in delivery_933 recording 44 attended test drives for $533.04 spend ($12.11 cost per outcome).\"},{\"source_id\":\"secondary-report_1002\",\"detail\":\"Confirmed secondary report for ad_76 in delivery_933 showing a dealer no-show rate of 15.93% (72/452), passing the 18.0% limit.\"},{\"source_id\":\"outcome-report_1903\",\"detail\":\"Confirmed outcome report for ad_75 in delivery_932 recording 0 qualifying test drives for $448.88 spend.\"},{\"detail\":\"Confirmed secondary report for ad_75 in delivery_932 showing a dealer no-show rate of 15.57% (38/244), passing the 18.0% limit.\",\"source_id\":\"secondary-report_1001\"},{\"source_id\":\"ad_75\",\"detail\":\"Creative inspection of ad_75 media/renault/discover-kangoo-28046608111677272.jpg showing overlay text 'RENAULT KANGOO VAN' and CTA 'Learn More'.\"}]",
+  "rationale": "We allocate $77.00 to ad_76 in eligible scope_406, which achieved a confirmed cost per outcome of $12.11 (44 outcomes) and a dealer no-show rate of 15.93% (passing the <= 18.0% limit), capped tightest by ad-limit_88 at $77.00. The remaining $78.00 remains unallocated as ad_76 is spend-capped and ad_75 produced zero qualifying test drives ($448.88 spend). Because ad_75's settled cohort count is confirmed at zero (outcome-report_1903), per the account note we propose a follow-up creative test updating ad_75's overlay to 'RENAULT KANGOO E-TECH ELECTRIC' and CTA to 'Book Now'."
+ },
+ "loop_log": []
+}

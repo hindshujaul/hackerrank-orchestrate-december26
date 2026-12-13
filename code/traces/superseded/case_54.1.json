@@ -1,0 +1,404 @@
+{
+ "case_id": "case_54",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "case_54"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "campaign_briefs/samsung.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_54",
+    "scope_336",
+    "scope_337"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_713",
+    "ad-limit_714",
+    "ad-limit_715",
+    "ad_41",
+    "ad_42",
+    "scope_336"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_41",
+    "ad_42",
+    "delivery_825",
+    "delivery_826",
+    "delivery_827",
+    "outcome-report_1650",
+    "outcome-report_1651",
+    "outcome-report_1652",
+    "outcome-report_1653",
+    "outcome-report_1654",
+    "outcome-report_1655",
+    "outcome-report_1656",
+    "scope_336",
+    "scope_337",
+    "secondary-report_894",
+    "secondary-report_895",
+    "secondary-report_896"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_894"
+      ],
+      "delivery_ids": [
+       "delivery_825"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1654"
+      ],
+      "label": "ad_41_historical"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_895"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1653"
+      ],
+      "delivery_ids": [
+       "delivery_826"
+      ],
+      "label": "ad_42_historical"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "case_54"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "campaign_briefs/samsung.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_54",
+    "scope_336",
+    "scope_337"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_713",
+    "ad-limit_714",
+    "ad-limit_715",
+    "ad_41",
+    "ad_42",
+    "scope_336"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_41",
+    "ad_42",
+    "delivery_825",
+    "delivery_826",
+    "delivery_827",
+    "outcome-report_1650",
+    "outcome-report_1651",
+    "outcome-report_1652",
+    "outcome-report_1653",
+    "outcome-report_1654",
+    "outcome-report_1655",
+    "outcome-report_1656",
+    "scope_336",
+    "scope_337",
+    "secondary-report_894",
+    "secondary-report_895",
+    "secondary-report_896"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_894"
+      ],
+      "delivery_ids": [
+       "delivery_825"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1654"
+      ],
+      "label": "ad_41_historical"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_895"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1653"
+      ],
+      "delivery_ids": [
+       "delivery_826"
+      ],
+      "label": "ad_42_historical"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 10891,
+   "output": 7351,
+   "cache_read": 2034,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 311.3,
+ "plan": {
+  "decision_metrics": [
+   {
+    "secondary": {
+     "limit": 10,
+     "operator": "<=",
+     "unit": "percent",
+     "meets_limit": true,
+     "value": 7.63,
+     "status": "confirmed",
+     "name": "eligible_fold8_return_rate"
+    },
+    "ad_variant_id": "ad_41",
+    "primary": {
+     "value": 11,
+     "status": "projected",
+     "unit": "count",
+     "name": "max_confirmed_outcomes"
+    },
+    "scope": {
+     "scope_id": "scope_336"
+    }
+   },
+   {
+    "primary": {
+     "value": 7,
+     "name": "max_confirmed_outcomes",
+     "status": "projected",
+     "unit": "count"
+    },
+    "scope": {
+     "scope_id": "scope_336"
+    },
+    "secondary": {
+     "name": "eligible_fold8_return_rate",
+     "value": 7.41,
+     "meets_limit": true,
+     "operator": "<=",
+     "limit": 10,
+     "status": "confirmed",
+     "unit": "percent"
+    },
+    "ad_variant_id": "ad_42"
+   }
+  ],
+  "comparisons": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope_id": "scope_336",
+    "allocation_usd": 150.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Budget $160, objective max_confirmed_outcomes, cutoff 2026-03-26.",
+    "source_id": "case_54"
+   },
+   {
+    "detail": "Scope cap $160.0.",
+    "source_id": "scope_336"
+   },
+   {
+    "detail": "Historical spend $1453.08.",
+    "source_id": "delivery_825"
+   },
+   {
+    "detail": "108 retained switcher orders.",
+    "source_id": "outcome-report_1654"
+   },
+   {
+    "source_id": "secondary-report_894",
+    "detail": "Return rate 7.63%."
+   },
+   {
+    "detail": "Signed indivisible booking $150.",
+    "source_id": "ad-limit_713"
+   },
+   {
+    "detail": "Historical spend $1453.08.",
+    "source_id": "delivery_826"
+   },
+   {
+    "source_id": "outcome-report_1653",
+    "detail": "156 retained switcher orders."
+   },
+   {
+    "detail": "Return rate 7.41%.",
+    "source_id": "secondary-report_895"
+   },
+   {
+    "source_id": "ad-limit_715",
+    "detail": "Signed indivisible booking $71."
+   }
+  ],
+  "rationale": "Ad 41's signed booking of $150 is projected to yield 11 retained orders, while Ad 42's $71 booking is projected to yield 7. Both ads satisfy the return rate limit of 10%. Ad 41 is funded as it provides the highest projected outcome within the budget and scope limits.",
+  "creative_recommendations": []
+ },
+ "row": {
+  "case_id": "case_54",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_336\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "10",
+  "decision_metrics_json": "[{\"secondary\":{\"limit\":10,\"operator\":\"<=\",\"unit\":\"percent\",\"meets_limit\":true,\"value\":7.63,\"status\":\"confirmed\",\"name\":\"eligible_fold8_return_rate\"},\"ad_variant_id\":\"ad_41\",\"primary\":{\"value\":11,\"status\":\"projected\",\"unit\":\"count\",\"name\":\"max_confirmed_outcomes\"},\"scope\":{\"scope_id\":\"scope_336\"}},{\"primary\":{\"value\":7,\"name\":\"max_confirmed_outcomes\",\"status\":\"projected\",\"unit\":\"count\"},\"scope\":{\"scope_id\":\"scope_336\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":7.41,\"meets_limit\":true,\"operator\":\"<=\",\"limit\":10,\"status\":\"confirmed\",\"unit\":\"percent\"},\"ad_variant_id\":\"ad_42\"}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Budget $160, objective max_confirmed_outcomes, cutoff 2026-03-26.\",\"source_id\":\"case_54\"},{\"detail\":\"Scope cap $160.0.\",\"source_id\":\"scope_336\"},{\"detail\":\"Historical spend $1453.08.\",\"source_id\":\"delivery_825\"},{\"detail\":\"108 retained switcher orders.\",\"source_id\":\"outcome-report_1654\"},{\"source_id\":\"secondary-report_894\",\"detail\":\"Return rate 7.63%.\"},{\"detail\":\"Signed indivisible booking $150.\",\"source_id\":\"ad-limit_713\"},{\"detail\":\"Historical spend $1453.08.\",\"source_id\":\"delivery_826\"},{\"source_id\":\"outcome-report_1653\",\"detail\":\"156 retained switcher orders.\"},{\"detail\":\"Return rate 7.41%.\",\"source_id\":\"secondary-report_895\"},{\"source_id\":\"ad-limit_715\",\"detail\":\"Signed indivisible booking $71.\"}]",
+  "rationale": "Ad 41's signed booking of $150 is projected to yield 11 retained orders, while Ad 42's $71 booking is projected to yield 7. Both ads satisfy the return rate limit of 10%. Ad 41 is funded as it provides the highest projected outcome within the budget and scope limits."
+ },
+ "loop_log": []
+}

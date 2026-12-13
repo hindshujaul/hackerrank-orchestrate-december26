@@ -1,0 +1,555 @@
+{
+ "case_id": "case_611",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_29",
+    "case_611"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_29",
+    "campaign_briefs/cursor.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_611",
+    "scope_1058",
+    "scope_1059",
+    "scope_1060"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_135",
+    "ad_136",
+    "ad_137",
+    "ad_138",
+    "ad_185",
+    "ad_186",
+    "ad_206",
+    "ad_207",
+    "campaign_29"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_135",
+    "ad_136",
+    "delivery_1926",
+    "delivery_1927",
+    "delivery_1928",
+    "delivery_1929",
+    "delivery_1930",
+    "delivery_1931",
+    "outcome-report_4048",
+    "outcome-report_4049",
+    "outcome-report_4050",
+    "outcome-report_4051",
+    "outcome-report_4052",
+    "outcome-report_4053",
+    "outcome-report_4054",
+    "outcome-report_4055",
+    "outcome-report_4056",
+    "outcome-report_4057",
+    "outcome-report_4058",
+    "outcome-report_4059",
+    "scope_1058",
+    "scope_1059",
+    "scope_1060",
+    "secondary-report_1995",
+    "secondary-report_1996",
+    "secondary-report_1997",
+    "secondary-report_1998",
+    "secondary-report_1999",
+    "secondary-report_2000"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_135_scope_1058",
+      "delivery_ids": [
+       "delivery_1926"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1995"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4049"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1996"
+      ],
+      "label": "ad_136_scope_1058",
+      "delivery_ids": [
+       "delivery_1927"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4051"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_135_scope_1059",
+      "delivery_ids": [
+       "delivery_1928"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1997"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4053"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_4055"
+      ],
+      "label": "ad_136_scope_1059",
+      "secondary_report_ids": [
+       "secondary-report_1998"
+      ],
+      "delivery_ids": [
+       "delivery_1929"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_29",
+    "case_611"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_29",
+    "campaign_briefs/cursor.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_611",
+    "scope_1058",
+    "scope_1059",
+    "scope_1060"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_135",
+    "ad_136",
+    "ad_137",
+    "ad_138",
+    "ad_185",
+    "ad_186",
+    "ad_206",
+    "ad_207",
+    "campaign_29"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_135",
+    "ad_136",
+    "delivery_1926",
+    "delivery_1927",
+    "delivery_1928",
+    "delivery_1929",
+    "delivery_1930",
+    "delivery_1931",
+    "outcome-report_4048",
+    "outcome-report_4049",
+    "outcome-report_4050",
+    "outcome-report_4051",
+    "outcome-report_4052",
+    "outcome-report_4053",
+    "outcome-report_4054",
+    "outcome-report_4055",
+    "outcome-report_4056",
+    "outcome-report_4057",
+    "outcome-report_4058",
+    "outcome-report_4059",
+    "scope_1058",
+    "scope_1059",
+    "scope_1060",
+    "secondary-report_1995",
+    "secondary-report_1996",
+    "secondary-report_1997",
+    "secondary-report_1998",
+    "secondary-report_1999",
+    "secondary-report_2000"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_135_scope_1058",
+      "delivery_ids": [
+       "delivery_1926"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1995"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4049"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1996"
+      ],
+      "label": "ad_136_scope_1058",
+      "delivery_ids": [
+       "delivery_1927"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4051"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_135_scope_1059",
+      "delivery_ids": [
+       "delivery_1928"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1997"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4053"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_4055"
+      ],
+      "label": "ad_136_scope_1059",
+      "secondary_report_ids": [
+       "secondary-report_1998"
+      ],
+      "delivery_ids": [
+       "delivery_1929"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 7062,
+   "output": 1596,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 15346,
+   "output": 10316,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 955.1,
+ "plan": {
+  "decision_metrics": [
+   {
+    "secondary": {
+     "name": "first_exercise_test_failure_rate",
+     "limit": 12,
+     "operator": "<=",
+     "meets_limit": true,
+     "value": 10.34,
+     "status": "confirmed",
+     "unit": "percent"
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.71,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "qualifying_outcomes": 80,
+    "spend_usd": 297.16,
+    "ad_variant_id": "ad_135",
+    "scope": {
+     "scope_id": "scope_1058"
+    }
+   },
+   {
+    "spend_usd": 297.16,
+    "ad_variant_id": "ad_136",
+    "scope": {
+     "scope_id": "scope_1058"
+    },
+    "qualifying_outcomes": 48,
+    "secondary": {
+     "meets_limit": true,
+     "unit": "percent",
+     "value": 9.52,
+     "operator": "<=",
+     "limit": 12,
+     "status": "confirmed",
+     "name": "first_exercise_test_failure_rate"
+    },
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 6.19
+    }
+   },
+   {
+    "secondary": {
+     "name": "first_exercise_test_failure_rate",
+     "value": 9.41,
+     "status": "confirmed",
+     "operator": "<=",
+     "meets_limit": true,
+     "limit": 12,
+     "unit": "percent"
+    },
+    "qualifying_outcomes": 96,
+    "spend_usd": 297.16,
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 3.1
+    },
+    "ad_variant_id": "ad_136",
+    "scope": {
+     "scope_id": "scope_1059"
+    }
+   },
+   {
+    "spend_usd": 297.16,
+    "secondary": {
+     "limit": 12,
+     "status": "confirmed",
+     "operator": "<=",
+     "unit": "percent",
+     "value": 9.84,
+     "name": "first_exercise_test_failure_rate",
+     "meets_limit": true
+    },
+    "primary": {
+     "value": 6.75,
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "qualifying_outcomes": 44,
+    "scope": {
+     "scope_id": "scope_1059"
+    },
+    "ad_variant_id": "ad_135"
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [
+   {
+    "varied": [
+     "ad_copy"
+    ],
+    "held_fixed": [
+     "audience",
+     "platform",
+     "device",
+     "placement"
+    ],
+    "arms": [
+     "ad_135",
+     "ad_136"
+    ],
+    "decision_rule": "Switch to ad_136 if it lowers cost per review and keeps the first_exercise_test_failure_rate at or below 12% on mobile.",
+    "status": "proposed"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_135",
+    "scope_id": "scope_1058",
+    "allocation_usd": 125.0
+   }
+  ],
+  "rationale": "The most efficient qualified delivery overall is ad_136 on desktop (scope_1059) at $3.10/review, but that scope is capped at $0. In the eligible mobile scope (scope_1058), ad_135 is the most efficient at $3.71/review and meets the secondary limit. The device/platform breakdown is critical as ad_135 performs better on mobile while ad_136 is more efficient on desktop.",
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_4049",
+    "detail": "ad_135 in scope_1058 had 80 reviews."
+   },
+   {
+    "source_id": "secondary-report_1995",
+    "detail": "ad_135 in scope_1058 had 10.34% failure rate."
+   },
+   {
+    "source_id": "outcome-report_4051",
+    "detail": "ad_136 in scope_1058 had 48 reviews."
+   },
+   {
+    "source_id": "secondary-report_1996",
+    "detail": "ad_136 in scope_1058 had 9.52% failure rate."
+   },
+   {
+    "source_id": "outcome-report_4055",
+    "detail": "ad_136 in scope_1059 had 96 reviews."
+   },
+   {
+    "detail": "ad_136 in scope_1059 had 9.41% failure rate.",
+    "source_id": "secondary-report_1998"
+   },
+   {
+    "source_id": "outcome-report_4053",
+    "detail": "ad_135 in scope_1059 had 44 reviews."
+   },
+   {
+    "source_id": "secondary-report_1997",
+    "detail": "ad_135 in scope_1059 had 9.84% failure rate."
+   },
+   {
+    "detail": "scope_1059 is capped at $0.0.",
+    "source_id": "scope_1059"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_611",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1058\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"limit\":12,\"operator\":\"<=\",\"meets_limit\":true,\"value\":10.34,\"status\":\"confirmed\",\"unit\":\"percent\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.71,\"unit\":\"USD\",\"status\":\"confirmed\"},\"qualifying_outcomes\":80,\"spend_usd\":297.16,\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1058\"}},{\"spend_usd\":297.16,\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1058\"},\"qualifying_outcomes\":48,\"secondary\":{\"meets_limit\":true,\"unit\":\"percent\",\"value\":9.52,\"operator\":\"<=\",\"limit\":12,\"status\":\"confirmed\",\"name\":\"first_exercise_test_failure_rate\"},\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":6.19}},{\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":9.41,\"status\":\"confirmed\",\"operator\":\"<=\",\"meets_limit\":true,\"limit\":12,\"unit\":\"percent\"},\"qualifying_outcomes\":96,\"spend_usd\":297.16,\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.1},\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1059\"}},{\"spend_usd\":297.16,\"secondary\":{\"limit\":12,\"status\":\"confirmed\",\"operator\":\"<=\",\"unit\":\"percent\",\"value\":9.84,\"name\":\"first_exercise_test_failure_rate\",\"meets_limit\":true},\"primary\":{\"value\":6.75,\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\"},\"qualifying_outcomes\":44,\"scope\":{\"scope_id\":\"scope_1059\"},\"ad_variant_id\":\"ad_135\"}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"varied\":[\"ad_copy\"],\"held_fixed\":[\"audience\",\"platform\",\"device\",\"placement\"],\"arms\":[\"ad_135\",\"ad_136\"],\"decision_rule\":\"Switch to ad_136 if it lowers cost per review and keeps the first_exercise_test_failure_rate at or below 12% on mobile.\",\"status\":\"proposed\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"outcome-report_4049\",\"detail\":\"ad_135 in scope_1058 had 80 reviews.\"},{\"source_id\":\"secondary-report_1995\",\"detail\":\"ad_135 in scope_1058 had 10.34% failure rate.\"},{\"source_id\":\"outcome-report_4051\",\"detail\":\"ad_136 in scope_1058 had 48 reviews.\"},{\"source_id\":\"secondary-report_1996\",\"detail\":\"ad_136 in scope_1058 had 9.52% failure rate.\"},{\"source_id\":\"outcome-report_4055\",\"detail\":\"ad_136 in scope_1059 had 96 reviews.\"},{\"detail\":\"ad_136 in scope_1059 had 9.41% failure rate.\",\"source_id\":\"secondary-report_1998\"},{\"source_id\":\"outcome-report_4053\",\"detail\":\"ad_135 in scope_1059 had 44 reviews.\"},{\"source_id\":\"secondary-report_1997\",\"detail\":\"ad_135 in scope_1059 had 9.84% failure rate.\"},{\"detail\":\"scope_1059 is capped at $0.0.\",\"source_id\":\"scope_1059\"}]",
+  "rationale": "The most efficient qualified delivery overall is ad_136 on desktop (scope_1059) at $3.10/review, but that scope is capped at $0. In the eligible mobile scope (scope_1058), ad_135 is the most efficient at $3.71/review and meets the secondary limit. The device/platform breakdown is critical as ad_135 performs better on mobile while ad_136 is more efficient on desktop."
+ },
+ "loop_log": []
+}

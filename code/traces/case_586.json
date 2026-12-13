@@ -1,0 +1,465 @@
+{
+ "case_id": "case_586",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_586"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_586",
+    "scope_638",
+    "scope_639"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_728",
+    "ad-limit_729",
+    "ad-limit_730",
+    "ad_75",
+    "ad_76",
+    "scope_638"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_75",
+    "ad_76",
+    "delivery_1287",
+    "delivery_1288",
+    "delivery_1289",
+    "outcome-report_2704",
+    "outcome-report_2705",
+    "outcome-report_2706",
+    "outcome-report_2707",
+    "outcome-report_2708",
+    "outcome-report_2709",
+    "outcome-report_2710",
+    "scope_638",
+    "scope_639",
+    "secondary-report_1356",
+    "secondary-report_1357",
+    "secondary-report_1358"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_2708"
+      ],
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_1356"
+      ],
+      "delivery_ids": [
+       "delivery_1287"
+      ],
+      "label": "Ad 75"
+     },
+     {
+      "label": "Ad 76",
+      "delivery_ids": [
+       "delivery_1288"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2707"
+      ],
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_1357"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 139,
+      "scope_id": "scope_638",
+      "ad_id": "ad_75"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "decision_metrics for ad_75 in scope_638: spend_usd 139 but its 1 visible deliveries spent 454.8; decision_metrics for ad_76 in scope_638: spend_usd 73 but its 1 visible deliveries spent 454.8",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_586"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_586",
+    "scope_638",
+    "scope_639"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_728",
+    "ad-limit_729",
+    "ad-limit_730",
+    "ad_75",
+    "ad_76",
+    "scope_638"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_75",
+    "ad_76",
+    "delivery_1287",
+    "delivery_1288",
+    "delivery_1289",
+    "outcome-report_2704",
+    "outcome-report_2705",
+    "outcome-report_2706",
+    "outcome-report_2707",
+    "outcome-report_2708",
+    "outcome-report_2709",
+    "outcome-report_2710",
+    "scope_638",
+    "scope_639",
+    "secondary-report_1356",
+    "secondary-report_1357",
+    "secondary-report_1358"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_2708"
+      ],
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_1356"
+      ],
+      "delivery_ids": [
+       "delivery_1287"
+      ],
+      "label": "Ad 75"
+     },
+     {
+      "label": "Ad 76",
+      "delivery_ids": [
+       "delivery_1288"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2707"
+      ],
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_1357"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 139,
+      "scope_id": "scope_638",
+      "ad_id": "ad_75"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "decision_metrics for ad_75 in scope_638: spend_usd 139 but its 1 visible deliveries spent 454.8; decision_metrics for ad_76 in scope_638: spend_usd 73 but its 1 visible deliveries spent 454.8",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 11628,
+   "output": 5188,
+   "cache_read": 2036,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 12806,
+   "output": 8548,
+   "cache_read": 2033,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 715.6,
+ "plan": {
+  "evidence_refs": [
+   {
+    "detail": "Objective: max_confirmed_outcomes; Budget: $155.0; Cutoff: 2026-04-24.",
+    "source_id": "case_586"
+   },
+   {
+    "detail": "Eligible scope for Greater London.",
+    "source_id": "scope_638"
+   },
+   {
+    "detail": "Signed indivisible booking: $139.0.",
+    "source_id": "ad-limit_728"
+   },
+   {
+    "source_id": "ad-limit_730",
+    "detail": "Signed indivisible booking: $73.0."
+   },
+   {
+    "detail": "Historical spend: $454.8.",
+    "source_id": "delivery_1287"
+   },
+   {
+    "detail": "Historical outcomes: 96.",
+    "source_id": "outcome-report_2708"
+   },
+   {
+    "source_id": "secondary-report_1356",
+    "detail": "Historical no-show rate: 15.66%."
+   },
+   {
+    "detail": "Historical spend: $454.8.",
+    "source_id": "delivery_1288"
+   },
+   {
+    "source_id": "outcome-report_2707",
+    "detail": "Historical outcomes: 120."
+   },
+   {
+    "source_id": "secondary-report_1357",
+    "detail": "Historical no-show rate: 15.31%."
+   }
+  ],
+  "rationale": "Ad 75 is selected because its projected qualifying count (29) is higher than Ad 76's (19), calculated by dividing the signed block budget by historical spend and multiplying by historical outcomes. Both ads respect the 18% no-show ceiling. Ad 75 is funded as one complete block of $139.0.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_75",
+    "scope_id": "scope_638",
+    "allocation_usd": 139.0
+   }
+  ],
+  "comparisons": [],
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 96,
+    "spend_usd": 454.8,
+    "scope": {
+     "scope_id": "scope_638"
+    },
+    "secondary": {
+     "meets_limit": true,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "name": "dealer_no_show_rate",
+     "value": 15.66,
+     "limit": 18
+    },
+    "ad_variant_id": "ad_75",
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "status": "confirmed",
+     "unit": "count",
+     "value": 96
+    }
+   },
+   {
+    "spend_usd": 454.8,
+    "qualifying_outcomes": 120,
+    "ad_variant_id": "ad_76",
+    "secondary": {
+     "operator": "<=",
+     "name": "dealer_no_show_rate",
+     "meets_limit": true,
+     "unit": "percent",
+     "status": "confirmed",
+     "value": 15.31,
+     "limit": 18
+    },
+    "scope": {
+     "scope_id": "scope_638"
+    },
+    "primary": {
+     "status": "confirmed",
+     "value": 120,
+     "unit": "count",
+     "name": "max_confirmed_outcomes"
+    }
+   }
+  ],
+  "creative_recommendations": []
+ },
+ "row": {
+  "case_id": "case_586",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_638\"},\"allocation_usd\":139}]",
+  "unallocated_budget_usd": "16",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":96,\"spend_usd\":454.8,\"scope\":{\"scope_id\":\"scope_638\"},\"secondary\":{\"meets_limit\":true,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"name\":\"dealer_no_show_rate\",\"value\":15.66,\"limit\":18},\"ad_variant_id\":\"ad_75\",\"primary\":{\"name\":\"max_confirmed_outcomes\",\"status\":\"confirmed\",\"unit\":\"count\",\"value\":96}},{\"spend_usd\":454.8,\"qualifying_outcomes\":120,\"ad_variant_id\":\"ad_76\",\"secondary\":{\"operator\":\"<=\",\"name\":\"dealer_no_show_rate\",\"meets_limit\":true,\"unit\":\"percent\",\"status\":\"confirmed\",\"value\":15.31,\"limit\":18},\"scope\":{\"scope_id\":\"scope_638\"},\"primary\":{\"status\":\"confirmed\",\"value\":120,\"unit\":\"count\",\"name\":\"max_confirmed_outcomes\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: max_confirmed_outcomes; Budget: $155.0; Cutoff: 2026-04-24.\",\"source_id\":\"case_586\"},{\"detail\":\"Eligible scope for Greater London.\",\"source_id\":\"scope_638\"},{\"detail\":\"Signed indivisible booking: $139.0.\",\"source_id\":\"ad-limit_728\"},{\"source_id\":\"ad-limit_730\",\"detail\":\"Signed indivisible booking: $73.0.\"},{\"detail\":\"Historical spend: $454.8.\",\"source_id\":\"delivery_1287\"},{\"detail\":\"Historical outcomes: 96.\",\"source_id\":\"outcome-report_2708\"},{\"source_id\":\"secondary-report_1356\",\"detail\":\"Historical no-show rate: 15.66%.\"},{\"detail\":\"Historical spend: $454.8.\",\"source_id\":\"delivery_1288\"},{\"source_id\":\"outcome-report_2707\",\"detail\":\"Historical outcomes: 120.\"},{\"source_id\":\"secondary-report_1357\",\"detail\":\"Historical no-show rate: 15.31%.\"}]",
+  "rationale": "Ad 75 is selected because its projected qualifying count (29) is higher than Ad 76's (19), calculated by dividing the signed block budget by historical spend and multiplying by historical outcomes. Both ads respect the 18% no-show ceiling. Ad 75 is funded as one complete block of $139.0."
+ },
+ "loop_log": []
+}

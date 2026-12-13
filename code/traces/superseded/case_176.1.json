@@ -1,0 +1,442 @@
+{
+ "case_id": "case_176",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "case_176"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 61,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "campaign_briefs/samsung.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_176",
+    "scope_1154",
+    "scope_1155"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 14,
+   "error": null,
+   "result_ids": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 4,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 41,
+   "error": null,
+   "result_ids": [
+    "ad_41",
+    "ad_42",
+    "delivery_2061",
+    "delivery_2062",
+    "delivery_2063",
+    "outcome-report_4330",
+    "outcome-report_4331",
+    "outcome-report_4332",
+    "outcome-report_4333",
+    "outcome-report_4334",
+    "outcome-report_4335",
+    "outcome-report_4336",
+    "scope_1154",
+    "scope_1155",
+    "secondary-report_2116",
+    "secondary-report_2117",
+    "secondary-report_2118"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 44,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_41_scope_1154",
+      "delivery_ids": [
+       "delivery_2061"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2116"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4331"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2062"
+      ],
+      "label": "ad_42_scope_1154",
+      "secondary_report_ids": [
+       "secondary-report_2117"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4333"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_44",
+    "question": "What is the main visual feature or interactive engagement element shown in the image?"
+   },
+   "ms": 10135,
+   "error": null,
+   "result_ids": [
+    "ad_44"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: compute_metrics, inspect_creative",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "case_176"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 61,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "campaign_briefs/samsung.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_176",
+    "scope_1154",
+    "scope_1155"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 14,
+   "error": null,
+   "result_ids": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 4,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 41,
+   "error": null,
+   "result_ids": [
+    "ad_41",
+    "ad_42",
+    "delivery_2061",
+    "delivery_2062",
+    "delivery_2063",
+    "outcome-report_4330",
+    "outcome-report_4331",
+    "outcome-report_4332",
+    "outcome-report_4333",
+    "outcome-report_4334",
+    "outcome-report_4335",
+    "outcome-report_4336",
+    "scope_1154",
+    "scope_1155",
+    "secondary-report_2116",
+    "secondary-report_2117",
+    "secondary-report_2118"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 44,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_41_scope_1154",
+      "delivery_ids": [
+       "delivery_2061"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2116"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4331"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2062"
+      ],
+      "label": "ad_42_scope_1154",
+      "secondary_report_ids": [
+       "secondary-report_2117"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4333"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_44",
+    "question": "What is the main visual feature or interactive engagement element shown in the image?"
+   },
+   "ms": 10135,
+   "error": null,
+   "result_ids": [
+    "ad_44"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: compute_metrics, inspect_creative",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1244,
+   "output_tokens": 672
+  }
+ ],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 10788,
+   "output": 2141,
+   "cache_read": 4056,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 5660,
+   "output": 1261,
+   "cache_read": 2030,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 114.5,
+ "plan": {
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_41",
+    "primary": {
+     "value": 6.18,
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_1154"
+    },
+    "secondary": {
+     "limit": 10,
+     "status": "confirmed",
+     "operator": "<=",
+     "unit": "percent",
+     "meets_limit": true,
+     "name": "eligible_fold8_return_rate",
+     "value": 7.69
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_1154"
+    },
+    "ad_variant_id": "ad_42",
+    "secondary": {
+     "meets_limit": true,
+     "unit": "percent",
+     "value": 7.94,
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10,
+     "name": "eligible_fold8_return_rate"
+    },
+    "primary": {
+     "unit": "USD",
+     "value": 8.43,
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    }
+   }
+  ],
+  "comparisons": [
+   {
+    "decision_rule": "Switch if the edit lowers cost per retained Fold8 switcher order while keeping the return rate at or below 10%.",
+    "status": "proposed",
+    "held_fixed": [
+     "audience (California Fold8 shoppers)",
+     "copy",
+     "placement (Facebook)",
+     "CTA",
+     "offer"
+    ],
+    "arms": [
+     "control",
+     "notification_alert_test"
+    ],
+    "varied": [
+     "video content with notification alert visual"
+    ]
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_4331",
+    "detail": "Ad_41 is the top performer in scope_1154 with a cost per outcome of $6.18, backed by outcome-report_4331 and secondary-report_2116."
+   },
+   {
+    "source_id": "outcome-report_4333",
+    "detail": "Ad_42 delivered in scope_1154 with a cost per outcome of $8.43, backed by outcome-report_4333 and secondary-report_2117."
+   },
+   {
+    "detail": "Peer ad_44 uses a green notification bubble to drive engagement, which serves as a benchmark for the proposed Fold8 creative test.",
+    "source_id": "ad_44"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope_id": "scope_1154",
+    "allocation_usd": 160.0
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_41",
+    "proposed_change": "Incorporate a visual notification interaction, similar to the WhatsApp-style bubble in ad_44, to highlight Quick Share and group chat features.",
+    "reference": "Green WhatsApp-style notification bubble containing the text \"You're glowing 10:01 AM ✓✓\" in ad_44",
+    "element": "video content interaction indicator"
+   }
+  ],
+  "rationale": "Ad_41 is the most cost-efficient campaign ad in the eligible California scope (scope_1154) while maintaining an eligible Fold8 return rate below the 10% limit. I have allocated the full $160 remaining budget to this ad. A new creative test is proposed to improve engagement, inspired by the peer creative's notification interaction style."
+ },
+ "row": {
+  "case_id": "case_176",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_1154\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"primary\":{\"value\":6.18,\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_1154\"},\"secondary\":{\"limit\":10,\"status\":\"confirmed\",\"operator\":\"<=\",\"unit\":\"percent\",\"meets_limit\":true,\"name\":\"eligible_fold8_return_rate\",\"value\":7.69}},{\"scope\":{\"scope_id\":\"scope_1154\"},\"ad_variant_id\":\"ad_42\",\"secondary\":{\"meets_limit\":true,\"unit\":\"percent\",\"value\":7.94,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"name\":\"eligible_fold8_return_rate\"},\"primary\":{\"unit\":\"USD\",\"value\":8.43,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_41\",\"proposed_change\":\"Incorporate a visual notification interaction, similar to the WhatsApp-style bubble in ad_44, to highlight Quick Share and group chat features.\",\"reference\":\"Green WhatsApp-style notification bubble containing the text \\\"You're glowing 10:01 AM ✓✓\\\" in ad_44\",\"element\":\"video content interaction indicator\"}]",
+  "comparisons_json": "[{\"decision_rule\":\"Switch if the edit lowers cost per retained Fold8 switcher order while keeping the return rate at or below 10%.\",\"status\":\"proposed\",\"held_fixed\":[\"audience (California Fold8 shoppers)\",\"copy\",\"placement (Facebook)\",\"CTA\",\"offer\"],\"arms\":[\"control\",\"notification_alert_test\"],\"varied\":[\"video content with notification alert visual\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"outcome-report_4331\",\"detail\":\"Ad_41 is the top performer in scope_1154 with a cost per outcome of $6.18, backed by outcome-report_4331 and secondary-report_2116.\"},{\"source_id\":\"outcome-report_4333\",\"detail\":\"Ad_42 delivered in scope_1154 with a cost per outcome of $8.43, backed by outcome-report_4333 and secondary-report_2117.\"},{\"detail\":\"Peer ad_44 uses a green notification bubble to drive engagement, which serves as a benchmark for the proposed Fold8 creative test.\",\"source_id\":\"ad_44\"}]",
+  "rationale": "Ad_41 is the most cost-efficient campaign ad in the eligible California scope (scope_1154) while maintaining an eligible Fold8 return rate below the 10% limit. I have allocated the full $160 remaining budget to this ad. A new creative test is proposed to improve engagement, inspired by the peer creative's notification interaction style."
+ },
+ "loop_log": []
+}

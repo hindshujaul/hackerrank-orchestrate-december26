@@ -1,0 +1,401 @@
+{
+ "case_id": "case_215",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "case_215"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "campaign_briefs/amazon.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_215",
+    "scope_780",
+    "scope_781",
+    "scope_782"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "campaign_18"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_81",
+    "ad_82",
+    "delivery_1511",
+    "delivery_1512",
+    "delivery_1513",
+    "delivery_1514",
+    "delivery_1515",
+    "delivery_1516",
+    "outcome-report_3177",
+    "outcome-report_3178",
+    "outcome-report_3179",
+    "outcome-report_3180",
+    "outcome-report_3181",
+    "outcome-report_3182",
+    "outcome-report_3183",
+    "outcome-report_3184",
+    "outcome-report_3185",
+    "outcome-report_3186",
+    "outcome-report_3187",
+    "outcome-report_3188",
+    "scope_780",
+    "scope_781",
+    "scope_782",
+    "secondary-report_1580",
+    "secondary-report_1581",
+    "secondary-report_1582",
+    "secondary-report_1583",
+    "secondary-report_1584",
+    "secondary-report_1585"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1513"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1582"
+      ],
+      "label": "ad_81_scope_781",
+      "outcome_report_ids": [
+       "outcome-report_3182"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3184"
+      ],
+      "label": "ad_82_scope_781",
+      "secondary_report_ids": [
+       "secondary-report_1583"
+      ],
+      "delivery_ids": [
+       "delivery_1514"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "case_215"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "campaign_briefs/amazon.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_215",
+    "scope_780",
+    "scope_781",
+    "scope_782"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "campaign_18"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_81",
+    "ad_82",
+    "delivery_1511",
+    "delivery_1512",
+    "delivery_1513",
+    "delivery_1514",
+    "delivery_1515",
+    "delivery_1516",
+    "outcome-report_3177",
+    "outcome-report_3178",
+    "outcome-report_3179",
+    "outcome-report_3180",
+    "outcome-report_3181",
+    "outcome-report_3182",
+    "outcome-report_3183",
+    "outcome-report_3184",
+    "outcome-report_3185",
+    "outcome-report_3186",
+    "outcome-report_3187",
+    "outcome-report_3188",
+    "scope_780",
+    "scope_781",
+    "scope_782",
+    "secondary-report_1580",
+    "secondary-report_1581",
+    "secondary-report_1582",
+    "secondary-report_1583",
+    "secondary-report_1584",
+    "secondary-report_1585"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1513"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1582"
+      ],
+      "label": "ad_81_scope_781",
+      "outcome_report_ids": [
+       "outcome-report_3182"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3184"
+      ],
+      "label": "ad_82_scope_781",
+      "secondary_report_ids": [
+       "secondary-report_1583"
+      ],
+      "delivery_ids": [
+       "delivery_1514"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 4798,
+   "output": 908,
+   "cache_read": 2036,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 5186,
+   "output": 5264,
+   "cache_read": 2035,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 271.9,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_82",
+    "scope_id": "scope_781",
+    "allocation_usd": 160.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_215",
+    "detail": "Budget: 160.0; Objective: cost_per_outcome; Cutoff: 2026-07-04."
+   },
+   {
+    "source_id": "scope_781",
+    "detail": "Scope cap for scope_781: 160.0."
+   },
+   {
+    "source_id": "delivery_1514",
+    "detail": "ad_82 in scope_781: cost per outcome $4.17 and 7.55% substitution rate."
+   },
+   {
+    "source_id": "delivery_1513",
+    "detail": "ad_81 in scope_781: cost per outcome $9.60 and 7.32% substitution rate."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "value": 7.55,
+     "limit": 10,
+     "name": "substitution_rate",
+     "unit": "percent",
+     "operator": "<=",
+     "meets_limit": true,
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_82",
+    "qualifying_outcomes": 115,
+    "spend_usd": 479.75,
+    "scope": {
+     "scope_id": "scope_781"
+    },
+    "primary": {
+     "value": 4.17,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    }
+   },
+   {
+    "qualifying_outcomes": 50,
+    "secondary": {
+     "operator": "<=",
+     "value": 7.32,
+     "limit": 10,
+     "unit": "percent",
+     "name": "substitution_rate",
+     "meets_limit": true,
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_781"
+    },
+    "ad_variant_id": "ad_81",
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 9.6,
+     "status": "confirmed"
+    },
+    "spend_usd": 479.75
+   }
+  ],
+  "rationale": "The most efficient delivery is ad_82 in scope_781, with a cost per fulfilled first grocery order of $4.17 and a substitution rate of 7.55% (meeting the 10% limit). The breakdown that matters is device/platform, as only the Desktop/Web scope (781) is eligible for funding.",
+  "comparisons": [],
+  "creative_recommendations": []
+ },
+ "row": {
+  "case_id": "case_215",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_781\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"value\":7.55,\"limit\":10,\"name\":\"substitution_rate\",\"unit\":\"percent\",\"operator\":\"<=\",\"meets_limit\":true,\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_82\",\"qualifying_outcomes\":115,\"spend_usd\":479.75,\"scope\":{\"scope_id\":\"scope_781\"},\"primary\":{\"value\":4.17,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"}},{\"qualifying_outcomes\":50,\"secondary\":{\"operator\":\"<=\",\"value\":7.32,\"limit\":10,\"unit\":\"percent\",\"name\":\"substitution_rate\",\"meets_limit\":true,\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_781\"},\"ad_variant_id\":\"ad_81\",\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":9.6,\"status\":\"confirmed\"},\"spend_usd\":479.75}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_215\",\"detail\":\"Budget: 160.0; Objective: cost_per_outcome; Cutoff: 2026-07-04.\"},{\"source_id\":\"scope_781\",\"detail\":\"Scope cap for scope_781: 160.0.\"},{\"source_id\":\"delivery_1514\",\"detail\":\"ad_82 in scope_781: cost per outcome $4.17 and 7.55% substitution rate.\"},{\"source_id\":\"delivery_1513\",\"detail\":\"ad_81 in scope_781: cost per outcome $9.60 and 7.32% substitution rate.\"}]",
+  "rationale": "The most efficient delivery is ad_82 in scope_781, with a cost per fulfilled first grocery order of $4.17 and a substitution rate of 7.55% (meeting the 10% limit). The breakdown that matters is device/platform, as only the Desktop/Web scope (781) is eligible for funding."
+ },
+ "loop_log": []
+}

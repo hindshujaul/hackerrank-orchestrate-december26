@@ -1,0 +1,495 @@
+{
+ "case_id": "case_256",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_256"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_256",
+    "scope_800",
+    "scope_801"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_230",
+    "ad-limit_231",
+    "ad_85",
+    "ad_86",
+    "scope_800"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_85",
+    "ad_86",
+    "delivery_1545",
+    "delivery_1546",
+    "delivery_1547",
+    "outcome-report_3247",
+    "outcome-report_3248",
+    "outcome-report_3249",
+    "outcome-report_3250",
+    "outcome-report_3251",
+    "outcome-report_3252",
+    "outcome-report_3253",
+    "scope_800",
+    "scope_801",
+    "secondary-report_1614",
+    "secondary-report_1615",
+    "secondary-report_1616"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_86 in scope_800",
+      "outcome_report_ids": [
+       "outcome-report_3248"
+      ],
+      "delivery_ids": [
+       "delivery_1545"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1614"
+      ]
+     },
+     {
+      "label": "ad_85 in scope_800",
+      "delivery_ids": [
+       "delivery_1546"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3250"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1615"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3252"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1616"
+      ],
+      "delivery_ids": [
+       "delivery_1547"
+      ],
+      "label": "ad_86 in scope_801"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (none for this case): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_256"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_256",
+    "scope_800",
+    "scope_801"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_230",
+    "ad-limit_231",
+    "ad_85",
+    "ad_86",
+    "scope_800"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_85",
+    "ad_86",
+    "delivery_1545",
+    "delivery_1546",
+    "delivery_1547",
+    "outcome-report_3247",
+    "outcome-report_3248",
+    "outcome-report_3249",
+    "outcome-report_3250",
+    "outcome-report_3251",
+    "outcome-report_3252",
+    "outcome-report_3253",
+    "scope_800",
+    "scope_801",
+    "secondary-report_1614",
+    "secondary-report_1615",
+    "secondary-report_1616"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_86 in scope_800",
+      "outcome_report_ids": [
+       "outcome-report_3248"
+      ],
+      "delivery_ids": [
+       "delivery_1545"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1614"
+      ]
+     },
+     {
+      "label": "ad_85 in scope_800",
+      "delivery_ids": [
+       "delivery_1546"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3250"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1615"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3252"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1616"
+      ],
+      "delivery_ids": [
+       "delivery_1547"
+      ],
+      "label": "ad_86 in scope_801"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (none for this case): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 13714,
+   "output": 5426,
+   "cache_read": 2037,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 5569,
+   "output": 4032,
+   "cache_read": 2036,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 4045.1,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_86",
+    "scope_id": "scope_800",
+    "allocation_usd": 60.0
+   },
+   {
+    "ad_variant_id": "ad_86",
+    "scope_id": "scope_801",
+    "allocation_usd": 35.0
+   }
+  ],
+  "rationale": "ad_86 is the top performer in both markets, passing the 10% delivery failure limit. In Hyderabad (Scope 800), it is more efficient than ad_85 ($4.08 vs $5.71 per outcome). Allocations for both Hyderabad and Pune are capped by their respective scope limits.",
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_256",
+    "detail": "Objective, budget, and cutoff for case_256."
+   },
+   {
+    "source_id": "scope_800",
+    "detail": "Scope 800 cap is $60.0."
+   },
+   {
+    "source_id": "scope_801",
+    "detail": "Scope 801 cap is $35.0."
+   },
+   {
+    "source_id": "outcome-report_3248",
+    "detail": "ad_86 outcomes and cost in Scope 800."
+   },
+   {
+    "detail": "ad_86 delivery failure rate 7.14% in Scope 800.",
+    "source_id": "secondary-report_1614"
+   },
+   {
+    "source_id": "ad-limit_230",
+    "detail": "ad_86 spend limit $60.0 in Scope 800."
+   },
+   {
+    "detail": "ad_85 outcomes and cost in Scope 800.",
+    "source_id": "outcome-report_3250"
+   },
+   {
+    "source_id": "secondary-report_1615",
+    "detail": "ad_85 delivery failure rate 7.65% in Scope 800."
+   },
+   {
+    "detail": "ad_85 spend limit $60.0 in Scope 800.",
+    "source_id": "ad-limit_231"
+   },
+   {
+    "detail": "ad_86 outcomes and cost in Scope 801.",
+    "source_id": "outcome-report_3252"
+   },
+   {
+    "detail": "ad_86 delivery failure rate 7.41% in Scope 801.",
+    "source_id": "secondary-report_1616"
+   }
+  ],
+  "creative_recommendations": [],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_800"
+    },
+    "ad_variant_id": "ad_86",
+    "spend_usd": 1027.56,
+    "qualifying_outcomes": 252,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.08,
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "secondary": {
+     "meets_limit": true,
+     "name": "first_order_delivery_failure_rate",
+     "operator": "<=",
+     "status": "confirmed",
+     "limit": 10,
+     "unit": "percent",
+     "value": 7.14
+    }
+   },
+   {
+    "ad_variant_id": "ad_85",
+    "scope": {
+     "scope_id": "scope_800"
+    },
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 5.71,
+     "name": "cost_per_outcome"
+    },
+    "qualifying_outcomes": 180,
+    "secondary": {
+     "value": 7.65,
+     "unit": "percent",
+     "status": "confirmed",
+     "meets_limit": true,
+     "name": "first_order_delivery_failure_rate",
+     "limit": 10,
+     "operator": "<="
+    },
+    "spend_usd": 1027.56
+   },
+   {
+    "scope": {
+     "scope_id": "scope_801"
+    },
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 7.58,
+     "unit": "USD"
+    },
+    "spend_usd": 1091.88,
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "meets_limit": true,
+     "operator": "<=",
+     "status": "confirmed",
+     "value": 7.41,
+     "unit": "percent",
+     "limit": 10
+    },
+    "ad_variant_id": "ad_86",
+    "qualifying_outcomes": 144
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_256",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_800\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_801\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": "25",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_800\"},\"ad_variant_id\":\"ad_86\",\"spend_usd\":1027.56,\"qualifying_outcomes\":252,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.08,\"status\":\"confirmed\",\"unit\":\"USD\"},\"secondary\":{\"meets_limit\":true,\"name\":\"first_order_delivery_failure_rate\",\"operator\":\"<=\",\"status\":\"confirmed\",\"limit\":10,\"unit\":\"percent\",\"value\":7.14}},{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_800\"},\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":5.71,\"name\":\"cost_per_outcome\"},\"qualifying_outcomes\":180,\"secondary\":{\"value\":7.65,\"unit\":\"percent\",\"status\":\"confirmed\",\"meets_limit\":true,\"name\":\"first_order_delivery_failure_rate\",\"limit\":10,\"operator\":\"<=\"},\"spend_usd\":1027.56},{\"scope\":{\"scope_id\":\"scope_801\"},\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":7.58,\"unit\":\"USD\"},\"spend_usd\":1091.88,\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"meets_limit\":true,\"operator\":\"<=\",\"status\":\"confirmed\",\"value\":7.41,\"unit\":\"percent\",\"limit\":10},\"ad_variant_id\":\"ad_86\",\"qualifying_outcomes\":144}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_256\",\"detail\":\"Objective, budget, and cutoff for case_256.\"},{\"source_id\":\"scope_800\",\"detail\":\"Scope 800 cap is $60.0.\"},{\"source_id\":\"scope_801\",\"detail\":\"Scope 801 cap is $35.0.\"},{\"source_id\":\"outcome-report_3248\",\"detail\":\"ad_86 outcomes and cost in Scope 800.\"},{\"detail\":\"ad_86 delivery failure rate 7.14% in Scope 800.\",\"source_id\":\"secondary-report_1614\"},{\"source_id\":\"ad-limit_230\",\"detail\":\"ad_86 spend limit $60.0 in Scope 800.\"},{\"detail\":\"ad_85 outcomes and cost in Scope 800.\",\"source_id\":\"outcome-report_3250\"},{\"source_id\":\"secondary-report_1615\",\"detail\":\"ad_85 delivery failure rate 7.65% in Scope 800.\"},{\"detail\":\"ad_85 spend limit $60.0 in Scope 800.\",\"source_id\":\"ad-limit_231\"},{\"detail\":\"ad_86 outcomes and cost in Scope 801.\",\"source_id\":\"outcome-report_3252\"},{\"detail\":\"ad_86 delivery failure rate 7.41% in Scope 801.\",\"source_id\":\"secondary-report_1616\"}]",
+  "rationale": "ad_86 is the top performer in both markets, passing the 10% delivery failure limit. In Hyderabad (Scope 800), it is more efficient than ad_85 ($4.08 vs $5.71 per outcome). Allocations for both Hyderabad and Pune are capped by their respective scope limits."
+ },
+ "loop_log": []
+}

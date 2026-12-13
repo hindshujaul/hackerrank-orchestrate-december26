@@ -1,0 +1,412 @@
+{
+ "case_id": "case_288",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "case_288"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "campaign_briefs/att.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_288",
+    "scope_1219",
+    "scope_1220",
+    "scope_1221"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_28",
+    "ad_29",
+    "delivery_2152",
+    "delivery_2153",
+    "delivery_2154",
+    "delivery_2155",
+    "outcome-report_4519",
+    "outcome-report_4520",
+    "outcome-report_4521",
+    "outcome-report_4522",
+    "outcome-report_4523",
+    "outcome-report_4524",
+    "outcome-report_4525",
+    "outcome-report_4526",
+    "outcome-report_4527",
+    "scope_1219",
+    "scope_1220",
+    "scope_1221",
+    "secondary-report_2194",
+    "secondary-report_2195",
+    "secondary-report_2196"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2194"
+      ],
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_4520"
+      ],
+      "label": "ad_28_scope_1220",
+      "delivery_ids": [
+       "delivery_2152"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_4522"
+      ],
+      "value_per_outcome_usd": null,
+      "delivery_ids": [
+       "delivery_2153"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2195"
+      ],
+      "label": "ad_29_scope_1220"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "case_288"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "campaign_briefs/att.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_288",
+    "scope_1219",
+    "scope_1220",
+    "scope_1221"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_28",
+    "ad_29",
+    "delivery_2152",
+    "delivery_2153",
+    "delivery_2154",
+    "delivery_2155",
+    "outcome-report_4519",
+    "outcome-report_4520",
+    "outcome-report_4521",
+    "outcome-report_4522",
+    "outcome-report_4523",
+    "outcome-report_4524",
+    "outcome-report_4525",
+    "outcome-report_4526",
+    "outcome-report_4527",
+    "scope_1219",
+    "scope_1220",
+    "scope_1221",
+    "secondary-report_2194",
+    "secondary-report_2195",
+    "secondary-report_2196"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2194"
+      ],
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_4520"
+      ],
+      "label": "ad_28_scope_1220",
+      "delivery_ids": [
+       "delivery_2152"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_4522"
+      ],
+      "value_per_outcome_usd": null,
+      "delivery_ids": [
+       "delivery_2153"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2195"
+      ],
+      "label": "ad_29_scope_1220"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 9920,
+   "output": 3774,
+   "cache_read": 4059,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 44.6,
+ "plan": {
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_1220"
+    },
+    "ad_variant_id": "ad_28",
+    "primary": {
+     "qualifying_outcomes": 105,
+     "status": "confirmed",
+     "value": 5.4,
+     "name": "cost_per_outcome",
+     "spend_usd": 566.5,
+     "unit": "USD"
+    },
+    "secondary": {
+     "unit": "percent",
+     "operator": "<=",
+     "name": "number_transfer_failure_rate",
+     "value": 6.67,
+     "status": "confirmed",
+     "meets_limit": true,
+     "limit": 10
+    }
+   },
+   {
+    "secondary": {
+     "name": "number_transfer_failure_rate",
+     "unit": "percent",
+     "value": 6.67,
+     "meets_limit": true,
+     "operator": "<=",
+     "limit": 10,
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_1220"
+    },
+    "primary": {
+     "spend_usd": 566.5,
+     "value": 6.66,
+     "qualifying_outcomes": 85,
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_29"
+   }
+  ],
+  "creative_recommendations": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope_id": "scope_1220",
+    "allocation_usd": 145.0
+   }
+  ],
+  "comparisons": [],
+  "rationale": "Delivery_2155 in ineligible scope_1219 measures partial landing page engagement rather than completed household switches, so it does not provide a usable benchmark for this client. Within eligible scope_1220, ad_28 achieves the lowest cost per qualifying outcome at $5.40 while meeting the transfer failure rate limit of 10% (actual 6.67%). Therefore, the full $145.0 budget is allocated to ad_28 in scope_1220.",
+  "evidence_refs": [
+   {
+    "detail": "Request case_288 with objective cost_per_outcome and budget USD 145.0.",
+    "source_id": "case_288"
+   },
+   {
+    "source_id": "scope_1220",
+    "detail": "Scope scope_1220 is eligible with max_spend_usd 145.0."
+   },
+   {
+    "detail": "Scope scope_1219 is ineligible and contains delivery_2155 without success outcome or secondary metrics.",
+    "source_id": "scope_1219"
+   },
+   {
+    "detail": "Scope scope_1221 is ineligible.",
+    "source_id": "scope_1221"
+   },
+   {
+    "detail": "Delivery delivery_2152 tested ad_28 in scope_1220.",
+    "source_id": "delivery_2152"
+   },
+   {
+    "detail": "Delivery delivery_2153 tested ad_29 in scope_1220.",
+    "source_id": "delivery_2153"
+   },
+   {
+    "detail": "Delivery delivery_2155 in scope_1219 lacks qualifying outcome and secondary reports for this campaign's success criteria.",
+    "source_id": "delivery_2155"
+   },
+   {
+    "detail": "Outcome report outcome-report_4520 recorded 105 qualifying outcomes for ad_28.",
+    "source_id": "outcome-report_4520"
+   },
+   {
+    "detail": "Outcome report outcome-report_4522 recorded 85 qualifying outcomes for ad_29.",
+    "source_id": "outcome-report_4522"
+   },
+   {
+    "source_id": "secondary-report_2194",
+    "detail": "Secondary report secondary-report_2194 recorded 6.67% transfer failure rate for ad_28."
+   },
+   {
+    "detail": "Secondary report secondary-report_2195 recorded 6.67% transfer failure rate for ad_29.",
+    "source_id": "secondary-report_2195"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_288",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_1220\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_1220\"},\"ad_variant_id\":\"ad_28\",\"primary\":{\"qualifying_outcomes\":105,\"status\":\"confirmed\",\"value\":5.4,\"name\":\"cost_per_outcome\",\"spend_usd\":566.5,\"unit\":\"USD\"},\"secondary\":{\"unit\":\"percent\",\"operator\":\"<=\",\"name\":\"number_transfer_failure_rate\",\"value\":6.67,\"status\":\"confirmed\",\"meets_limit\":true,\"limit\":10}},{\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"unit\":\"percent\",\"value\":6.67,\"meets_limit\":true,\"operator\":\"<=\",\"limit\":10,\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_1220\"},\"primary\":{\"spend_usd\":566.5,\"value\":6.66,\"qualifying_outcomes\":85,\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_29\"}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Request case_288 with objective cost_per_outcome and budget USD 145.0.\",\"source_id\":\"case_288\"},{\"source_id\":\"scope_1220\",\"detail\":\"Scope scope_1220 is eligible with max_spend_usd 145.0.\"},{\"detail\":\"Scope scope_1219 is ineligible and contains delivery_2155 without success outcome or secondary metrics.\",\"source_id\":\"scope_1219\"},{\"detail\":\"Scope scope_1221 is ineligible.\",\"source_id\":\"scope_1221\"},{\"detail\":\"Delivery delivery_2152 tested ad_28 in scope_1220.\",\"source_id\":\"delivery_2152\"},{\"detail\":\"Delivery delivery_2153 tested ad_29 in scope_1220.\",\"source_id\":\"delivery_2153\"},{\"detail\":\"Delivery delivery_2155 in scope_1219 lacks qualifying outcome and secondary reports for this campaign's success criteria.\",\"source_id\":\"delivery_2155\"},{\"detail\":\"Outcome report outcome-report_4520 recorded 105 qualifying outcomes for ad_28.\",\"source_id\":\"outcome-report_4520\"},{\"detail\":\"Outcome report outcome-report_4522 recorded 85 qualifying outcomes for ad_29.\",\"source_id\":\"outcome-report_4522\"},{\"source_id\":\"secondary-report_2194\",\"detail\":\"Secondary report secondary-report_2194 recorded 6.67% transfer failure rate for ad_28.\"},{\"detail\":\"Secondary report secondary-report_2195 recorded 6.67% transfer failure rate for ad_29.\",\"source_id\":\"secondary-report_2195\"}]",
+  "rationale": "Delivery_2155 in ineligible scope_1219 measures partial landing page engagement rather than completed household switches, so it does not provide a usable benchmark for this client. Within eligible scope_1220, ad_28 achieves the lowest cost per qualifying outcome at $5.40 while meeting the transfer failure rate limit of 10% (actual 6.67%). Therefore, the full $145.0 budget is allocated to ad_28 in scope_1220."
+ },
+ "loop_log": []
+}

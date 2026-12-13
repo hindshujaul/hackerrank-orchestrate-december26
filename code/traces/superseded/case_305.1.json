@@ -1,0 +1,573 @@
+{
+ "case_id": "case_305",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "case_305"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "campaign_briefs/ikea.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_305",
+    "scope_1229",
+    "scope_1230"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_887",
+    "ad-limit_889",
+    "ad-limit_891",
+    "ad-limit_892",
+    "ad_212",
+    "ad_213",
+    "scope_1229"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_02",
+    "ad_212",
+    "ad_213",
+    "delivery_2166",
+    "delivery_2167",
+    "delivery_2168",
+    "outcome-report_4549",
+    "outcome-report_4550",
+    "outcome-report_4551",
+    "outcome-report_4552",
+    "outcome-report_4553",
+    "outcome-report_4554",
+    "outcome-report_5258",
+    "outcome-report_5259",
+    "scope_1229",
+    "scope_1230",
+    "secondary-report_2206",
+    "secondary-report_2207",
+    "secondary-report_2208"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_305",
+    "arm_01",
+    "arm_02",
+    "delivery_2166",
+    "delivery_2167"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4550",
+       "outcome-report_5258"
+      ],
+      "delivery_ids": [
+       "delivery_2166"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2206"
+      ],
+      "label": "ad_213_scope_1229"
+     },
+     {
+      "delivery_ids": [
+       "delivery_2167"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2207"
+      ],
+      "label": "ad_212_scope_1229",
+      "outcome_report_ids": [
+       "outcome-report_4552",
+       "outcome-report_5259"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this image show a tilted dresser or open drawers?",
+    "ad_id": "ad_213"
+   },
+   "ms": 22991,
+   "error": null,
+   "result_ids": [
+    "ad_213"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this image show a tilted dresser or open drawers?",
+    "ad_id": "ad_212"
+   },
+   "ms": 17140,
+   "error": null,
+   "result_ids": [
+    "ad_212"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_213",
+      "scope_id": "scope_1229",
+      "allocation_usd": 120
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: outcome-report_4550, outcome-report_5258, outcome-report_4552, outcome-report_5259; comparisons[0].arms must list the recorded arm ids of ab-test_305 exactly (arm_01, arm_02), not [\"arm_01 (ad_213)\", \"arm_02 (ad_212)\"]; decision_metrics for ad_213 in scope_1229: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_212 in scope_1229: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "case_305"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "campaign_briefs/ikea.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_305",
+    "scope_1229",
+    "scope_1230"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_887",
+    "ad-limit_889",
+    "ad-limit_891",
+    "ad-limit_892",
+    "ad_212",
+    "ad_213",
+    "scope_1229"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_02",
+    "ad_212",
+    "ad_213",
+    "delivery_2166",
+    "delivery_2167",
+    "delivery_2168",
+    "outcome-report_4549",
+    "outcome-report_4550",
+    "outcome-report_4551",
+    "outcome-report_4552",
+    "outcome-report_4553",
+    "outcome-report_4554",
+    "outcome-report_5258",
+    "outcome-report_5259",
+    "scope_1229",
+    "scope_1230",
+    "secondary-report_2206",
+    "secondary-report_2207",
+    "secondary-report_2208"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_305",
+    "arm_01",
+    "arm_02",
+    "delivery_2166",
+    "delivery_2167"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4550",
+       "outcome-report_5258"
+      ],
+      "delivery_ids": [
+       "delivery_2166"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2206"
+      ],
+      "label": "ad_213_scope_1229"
+     },
+     {
+      "delivery_ids": [
+       "delivery_2167"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2207"
+      ],
+      "label": "ad_212_scope_1229",
+      "outcome_report_ids": [
+       "outcome-report_4552",
+       "outcome-report_5259"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this image show a tilted dresser or open drawers?",
+    "ad_id": "ad_213"
+   },
+   "ms": 22991,
+   "error": null,
+   "result_ids": [
+    "ad_213"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this image show a tilted dresser or open drawers?",
+    "ad_id": "ad_212"
+   },
+   "ms": 17140,
+   "error": null,
+   "result_ids": [
+    "ad_212"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_213",
+      "scope_id": "scope_1229",
+      "allocation_usd": 120
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: outcome-report_4550, outcome-report_5258, outcome-report_4552, outcome-report_5259; comparisons[0].arms must list the recorded arm ids of ab-test_305 exactly (arm_01, arm_02), not [\"arm_01 (ad_213)\", \"arm_02 (ad_212)\"]; decision_metrics for ad_213 in scope_1229: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_212 in scope_1229: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.5-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1237,
+   "output_tokens": 365
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1237,
+   "output_tokens": 1152
+  }
+ ],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 12132,
+   "output": 4492,
+   "cache_read": 6097,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 15514,
+   "output": 2582,
+   "cache_read": 8128,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 109.4,
+ "plan": {
+  "rationale": "Ad_213 is the highest-performing compliant asset, as it avoids the prohibited tilt visual seen in ad_212, which violates the signed trafficking handoff. Ad_213 maintains an 8.82% rejection rate, well below the 12% limit, and a lower $4.10 cost per outcome. Thus, 100% of the $120 budget is allocated to ad_213 in scope_1229.",
+  "comparisons": [
+   {
+    "varied": [
+     "visual asset (upright vs. tilted dresser)"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "delivery dates",
+     "offer",
+     "destination"
+    ],
+    "comparison_id": "ab-test_305",
+    "finding": "The upright dresser asset (ad_213) achieved a lower cost per confirmed eligible kit request ($4.10) and lower kit rejection rate (8.82%) compared to the tilted dresser asset (ad_212, $4.45 cost, 9.8% rejection). The tilted asset violated trafficking compliance.",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "status": "analyzed"
+   },
+   {
+    "decision_rule": "Switch to 'See Details' if it lowers cost per confirmed eligible kit request and keeps the kit eligibility rejection rate at or below 12%.",
+    "arms": [
+     "Learn More CTA",
+     "See Details CTA"
+    ],
+    "varied": [
+     "CTA"
+    ],
+    "held_fixed": [
+     "upright dresser visual asset",
+     "NYC audience",
+     "ad copy"
+    ],
+    "status": "proposed"
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "reference": "Media asset: free-kit-family-context-1336231831609815.jpg",
+    "ad_variant_id": "ad_213",
+    "element": "CTA",
+    "proposed_change": "Test 'See Details' instead of 'Learn More' to potentially improve model check awareness."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_213",
+    "scope_id": "scope_1229",
+    "allocation_usd": 120.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "ad-limit_891",
+    "detail": "Ad-limit_891 approves ad_213 (upright) and prohibits tilt visual."
+   },
+   {
+    "detail": "Ad-limit_892 prohibits tilted visual used in ad_212.",
+    "source_id": "ad-limit_892"
+   },
+   {
+    "source_id": "outcome-report_4550",
+    "detail": "Outcome report 4550 confirmed outcomes for ad_213."
+   },
+   {
+    "source_id": "outcome-report_5258",
+    "detail": "Outcome report 5258 confirmed outcomes for ad_213."
+   },
+   {
+    "detail": "Secondary report 2206 rejection rate for ad_213.",
+    "source_id": "secondary-report_2206"
+   },
+   {
+    "source_id": "secondary-report_2207",
+    "detail": "Secondary report 2207 rejection rate for ad_212."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "spend_usd": 689.43,
+    "secondary": {
+     "meets_limit": true,
+     "name": "kit_eligibility_rejection_rate",
+     "unit": "percent",
+     "value": 8.82,
+     "status": "confirmed",
+     "limit": 12,
+     "operator": "<="
+    },
+    "scope": {
+     "scope_id": "scope_1229"
+    },
+    "qualifying_outcomes": 168,
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 4.1,
+     "unit": "USD"
+    },
+    "ad_variant_id": "ad_213"
+   },
+   {
+    "spend_usd": 689.43,
+    "secondary": {
+     "value": 9.8,
+     "limit": 12,
+     "name": "kit_eligibility_rejection_rate",
+     "operator": "<=",
+     "status": "confirmed",
+     "meets_limit": true,
+     "unit": "percent"
+    },
+    "qualifying_outcomes": 155,
+    "ad_variant_id": "ad_212",
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 4.45,
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_1229"
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_305",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_213\",\"scope\":{\"scope_id\":\"scope_1229\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"spend_usd\":689.43,\"secondary\":{\"meets_limit\":true,\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"value\":8.82,\"status\":\"confirmed\",\"limit\":12,\"operator\":\"<=\"},\"scope\":{\"scope_id\":\"scope_1229\"},\"qualifying_outcomes\":168,\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":4.1,\"unit\":\"USD\"},\"ad_variant_id\":\"ad_213\"},{\"spend_usd\":689.43,\"secondary\":{\"value\":9.8,\"limit\":12,\"name\":\"kit_eligibility_rejection_rate\",\"operator\":\"<=\",\"status\":\"confirmed\",\"meets_limit\":true,\"unit\":\"percent\"},\"qualifying_outcomes\":155,\"ad_variant_id\":\"ad_212\",\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":4.45,\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_1229\"}}]",
+  "creative_recommendations_json": "[{\"reference\":\"Media asset: free-kit-family-context-1336231831609815.jpg\",\"ad_variant_id\":\"ad_213\",\"element\":\"CTA\",\"proposed_change\":\"Test 'See Details' instead of 'Learn More' to potentially improve model check awareness.\"}]",
+  "comparisons_json": "[{\"varied\":[\"visual asset (upright vs. tilted dresser)\"],\"held_fixed\":[\"audience\",\"placement\",\"delivery dates\",\"offer\",\"destination\"],\"comparison_id\":\"ab-test_305\",\"finding\":\"The upright dresser asset (ad_213) achieved a lower cost per confirmed eligible kit request ($4.10) and lower kit rejection rate (8.82%) compared to the tilted dresser asset (ad_212, $4.45 cost, 9.8% rejection). The tilted asset violated trafficking compliance.\",\"arms\":[\"arm_01\",\"arm_02\"],\"status\":\"analyzed\"},{\"decision_rule\":\"Switch to 'See Details' if it lowers cost per confirmed eligible kit request and keeps the kit eligibility rejection rate at or below 12%.\",\"arms\":[\"Learn More CTA\",\"See Details CTA\"],\"varied\":[\"CTA\"],\"held_fixed\":[\"upright dresser visual asset\",\"NYC audience\",\"ad copy\"],\"status\":\"proposed\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"ad-limit_891\",\"detail\":\"Ad-limit_891 approves ad_213 (upright) and prohibits tilt visual.\"},{\"detail\":\"Ad-limit_892 prohibits tilted visual used in ad_212.\",\"source_id\":\"ad-limit_892\"},{\"source_id\":\"outcome-report_4550\",\"detail\":\"Outcome report 4550 confirmed outcomes for ad_213.\"},{\"source_id\":\"outcome-report_5258\",\"detail\":\"Outcome report 5258 confirmed outcomes for ad_213.\"},{\"detail\":\"Secondary report 2206 rejection rate for ad_213.\",\"source_id\":\"secondary-report_2206\"},{\"source_id\":\"secondary-report_2207\",\"detail\":\"Secondary report 2207 rejection rate for ad_212.\"}]",
+  "rationale": "Ad_213 is the highest-performing compliant asset, as it avoids the prohibited tilt visual seen in ad_212, which violates the signed trafficking handoff. Ad_213 maintains an 8.82% rejection rate, well below the 12% limit, and a lower $4.10 cost per outcome. Thus, 100% of the $120 budget is allocated to ad_213 in scope_1229."
+ },
+ "loop_log": []
+}

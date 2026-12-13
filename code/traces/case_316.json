@@ -1,0 +1,400 @@
+{
+ "case_id": "case_316",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "case_316"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 101,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "campaign_briefs/postman.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_316",
+    "scope_840",
+    "scope_841",
+    "scope_842",
+    "scope_843"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 27,
+   "error": null,
+   "result_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 5,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 109,
+   "error": null,
+   "result_ids": [
+    "ad_24",
+    "ad_25",
+    "delivery_1604",
+    "delivery_1605",
+    "delivery_1606",
+    "delivery_1607",
+    "outcome-report_3372",
+    "outcome-report_3373",
+    "outcome-report_3374",
+    "outcome-report_3375",
+    "outcome-report_3376",
+    "outcome-report_3377",
+    "outcome-report_3378",
+    "outcome-report_3379",
+    "scope_840",
+    "scope_841",
+    "scope_842",
+    "scope_843",
+    "secondary-report_1673",
+    "secondary-report_1674",
+    "secondary-report_1675",
+    "secondary-report_1676"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 41,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1674"
+      ],
+      "label": "scope_841_ad_24",
+      "delivery_ids": [
+       "delivery_1605"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3375"
+      ]
+     },
+     {
+      "label": "scope_843_ad_25",
+      "delivery_ids": [
+       "delivery_1607"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3379"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1676"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "case_316"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 101,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "campaign_briefs/postman.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_316",
+    "scope_840",
+    "scope_841",
+    "scope_842",
+    "scope_843"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 27,
+   "error": null,
+   "result_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 5,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 109,
+   "error": null,
+   "result_ids": [
+    "ad_24",
+    "ad_25",
+    "delivery_1604",
+    "delivery_1605",
+    "delivery_1606",
+    "delivery_1607",
+    "outcome-report_3372",
+    "outcome-report_3373",
+    "outcome-report_3374",
+    "outcome-report_3375",
+    "outcome-report_3376",
+    "outcome-report_3377",
+    "outcome-report_3378",
+    "outcome-report_3379",
+    "scope_840",
+    "scope_841",
+    "scope_842",
+    "scope_843",
+    "secondary-report_1673",
+    "secondary-report_1674",
+    "secondary-report_1675",
+    "secondary-report_1676"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 41,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1674"
+      ],
+      "label": "scope_841_ad_24",
+      "delivery_ids": [
+       "delivery_1605"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3375"
+      ]
+     },
+     {
+      "label": "scope_843_ad_25",
+      "delivery_ids": [
+       "delivery_1607"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3379"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1676"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 11283,
+   "output": 3006,
+   "cache_read": 2036,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 425.2,
+ "plan": {
+  "rationale": "The most efficient qualified delivery is ad_25 in scope_843, with a cost per outcome of $2.57 and a failed delivery rate of 5.0%, which is below the 8.0% limit. The full budget is allocated to this delivery as it outperforms the only other eligible candidate (ad_24 in scope_841 at $3.59).",
+  "comparisons": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_25",
+    "scope_id": "scope_843",
+    "allocation_usd": 140.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 105,
+    "spend_usd": 269.55,
+    "secondary": {
+     "status": "confirmed",
+     "unit": "percent",
+     "meets_limit": true,
+     "operator": "<=",
+     "limit": 8,
+     "value": 5,
+     "name": "failed_guide_delivery_rate"
+    },
+    "scope": {
+     "scope_id": "scope_843"
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 2.57,
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "ad_variant_id": "ad_25"
+   },
+   {
+    "scope": {
+     "scope_id": "scope_841"
+    },
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "limit": 8,
+     "value": 5.56,
+     "operator": "<=",
+     "meets_limit": true,
+     "status": "confirmed",
+     "unit": "percent"
+    },
+    "spend_usd": 269.55,
+    "qualifying_outcomes": 75,
+    "primary": {
+     "value": 3.59,
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_24"
+   }
+  ],
+  "creative_recommendations": [],
+  "evidence_refs": [
+   {
+    "detail": "Budget: 140 USD. Objective: cost_per_outcome. Secondary limit: failed_guide_delivery_rate <= 8%.",
+    "source_id": "case_316"
+   },
+   {
+    "source_id": "scope_840",
+    "detail": "Scope 840 is closed (max_spend_usd=0). Scope 842 is ineligible."
+   },
+   {
+    "source_id": "scope_841",
+    "detail": "Scope 841 max spend: 140 USD."
+   },
+   {
+    "detail": "Scope 843 max spend: 140 USD.",
+    "source_id": "scope_843"
+   },
+   {
+    "detail": "Ad 24 in scope 841 had 75 confirmed downloads and a 5.56% failed delivery rate.",
+    "source_id": "outcome-report_3375"
+   },
+   {
+    "detail": "Ad 24 in scope 841 failed delivery rate: 25/450 (5.56%).",
+    "source_id": "secondary-report_1674"
+   },
+   {
+    "detail": "Ad 25 in scope 843 had 105 confirmed downloads and a 5.0% failed delivery rate.",
+    "source_id": "outcome-report_3379"
+   },
+   {
+    "detail": "Ad 25 in scope 843 failed delivery rate: 25/500 (5.0%).",
+    "source_id": "secondary-report_1676"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_316",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_843\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":105,\"spend_usd\":269.55,\"secondary\":{\"status\":\"confirmed\",\"unit\":\"percent\",\"meets_limit\":true,\"operator\":\"<=\",\"limit\":8,\"value\":5,\"name\":\"failed_guide_delivery_rate\"},\"scope\":{\"scope_id\":\"scope_843\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.57,\"status\":\"confirmed\",\"unit\":\"USD\"},\"ad_variant_id\":\"ad_25\"},{\"scope\":{\"scope_id\":\"scope_841\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"limit\":8,\"value\":5.56,\"operator\":\"<=\",\"meets_limit\":true,\"status\":\"confirmed\",\"unit\":\"percent\"},\"spend_usd\":269.55,\"qualifying_outcomes\":75,\"primary\":{\"value\":3.59,\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_24\"}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Budget: 140 USD. Objective: cost_per_outcome. Secondary limit: failed_guide_delivery_rate <= 8%.\",\"source_id\":\"case_316\"},{\"source_id\":\"scope_840\",\"detail\":\"Scope 840 is closed (max_spend_usd=0). Scope 842 is ineligible.\"},{\"source_id\":\"scope_841\",\"detail\":\"Scope 841 max spend: 140 USD.\"},{\"detail\":\"Scope 843 max spend: 140 USD.\",\"source_id\":\"scope_843\"},{\"detail\":\"Ad 24 in scope 841 had 75 confirmed downloads and a 5.56% failed delivery rate.\",\"source_id\":\"outcome-report_3375\"},{\"detail\":\"Ad 24 in scope 841 failed delivery rate: 25/450 (5.56%).\",\"source_id\":\"secondary-report_1674\"},{\"detail\":\"Ad 25 in scope 843 had 105 confirmed downloads and a 5.0% failed delivery rate.\",\"source_id\":\"outcome-report_3379\"},{\"detail\":\"Ad 25 in scope 843 failed delivery rate: 25/500 (5.0%).\",\"source_id\":\"secondary-report_1676\"}]",
+  "rationale": "The most efficient qualified delivery is ad_25 in scope_843, with a cost per outcome of $2.57 and a failed delivery rate of 5.0%, which is below the 8.0% limit. The full budget is allocated to this delivery as it outperforms the only other eligible candidate (ad_24 in scope_841 at $3.59)."
+ },
+ "loop_log": []
+}

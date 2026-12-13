@@ -1,0 +1,631 @@
+{
+ "case_id": "case_126",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 5,
+ "repairs": 2,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "case_126"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "campaign_briefs/lovable.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_126",
+    "scope_1120",
+    "scope_1121"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "campaign_24"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_803",
+    "ad-limit_805",
+    "ad-limit_807",
+    "ad-limit_808",
+    "ad_198",
+    "ad_199",
+    "scope_1120"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_116",
+    "ad_198",
+    "ad_199",
+    "delivery_2015",
+    "delivery_2016",
+    "delivery_2017",
+    "outcome-report_4233",
+    "outcome-report_4234",
+    "outcome-report_4235",
+    "outcome-report_4236",
+    "outcome-report_4237",
+    "outcome-report_4238",
+    "outcome-report_5230",
+    "outcome-report_5231",
+    "scope_1120",
+    "scope_1121",
+    "secondary-report_2077",
+    "secondary-report_2078",
+    "secondary-report_2079"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_126",
+    "arm_01",
+    "arm_02",
+    "delivery_2015",
+    "delivery_2016"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_199",
+      "delivery_ids": [
+       "delivery_2015"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2077"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5230"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_5231"
+      ],
+      "label": "ad_198",
+      "secondary_report_ids": [
+       "secondary-report_2078"
+      ],
+      "delivery_ids": [
+       "delivery_2016"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2015"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2015",
+    "video-segment_546",
+    "video-segment_547",
+    "video-segment_548"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2016"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2016",
+    "video-segment_543",
+    "video-segment_544",
+    "video-segment_545"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Identify the timestamps for: 1) the original group-chat problem, 2) the start of any build workflow, and 3) the populated weekly shift schedule.",
+    "ad_id": "ad_198"
+   },
+   "ms": 55263,
+   "error": null,
+   "result_ids": [
+    "ad_198"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1120",
+      "ad_id": "ad_199",
+      "allocation_usd": 145
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_198; comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_126): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0].arms must list the recorded arm ids of ab-test_126 exactly (arm_01, arm_02), not [\"ad_198\", \"ad_199\"]",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "case_126"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "campaign_briefs/lovable.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_126",
+    "scope_1120",
+    "scope_1121"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "campaign_24"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_803",
+    "ad-limit_805",
+    "ad-limit_807",
+    "ad-limit_808",
+    "ad_198",
+    "ad_199",
+    "scope_1120"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_116",
+    "ad_198",
+    "ad_199",
+    "delivery_2015",
+    "delivery_2016",
+    "delivery_2017",
+    "outcome-report_4233",
+    "outcome-report_4234",
+    "outcome-report_4235",
+    "outcome-report_4236",
+    "outcome-report_4237",
+    "outcome-report_4238",
+    "outcome-report_5230",
+    "outcome-report_5231",
+    "scope_1120",
+    "scope_1121",
+    "secondary-report_2077",
+    "secondary-report_2078",
+    "secondary-report_2079"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_126",
+    "arm_01",
+    "arm_02",
+    "delivery_2015",
+    "delivery_2016"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_199",
+      "delivery_ids": [
+       "delivery_2015"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2077"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5230"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_5231"
+      ],
+      "label": "ad_198",
+      "secondary_report_ids": [
+       "secondary-report_2078"
+      ],
+      "delivery_ids": [
+       "delivery_2016"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2015"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2015",
+    "video-segment_546",
+    "video-segment_547",
+    "video-segment_548"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2016"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2016",
+    "video-segment_543",
+    "video-segment_544",
+    "video-segment_545"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Identify the timestamps for: 1) the original group-chat problem, 2) the start of any build workflow, and 3) the populated weekly shift schedule.",
+    "ad_id": "ad_198"
+   },
+   "ms": 55263,
+   "error": null,
+   "result_ids": [
+    "ad_198"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1120",
+      "ad_id": "ad_199",
+      "allocation_usd": 145
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_198; comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_126): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0].arms must list the recorded arm ids of ab-test_126 exactly (arm_01, arm_02), not [\"ad_198\", \"ad_199\"]",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3388,
+   "output_tokens": 912
+  }
+ ],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 4,
+   "input": 35022,
+   "output": 10370,
+   "cache_read": 2033,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 10381,
+   "output": 3462,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 4219.9,
+ "plan": {
+  "comparisons": [
+   {
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "finding": "ad_199 (arm_02) was more efficient at $15.13 per verified first published project compared to $20.56 for ad_198 (arm_01). Both met the secondary limit of 10% failure rate (ad_199 at 6.45%, ad_198 at 7.35%).",
+    "varied": [
+     "presentation (video playback window)"
+    ],
+    "status": "analyzed",
+    "decision_rule": "N/A - Completed test analyzed.",
+    "held_fixed": [
+     "audience",
+     "placement",
+     "delivery dates",
+     "qualifying cohort",
+     "offer",
+     "destination"
+    ],
+    "comparison_id": "ab-test_126"
+   },
+   {
+    "arms": [
+     "current caption",
+     "outcome-focused caption"
+    ],
+    "status": "proposed",
+    "fits_budget": false,
+    "available_for_test_usd": 0,
+    "estimated_cost_usd": 100,
+    "decision_rule": "Switch if the new caption lowers cost per outcome and the post-publish verification failure rate stays at or below 10%.",
+    "varied": [
+     "caption"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "video playback window",
+     "offer",
+     "destination",
+     "CTA"
+    ]
+   }
+  ],
+  "rationale": "ad_199 is the most efficient eligible creative, beating ad_198 on cost per outcome while passing the secondary limit. The funding is capped by the scope limit of 145 USD. The recommended playback window ensures adherence to the signed handoff requirements.",
+  "creative_recommendations": [
+   {
+    "reference": "00:06.30-00:11.50",
+    "proposed_change": "Keep the playback window starting at 00:06.30 to ensure viewers see the original group-chat problem, the build workflow, and the populated weekly shift schedule as required by the handoff.",
+    "ad_variant_id": "ad_199",
+    "element": "video playback window"
+   },
+   {
+    "ad_variant_id": "ad_199",
+    "element": "caption",
+    "proposed_change": "Test a more direct caption: 'Publish your first working project on Lovable. Follow the starter workflow and verify your URL.'",
+    "reference": "Build the assigned starter workflow, check that it works, and verify the URL after you publish."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_199",
+    "scope_id": "scope_1120",
+    "allocation_usd": 145.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_126",
+    "detail": "Objective, budget, and cutoff."
+   },
+   {
+    "detail": "Eligible scope with 145 USD cap.",
+    "source_id": "scope_1120"
+   },
+   {
+    "source_id": "outcome-report_5230",
+    "detail": "ad_199: 53 outcomes at $15.13 each."
+   },
+   {
+    "detail": "ad_199 secondary rate 6.45% <= 10%.",
+    "source_id": "secondary-report_2077"
+   },
+   {
+    "detail": "ad_198: 39 outcomes at $20.56 each.",
+    "source_id": "outcome-report_5231"
+   },
+   {
+    "source_id": "secondary-report_2078",
+    "detail": "ad_198 secondary rate 7.35% <= 10%."
+   },
+   {
+    "detail": "A/B test comparing arm_01 (ad_198) and arm_02 (ad_199).",
+    "source_id": "ab-test_126"
+   },
+   {
+    "source_id": "video-segment_543",
+    "detail": "ad_199 playback window 00:06.30-00:11.50."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 15.13,
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "qualifying_outcomes": 53,
+    "spend_usd": 801.9,
+    "secondary": {
+     "limit": 10,
+     "name": "post_publish_verification_failure_rate",
+     "status": "confirmed",
+     "operator": "<=",
+     "unit": "percent",
+     "meets_limit": true,
+     "value": 6.45
+    },
+    "ad_variant_id": "ad_199",
+    "scope": {
+     "scope_id": "scope_1120"
+    }
+   },
+   {
+    "ad_variant_id": "ad_198",
+    "qualifying_outcomes": 39,
+    "scope": {
+     "scope_id": "scope_1120"
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 20.56,
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "secondary": {
+     "value": 7.35,
+     "name": "post_publish_verification_failure_rate",
+     "meets_limit": true,
+     "limit": 10,
+     "status": "confirmed",
+     "unit": "percent",
+     "operator": "<="
+    },
+    "spend_usd": 801.9
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_126",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_199\",\"scope\":{\"scope_id\":\"scope_1120\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"name\":\"cost_per_outcome\",\"value\":15.13,\"status\":\"confirmed\",\"unit\":\"USD\"},\"qualifying_outcomes\":53,\"spend_usd\":801.9,\"secondary\":{\"limit\":10,\"name\":\"post_publish_verification_failure_rate\",\"status\":\"confirmed\",\"operator\":\"<=\",\"unit\":\"percent\",\"meets_limit\":true,\"value\":6.45},\"ad_variant_id\":\"ad_199\",\"scope\":{\"scope_id\":\"scope_1120\"}},{\"ad_variant_id\":\"ad_198\",\"qualifying_outcomes\":39,\"scope\":{\"scope_id\":\"scope_1120\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":20.56,\"status\":\"confirmed\",\"unit\":\"USD\"},\"secondary\":{\"value\":7.35,\"name\":\"post_publish_verification_failure_rate\",\"meets_limit\":true,\"limit\":10,\"status\":\"confirmed\",\"unit\":\"percent\",\"operator\":\"<=\"},\"spend_usd\":801.9}]",
+  "creative_recommendations_json": "[{\"reference\":\"00:06.30-00:11.50\",\"proposed_change\":\"Keep the playback window starting at 00:06.30 to ensure viewers see the original group-chat problem, the build workflow, and the populated weekly shift schedule as required by the handoff.\",\"ad_variant_id\":\"ad_199\",\"element\":\"video playback window\"},{\"ad_variant_id\":\"ad_199\",\"element\":\"caption\",\"proposed_change\":\"Test a more direct caption: 'Publish your first working project on Lovable. Follow the starter workflow and verify your URL.'\",\"reference\":\"Build the assigned starter workflow, check that it works, and verify the URL after you publish.\"}]",
+  "comparisons_json": "[{\"arms\":[\"arm_01\",\"arm_02\"],\"finding\":\"ad_199 (arm_02) was more efficient at $15.13 per verified first published project compared to $20.56 for ad_198 (arm_01). Both met the secondary limit of 10% failure rate (ad_199 at 6.45%, ad_198 at 7.35%).\",\"varied\":[\"presentation (video playback window)\"],\"status\":\"analyzed\",\"decision_rule\":\"N/A - Completed test analyzed.\",\"held_fixed\":[\"audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\"],\"comparison_id\":\"ab-test_126\"},{\"arms\":[\"current caption\",\"outcome-focused caption\"],\"status\":\"proposed\",\"fits_budget\":false,\"available_for_test_usd\":0,\"estimated_cost_usd\":100,\"decision_rule\":\"Switch if the new caption lowers cost per outcome and the post-publish verification failure rate stays at or below 10%.\",\"varied\":[\"caption\"],\"held_fixed\":[\"audience\",\"placement\",\"video playback window\",\"offer\",\"destination\",\"CTA\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_126\",\"detail\":\"Objective, budget, and cutoff.\"},{\"detail\":\"Eligible scope with 145 USD cap.\",\"source_id\":\"scope_1120\"},{\"source_id\":\"outcome-report_5230\",\"detail\":\"ad_199: 53 outcomes at $15.13 each.\"},{\"detail\":\"ad_199 secondary rate 6.45% <= 10%.\",\"source_id\":\"secondary-report_2077\"},{\"detail\":\"ad_198: 39 outcomes at $20.56 each.\",\"source_id\":\"outcome-report_5231\"},{\"source_id\":\"secondary-report_2078\",\"detail\":\"ad_198 secondary rate 7.35% <= 10%.\"},{\"detail\":\"A/B test comparing arm_01 (ad_198) and arm_02 (ad_199).\",\"source_id\":\"ab-test_126\"},{\"source_id\":\"video-segment_543\",\"detail\":\"ad_199 playback window 00:06.30-00:11.50.\"}]",
+  "rationale": "ad_199 is the most efficient eligible creative, beating ad_198 on cost per outcome while passing the secondary limit. The funding is capped by the scope limit of 145 USD. The recommended playback window ensures adherence to the signed handoff requirements."
+ },
+ "loop_log": []
+}

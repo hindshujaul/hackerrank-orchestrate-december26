@@ -1,0 +1,546 @@
+{
+ "case_id": "case_124",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "case_124"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 66,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "campaign_briefs/lovable.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_124",
+    "scope_381",
+    "scope_382"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 15,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "campaign_24"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 4,
+   "error": null,
+   "result_ids": [
+    "ad-limit_83",
+    "ad_114",
+    "scope_381"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 78,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "delivery_893",
+    "delivery_894",
+    "delivery_895",
+    "outcome-report_1809",
+    "outcome-report_1810",
+    "outcome-report_1811",
+    "outcome-report_1812",
+    "outcome-report_1813",
+    "outcome-report_1814",
+    "outcome-report_1815",
+    "outcome-report_1816",
+    "scope_381",
+    "scope_382",
+    "secondary-report_962",
+    "secondary-report_963",
+    "secondary-report_964"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 27,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_113_scope_381",
+      "delivery_ids": [
+       "delivery_893"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1813"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_962"
+      ]
+     },
+     {
+      "label": "ad_114_scope_381",
+      "secondary_report_ids": [
+       "secondary-report_963"
+      ],
+      "delivery_ids": [
+       "delivery_894"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1811"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_893"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_893"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_894"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_894"
+   ]
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_113",
+    "question": "What is shown in the video opening and call to action?"
+   },
+   "ms": 17560,
+   "error": null,
+   "result_ids": [
+    "ad_113"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_114",
+      "scope_id": "scope_381",
+      "allocation_usd": 72
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: compute_metrics_results",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "case_124"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 66,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "campaign_briefs/lovable.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_124",
+    "scope_381",
+    "scope_382"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 15,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "campaign_24"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 4,
+   "error": null,
+   "result_ids": [
+    "ad-limit_83",
+    "ad_114",
+    "scope_381"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 78,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "delivery_893",
+    "delivery_894",
+    "delivery_895",
+    "outcome-report_1809",
+    "outcome-report_1810",
+    "outcome-report_1811",
+    "outcome-report_1812",
+    "outcome-report_1813",
+    "outcome-report_1814",
+    "outcome-report_1815",
+    "outcome-report_1816",
+    "scope_381",
+    "scope_382",
+    "secondary-report_962",
+    "secondary-report_963",
+    "secondary-report_964"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 27,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_113_scope_381",
+      "delivery_ids": [
+       "delivery_893"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1813"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_962"
+      ]
+     },
+     {
+      "label": "ad_114_scope_381",
+      "secondary_report_ids": [
+       "secondary-report_963"
+      ],
+      "delivery_ids": [
+       "delivery_894"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1811"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_893"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_893"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_894"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_894"
+   ]
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_113",
+    "question": "What is shown in the video opening and call to action?"
+   },
+   "ms": 17560,
+   "error": null,
+   "result_ids": [
+    "ad_113"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_114",
+      "scope_id": "scope_381",
+      "allocation_usd": 72
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: compute_metrics_results",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.5-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1486,
+   "output_tokens": 1137
+  }
+ ],
+ "usage": {
+  "gemini-3.5-flash": {
+   "calls": 1,
+   "input": 5917,
+   "output": 2236,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 10292,
+   "output": 789,
+   "cache_read": 4041,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 7991,
+   "output": 712,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 107.6,
+ "plan": {
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_381"
+    },
+    "secondary": {
+     "operator": "<=",
+     "unit": "percent",
+     "value": 7.41,
+     "status": "confirmed",
+     "name": "post_publish_verification_failure_rate",
+     "limit": 10,
+     "meets_limit": true
+    },
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 0,
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_113"
+   },
+   {
+    "ad_variant_id": "ad_114",
+    "primary": {
+     "unit": "USD",
+     "value": 9.1,
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_381"
+    },
+    "secondary": {
+     "unit": "percent",
+     "status": "confirmed",
+     "limit": 10,
+     "value": 7.48,
+     "operator": "<=",
+     "name": "post_publish_verification_failure_rate",
+     "meets_limit": true
+    }
+   }
+  ],
+  "rationale": "Ad 114 performed with 50 confirmed outcomes at $9.10 per outcome and passed the secondary metric limit. Ad 113 yielded 0 confirmed outcomes, triggering the requirement to propose a creative test. I have allocated the $72 limit for ad 114 in scope 381; the remaining budget is unallocated due to ad limits and performance.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_114",
+    "scope_id": "scope_381",
+    "allocation_usd": 72.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_1813",
+    "detail": "outcome-report_1813 shows 0 confirmed outcomes for ad_113 in scope_381, meeting the criteria to recommend a follow-up test."
+   },
+   {
+    "detail": "ad_114 achieved 50 outcomes at $9.10 per outcome and met the secondary limit with secondary-report_963.",
+    "source_id": "outcome-report_1811"
+   },
+   {
+    "source_id": "ad-limit_83",
+    "detail": "Scope 381 is eligible for funding; max spend for ad_114 is capped at $72 by ad-limit_83."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_113",
+    "reference": "00:00-00:05",
+    "element": "video opening and messaging",
+    "proposed_change": "Replace the abstract group chat opening and shift schedule messaging to directly address the first Lovable project and starter brief build workflow described in the ad copy to better align with the campaign objective."
+   }
+  ],
+  "comparisons": [
+   {
+    "decision_rule": "Switch to a new creative if it improves the cost per verified first published project while maintaining a post-publish verification failure rate below 10%.",
+    "held_fixed": [
+     "scope_381 audience",
+     "ad_copy",
+     "CTA",
+     "placement"
+    ],
+    "status": "proposed",
+    "arms": [
+     "current ad_113",
+     "new creative idea"
+    ],
+    "varied": [
+     "video opening and messaging"
+    ]
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_124",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_381\"},\"allocation_usd\":72}]",
+  "unallocated_budget_usd": "73",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_381\"},\"secondary\":{\"operator\":\"<=\",\"unit\":\"percent\",\"value\":7.41,\"status\":\"confirmed\",\"name\":\"post_publish_verification_failure_rate\",\"limit\":10,\"meets_limit\":true},\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":0,\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_113\"},{\"ad_variant_id\":\"ad_114\",\"primary\":{\"unit\":\"USD\",\"value\":9.1,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_381\"},\"secondary\":{\"unit\":\"percent\",\"status\":\"confirmed\",\"limit\":10,\"value\":7.48,\"operator\":\"<=\",\"name\":\"post_publish_verification_failure_rate\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_113\",\"reference\":\"00:00-00:05\",\"element\":\"video opening and messaging\",\"proposed_change\":\"Replace the abstract group chat opening and shift schedule messaging to directly address the first Lovable project and starter brief build workflow described in the ad copy to better align with the campaign objective.\"}]",
+  "comparisons_json": "[{\"decision_rule\":\"Switch to a new creative if it improves the cost per verified first published project while maintaining a post-publish verification failure rate below 10%.\",\"held_fixed\":[\"scope_381 audience\",\"ad_copy\",\"CTA\",\"placement\"],\"status\":\"proposed\",\"arms\":[\"current ad_113\",\"new creative idea\"],\"varied\":[\"video opening and messaging\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"outcome-report_1813\",\"detail\":\"outcome-report_1813 shows 0 confirmed outcomes for ad_113 in scope_381, meeting the criteria to recommend a follow-up test.\"},{\"detail\":\"ad_114 achieved 50 outcomes at $9.10 per outcome and met the secondary limit with secondary-report_963.\",\"source_id\":\"outcome-report_1811\"},{\"source_id\":\"ad-limit_83\",\"detail\":\"Scope 381 is eligible for funding; max spend for ad_114 is capped at $72 by ad-limit_83.\"}]",
+  "rationale": "Ad 114 performed with 50 confirmed outcomes at $9.10 per outcome and passed the secondary metric limit. Ad 113 yielded 0 confirmed outcomes, triggering the requirement to propose a creative test. I have allocated the $72 limit for ad 114 in scope 381; the remaining budget is unallocated due to ad limits and performance."
+ },
+ "loop_log": []
+}

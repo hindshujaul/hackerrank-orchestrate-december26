@@ -1,0 +1,365 @@
+{
+ "case_id": "case_87",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "case_87"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "campaign_briefs/starbucks.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_87",
+    "scope_360"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_77",
+    "ad_12",
+    "scope_360"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "delivery_861",
+    "delivery_862",
+    "outcome-report_1735",
+    "outcome-report_1736",
+    "outcome-report_1737",
+    "outcome-report_1738",
+    "scope_360",
+    "secondary-report_930",
+    "secondary-report_931"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_931"
+      ],
+      "label": "ad_12",
+      "delivery_ids": [
+       "delivery_862"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1737"
+      ]
+     },
+     {
+      "label": "ad_13",
+      "delivery_ids": [
+       "delivery_861"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_930"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1738"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 0
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "case_87"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "campaign_briefs/starbucks.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_87",
+    "scope_360"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_77",
+    "ad_12",
+    "scope_360"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "delivery_861",
+    "delivery_862",
+    "outcome-report_1735",
+    "outcome-report_1736",
+    "outcome-report_1737",
+    "outcome-report_1738",
+    "scope_360",
+    "secondary-report_930",
+    "secondary-report_931"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_931"
+      ],
+      "label": "ad_12",
+      "delivery_ids": [
+       "delivery_862"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1737"
+      ]
+     },
+     {
+      "label": "ad_13",
+      "delivery_ids": [
+       "delivery_861"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_930"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1738"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 0
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 3,
+   "input": 17214,
+   "output": 13289,
+   "cache_read": 2033,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 785.6,
+ "plan": {
+  "rationale": "No ads in scope_360 can be funded. ad_12 is proven (13 outcomes) but has already exceeded its $65.00 spend limit. ad_13 is unproven with 0 confirmed outcomes, failing the 11-outcome requirement.",
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_12",
+    "spend_usd": 77.87,
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 5.99
+    },
+    "qualifying_outcomes": 13,
+    "scope": {
+     "scope_id": "scope_360"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "unit": "percent",
+     "limit": 10,
+     "value": 7.84,
+     "name": "seven_day_uninstall_rate",
+     "operator": "<=",
+     "meets_limit": true
+    }
+   },
+   {
+    "primary": {
+     "status": "pending",
+     "value": null,
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "spend_usd": 77.87,
+    "qualifying_outcomes": 0,
+    "ad_variant_id": "ad_13",
+    "secondary": {
+     "limit": 10,
+     "status": "confirmed",
+     "operator": "<=",
+     "unit": "percent",
+     "meets_limit": true,
+     "name": "seven_day_uninstall_rate",
+     "value": 7.38
+    },
+    "scope": {
+     "scope_id": "scope_360"
+    }
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Requirement of 11 confirmed outcomes before funding an unproven option.",
+    "source_id": "case_87"
+   },
+   {
+    "source_id": "ad-limit_77",
+    "detail": "ad_12 has a $65.00 spend limit in scope_360."
+   },
+   {
+    "detail": "ad_12 spent $77.87 and had 13 confirmed outcomes.",
+    "source_id": "delivery_862"
+   },
+   {
+    "detail": "ad_13 has 0 confirmed outcomes (outcomes are pending).",
+    "source_id": "delivery_861"
+   }
+  ],
+  "comparisons": [],
+  "creative_recommendations": [],
+  "allocations": []
+ },
+ "row": {
+  "case_id": "case_87",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "130",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_12\",\"spend_usd\":77.87,\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.99},\"qualifying_outcomes\":13,\"scope\":{\"scope_id\":\"scope_360\"},\"secondary\":{\"status\":\"confirmed\",\"unit\":\"percent\",\"limit\":10,\"value\":7.84,\"name\":\"seven_day_uninstall_rate\",\"operator\":\"<=\",\"meets_limit\":true}},{\"primary\":{\"status\":\"pending\",\"value\":null,\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"spend_usd\":77.87,\"qualifying_outcomes\":0,\"ad_variant_id\":\"ad_13\",\"secondary\":{\"limit\":10,\"status\":\"confirmed\",\"operator\":\"<=\",\"unit\":\"percent\",\"meets_limit\":true,\"name\":\"seven_day_uninstall_rate\",\"value\":7.38},\"scope\":{\"scope_id\":\"scope_360\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Requirement of 11 confirmed outcomes before funding an unproven option.\",\"source_id\":\"case_87\"},{\"source_id\":\"ad-limit_77\",\"detail\":\"ad_12 has a $65.00 spend limit in scope_360.\"},{\"detail\":\"ad_12 spent $77.87 and had 13 confirmed outcomes.\",\"source_id\":\"delivery_862\"},{\"detail\":\"ad_13 has 0 confirmed outcomes (outcomes are pending).\",\"source_id\":\"delivery_861\"}]",
+  "rationale": "No ads in scope_360 can be funded. ad_12 is proven (13 outcomes) but has already exceeded its $65.00 spend limit. ad_13 is unproven with 0 confirmed outcomes, failing the 11-outcome requirement."
+ },
+ "loop_log": [
+  {
+   "turn": 2,
+   "stop": "no_tool_call"
+  }
+ ]
+}

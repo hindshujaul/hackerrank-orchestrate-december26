@@ -1,0 +1,536 @@
+{
+ "case_id": "case_328",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "case_328"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "campaign_briefs/jbl.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_328",
+    "scope_1409",
+    "scope_1410"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_117",
+    "ad_118",
+    "ad_119",
+    "ad_120",
+    "ad_121",
+    "ad_122",
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "campaign_25"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_541",
+    "ad-limit_542",
+    "ad-limit_543",
+    "ad-limit_544",
+    "ad_117",
+    "ad_118",
+    "scope_1409",
+    "scope_1410"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_117",
+    "ad_118",
+    "ad_121",
+    "delivery_2413",
+    "delivery_2414",
+    "delivery_2415",
+    "outcome-report_5061",
+    "outcome-report_5062",
+    "outcome-report_5063",
+    "outcome-report_5064",
+    "outcome-report_5065",
+    "outcome-report_5066",
+    "scope_1409",
+    "scope_1410",
+    "secondary-report_2424",
+    "secondary-report_2425",
+    "secondary-report_2426"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2424"
+      ],
+      "label": "scope_1409_ad_117",
+      "delivery_ids": [
+       "delivery_2413"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5062"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_5064"
+      ],
+      "delivery_ids": [
+       "delivery_2414"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2425"
+      ],
+      "label": "scope_1410_ad_118"
+     },
+     {
+      "delivery_ids": [
+       "delivery_2415"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2426"
+      ],
+      "label": "scope_1409_ad_121",
+      "outcome_report_ids": [
+       "outcome-report_5066"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 90,
+      "scope_id": "scope_1409",
+      "ad_id": "ad_117"
+     },
+     {
+      "allocation_usd": 60,
+      "scope_id": "scope_1410",
+      "ad_id": "ad_118"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "ad_117@scope_1409 $90.0 exceeds ad-limit_541 cap $70.0 (check whether a later limit supersedes it); creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty; decision_metrics for ad_117 in scope_1409: spend_usd 90 but its 1 visible deliveries spent 751.77; decision_metrics for ad_117 in scope_1409: primary.value 3.8 does not follow from spend_usd 90 and qualifying_outcomes 198 for objective cost_per_outcome (expected about 0.45); decision_metrics for ad_118 in scope_1410: spend_usd 60 but its 1 visible deliveries spent 751.77; decision_metrics for ad_118 in scope_1410: primary.value 5.57 does not follow from spend_usd 60 and qualifying_outcomes 135 for objective cost_per_outcome (expected about 0.44); decision_metrics for ad_121 in scope_1409: spend_usd 0 but its 1 visible deliveries spent 751.77; decision_metrics for ad_121 in scope_1409: primary.value 2.78 does not follow from spend_usd 0 and qualifying_outcomes 270 for objective cost_per_outcome (expected about 0.00)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "case_328"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "campaign_briefs/jbl.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_328",
+    "scope_1409",
+    "scope_1410"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_117",
+    "ad_118",
+    "ad_119",
+    "ad_120",
+    "ad_121",
+    "ad_122",
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "campaign_25"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_541",
+    "ad-limit_542",
+    "ad-limit_543",
+    "ad-limit_544",
+    "ad_117",
+    "ad_118",
+    "scope_1409",
+    "scope_1410"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_117",
+    "ad_118",
+    "ad_121",
+    "delivery_2413",
+    "delivery_2414",
+    "delivery_2415",
+    "outcome-report_5061",
+    "outcome-report_5062",
+    "outcome-report_5063",
+    "outcome-report_5064",
+    "outcome-report_5065",
+    "outcome-report_5066",
+    "scope_1409",
+    "scope_1410",
+    "secondary-report_2424",
+    "secondary-report_2425",
+    "secondary-report_2426"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2424"
+      ],
+      "label": "scope_1409_ad_117",
+      "delivery_ids": [
+       "delivery_2413"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5062"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_5064"
+      ],
+      "delivery_ids": [
+       "delivery_2414"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2425"
+      ],
+      "label": "scope_1410_ad_118"
+     },
+     {
+      "delivery_ids": [
+       "delivery_2415"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2426"
+      ],
+      "label": "scope_1409_ad_121",
+      "outcome_report_ids": [
+       "outcome-report_5066"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 90,
+      "scope_id": "scope_1409",
+      "ad_id": "ad_117"
+     },
+     {
+      "allocation_usd": 60,
+      "scope_id": "scope_1410",
+      "ad_id": "ad_118"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "ad_117@scope_1409 $90.0 exceeds ad-limit_541 cap $70.0 (check whether a later limit supersedes it); creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty; decision_metrics for ad_117 in scope_1409: spend_usd 90 but its 1 visible deliveries spent 751.77; decision_metrics for ad_117 in scope_1409: primary.value 3.8 does not follow from spend_usd 90 and qualifying_outcomes 198 for objective cost_per_outcome (expected about 0.45); decision_metrics for ad_118 in scope_1410: spend_usd 60 but its 1 visible deliveries spent 751.77; decision_metrics for ad_118 in scope_1410: primary.value 5.57 does not follow from spend_usd 60 and qualifying_outcomes 135 for objective cost_per_outcome (expected about 0.44); decision_metrics for ad_121 in scope_1409: spend_usd 0 but its 1 visible deliveries spent 751.77; decision_metrics for ad_121 in scope_1409: primary.value 2.78 does not follow from spend_usd 0 and qualifying_outcomes 270 for objective cost_per_outcome (expected about 0.00)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 3,
+   "input": 21112,
+   "output": 5889,
+   "cache_read": 6098,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 70.2,
+ "plan": {
+  "comparisons": [
+   {
+    "arms": [
+     "ear fit first",
+     "current training scene"
+    ],
+    "status": "proposed",
+    "held_fixed": [
+     "copy",
+     "CTA",
+     "offer",
+     "use case (everyday training)",
+     "audience"
+    ],
+    "varied": [
+     "first shot composition"
+    ],
+    "decision_rule": "Switch if the edit lowers cost per retained Soundgear Clips order and return rate stays <= 10%."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "reference": null,
+    "ad_variant_id": null,
+    "element": "first shot",
+    "proposed_change": "Show the ear fit while holding the use case fixed."
+   }
+  ],
+  "rationale": "I allocated $70 to ad_117 in scope_1409, adhering to the $70 cap from ad-limit_541, and the remaining $80 to ad_118 in scope_1410. Ad_121 in scope_1409 was rejected for failing the return rate limit. The proposed creative test is for future evaluation and does not impact today's rollout allocation. Decision metrics use historical spend/outcomes to calculate primary values.",
+  "decision_metrics": [
+   {
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 3.8,
+     "name": "cost_per_outcome"
+    },
+    "scope": {
+     "scope_id": "scope_1409"
+    },
+    "spend_usd": 751.77,
+    "ad_variant_id": "ad_117",
+    "secondary": {
+     "status": "confirmed",
+     "name": "eligible_soundgear_clips_return_rate",
+     "value": 6.45,
+     "operator": "<=",
+     "limit": 10,
+     "meets_limit": true,
+     "unit": "percent"
+    },
+    "qualifying_outcomes": 198
+   },
+   {
+    "secondary": {
+     "status": "confirmed",
+     "operator": "<=",
+     "meets_limit": true,
+     "name": "eligible_soundgear_clips_return_rate",
+     "value": 6.67,
+     "unit": "percent",
+     "limit": 10
+    },
+    "spend_usd": 751.77,
+    "ad_variant_id": "ad_118",
+    "scope": {
+     "scope_id": "scope_1410"
+    },
+    "qualifying_outcomes": 135,
+    "primary": {
+     "unit": "USD",
+     "value": 5.57,
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    }
+   },
+   {
+    "spend_usd": 751.77,
+    "scope": {
+     "scope_id": "scope_1409"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "operator": "<=",
+     "value": 14.94,
+     "name": "eligible_soundgear_clips_return_rate",
+     "limit": 10,
+     "unit": "percent",
+     "meets_limit": false
+    },
+    "primary": {
+     "value": 2.78,
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "ad_variant_id": "ad_121",
+    "qualifying_outcomes": 270
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_117",
+    "scope_id": "scope_1409",
+    "allocation_usd": 70.0
+   },
+   {
+    "ad_variant_id": "ad_118",
+    "scope_id": "scope_1410",
+    "allocation_usd": 80.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "ad-limit_541",
+    "detail": "ad-limit_541 limits spend for ad_117 in scope_1409 to $70.0."
+   },
+   {
+    "source_id": "scope_1410",
+    "detail": "Scope 1410 cap is $130.0."
+   },
+   {
+    "source_id": "outcome-report_5062",
+    "detail": "Outcome report for ad_117 shows 198 retained orders."
+   },
+   {
+    "detail": "Secondary report for ad_117 shows 6.45% return rate.",
+    "source_id": "secondary-report_2424"
+   },
+   {
+    "detail": "Outcome report for ad_118 shows 135 retained orders.",
+    "source_id": "outcome-report_5063"
+   },
+   {
+    "source_id": "secondary-report_2425",
+    "detail": "Secondary report for ad_118 shows 6.67% return rate."
+   },
+   {
+    "detail": "Outcome report for ad_121 shows 270 retained orders but 14.94% return rate.",
+    "source_id": "secondary-report_2426"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_328",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1409\"},\"allocation_usd\":70},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_1410\"},\"allocation_usd\":80}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":3.8,\"name\":\"cost_per_outcome\"},\"scope\":{\"scope_id\":\"scope_1409\"},\"spend_usd\":751.77,\"ad_variant_id\":\"ad_117\",\"secondary\":{\"status\":\"confirmed\",\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":6.45,\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true,\"unit\":\"percent\"},\"qualifying_outcomes\":198},{\"secondary\":{\"status\":\"confirmed\",\"operator\":\"<=\",\"meets_limit\":true,\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":6.67,\"unit\":\"percent\",\"limit\":10},\"spend_usd\":751.77,\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_1410\"},\"qualifying_outcomes\":135,\"primary\":{\"unit\":\"USD\",\"value\":5.57,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"}},{\"spend_usd\":751.77,\"scope\":{\"scope_id\":\"scope_1409\"},\"secondary\":{\"status\":\"confirmed\",\"operator\":\"<=\",\"value\":14.94,\"name\":\"eligible_soundgear_clips_return_rate\",\"limit\":10,\"unit\":\"percent\",\"meets_limit\":false},\"primary\":{\"value\":2.78,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\"},\"ad_variant_id\":\"ad_121\",\"qualifying_outcomes\":270}]",
+  "creative_recommendations_json": "[{\"reference\":null,\"ad_variant_id\":null,\"element\":\"first shot\",\"proposed_change\":\"Show the ear fit while holding the use case fixed.\"}]",
+  "comparisons_json": "[{\"arms\":[\"ear fit first\",\"current training scene\"],\"status\":\"proposed\",\"held_fixed\":[\"copy\",\"CTA\",\"offer\",\"use case (everyday training)\",\"audience\"],\"varied\":[\"first shot composition\"],\"decision_rule\":\"Switch if the edit lowers cost per retained Soundgear Clips order and return rate stays <= 10%.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"ad-limit_541\",\"detail\":\"ad-limit_541 limits spend for ad_117 in scope_1409 to $70.0.\"},{\"source_id\":\"scope_1410\",\"detail\":\"Scope 1410 cap is $130.0.\"},{\"source_id\":\"outcome-report_5062\",\"detail\":\"Outcome report for ad_117 shows 198 retained orders.\"},{\"detail\":\"Secondary report for ad_117 shows 6.45% return rate.\",\"source_id\":\"secondary-report_2424\"},{\"detail\":\"Outcome report for ad_118 shows 135 retained orders.\",\"source_id\":\"outcome-report_5063\"},{\"source_id\":\"secondary-report_2425\",\"detail\":\"Secondary report for ad_118 shows 6.67% return rate.\"},{\"detail\":\"Outcome report for ad_121 shows 270 retained orders but 14.94% return rate.\",\"source_id\":\"secondary-report_2426\"}]",
+  "rationale": "I allocated $70 to ad_117 in scope_1409, adhering to the $70 cap from ad-limit_541, and the remaining $80 to ad_118 in scope_1410. Ad_121 in scope_1409 was rejected for failing the return rate limit. The proposed creative test is for future evaluation and does not impact today's rollout allocation. Decision metrics use historical spend/outcomes to calculate primary values."
+ },
+ "loop_log": []
+}

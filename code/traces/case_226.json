@@ -1,0 +1,419 @@
+{
+ "case_id": "case_226",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_226"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_226",
+    "scope_433",
+    "scope_434"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_75",
+    "ad_76",
+    "delivery_972",
+    "delivery_973",
+    "delivery_974",
+    "outcome-report_1991",
+    "outcome-report_1992",
+    "outcome-report_1993",
+    "outcome-report_1994",
+    "outcome-report_1995",
+    "outcome-report_1996",
+    "scope_433",
+    "scope_434",
+    "secondary-report_1041",
+    "secondary-report_1042",
+    "secondary-report_1043"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1992"
+      ],
+      "label": "ad_75_scope_433",
+      "secondary_report_ids": [
+       "secondary-report_1041"
+      ],
+      "delivery_ids": [
+       "delivery_972"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1042"
+      ],
+      "delivery_ids": [
+       "delivery_973"
+      ],
+      "label": "ad_76_scope_433",
+      "outcome_report_ids": [
+       "outcome-report_1994"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (none for this case): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_226"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_226",
+    "scope_433",
+    "scope_434"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_75",
+    "ad_76",
+    "delivery_972",
+    "delivery_973",
+    "delivery_974",
+    "outcome-report_1991",
+    "outcome-report_1992",
+    "outcome-report_1993",
+    "outcome-report_1994",
+    "outcome-report_1995",
+    "outcome-report_1996",
+    "scope_433",
+    "scope_434",
+    "secondary-report_1041",
+    "secondary-report_1042",
+    "secondary-report_1043"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1992"
+      ],
+      "label": "ad_75_scope_433",
+      "secondary_report_ids": [
+       "secondary-report_1041"
+      ],
+      "delivery_ids": [
+       "delivery_972"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1042"
+      ],
+      "delivery_ids": [
+       "delivery_973"
+      ],
+      "label": "ad_76_scope_433",
+      "outcome_report_ids": [
+       "outcome-report_1994"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (none for this case): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 3,
+   "input": 17998,
+   "output": 5422,
+   "cache_read": 2034,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 765.6,
+ "plan": {
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome, Budget: $155, Secondary Limit: 18% no-show rate.",
+    "source_id": "case_226"
+   },
+   {
+    "detail": "Scope 433 eligible with max spend of $155.0.",
+    "source_id": "scope_433"
+   },
+   {
+    "source_id": "outcome-report_1992",
+    "detail": "ad_75 in scope 433 had 110 outcomes and a 19% no-show rate."
+   },
+   {
+    "source_id": "secondary-report_1041",
+    "detail": "ad_75 in scope 433 no-show rate of 19% failed the 18% limit."
+   },
+   {
+    "source_id": "outcome-report_1994",
+    "detail": "ad_76 in scope 433 had 85 outcomes and a 16% no-show rate."
+   },
+   {
+    "source_id": "secondary-report_1042",
+    "detail": "ad_76 in scope 433 no-show rate of 16% passed the 18% limit."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_75",
+    "qualifying_outcomes": 110,
+    "secondary": {
+     "meets_limit": false,
+     "value": 19,
+     "limit": 18,
+     "operator": "<=",
+     "unit": "percent",
+     "status": "confirmed",
+     "name": "dealer_no_show_rate"
+    },
+    "spend_usd": 485.05,
+    "scope": {
+     "scope_id": "scope_433"
+    },
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 4.41,
+     "name": "cost_per_outcome"
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_433"
+    },
+    "secondary": {
+     "limit": 18,
+     "status": "confirmed",
+     "unit": "percent",
+     "operator": "<=",
+     "value": 16,
+     "name": "dealer_no_show_rate",
+     "meets_limit": true
+    },
+    "spend_usd": 485.05,
+    "ad_variant_id": "ad_76",
+    "primary": {
+     "value": 5.71,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "qualifying_outcomes": 85
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_76",
+    "scope_id": "scope_433",
+    "allocation_usd": 155.0
+   }
+  ],
+  "rationale": "ad_76 is the only eligible ad in scope_433 that meets the dealer no-show rate limit of 18%. The total budget of $155 is allocated to ad_76 as it fits within the scope's spend cap.",
+  "comparisons": [
+   {
+    "arms": [
+     "ad_75 (modified)",
+     "ad_76"
+    ],
+    "decision_rule": "Switch if modifying ad_75's CTA to 'Book Now' and adding fleet-specific copy lowers the cost per outcome while keeping the dealer no-show rate at or below 18%.",
+    "status": "proposed",
+    "held_fixed": [
+     "scope_433 audience",
+     "placement"
+    ],
+    "varied": [
+     "copy and CTA"
+    ]
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "element": "CTA",
+    "proposed_change": "Change 'Learn More' to 'Book Now' to increase commitment and lower no-show rates.",
+    "ad_variant_id": "ad_75"
+   },
+   {
+    "ad_variant_id": "ad_75",
+    "element": "copy",
+    "proposed_change": "Add a qualifying lead-in such as 'Run a small fleet?' to attract higher-intent users."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_226",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_433\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"qualifying_outcomes\":110,\"secondary\":{\"meets_limit\":false,\"value\":19,\"limit\":18,\"operator\":\"<=\",\"unit\":\"percent\",\"status\":\"confirmed\",\"name\":\"dealer_no_show_rate\"},\"spend_usd\":485.05,\"scope\":{\"scope_id\":\"scope_433\"},\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":4.41,\"name\":\"cost_per_outcome\"}},{\"scope\":{\"scope_id\":\"scope_433\"},\"secondary\":{\"limit\":18,\"status\":\"confirmed\",\"unit\":\"percent\",\"operator\":\"<=\",\"value\":16,\"name\":\"dealer_no_show_rate\",\"meets_limit\":true},\"spend_usd\":485.05,\"ad_variant_id\":\"ad_76\",\"primary\":{\"value\":5.71,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"qualifying_outcomes\":85}]",
+  "creative_recommendations_json": "[{\"element\":\"CTA\",\"proposed_change\":\"Change 'Learn More' to 'Book Now' to increase commitment and lower no-show rates.\",\"ad_variant_id\":\"ad_75\"},{\"ad_variant_id\":\"ad_75\",\"element\":\"copy\",\"proposed_change\":\"Add a qualifying lead-in such as 'Run a small fleet?' to attract higher-intent users.\"}]",
+  "comparisons_json": "[{\"arms\":[\"ad_75 (modified)\",\"ad_76\"],\"decision_rule\":\"Switch if modifying ad_75's CTA to 'Book Now' and adding fleet-specific copy lowers the cost per outcome while keeping the dealer no-show rate at or below 18%.\",\"status\":\"proposed\",\"held_fixed\":[\"scope_433 audience\",\"placement\"],\"varied\":[\"copy and CTA\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome, Budget: $155, Secondary Limit: 18% no-show rate.\",\"source_id\":\"case_226\"},{\"detail\":\"Scope 433 eligible with max spend of $155.0.\",\"source_id\":\"scope_433\"},{\"source_id\":\"outcome-report_1992\",\"detail\":\"ad_75 in scope 433 had 110 outcomes and a 19% no-show rate.\"},{\"source_id\":\"secondary-report_1041\",\"detail\":\"ad_75 in scope 433 no-show rate of 19% failed the 18% limit.\"},{\"source_id\":\"outcome-report_1994\",\"detail\":\"ad_76 in scope 433 had 85 outcomes and a 16% no-show rate.\"},{\"source_id\":\"secondary-report_1042\",\"detail\":\"ad_76 in scope 433 no-show rate of 16% passed the 18% limit.\"}]",
+  "rationale": "ad_76 is the only eligible ad in scope_433 that meets the dealer no-show rate limit of 18%. The total budget of $155 is allocated to ad_76 as it fits within the scope's spend cap."
+ },
+ "loop_log": []
+}

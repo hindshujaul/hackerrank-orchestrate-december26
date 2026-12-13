@@ -1,0 +1,489 @@
+{
+ "case_id": "case_224",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "case_224"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "campaign_briefs/puma.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_224",
+    "scope_1398",
+    "scope_1399"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_521",
+    "ad-limit_522",
+    "ad-limit_523",
+    "ad-limit_524",
+    "ad_97",
+    "ad_98",
+    "scope_1398",
+    "scope_1399"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "delivery_2397",
+    "delivery_2398",
+    "delivery_2399",
+    "outcome-report_5029",
+    "outcome-report_5030",
+    "outcome-report_5031",
+    "outcome-report_5032",
+    "outcome-report_5033",
+    "outcome-report_5034",
+    "scope_1398",
+    "scope_1399",
+    "secondary-report_2408",
+    "secondary-report_2409",
+    "secondary-report_2410"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2397"
+      ],
+      "label": "ad_97_CO",
+      "secondary_report_ids": [
+       "secondary-report_2408"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5030"
+      ]
+     },
+     {
+      "label": "ad_99_CO",
+      "outcome_report_ids": [
+       "outcome-report_5034"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2410"
+      ],
+      "delivery_ids": [
+       "delivery_2399"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2398"
+      ],
+      "label": "ad_98_TX",
+      "outcome_report_ids": [
+       "outcome-report_5032"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2409"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "case_224"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "campaign_briefs/puma.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_224",
+    "scope_1398",
+    "scope_1399"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_521",
+    "ad-limit_522",
+    "ad-limit_523",
+    "ad-limit_524",
+    "ad_97",
+    "ad_98",
+    "scope_1398",
+    "scope_1399"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "delivery_2397",
+    "delivery_2398",
+    "delivery_2399",
+    "outcome-report_5029",
+    "outcome-report_5030",
+    "outcome-report_5031",
+    "outcome-report_5032",
+    "outcome-report_5033",
+    "outcome-report_5034",
+    "scope_1398",
+    "scope_1399",
+    "secondary-report_2408",
+    "secondary-report_2409",
+    "secondary-report_2410"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2397"
+      ],
+      "label": "ad_97_CO",
+      "secondary_report_ids": [
+       "secondary-report_2408"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5030"
+      ]
+     },
+     {
+      "label": "ad_99_CO",
+      "outcome_report_ids": [
+       "outcome-report_5034"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2410"
+      ],
+      "delivery_ids": [
+       "delivery_2399"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2398"
+      ],
+      "label": "ad_98_TX",
+      "outcome_report_ids": [
+       "outcome-report_5032"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2409"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 11065,
+   "output": 11907,
+   "cache_read": 2035,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1032.3,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "element": "video cue timing",
+    "ad_variant_id": null,
+    "proposed_change": "Test moving the first-order cue earlier in the video to see if it reduces low-intent installs."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_97",
+    "scope_id": "scope_1398",
+    "allocation_usd": 45.0
+   },
+   {
+    "ad_variant_id": "ad_98",
+    "scope_id": "scope_1399",
+    "allocation_usd": 75.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_224",
+    "detail": "Budget: $130, Objective: cost_per_outcome, Secondary Limit: 10% uninstall rate."
+   },
+   {
+    "source_id": "scope_1398",
+    "detail": "Eligible scope for ad_97 and ad_99."
+   },
+   {
+    "source_id": "scope_1399",
+    "detail": "Eligible scope for ad_98, max spend $110."
+   },
+   {
+    "detail": "Ad limit for ad_97 in scope_1398: $45.0.",
+    "source_id": "ad-limit_522"
+   },
+   {
+    "source_id": "ad-limit_523",
+    "detail": "Ad limit for ad_98 in scope_1399: $75.0."
+   },
+   {
+    "detail": "ad_97 Colorado outcomes: 160.",
+    "source_id": "outcome-report_5030"
+   },
+   {
+    "source_id": "secondary-report_2408",
+    "detail": "ad_97 Colorado uninstall rate: 7.69%."
+   },
+   {
+    "source_id": "outcome-report_5034",
+    "detail": "ad_99 Colorado outcomes: 224."
+   },
+   {
+    "detail": "ad_99 Colorado uninstall rate: 15% (failed limit).",
+    "source_id": "secondary-report_2410"
+   },
+   {
+    "source_id": "outcome-report_5032",
+    "detail": "ad_98 Texas outcomes: 104."
+   },
+   {
+    "detail": "ad_98 Texas uninstall rate: 6.76%.",
+    "source_id": "secondary-report_2409"
+   }
+  ],
+  "comparisons": [
+   {
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer"
+    ],
+    "status": "proposed",
+    "fits_budget": true,
+    "available_for_test_usd": 10,
+    "arms": [
+     "early first-order cue video",
+     "late first-order cue video"
+    ],
+    "varied": [
+     "timing of first-order cue",
+     "media type (video)"
+    ],
+    "decision_rule": "Switch if the edit lowers cost per fulfilled first app order and seven-day uninstalls stay at or below 10% after both arms settle.",
+    "estimated_cost_usd": null
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "unit": "USD",
+     "value": 5.5,
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "ad_variant_id": "ad_97",
+    "secondary": {
+     "operator": "<=",
+     "unit": "percent",
+     "meets_limit": true,
+     "name": "seven_day_uninstall_rate",
+     "limit": 10,
+     "status": "confirmed",
+     "value": 7.69
+    },
+    "qualifying_outcomes": 160,
+    "scope": {
+     "scope_id": "scope_1398"
+    },
+    "spend_usd": 880.64
+   },
+   {
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 3.93
+    },
+    "spend_usd": 880.64,
+    "ad_variant_id": "ad_99",
+    "secondary": {
+     "operator": "<=",
+     "limit": 10,
+     "value": 15,
+     "status": "confirmed",
+     "unit": "percent",
+     "name": "seven_day_uninstall_rate",
+     "meets_limit": false
+    },
+    "qualifying_outcomes": 224,
+    "scope": {
+     "scope_id": "scope_1398"
+    }
+   },
+   {
+    "spend_usd": 880.64,
+    "ad_variant_id": "ad_98",
+    "scope": {
+     "scope_id": "scope_1399"
+    },
+    "qualifying_outcomes": 104,
+    "secondary": {
+     "limit": 10,
+     "meets_limit": true,
+     "status": "confirmed",
+     "unit": "percent",
+     "operator": "<=",
+     "value": 6.76,
+     "name": "seven_day_uninstall_rate"
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 8.47
+    }
+   }
+  ],
+  "rationale": "Funded ad_97 in Colorado and ad_98 in Texas as they are the best performers that meet the 10% uninstall limit. ad_99 was rejected due to its 15% uninstall rate. Total spend is limited to $120 by ad limits ($45 for ad_97 and $75 for ad_98). The proposed video test should not affect today's spend as it is awaiting approval."
+ },
+ "row": {
+  "case_id": "case_224",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1398\"},\"allocation_usd\":45},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1399\"},\"allocation_usd\":75}]",
+  "unallocated_budget_usd": "10",
+  "decision_metrics_json": "[{\"primary\":{\"unit\":\"USD\",\"value\":5.5,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"ad_variant_id\":\"ad_97\",\"secondary\":{\"operator\":\"<=\",\"unit\":\"percent\",\"meets_limit\":true,\"name\":\"seven_day_uninstall_rate\",\"limit\":10,\"status\":\"confirmed\",\"value\":7.69},\"qualifying_outcomes\":160,\"scope\":{\"scope_id\":\"scope_1398\"},\"spend_usd\":880.64},{\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":3.93},\"spend_usd\":880.64,\"ad_variant_id\":\"ad_99\",\"secondary\":{\"operator\":\"<=\",\"limit\":10,\"value\":15,\"status\":\"confirmed\",\"unit\":\"percent\",\"name\":\"seven_day_uninstall_rate\",\"meets_limit\":false},\"qualifying_outcomes\":224,\"scope\":{\"scope_id\":\"scope_1398\"}},{\"spend_usd\":880.64,\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1399\"},\"qualifying_outcomes\":104,\"secondary\":{\"limit\":10,\"meets_limit\":true,\"status\":\"confirmed\",\"unit\":\"percent\",\"operator\":\"<=\",\"value\":6.76,\"name\":\"seven_day_uninstall_rate\"},\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":8.47}}]",
+  "creative_recommendations_json": "[{\"element\":\"video cue timing\",\"ad_variant_id\":null,\"proposed_change\":\"Test moving the first-order cue earlier in the video to see if it reduces low-intent installs.\"}]",
+  "comparisons_json": "[{\"held_fixed\":[\"audience\",\"placement\",\"offer\"],\"status\":\"proposed\",\"fits_budget\":true,\"available_for_test_usd\":10,\"arms\":[\"early first-order cue video\",\"late first-order cue video\"],\"varied\":[\"timing of first-order cue\",\"media type (video)\"],\"decision_rule\":\"Switch if the edit lowers cost per fulfilled first app order and seven-day uninstalls stay at or below 10% after both arms settle.\",\"estimated_cost_usd\":null}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_224\",\"detail\":\"Budget: $130, Objective: cost_per_outcome, Secondary Limit: 10% uninstall rate.\"},{\"source_id\":\"scope_1398\",\"detail\":\"Eligible scope for ad_97 and ad_99.\"},{\"source_id\":\"scope_1399\",\"detail\":\"Eligible scope for ad_98, max spend $110.\"},{\"detail\":\"Ad limit for ad_97 in scope_1398: $45.0.\",\"source_id\":\"ad-limit_522\"},{\"source_id\":\"ad-limit_523\",\"detail\":\"Ad limit for ad_98 in scope_1399: $75.0.\"},{\"detail\":\"ad_97 Colorado outcomes: 160.\",\"source_id\":\"outcome-report_5030\"},{\"source_id\":\"secondary-report_2408\",\"detail\":\"ad_97 Colorado uninstall rate: 7.69%.\"},{\"source_id\":\"outcome-report_5034\",\"detail\":\"ad_99 Colorado outcomes: 224.\"},{\"detail\":\"ad_99 Colorado uninstall rate: 15% (failed limit).\",\"source_id\":\"secondary-report_2410\"},{\"source_id\":\"outcome-report_5032\",\"detail\":\"ad_98 Texas outcomes: 104.\"},{\"detail\":\"ad_98 Texas uninstall rate: 6.76%.\",\"source_id\":\"secondary-report_2409\"}]",
+  "rationale": "Funded ad_97 in Colorado and ad_98 in Texas as they are the best performers that meet the 10% uninstall limit. ad_99 was rejected due to its 15% uninstall rate. Total spend is limited to $120 by ad limits ($45 for ad_97 and $75 for ad_98). The proposed video test should not affect today's spend as it is awaiting approval."
+ },
+ "loop_log": []
+}

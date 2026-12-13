@@ -1,0 +1,526 @@
+{
+ "case_id": "case_598",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "case_598"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "campaign_briefs/dailyobjects.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_598",
+    "scope_303",
+    "scope_304"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "campaign_07"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_33",
+    "ad-limit_34",
+    "ad_33",
+    "scope_303"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_33",
+    "ad_34",
+    "delivery_774",
+    "delivery_775",
+    "delivery_776",
+    "outcome-report_1547",
+    "outcome-report_1548",
+    "outcome-report_1549",
+    "outcome-report_1550",
+    "outcome-report_1551",
+    "outcome-report_1552",
+    "scope_303",
+    "scope_304",
+    "secondary-report_843",
+    "secondary-report_844",
+    "secondary-report_845"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_843"
+      ],
+      "label": "ad_33_scope_303",
+      "outcome_report_ids": [
+       "outcome-report_1547"
+      ],
+      "delivery_ids": [
+       "delivery_774"
+      ]
+     },
+     {
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_844"
+      ],
+      "label": "ad_34_scope_304",
+      "delivery_ids": [
+       "delivery_775"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1549"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_776"
+      ],
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_1551"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_845"
+      ],
+      "label": "ad_34_scope_303"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 60,
+      "scope_id": "scope_303",
+      "ad_id": "ad_33"
+     },
+     {
+      "allocation_usd": 82,
+      "ad_id": "ad_34",
+      "scope_id": "scope_304"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "case_598"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "campaign_briefs/dailyobjects.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_598",
+    "scope_303",
+    "scope_304"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "campaign_07"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_33",
+    "ad-limit_34",
+    "ad_33",
+    "scope_303"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_33",
+    "ad_34",
+    "delivery_774",
+    "delivery_775",
+    "delivery_776",
+    "outcome-report_1547",
+    "outcome-report_1548",
+    "outcome-report_1549",
+    "outcome-report_1550",
+    "outcome-report_1551",
+    "outcome-report_1552",
+    "scope_303",
+    "scope_304",
+    "secondary-report_843",
+    "secondary-report_844",
+    "secondary-report_845"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_843"
+      ],
+      "label": "ad_33_scope_303",
+      "outcome_report_ids": [
+       "outcome-report_1547"
+      ],
+      "delivery_ids": [
+       "delivery_774"
+      ]
+     },
+     {
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_844"
+      ],
+      "label": "ad_34_scope_304",
+      "delivery_ids": [
+       "delivery_775"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1549"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_776"
+      ],
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_1551"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_845"
+      ],
+      "label": "ad_34_scope_303"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 60,
+      "scope_id": "scope_303",
+      "ad_id": "ad_33"
+     },
+     {
+      "allocation_usd": 82,
+      "ad_id": "ad_34",
+      "scope_id": "scope_304"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 13802,
+   "output": 3234,
+   "cache_read": 2036,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 5478,
+   "output": 4887,
+   "cache_read": 2034,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1495.9,
+ "plan": {
+  "rationale": "In Mumbai, ad_33 passed the secondary return rate limit, while ad_34 failed; ad_33 was funded to its $60 ad limit. In Delhi NCR, ad_34 passed and was funded to the $82 scope cap. A test comparing compatibility-led (ad_33) vs. feature-led (ad_35) messaging is feasible with the remaining $65, though it cannot meet the May 15th deadline as outcomes need time to settle.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_33",
+    "scope_id": "scope_303",
+    "allocation_usd": 60.0
+   },
+   {
+    "ad_variant_id": "ad_34",
+    "scope_id": "scope_304",
+    "allocation_usd": 82.0
+   }
+  ],
+  "comparisons": [
+   {
+    "fits_budget": true,
+    "available_for_test_usd": 65,
+    "held_fixed": [
+     "Mumbai audience",
+     "Facebook Feed",
+     "CTA",
+     "Offer"
+    ],
+    "status": "proposed",
+    "fits_deadline": false,
+    "decision_rule": "Switch to the feature lead if it lowers cost per retained eligible case order while keeping the return rate at or below 10% after both arms settle.",
+    "arms": [
+     "Compatibility lead (ad_33)",
+     "Feature lead (ad_35)"
+    ],
+    "estimated_cost_usd": 56,
+    "varied": [
+     "Message hook (compatibility vs. product features)"
+    ]
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "status": "confirmed",
+     "value": 5,
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "qualifying_outcomes": 20,
+    "ad_variant_id": "ad_33",
+    "scope": {
+     "scope_id": "scope_303"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "value": 6.38,
+     "limit": 10,
+     "name": "eligible_case_return_rate",
+     "unit": "percent",
+     "meets_limit": true,
+     "operator": "<="
+    },
+    "spend_usd": 100
+   },
+   {
+    "qualifying_outcomes": 14,
+    "spend_usd": 100,
+    "primary": {
+     "value": 7.14,
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "operator": "<=",
+     "limit": 10,
+     "value": 6.82,
+     "unit": "percent",
+     "name": "eligible_case_return_rate",
+     "meets_limit": true,
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_304"
+    },
+    "ad_variant_id": "ad_34"
+   },
+   {
+    "ad_variant_id": "ad_34",
+    "qualifying_outcomes": 27,
+    "scope": {
+     "scope_id": "scope_303"
+    },
+    "spend_usd": 100,
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 3.7
+    },
+    "secondary": {
+     "limit": 10,
+     "value": 12.73,
+     "status": "confirmed",
+     "meets_limit": false,
+     "name": "eligible_case_return_rate",
+     "unit": "percent",
+     "operator": "<="
+    }
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "ad_33 in Mumbai had 20 retained orders.",
+    "source_id": "outcome-report_1547"
+   },
+   {
+    "detail": "ad_33 in Mumbai had a 6.38% return rate.",
+    "source_id": "secondary-report_843"
+   },
+   {
+    "source_id": "outcome-report_1549",
+    "detail": "ad_34 in Delhi NCR had 14 retained orders."
+   },
+   {
+    "source_id": "secondary-report_844",
+    "detail": "ad_34 in Delhi NCR had a 6.82% return rate."
+   },
+   {
+    "detail": "ad_34 in Mumbai had 27 retained orders.",
+    "source_id": "outcome-report_1551"
+   },
+   {
+    "detail": "ad_34 in Mumbai had a 12.73% return rate, failing the 10% limit.",
+    "source_id": "secondary-report_845"
+   },
+   {
+    "source_id": "ad-limit_34",
+    "detail": "ad_33 in Mumbai is capped at $60.0."
+   },
+   {
+    "source_id": "scope_304",
+    "detail": "Delhi NCR scope cap is $82.0."
+   },
+   {
+    "source_id": "case_598",
+    "detail": "Budget is $207.0 and objective is cost_per_outcome."
+   }
+  ],
+  "creative_recommendations": []
+ },
+ "row": {
+  "case_id": "case_598",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_303\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_304\"},\"allocation_usd\":82}]",
+  "unallocated_budget_usd": "65",
+  "decision_metrics_json": "[{\"primary\":{\"status\":\"confirmed\",\"value\":5,\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"qualifying_outcomes\":20,\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_303\"},\"secondary\":{\"status\":\"confirmed\",\"value\":6.38,\"limit\":10,\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"meets_limit\":true,\"operator\":\"<=\"},\"spend_usd\":100},{\"qualifying_outcomes\":14,\"spend_usd\":100,\"primary\":{\"value\":7.14,\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"secondary\":{\"operator\":\"<=\",\"limit\":10,\"value\":6.82,\"unit\":\"percent\",\"name\":\"eligible_case_return_rate\",\"meets_limit\":true,\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_304\"},\"ad_variant_id\":\"ad_34\"},{\"ad_variant_id\":\"ad_34\",\"qualifying_outcomes\":27,\"scope\":{\"scope_id\":\"scope_303\"},\"spend_usd\":100,\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":3.7},\"secondary\":{\"limit\":10,\"value\":12.73,\"status\":\"confirmed\",\"meets_limit\":false,\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"operator\":\"<=\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"fits_budget\":true,\"available_for_test_usd\":65,\"held_fixed\":[\"Mumbai audience\",\"Facebook Feed\",\"CTA\",\"Offer\"],\"status\":\"proposed\",\"fits_deadline\":false,\"decision_rule\":\"Switch to the feature lead if it lowers cost per retained eligible case order while keeping the return rate at or below 10% after both arms settle.\",\"arms\":[\"Compatibility lead (ad_33)\",\"Feature lead (ad_35)\"],\"estimated_cost_usd\":56,\"varied\":[\"Message hook (compatibility vs. product features)\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"ad_33 in Mumbai had 20 retained orders.\",\"source_id\":\"outcome-report_1547\"},{\"detail\":\"ad_33 in Mumbai had a 6.38% return rate.\",\"source_id\":\"secondary-report_843\"},{\"source_id\":\"outcome-report_1549\",\"detail\":\"ad_34 in Delhi NCR had 14 retained orders.\"},{\"source_id\":\"secondary-report_844\",\"detail\":\"ad_34 in Delhi NCR had a 6.82% return rate.\"},{\"detail\":\"ad_34 in Mumbai had 27 retained orders.\",\"source_id\":\"outcome-report_1551\"},{\"detail\":\"ad_34 in Mumbai had a 12.73% return rate, failing the 10% limit.\",\"source_id\":\"secondary-report_845\"},{\"source_id\":\"ad-limit_34\",\"detail\":\"ad_33 in Mumbai is capped at $60.0.\"},{\"source_id\":\"scope_304\",\"detail\":\"Delhi NCR scope cap is $82.0.\"},{\"source_id\":\"case_598\",\"detail\":\"Budget is $207.0 and objective is cost_per_outcome.\"}]",
+  "rationale": "In Mumbai, ad_33 passed the secondary return rate limit, while ad_34 failed; ad_33 was funded to its $60 ad limit. In Delhi NCR, ad_34 passed and was funded to the $82 scope cap. A test comparing compatibility-led (ad_33) vs. feature-led (ad_35) messaging is feasible with the remaining $65, though it cannot meet the May 15th deadline as outcomes need time to settle."
+ },
+ "loop_log": [
+  {
+   "turn": 2,
+   "stop": "no_tool_call"
+  }
+ ]
+}

@@ -1,0 +1,463 @@
+{
+ "case_id": "case_184",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_184"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_184",
+    "scope_196",
+    "scope_197"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "delivery_628",
+    "delivery_629",
+    "delivery_630",
+    "outcome-report_1311",
+    "outcome-report_1312",
+    "outcome-report_1313",
+    "outcome-report_1314",
+    "outcome-report_1315",
+    "outcome-report_1316",
+    "scope_196",
+    "scope_197",
+    "secondary-report_721",
+    "secondary-report_722",
+    "secondary-report_723"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_184",
+    "arm_01",
+    "arm_02",
+    "delivery_628",
+    "delivery_629"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1312"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_721"
+      ],
+      "label": "ad_75_control",
+      "delivery_ids": [
+       "delivery_628"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_722"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1314"
+      ],
+      "label": "ad_169_treatment",
+      "delivery_ids": [
+       "delivery_629"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_169",
+    "question": "What is the opening line of the ad copy and the CTA text?"
+   },
+   "ms": 3338,
+   "error": null,
+   "result_ids": [
+    "ad_169"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_184"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_184",
+    "scope_196",
+    "scope_197"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "delivery_628",
+    "delivery_629",
+    "delivery_630",
+    "outcome-report_1311",
+    "outcome-report_1312",
+    "outcome-report_1313",
+    "outcome-report_1314",
+    "outcome-report_1315",
+    "outcome-report_1316",
+    "scope_196",
+    "scope_197",
+    "secondary-report_721",
+    "secondary-report_722",
+    "secondary-report_723"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_184",
+    "arm_01",
+    "arm_02",
+    "delivery_628",
+    "delivery_629"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1312"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_721"
+      ],
+      "label": "ad_75_control",
+      "delivery_ids": [
+       "delivery_628"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_722"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1314"
+      ],
+      "label": "ad_169_treatment",
+      "delivery_ids": [
+       "delivery_629"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_169",
+    "question": "What is the opening line of the ad copy and the CTA text?"
+   },
+   "ms": 3338,
+   "error": null,
+   "result_ids": [
+    "ad_169"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 426,
+   "output_tokens": 69
+  }
+ ],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 10111,
+   "output": 1627,
+   "cache_read": 6089,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 16851,
+   "output": 2507,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 95.0,
+ "plan": {
+  "rationale": "The treatment ad_169 demonstrated a significantly lower cost per attended test drive compared to the control ad_75, while still meeting the dealer no-show rate limit. We recommend rolling out ad_169 to the eligible Greater London scope, utilizing the full available budget of 155.0 USD.",
+  "evidence_refs": [
+   {
+    "source_id": "ab-test_184",
+    "detail": "A/B test ab-test_184 compared ad_75 (control) and ad_169 (treatment) in Greater London."
+   },
+   {
+    "source_id": "outcome-report_1312",
+    "detail": "Confirmed cost per outcome and dealer no-show rates for ad_75 and ad_169."
+   },
+   {
+    "source_id": "case_184",
+    "detail": "Scope 196 (Greater London) has a max spend of 155.0 USD."
+   },
+   {
+    "detail": "Ad 169 copy opening line and CTA confirmed via inspect_creative.",
+    "source_id": "ad_169"
+   }
+  ],
+  "comparisons": [
+   {
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "status": "analyzed",
+    "held_fixed": [
+     "audience",
+     "platform",
+     "placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "spend"
+    ],
+    "varied": [
+     "ad copy opening line",
+     "CTA"
+    ],
+    "finding": "The treatment ad_169 outperformed the control ad_75 with a cost per attended test drive of $4.71 compared to $10.20, while both remained within the secondary limit of 18% no-show rate. The A/B test changed both the ad copy opening and the CTA.",
+    "comparison_id": "ab-test_184"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_169",
+    "scope_id": "scope_196",
+    "allocation_usd": 155.0
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "element": "ad copy and CTA",
+    "proposed_change": "Maintain the current ad copy opening line and 'See Details' CTA as these elements improved performance in the A/B test.",
+    "ad_variant_id": "ad_169",
+    "reference": "Ask a participating dealer to book a Kangoo E-Tech electric test drive. See Details"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "value": 4.71,
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_196"
+    },
+    "ad_variant_id": "ad_169",
+    "secondary": {
+     "limit": 18,
+     "name": "dealer_no_show_rate",
+     "value": 17.36,
+     "unit": "percent",
+     "status": "confirmed",
+     "meets_limit": true,
+     "operator": "<="
+    }
+   },
+   {
+    "ad_variant_id": "ad_75",
+    "scope": {
+     "scope_id": "scope_196"
+    },
+    "primary": {
+     "unit": "USD",
+     "value": 10.2,
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "secondary": {
+     "name": "dealer_no_show_rate",
+     "limit": 18,
+     "status": "confirmed",
+     "meets_limit": true,
+     "operator": "<=",
+     "value": 16.67,
+     "unit": "percent"
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_184",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_169\",\"scope\":{\"scope_id\":\"scope_196\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"value\":4.71,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_196\"},\"ad_variant_id\":\"ad_169\",\"secondary\":{\"limit\":18,\"name\":\"dealer_no_show_rate\",\"value\":17.36,\"unit\":\"percent\",\"status\":\"confirmed\",\"meets_limit\":true,\"operator\":\"<=\"}},{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_196\"},\"primary\":{\"unit\":\"USD\",\"value\":10.2,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"limit\":18,\"status\":\"confirmed\",\"meets_limit\":true,\"operator\":\"<=\",\"value\":16.67,\"unit\":\"percent\"}}]",
+  "creative_recommendations_json": "[{\"element\":\"ad copy and CTA\",\"proposed_change\":\"Maintain the current ad copy opening line and 'See Details' CTA as these elements improved performance in the A/B test.\",\"ad_variant_id\":\"ad_169\",\"reference\":\"Ask a participating dealer to book a Kangoo E-Tech electric test drive. See Details\"}]",
+  "comparisons_json": "[{\"arms\":[\"arm_01\",\"arm_02\"],\"status\":\"analyzed\",\"held_fixed\":[\"audience\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"spend\"],\"varied\":[\"ad copy opening line\",\"CTA\"],\"finding\":\"The treatment ad_169 outperformed the control ad_75 with a cost per attended test drive of $4.71 compared to $10.20, while both remained within the secondary limit of 18% no-show rate. The A/B test changed both the ad copy opening and the CTA.\",\"comparison_id\":\"ab-test_184\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"ab-test_184\",\"detail\":\"A/B test ab-test_184 compared ad_75 (control) and ad_169 (treatment) in Greater London.\"},{\"source_id\":\"outcome-report_1312\",\"detail\":\"Confirmed cost per outcome and dealer no-show rates for ad_75 and ad_169.\"},{\"source_id\":\"case_184\",\"detail\":\"Scope 196 (Greater London) has a max spend of 155.0 USD.\"},{\"detail\":\"Ad 169 copy opening line and CTA confirmed via inspect_creative.\",\"source_id\":\"ad_169\"}]",
+  "rationale": "The treatment ad_169 demonstrated a significantly lower cost per attended test drive compared to the control ad_75, while still meeting the dealer no-show rate limit. We recommend rolling out ad_169 to the eligible Greater London scope, utilizing the full available budget of 155.0 USD."
+ },
+ "loop_log": []
+}

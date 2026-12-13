@@ -1,0 +1,431 @@
+{
+ "case_id": "case_387",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "case_387"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "campaign_briefs/amazon.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_387",
+    "scope_892",
+    "scope_893",
+    "scope_894"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "campaign_18"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_81",
+    "ad_82",
+    "delivery_1681",
+    "delivery_1682",
+    "delivery_1683",
+    "delivery_1684",
+    "delivery_1685",
+    "delivery_1686",
+    "outcome-report_3533",
+    "outcome-report_3534",
+    "outcome-report_3535",
+    "outcome-report_3536",
+    "outcome-report_3537",
+    "outcome-report_3538",
+    "outcome-report_3539",
+    "outcome-report_3540",
+    "outcome-report_3541",
+    "outcome-report_3542",
+    "outcome-report_3543",
+    "outcome-report_3544",
+    "scope_892",
+    "scope_893",
+    "scope_894",
+    "secondary-report_1750",
+    "secondary-report_1751",
+    "secondary-report_1752",
+    "secondary-report_1753",
+    "secondary-report_1754",
+    "secondary-report_1755"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1750"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3534"
+      ],
+      "delivery_ids": [
+       "delivery_1681"
+      ],
+      "label": "ad_81_scope_892"
+     },
+     {
+      "label": "ad_82_scope_892",
+      "outcome_report_ids": [
+       "outcome-report_3536"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1751"
+      ],
+      "delivery_ids": [
+       "delivery_1682"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_892",
+      "allocation_usd": 160,
+      "ad_id": "ad_81"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "case_387"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "campaign_briefs/amazon.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_387",
+    "scope_892",
+    "scope_893",
+    "scope_894"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "campaign_18"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_81",
+    "ad_82",
+    "delivery_1681",
+    "delivery_1682",
+    "delivery_1683",
+    "delivery_1684",
+    "delivery_1685",
+    "delivery_1686",
+    "outcome-report_3533",
+    "outcome-report_3534",
+    "outcome-report_3535",
+    "outcome-report_3536",
+    "outcome-report_3537",
+    "outcome-report_3538",
+    "outcome-report_3539",
+    "outcome-report_3540",
+    "outcome-report_3541",
+    "outcome-report_3542",
+    "outcome-report_3543",
+    "outcome-report_3544",
+    "scope_892",
+    "scope_893",
+    "scope_894",
+    "secondary-report_1750",
+    "secondary-report_1751",
+    "secondary-report_1752",
+    "secondary-report_1753",
+    "secondary-report_1754",
+    "secondary-report_1755"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1750"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3534"
+      ],
+      "delivery_ids": [
+       "delivery_1681"
+      ],
+      "label": "ad_81_scope_892"
+     },
+     {
+      "label": "ad_82_scope_892",
+      "outcome_report_ids": [
+       "outcome-report_3536"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1751"
+      ],
+      "delivery_ids": [
+       "delivery_1682"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_892",
+      "allocation_usd": 160,
+      "ad_id": "ad_81"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 2786,
+   "output": 727,
+   "cache_read": 4060,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 5898,
+   "output": 913,
+   "cache_read": 10156,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 48.5,
+ "plan": {
+  "creative_recommendations": [],
+  "rationale": "ad_81 is the most efficient ad in the only eligible scope (scope_892) while meeting the substitution rate limit. Therefore, we allocate the entire budget to ad_81 in this scope.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_81",
+    "scope_id": "scope_892",
+    "allocation_usd": 160.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Scope 892 is the only eligible scope for the campaign.",
+    "source_id": "case_387"
+   },
+   {
+    "source_id": "outcome-report_3534",
+    "detail": "ad_81 delivered 152 outcomes at a cost of 4.57 USD, passing the secondary limit."
+   },
+   {
+    "source_id": "secondary-report_1750",
+    "detail": "ad_81 substitution rate is 7.27% (confirmed), which is below the 10% limit."
+   },
+   {
+    "source_id": "outcome-report_3536",
+    "detail": "ad_82 delivered 88 outcomes at a cost of 7.89 USD, passing the secondary limit."
+   }
+  ],
+  "comparisons": [],
+  "decision_metrics": [
+   {
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 4.57
+    },
+    "spend_usd": 694.16,
+    "secondary": {
+     "operator": "<=",
+     "limit": 10,
+     "value": 7.27,
+     "name": "substitution_rate",
+     "unit": "percent",
+     "meets_limit": true,
+     "status": "confirmed"
+    },
+    "qualifying_outcomes": 152,
+    "ad_variant_id": "ad_81",
+    "scope": {
+     "scope_id": "scope_892"
+    }
+   },
+   {
+    "secondary": {
+     "limit": 10,
+     "status": "confirmed",
+     "value": 7.94,
+     "meets_limit": true,
+     "operator": "<=",
+     "name": "substitution_rate",
+     "unit": "percent"
+    },
+    "spend_usd": 694.16,
+    "scope": {
+     "scope_id": "scope_892"
+    },
+    "qualifying_outcomes": 88,
+    "ad_variant_id": "ad_82",
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 7.89
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_387",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_892\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.57},\"spend_usd\":694.16,\"secondary\":{\"operator\":\"<=\",\"limit\":10,\"value\":7.27,\"name\":\"substitution_rate\",\"unit\":\"percent\",\"meets_limit\":true,\"status\":\"confirmed\"},\"qualifying_outcomes\":152,\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_892\"}},{\"secondary\":{\"limit\":10,\"status\":\"confirmed\",\"value\":7.94,\"meets_limit\":true,\"operator\":\"<=\",\"name\":\"substitution_rate\",\"unit\":\"percent\"},\"spend_usd\":694.16,\"scope\":{\"scope_id\":\"scope_892\"},\"qualifying_outcomes\":88,\"ad_variant_id\":\"ad_82\",\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.89}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Scope 892 is the only eligible scope for the campaign.\",\"source_id\":\"case_387\"},{\"source_id\":\"outcome-report_3534\",\"detail\":\"ad_81 delivered 152 outcomes at a cost of 4.57 USD, passing the secondary limit.\"},{\"source_id\":\"secondary-report_1750\",\"detail\":\"ad_81 substitution rate is 7.27% (confirmed), which is below the 10% limit.\"},{\"source_id\":\"outcome-report_3536\",\"detail\":\"ad_82 delivered 88 outcomes at a cost of 7.89 USD, passing the secondary limit.\"}]",
+  "rationale": "ad_81 is the most efficient ad in the only eligible scope (scope_892) while meeting the substitution rate limit. Therefore, we allocate the entire budget to ad_81 in this scope."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,449 @@
+{
+ "case_id": "case_452",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "case_452"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "campaign_briefs/amul.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_452",
+    "scope_1296",
+    "scope_1297",
+    "scope_1298"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "delivery_2259",
+    "delivery_2260",
+    "delivery_2261",
+    "outcome-report_4746",
+    "outcome-report_4747",
+    "outcome-report_4748",
+    "outcome-report_4749",
+    "outcome-report_4750",
+    "outcome-report_4751",
+    "scope_1296",
+    "scope_1297",
+    "scope_1298",
+    "secondary-report_2284",
+    "secondary-report_2285",
+    "secondary-report_2286"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2285"
+      ],
+      "delivery_ids": [
+       "delivery_2260"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4749"
+      ],
+      "label": "ad_72_scope_1297"
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_4747"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2284"
+      ],
+      "delivery_ids": [
+       "delivery_2259"
+      ],
+      "label": "ad_71_scope_1296"
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_72",
+    "question": "Is this image a storefront of an Amul parlour?"
+   },
+   "ms": 55473,
+   "error": null,
+   "result_ids": [
+    "ad_72"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_72",
+      "scope_id": "scope_1297",
+      "allocation_usd": 150
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "case_452"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "campaign_briefs/amul.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_452",
+    "scope_1296",
+    "scope_1297",
+    "scope_1298"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "delivery_2259",
+    "delivery_2260",
+    "delivery_2261",
+    "outcome-report_4746",
+    "outcome-report_4747",
+    "outcome-report_4748",
+    "outcome-report_4749",
+    "outcome-report_4750",
+    "outcome-report_4751",
+    "scope_1296",
+    "scope_1297",
+    "scope_1298",
+    "secondary-report_2284",
+    "secondary-report_2285",
+    "secondary-report_2286"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2285"
+      ],
+      "delivery_ids": [
+       "delivery_2260"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4749"
+      ],
+      "label": "ad_72_scope_1297"
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_4747"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2284"
+      ],
+      "delivery_ids": [
+       "delivery_2259"
+      ],
+      "label": "ad_71_scope_1296"
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_72",
+    "question": "Is this image a storefront of an Amul parlour?"
+   },
+   "ms": 55473,
+   "error": null,
+   "result_ids": [
+    "ad_72"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_72",
+      "scope_id": "scope_1297",
+      "allocation_usd": 150
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 401,
+   "output_tokens": 757
+  }
+ ],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 3913,
+   "output": 1874,
+   "cache_read": 2035,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 5402,
+   "output": 14891,
+   "cache_read": 8124,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 648.9,
+ "plan": {
+  "rationale": "ad_72 in scope_1297 is the only existing ad meeting the placement review criteria (Parbhani wording and storefront creative) with a confirmed invalid_campaign_code_rate of 8% (below the 10% limit). We recommend keeping the storefront image and address visible and testing if specifying the parlour name in the copy reduces location errors.",
+  "comparisons": [
+   {
+    "held_fixed": [
+     "audience (Parbhani)",
+     "placement",
+     "media (storefront image)",
+     "CTA",
+     "offer"
+    ],
+    "varied": [
+     "ad copy"
+    ],
+    "decision_rule": "Switch if the edit reduces invalid_campaign_code_rate and maintains or improves cost_per_outcome.",
+    "arms": [
+     "generic wording",
+     "specific parlour name"
+    ],
+    "status": "proposed"
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_72",
+    "reference": null,
+    "proposed_change": "Include the specific parlour name (e.g., 'the Amul parlour at Vidya Nagar') in the copy instead of the generic 'a participating Amul parlour' to see if it reduces location errors.",
+    "element": "ad copy"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_72",
+    "scope_id": "scope_1297",
+    "allocation_usd": 150.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome; secondary limit: 10% invalid_campaign_code_rate; budget: 150.0.",
+    "source_id": "case_452"
+   },
+   {
+    "source_id": "scope_1297",
+    "detail": "Scope cap: 150.0."
+   },
+   {
+    "source_id": "outcome-report_4749",
+    "detail": "ad_72 in scope_1297 had 96 outcomes."
+   },
+   {
+    "source_id": "secondary-report_2285",
+    "detail": "ad_72 in scope_1297 had 8% invalid_campaign_code_rate."
+   },
+   {
+    "detail": "ad_72 in scope_1297 spend: 488.52.",
+    "source_id": "delivery_2260"
+   },
+   {
+    "detail": "Image is a storefront and includes the address 'VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI'.",
+    "source_id": "ad_72"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "spend_usd": 488.52,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.09,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "qualifying_outcomes": 96,
+    "secondary": {
+     "limit": 10,
+     "meets_limit": true,
+     "value": 8,
+     "status": "confirmed",
+     "name": "invalid_campaign_code_rate",
+     "unit": "percent",
+     "operator": "<="
+    },
+    "ad_variant_id": "ad_72",
+    "scope": {
+     "scope_id": "scope_1297"
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_452",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1297\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"spend_usd\":488.52,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.09,\"unit\":\"USD\",\"status\":\"confirmed\"},\"qualifying_outcomes\":96,\"secondary\":{\"limit\":10,\"meets_limit\":true,\"value\":8,\"status\":\"confirmed\",\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"operator\":\"<=\"},\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1297\"}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_72\",\"reference\":null,\"proposed_change\":\"Include the specific parlour name (e.g., 'the Amul parlour at Vidya Nagar') in the copy instead of the generic 'a participating Amul parlour' to see if it reduces location errors.\",\"element\":\"ad copy\"}]",
+  "comparisons_json": "[{\"held_fixed\":[\"audience (Parbhani)\",\"placement\",\"media (storefront image)\",\"CTA\",\"offer\"],\"varied\":[\"ad copy\"],\"decision_rule\":\"Switch if the edit reduces invalid_campaign_code_rate and maintains or improves cost_per_outcome.\",\"arms\":[\"generic wording\",\"specific parlour name\"],\"status\":\"proposed\"}]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome; secondary limit: 10% invalid_campaign_code_rate; budget: 150.0.\",\"source_id\":\"case_452\"},{\"source_id\":\"scope_1297\",\"detail\":\"Scope cap: 150.0.\"},{\"source_id\":\"outcome-report_4749\",\"detail\":\"ad_72 in scope_1297 had 96 outcomes.\"},{\"source_id\":\"secondary-report_2285\",\"detail\":\"ad_72 in scope_1297 had 8% invalid_campaign_code_rate.\"},{\"detail\":\"ad_72 in scope_1297 spend: 488.52.\",\"source_id\":\"delivery_2260\"},{\"detail\":\"Image is a storefront and includes the address 'VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI'.\",\"source_id\":\"ad_72\"}]",
+  "rationale": "ad_72 in scope_1297 is the only existing ad meeting the placement review criteria (Parbhani wording and storefront creative) with a confirmed invalid_campaign_code_rate of 8% (below the 10% limit). We recommend keeping the storefront image and address visible and testing if specifying the parlour name in the copy reduces location errors."
+ },
+ "loop_log": []
+}

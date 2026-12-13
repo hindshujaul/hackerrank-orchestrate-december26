@@ -1,0 +1,557 @@
+{
+ "case_id": "case_138",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 4,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_04",
+    "case_138"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_04",
+    "campaign_briefs/cadbury.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_138",
+    "scope_295",
+    "scope_296"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_147",
+    "ad_148",
+    "ad_18",
+    "ad_19",
+    "ad_20",
+    "ad_21",
+    "ad_22",
+    "ad_23",
+    "campaign_04"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_21",
+    "ad-limit_22",
+    "ad_21",
+    "scope_295"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_21",
+    "ad_23",
+    "delivery_762",
+    "delivery_763",
+    "delivery_764",
+    "outcome-report_1523",
+    "outcome-report_1524",
+    "outcome-report_1525",
+    "outcome-report_1526",
+    "outcome-report_1527",
+    "outcome-report_1528",
+    "scope_295",
+    "scope_296",
+    "secondary-report_831",
+    "secondary-report_832",
+    "secondary-report_833"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_831"
+      ],
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_1523"
+      ],
+      "delivery_ids": [
+       "delivery_762"
+      ],
+      "label": "ad_21_london_rollout"
+     },
+     {
+      "value_per_outcome_usd": null,
+      "label": "ad_23_london_rejected",
+      "outcome_report_ids": [
+       "outcome-report_1527"
+      ],
+      "delivery_ids": [
+       "delivery_764"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_833"
+      ]
+     },
+     {
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_1525"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_832"
+      ],
+      "delivery_ids": [
+       "delivery_763"
+      ],
+      "label": "ad_23_wm_rollout"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 58,
+      "scope_id": "scope_295",
+      "ad_id": "ad_21"
+     },
+     {
+      "scope_id": "scope_296",
+      "allocation_usd": 77,
+      "ad_id": "ad_23"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_04",
+    "case_138"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_04",
+    "campaign_briefs/cadbury.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_138",
+    "scope_295",
+    "scope_296"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_147",
+    "ad_148",
+    "ad_18",
+    "ad_19",
+    "ad_20",
+    "ad_21",
+    "ad_22",
+    "ad_23",
+    "campaign_04"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_21",
+    "ad-limit_22",
+    "ad_21",
+    "scope_295"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_21",
+    "ad_23",
+    "delivery_762",
+    "delivery_763",
+    "delivery_764",
+    "outcome-report_1523",
+    "outcome-report_1524",
+    "outcome-report_1525",
+    "outcome-report_1526",
+    "outcome-report_1527",
+    "outcome-report_1528",
+    "scope_295",
+    "scope_296",
+    "secondary-report_831",
+    "secondary-report_832",
+    "secondary-report_833"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_831"
+      ],
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_1523"
+      ],
+      "delivery_ids": [
+       "delivery_762"
+      ],
+      "label": "ad_21_london_rollout"
+     },
+     {
+      "value_per_outcome_usd": null,
+      "label": "ad_23_london_rejected",
+      "outcome_report_ids": [
+       "outcome-report_1527"
+      ],
+      "delivery_ids": [
+       "delivery_764"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_833"
+      ]
+     },
+     {
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_1525"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_832"
+      ],
+      "delivery_ids": [
+       "delivery_763"
+      ],
+      "label": "ad_23_wm_rollout"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 58,
+      "scope_id": "scope_295",
+      "ad_id": "ad_21"
+     },
+     {
+      "scope_id": "scope_296",
+      "allocation_usd": 77,
+      "ad_id": "ad_23"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 11066,
+   "output": 4991,
+   "cache_read": 4070,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 12148,
+   "output": 5820,
+   "cache_read": 2035,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 814.3,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_21",
+    "scope_id": "scope_295",
+    "allocation_usd": 58.0
+   },
+   {
+    "ad_variant_id": "ad_23",
+    "scope_id": "scope_296",
+    "allocation_usd": 77.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "meets_limit": true,
+     "name": "rejected_eligible_area_claim_rate",
+     "unit": "percent",
+     "operator": "<=",
+     "limit": 8,
+     "value": 5.88,
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_295"
+    },
+    "primary": {
+     "value": 4.67,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "ad_variant_id": "ad_21",
+    "qualifying_outcomes": 24,
+    "spend_usd": 112
+   },
+   {
+    "ad_variant_id": "ad_23",
+    "qualifying_outcomes": 31,
+    "secondary": {
+     "value": 10.17,
+     "status": "confirmed",
+     "limit": 8,
+     "name": "rejected_eligible_area_claim_rate",
+     "unit": "percent",
+     "operator": "<=",
+     "meets_limit": false
+    },
+    "primary": {
+     "value": 3.61,
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_295"
+    },
+    "spend_usd": 112
+   },
+   {
+    "secondary": {
+     "limit": 8,
+     "name": "rejected_eligible_area_claim_rate",
+     "unit": "percent",
+     "meets_limit": true,
+     "value": 6.25,
+     "operator": "<=",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_296"
+    },
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 6.22
+    },
+    "spend_usd": 112,
+    "qualifying_outcomes": 18,
+    "ad_variant_id": "ad_23"
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [
+   {
+    "decision_rule": "Switch if the earlier prompt lowers cost per confirmed eligible gift claim and the rejected eligible area claim rate remains at or below 8% after both arms settle.",
+    "held_fixed": [
+     "London audience",
+     "copy",
+     "CTA",
+     "offer",
+     "placement"
+    ],
+    "estimated_cost_usd": 46,
+    "arms": [
+     "current prompt",
+     "earlier prompt"
+    ],
+    "status": "proposed",
+    "fits_budget": true,
+    "fits_deadline": true,
+    "available_for_test_usd": 46,
+    "varied": [
+     "prompt timing"
+    ]
+   },
+   {
+    "varied": [
+     "prompt timing"
+    ],
+    "fits_deadline": true,
+    "status": "proposed",
+    "estimated_cost_usd": 46,
+    "arms": [
+     "current prompt",
+     "earlier prompt"
+    ],
+    "fits_budget": true,
+    "held_fixed": [
+     "London audience",
+     "copy",
+     "CTA",
+     "offer",
+     "placement"
+    ],
+    "decision_rule": "Switch if the earlier prompt lowers cost per confirmed eligible gift claim and the rejected eligible area claim rate remains at or below 8% after both arms settle.",
+    "available_for_test_usd": 46
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_138",
+    "detail": "Objective: cost_per_outcome; Budget: $181; Secondary Limit: <= 8% rejected_eligible_area_claim_rate.\"\"\"},{source_id:"
+   },
+   {
+    "source_id": "scope_295",
+    "detail": "Greater London scope cap: $76.0.\"\"\"},{source_id:"
+   },
+   {
+    "detail": "West Midlands scope cap: $77.0.\"\"\"},{source_id:",
+    "source_id": "scope_296"
+   },
+   {
+    "detail": "London ad_21 spend limit: $58.0. Media cost $23/arm. Delivery: 19 people/arm at 21/day. Review: 2 days. Result date: Dec 12.\"\"\"},{source_id:",
+    "source_id": "ad-limit_22"
+   },
+   {
+    "detail": "ad_21 (London): 24 confirmed eligible gift claims.\"\"\"},{source_id:",
+    "source_id": "outcome-report_1523"
+   },
+   {
+    "detail": "ad_21 (London): 5.88% rejected eligible area claim rate.\"\"\"},{source_id:",
+    "source_id": "secondary-report_831"
+   },
+   {
+    "source_id": "outcome-report_1527",
+    "detail": "ad_23 (London): 31 confirmed eligible gift claims.\"\"\"},{source_id:"
+   },
+   {
+    "detail": "ad_23 (London): 10.17% rejected eligible area claim rate.\"\"\"},{source_id:",
+    "source_id": "secondary-report_833"
+   },
+   {
+    "source_id": "outcome-report_1525",
+    "detail": "ad_23 (West Midlands): 18 confirmed eligible gift claims.\"\"\"},{source_id:"
+   },
+   {
+    "source_id": "secondary-report_832",
+    "detail": "ad_23 (West Midlands): 6.25% rejected eligible area claim rate.\"\"\"}],rationale:"
+   }
+  ],
+  "rationale": "Fund ad_21 in London (best primary among those passing the secondary limit, capped by ad limit) and ad_23 in West Midlands (passes secondary limit, capped by scope). The proposed London video experiment costs $46, fitting the remaining budget, and settles by December 12, meeting the December 13 deadline."
+ },
+ "row": {
+  "case_id": "case_138",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_295\"},\"allocation_usd\":58},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_296\"},\"allocation_usd\":77}]",
+  "unallocated_budget_usd": "46",
+  "decision_metrics_json": "[{\"secondary\":{\"meets_limit\":true,\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"operator\":\"<=\",\"limit\":8,\"value\":5.88,\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_295\"},\"primary\":{\"value\":4.67,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"ad_variant_id\":\"ad_21\",\"qualifying_outcomes\":24,\"spend_usd\":112},{\"ad_variant_id\":\"ad_23\",\"qualifying_outcomes\":31,\"secondary\":{\"value\":10.17,\"status\":\"confirmed\",\"limit\":8,\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"operator\":\"<=\",\"meets_limit\":false},\"primary\":{\"value\":3.61,\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_295\"},\"spend_usd\":112},{\"secondary\":{\"limit\":8,\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"meets_limit\":true,\"value\":6.25,\"operator\":\"<=\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_296\"},\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":6.22},\"spend_usd\":112,\"qualifying_outcomes\":18,\"ad_variant_id\":\"ad_23\"}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"decision_rule\":\"Switch if the earlier prompt lowers cost per confirmed eligible gift claim and the rejected eligible area claim rate remains at or below 8% after both arms settle.\",\"held_fixed\":[\"London audience\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"estimated_cost_usd\":46,\"arms\":[\"current prompt\",\"earlier prompt\"],\"status\":\"proposed\",\"fits_budget\":true,\"fits_deadline\":true,\"available_for_test_usd\":46,\"varied\":[\"prompt timing\"]},{\"varied\":[\"prompt timing\"],\"fits_deadline\":true,\"status\":\"proposed\",\"estimated_cost_usd\":46,\"arms\":[\"current prompt\",\"earlier prompt\"],\"fits_budget\":true,\"held_fixed\":[\"London audience\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"decision_rule\":\"Switch if the earlier prompt lowers cost per confirmed eligible gift claim and the rejected eligible area claim rate remains at or below 8% after both arms settle.\",\"available_for_test_usd\":46}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_138\",\"detail\":\"Objective: cost_per_outcome; Budget: $181; Secondary Limit: <= 8% rejected_eligible_area_claim_rate.\\\"\\\"\\\"},{source_id:\"},{\"source_id\":\"scope_295\",\"detail\":\"Greater London scope cap: $76.0.\\\"\\\"\\\"},{source_id:\"},{\"detail\":\"West Midlands scope cap: $77.0.\\\"\\\"\\\"},{source_id:\",\"source_id\":\"scope_296\"},{\"detail\":\"London ad_21 spend limit: $58.0. Media cost $23/arm. Delivery: 19 people/arm at 21/day. Review: 2 days. Result date: Dec 12.\\\"\\\"\\\"},{source_id:\",\"source_id\":\"ad-limit_22\"},{\"detail\":\"ad_21 (London): 24 confirmed eligible gift claims.\\\"\\\"\\\"},{source_id:\",\"source_id\":\"outcome-report_1523\"},{\"detail\":\"ad_21 (London): 5.88% rejected eligible area claim rate.\\\"\\\"\\\"},{source_id:\",\"source_id\":\"secondary-report_831\"},{\"source_id\":\"outcome-report_1527\",\"detail\":\"ad_23 (London): 31 confirmed eligible gift claims.\\\"\\\"\\\"},{source_id:\"},{\"detail\":\"ad_23 (London): 10.17% rejected eligible area claim rate.\\\"\\\"\\\"},{source_id:\",\"source_id\":\"secondary-report_833\"},{\"source_id\":\"outcome-report_1525\",\"detail\":\"ad_23 (West Midlands): 18 confirmed eligible gift claims.\\\"\\\"\\\"},{source_id:\"},{\"source_id\":\"secondary-report_832\",\"detail\":\"ad_23 (West Midlands): 6.25% rejected eligible area claim rate.\\\"\\\"\\\"}],rationale:\"}]",
+  "rationale": "Fund ad_21 in London (best primary among those passing the secondary limit, capped by ad limit) and ad_23 in West Midlands (passes secondary limit, capped by scope). The proposed London video experiment costs $46, fitting the remaining budget, and settles by December 12, meeting the December 13 deadline."
+ },
+ "loop_log": [
+  {
+   "turn": 3,
+   "stop": "no_tool_call"
+  }
+ ]
+}

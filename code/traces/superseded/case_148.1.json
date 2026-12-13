@@ -1,0 +1,407 @@
+{
+ "case_id": "case_148",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "case_148"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 64,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "campaign_briefs/nvidia.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_148",
+    "scope_721",
+    "scope_722"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 10,
+   "error": null,
+   "result_ids": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 4,
+   "error": null,
+   "result_ids": [
+    "ad-limit_180",
+    "ad-limit_181",
+    "ad-limit_182",
+    "ad-limit_183",
+    "ad_46",
+    "ad_47",
+    "scope_721",
+    "scope_722"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 18,
+   "error": null,
+   "result_ids": [
+    "ad_46",
+    "ad_47",
+    "delivery_1412",
+    "delivery_1413",
+    "outcome-report_2972",
+    "outcome-report_2973",
+    "outcome-report_2974",
+    "outcome-report_2975",
+    "scope_721",
+    "scope_722",
+    "secondary-report_1481",
+    "secondary-report_1482"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 12,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1412"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1481"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2973"
+      ],
+      "label": "scope_721_ad_46"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1482"
+      ],
+      "delivery_ids": [
+       "delivery_1413"
+      ],
+      "label": "scope_722_ad_47",
+      "outcome_report_ids": [
+       "outcome-report_2975"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_722",
+      "allocation_usd": 60,
+      "ad_id": "ad_47"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "case_148"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 64,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "campaign_briefs/nvidia.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_148",
+    "scope_721",
+    "scope_722"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 10,
+   "error": null,
+   "result_ids": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 4,
+   "error": null,
+   "result_ids": [
+    "ad-limit_180",
+    "ad-limit_181",
+    "ad-limit_182",
+    "ad-limit_183",
+    "ad_46",
+    "ad_47",
+    "scope_721",
+    "scope_722"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 18,
+   "error": null,
+   "result_ids": [
+    "ad_46",
+    "ad_47",
+    "delivery_1412",
+    "delivery_1413",
+    "outcome-report_2972",
+    "outcome-report_2973",
+    "outcome-report_2974",
+    "outcome-report_2975",
+    "scope_721",
+    "scope_722",
+    "secondary-report_1481",
+    "secondary-report_1482"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 12,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1412"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1481"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2973"
+      ],
+      "label": "scope_721_ad_46"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1482"
+      ],
+      "delivery_ids": [
+       "delivery_1413"
+      ],
+      "label": "scope_722_ad_47",
+      "outcome_report_ids": [
+       "outcome-report_2975"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_722",
+      "allocation_usd": 60,
+      "ad_id": "ad_47"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 8623,
+   "output": 1747,
+   "cache_read": 4055,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 7695,
+   "output": 1138,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 72.1,
+ "plan": {
+  "creative_recommendations": [],
+  "comparisons": [],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_46",
+    "secondary": {
+     "limit": 8,
+     "operator": "<=",
+     "status": "confirmed",
+     "value": 5.56,
+     "name": "failed_guide_delivery_rate",
+     "meets_limit": true,
+     "unit": "percent"
+    },
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 5.52
+    },
+    "scope": {
+     "scope_id": "scope_721"
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_722"
+    },
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 8.28
+    },
+    "ad_variant_id": "ad_47",
+    "secondary": {
+     "value": 5.73,
+     "status": "confirmed",
+     "unit": "percent",
+     "limit": 8,
+     "name": "failed_guide_delivery_rate",
+     "operator": "<=",
+     "meets_limit": true
+    }
+   }
+  ],
+  "rationale": "Scope_721 is closed to ad_46 due to ad-limit_181. In scope_722, ad_47 meets the failed_guide_delivery_rate limit of 8% (5.73% confirmed) and is funded up to the approved local backup capacity limit of 60 USD, leaving 60 USD of the 120 USD requested budget unallocated.",
+  "evidence_refs": [
+   {
+    "source_id": "ad-limit_181",
+    "detail": "Ad-limit_181 limits spend on ad_46 in scope_721 to 0.0 USD."
+   },
+   {
+    "detail": "Ad-limit_183 limits spend on ad_47 in scope_722 to 60.0 USD.",
+    "source_id": "ad-limit_183"
+   },
+   {
+    "source_id": "outcome-report_2975",
+    "detail": "Cost per unique confirmed AI factory guide download for ad_47 in scope_722 is 8.28 USD."
+   },
+   {
+    "source_id": "secondary-report_1482",
+    "detail": "Failed guide delivery rate for ad_47 in scope_722 is 5.73% confirmed, meeting the 8% limit."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_47",
+    "scope_id": "scope_722",
+    "allocation_usd": 60.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_148",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_722\"},\"allocation_usd\":60}]",
+  "unallocated_budget_usd": "60",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"secondary\":{\"limit\":8,\"operator\":\"<=\",\"status\":\"confirmed\",\"value\":5.56,\"name\":\"failed_guide_delivery_rate\",\"meets_limit\":true,\"unit\":\"percent\"},\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":5.52},\"scope\":{\"scope_id\":\"scope_721\"}},{\"scope\":{\"scope_id\":\"scope_722\"},\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":8.28},\"ad_variant_id\":\"ad_47\",\"secondary\":{\"value\":5.73,\"status\":\"confirmed\",\"unit\":\"percent\",\"limit\":8,\"name\":\"failed_guide_delivery_rate\",\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"ad-limit_181\",\"detail\":\"Ad-limit_181 limits spend on ad_46 in scope_721 to 0.0 USD.\"},{\"detail\":\"Ad-limit_183 limits spend on ad_47 in scope_722 to 60.0 USD.\",\"source_id\":\"ad-limit_183\"},{\"source_id\":\"outcome-report_2975\",\"detail\":\"Cost per unique confirmed AI factory guide download for ad_47 in scope_722 is 8.28 USD.\"},{\"source_id\":\"secondary-report_1482\",\"detail\":\"Failed guide delivery rate for ad_47 in scope_722 is 5.73% confirmed, meeting the 8% limit.\"}]",
+  "rationale": "Scope_721 is closed to ad_46 due to ad-limit_181. In scope_722, ad_47 meets the failed_guide_delivery_rate limit of 8% (5.73% confirmed) and is funded up to the approved local backup capacity limit of 60 USD, leaving 60 USD of the 120 USD requested budget unallocated."
+ },
+ "loop_log": []
+}

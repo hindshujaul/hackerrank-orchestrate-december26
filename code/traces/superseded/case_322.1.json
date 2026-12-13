@@ -1,0 +1,393 @@
+{
+ "case_id": "case_322",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "case_322"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "campaign_briefs/chagee.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_322",
+    "scope_488",
+    "scope_489"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "delivery_1058",
+    "delivery_1059",
+    "delivery_1060",
+    "outcome-report_2190",
+    "outcome-report_2191",
+    "outcome-report_2192",
+    "outcome-report_2193",
+    "outcome-report_2194",
+    "outcome-report_2195",
+    "scope_488",
+    "scope_489",
+    "secondary-report_1127",
+    "secondary-report_1128",
+    "secondary-report_1129"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1127"
+      ],
+      "delivery_ids": [
+       "delivery_1058"
+      ],
+      "label": "ad_102_scope_488",
+      "outcome_report_ids": [
+       "outcome-report_2191"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1128"
+      ],
+      "label": "ad_101_scope_488",
+      "outcome_report_ids": [
+       "outcome-report_2193"
+      ],
+      "delivery_ids": [
+       "delivery_1059"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_488",
+      "allocation_usd": 135
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "case_322"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "campaign_briefs/chagee.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_322",
+    "scope_488",
+    "scope_489"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "delivery_1058",
+    "delivery_1059",
+    "delivery_1060",
+    "outcome-report_2190",
+    "outcome-report_2191",
+    "outcome-report_2192",
+    "outcome-report_2193",
+    "outcome-report_2194",
+    "outcome-report_2195",
+    "scope_488",
+    "scope_489",
+    "secondary-report_1127",
+    "secondary-report_1128",
+    "secondary-report_1129"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1127"
+      ],
+      "delivery_ids": [
+       "delivery_1058"
+      ],
+      "label": "ad_102_scope_488",
+      "outcome_report_ids": [
+       "outcome-report_2191"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1128"
+      ],
+      "label": "ad_101_scope_488",
+      "outcome_report_ids": [
+       "outcome-report_2193"
+      ],
+      "delivery_ids": [
+       "delivery_1059"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_102",
+      "scope_id": "scope_488",
+      "allocation_usd": 135
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 8896,
+   "output": 1098,
+   "cache_read": 4054,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 7420,
+   "output": 790,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 17.5,
+ "plan": {
+  "decision_metrics": [
+   {
+    "secondary": {
+     "meets_limit": true,
+     "operator": "<=",
+     "status": "confirmed",
+     "name": "paid_pickup_cancellation_rate",
+     "limit": 8,
+     "unit": "percent",
+     "value": 8
+    },
+    "scope": {
+     "scope_id": "scope_488"
+    },
+    "ad_variant_id": "ad_102",
+    "primary": {
+     "unit": "USD",
+     "value": 4.34,
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    }
+   },
+   {
+    "ad_variant_id": "ad_101",
+    "secondary": {
+     "operator": "<=",
+     "name": "paid_pickup_cancellation_rate",
+     "unit": "percent",
+     "value": 6,
+     "status": "confirmed",
+     "limit": 8,
+     "meets_limit": true
+    },
+    "scope": {
+     "scope_id": "scope_488"
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 5.69,
+     "status": "confirmed"
+    }
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "ad_102 cost per fulfilled featured-drink order in scope_488 is $4.34, cancellation rate 8.0%. Source: compute_metrics results for delivery_1058/outcome-report_2191/secondary-report_1127.",
+    "source_id": "case_322"
+   },
+   {
+    "source_id": "case_322",
+    "detail": "ad_101 cost per fulfilled featured-drink order in scope_488 is $5.69, cancellation rate 6.0%. Source: compute_metrics results for delivery_1059/outcome-report_2193/secondary-report_1128."
+   }
+  ],
+  "comparisons": [],
+  "creative_recommendations": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_102",
+    "scope_id": "scope_488",
+    "allocation_usd": 135.0
+   }
+  ],
+  "rationale": "ad_102 is the best performer in the eligible scope_488, with the lowest cost per fulfilled featured-drink order of $4.34, while meeting the secondary constraint of a paid pickup cancellation rate <= 8%. Ad_101 also meets the constraint but has a higher cost. We have allocated the full $135 budget to ad_102."
+ },
+ "row": {
+  "case_id": "case_322",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_488\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"meets_limit\":true,\"operator\":\"<=\",\"status\":\"confirmed\",\"name\":\"paid_pickup_cancellation_rate\",\"limit\":8,\"unit\":\"percent\",\"value\":8},\"scope\":{\"scope_id\":\"scope_488\"},\"ad_variant_id\":\"ad_102\",\"primary\":{\"unit\":\"USD\",\"value\":4.34,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"}},{\"ad_variant_id\":\"ad_101\",\"secondary\":{\"operator\":\"<=\",\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"value\":6,\"status\":\"confirmed\",\"limit\":8,\"meets_limit\":true},\"scope\":{\"scope_id\":\"scope_488\"},\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.69,\"status\":\"confirmed\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"ad_102 cost per fulfilled featured-drink order in scope_488 is $4.34, cancellation rate 8.0%. Source: compute_metrics results for delivery_1058/outcome-report_2191/secondary-report_1127.\",\"source_id\":\"case_322\"},{\"source_id\":\"case_322\",\"detail\":\"ad_101 cost per fulfilled featured-drink order in scope_488 is $5.69, cancellation rate 6.0%. Source: compute_metrics results for delivery_1059/outcome-report_2193/secondary-report_1128.\"}]",
+  "rationale": "ad_102 is the best performer in the eligible scope_488, with the lowest cost per fulfilled featured-drink order of $4.34, while meeting the secondary constraint of a paid pickup cancellation rate <= 8%. Ad_101 also meets the constraint but has a higher cost. We have allocated the full $135 budget to ad_102."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,551 @@
+{
+ "case_id": "case_331",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_331"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_331",
+    "scope_1243",
+    "scope_1244"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_85",
+    "ad_86",
+    "delivery_2184",
+    "delivery_2185",
+    "delivery_2186",
+    "outcome-report_4587",
+    "outcome-report_4588",
+    "outcome-report_4589",
+    "outcome-report_4590",
+    "outcome-report_4591",
+    "outcome-report_4592",
+    "outcome-report_4593",
+    "scope_1243",
+    "scope_1244",
+    "secondary-report_2221",
+    "secondary-report_2222",
+    "secondary-report_2223"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_88",
+    "ad_91",
+    "campaign_19",
+    "delivery_1984",
+    "delivery_2187",
+    "delivery_734",
+    "delivery_735",
+    "delivery_736",
+    "delivery_737",
+    "outcome-report_1069",
+    "outcome-report_1070",
+    "outcome-report_1071",
+    "outcome-report_1072",
+    "outcome-report_1073",
+    "outcome-report_1074",
+    "outcome-report_1075",
+    "outcome-report_1076",
+    "outcome-report_4169",
+    "outcome-report_4170",
+    "outcome-report_4594",
+    "outcome-report_4595",
+    "scope_1096",
+    "scope_1242",
+    "scope_271",
+    "scope_272",
+    "scope_273",
+    "scope_274",
+    "secondary-report_596",
+    "secondary-report_597",
+    "secondary-report_598",
+    "secondary-report_599"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4588"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2221"
+      ],
+      "delivery_ids": [
+       "delivery_2184"
+      ],
+      "label": "ad_85"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2222"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4590"
+      ],
+      "label": "ad_86",
+      "delivery_ids": [
+       "delivery_2185"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 120,
+      "scope_id": "scope_1243",
+      "ad_id": "ad_85"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty; comparisons[0] (proposed) is missing arms, two arms",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_331"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_331",
+    "scope_1243",
+    "scope_1244"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_85",
+    "ad_86",
+    "delivery_2184",
+    "delivery_2185",
+    "delivery_2186",
+    "outcome-report_4587",
+    "outcome-report_4588",
+    "outcome-report_4589",
+    "outcome-report_4590",
+    "outcome-report_4591",
+    "outcome-report_4592",
+    "outcome-report_4593",
+    "scope_1243",
+    "scope_1244",
+    "secondary-report_2221",
+    "secondary-report_2222",
+    "secondary-report_2223"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_88",
+    "ad_91",
+    "campaign_19",
+    "delivery_1984",
+    "delivery_2187",
+    "delivery_734",
+    "delivery_735",
+    "delivery_736",
+    "delivery_737",
+    "outcome-report_1069",
+    "outcome-report_1070",
+    "outcome-report_1071",
+    "outcome-report_1072",
+    "outcome-report_1073",
+    "outcome-report_1074",
+    "outcome-report_1075",
+    "outcome-report_1076",
+    "outcome-report_4169",
+    "outcome-report_4170",
+    "outcome-report_4594",
+    "outcome-report_4595",
+    "scope_1096",
+    "scope_1242",
+    "scope_271",
+    "scope_272",
+    "scope_273",
+    "scope_274",
+    "secondary-report_596",
+    "secondary-report_597",
+    "secondary-report_598",
+    "secondary-report_599"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4588"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2221"
+      ],
+      "delivery_ids": [
+       "delivery_2184"
+      ],
+      "label": "ad_85"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2222"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4590"
+      ],
+      "label": "ad_86",
+      "delivery_ids": [
+       "delivery_2185"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 120,
+      "scope_id": "scope_1243",
+      "ad_id": "ad_85"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty; comparisons[0] (proposed) is missing arms, two arms",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 6787,
+   "output": 2579,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 3,
+   "input": 30803,
+   "output": 6487,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 3876.6,
+ "plan": {
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_85",
+    "primary": {
+     "value": 5.3,
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_1243"
+    },
+    "secondary": {
+     "value": 6.25,
+     "status": "confirmed",
+     "meets_limit": true,
+     "name": "first_order_delivery_failure_rate",
+     "operator": "<=",
+     "limit": 10,
+     "unit": "percent"
+    },
+    "spend_usd": 778.61,
+    "qualifying_outcomes": 147
+   },
+   {
+    "primary": {
+     "value": 6.54,
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "scope": {
+     "scope_id": "scope_1243"
+    },
+    "qualifying_outcomes": 119,
+    "secondary": {
+     "unit": "percent",
+     "operator": "<=",
+     "status": "confirmed",
+     "meets_limit": true,
+     "value": 6.9,
+     "name": "first_order_delivery_failure_rate",
+     "limit": 10
+    },
+    "spend_usd": 778.61,
+    "ad_variant_id": "ad_86"
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "proposed",
+    "fits_budget": true,
+    "decision_rule": "Switch if adding trust signals (Free Delivery/COD) lowers cost per first paid delivered eligible app order and the failure rate remains <= 10% after both arms settle.",
+    "held_fixed": [
+     "scope_1243",
+     "media_path"
+    ],
+    "varied": [
+     "inclusion of trust signals (Free Delivery, COD)"
+    ],
+    "arms": [
+     "Current ad 85 copy",
+     "Ad 85 copy with trust signals"
+    ]
+   }
+  ],
+  "rationale": "Ad 85 is the most efficient eligible ad in scope 1243, with the lowest cost per outcome ($5.30) and a secondary failure rate (6.25%) below the 10% limit. All budget is allocated to ad 85. Engagement targets can be set using the 2,248 outbound clicks seen in Meesho's delivery_2187.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope_id": "scope_1243",
+    "allocation_usd": 120.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_331",
+    "detail": "Budget 120 USD, Objective cost_per_outcome, Cutoff 2026-11-21."
+   },
+   {
+    "source_id": "scope_1243",
+    "detail": "Eligible scope with max_spend 120 USD."
+   },
+   {
+    "source_id": "outcome-report_4588",
+    "detail": "ad_85: 147 outcomes, cost per outcome 5.30 USD."
+   },
+   {
+    "detail": "ad_85: failure rate 6.25% (14/224).",
+    "source_id": "secondary-report_2221"
+   },
+   {
+    "detail": "ad_86: 119 outcomes, cost per outcome 6.54 USD.",
+    "source_id": "outcome-report_4590"
+   },
+   {
+    "detail": "ad_86: failure rate 6.9% (28/406).",
+    "source_id": "secondary-report_2222"
+   },
+   {
+    "detail": "delivery_2187 provides a benchmark of 2,248 outbound clicks as an engagement target.",
+    "source_id": "outcome-report_4594"
+   },
+   {
+    "source_id": "ad_91",
+    "detail": "ad_91 copy highlights 'Free Delivery', 'Cash-on-delivery', and 'Easy returns'."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "element": "ad copy",
+    "ad_variant_id": "ad_85",
+    "reference": null,
+    "proposed_change": "Add trust signals like 'Free Delivery' and 'Cash-on-delivery' as seen in Meesho ad 91."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_331",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1243\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"primary\":{\"value\":5.3,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_1243\"},\"secondary\":{\"value\":6.25,\"status\":\"confirmed\",\"meets_limit\":true,\"name\":\"first_order_delivery_failure_rate\",\"operator\":\"<=\",\"limit\":10,\"unit\":\"percent\"},\"spend_usd\":778.61,\"qualifying_outcomes\":147},{\"primary\":{\"value\":6.54,\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"scope\":{\"scope_id\":\"scope_1243\"},\"qualifying_outcomes\":119,\"secondary\":{\"unit\":\"percent\",\"operator\":\"<=\",\"status\":\"confirmed\",\"meets_limit\":true,\"value\":6.9,\"name\":\"first_order_delivery_failure_rate\",\"limit\":10},\"spend_usd\":778.61,\"ad_variant_id\":\"ad_86\"}]",
+  "creative_recommendations_json": "[{\"element\":\"ad copy\",\"ad_variant_id\":\"ad_85\",\"reference\":null,\"proposed_change\":\"Add trust signals like 'Free Delivery' and 'Cash-on-delivery' as seen in Meesho ad 91.\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"fits_budget\":true,\"decision_rule\":\"Switch if adding trust signals (Free Delivery/COD) lowers cost per first paid delivered eligible app order and the failure rate remains <= 10% after both arms settle.\",\"held_fixed\":[\"scope_1243\",\"media_path\"],\"varied\":[\"inclusion of trust signals (Free Delivery, COD)\"],\"arms\":[\"Current ad 85 copy\",\"Ad 85 copy with trust signals\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_331\",\"detail\":\"Budget 120 USD, Objective cost_per_outcome, Cutoff 2026-11-21.\"},{\"source_id\":\"scope_1243\",\"detail\":\"Eligible scope with max_spend 120 USD.\"},{\"source_id\":\"outcome-report_4588\",\"detail\":\"ad_85: 147 outcomes, cost per outcome 5.30 USD.\"},{\"detail\":\"ad_85: failure rate 6.25% (14/224).\",\"source_id\":\"secondary-report_2221\"},{\"detail\":\"ad_86: 119 outcomes, cost per outcome 6.54 USD.\",\"source_id\":\"outcome-report_4590\"},{\"detail\":\"ad_86: failure rate 6.9% (28/406).\",\"source_id\":\"secondary-report_2222\"},{\"detail\":\"delivery_2187 provides a benchmark of 2,248 outbound clicks as an engagement target.\",\"source_id\":\"outcome-report_4594\"},{\"source_id\":\"ad_91\",\"detail\":\"ad_91 copy highlights 'Free Delivery', 'Cash-on-delivery', and 'Easy returns'.\"}]",
+  "rationale": "Ad 85 is the most efficient eligible ad in scope 1243, with the lowest cost per outcome ($5.30) and a secondary failure rate (6.25%) below the 10% limit. All budget is allocated to ad 85. Engagement targets can be set using the 2,248 outbound clicks seen in Meesho's delivery_2187."
+ },
+ "loop_log": []
+}

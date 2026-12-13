@@ -1,0 +1,413 @@
+{
+ "case_id": "case_333",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "case_333"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "campaign_briefs/amul.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_333",
+    "scope_1413",
+    "scope_1414"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_549",
+    "ad-limit_550",
+    "ad-limit_551",
+    "ad-limit_552",
+    "ad_71",
+    "ad_72",
+    "scope_1413",
+    "scope_1414"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_71",
+    "ad_72",
+    "delivery_2418",
+    "delivery_2419",
+    "outcome-report_5071",
+    "outcome-report_5072",
+    "outcome-report_5073",
+    "outcome-report_5074",
+    "scope_1413",
+    "scope_1414",
+    "secondary-report_2429",
+    "secondary-report_2430"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5072"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2429"
+      ],
+      "label": "ad_72_scope_1413",
+      "delivery_ids": [
+       "delivery_2418"
+      ]
+     },
+     {
+      "label": "ad_71_scope_1414",
+      "delivery_ids": [
+       "delivery_2419"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2430"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5074"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "case_333"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "campaign_briefs/amul.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_333",
+    "scope_1413",
+    "scope_1414"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_549",
+    "ad-limit_550",
+    "ad-limit_551",
+    "ad-limit_552",
+    "ad_71",
+    "ad_72",
+    "scope_1413",
+    "scope_1414"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_71",
+    "ad_72",
+    "delivery_2418",
+    "delivery_2419",
+    "outcome-report_5071",
+    "outcome-report_5072",
+    "outcome-report_5073",
+    "outcome-report_5074",
+    "scope_1413",
+    "scope_1414",
+    "secondary-report_2429",
+    "secondary-report_2430"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5072"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2429"
+      ],
+      "label": "ad_72_scope_1413",
+      "delivery_ids": [
+       "delivery_2418"
+      ]
+     },
+     {
+      "label": "ad_71_scope_1414",
+      "delivery_ids": [
+       "delivery_2419"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2430"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5074"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 5786,
+   "output": 898,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 4911,
+   "output": 1772,
+   "cache_read": 2030,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 21.9,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "proposed_change": "Show the parlour name first in the ad copy.",
+    "reference": null,
+    "element": "parlour name position",
+    "ad_variant_id": null
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_72",
+    "scope_id": "scope_1413",
+    "allocation_usd": 85.0
+   },
+   {
+    "ad_variant_id": "ad_71",
+    "scope_id": "scope_1414",
+    "allocation_usd": 50.0
+   }
+  ],
+  "rationale": "Ad_72 and ad_71 are the best performers and meet the secondary metric limit. We allocated $85 to ad_72 (ad limit) and $50 to ad_71 to stay within the $135 shared cap. The remaining $15 of the $150 budget is unallocated due to the shared cap constraint. A test is proposed to evaluate the effect of parlour name positioning on location errors.",
+  "comparisons": [
+   {
+    "status": "proposed",
+    "varied": [
+     "parlour name positioning"
+    ],
+    "arms": [
+     "current parlour name",
+     "correct parlour name first"
+    ],
+    "finding": null,
+    "held_fixed": [
+     "audience",
+     "offer",
+     "copy",
+     "placement"
+    ],
+    "comparison_id": null,
+    "decision_rule": "Switch if the edit lowers cost per verified in-store purchase and the invalid campaign code rate remains below 10% after both arms settle."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "value": 8,
+     "meets_limit": true,
+     "status": "confirmed",
+     "name": "invalid_campaign_code_rate",
+     "operator": "<=",
+     "limit": 10,
+     "unit": "percent"
+    },
+    "ad_variant_id": "ad_72",
+    "primary": {
+     "value": 5.21,
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_1413"
+    }
+   },
+   {
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 6.78
+    },
+    "secondary": {
+     "unit": "percent",
+     "limit": 10,
+     "operator": "<=",
+     "name": "invalid_campaign_code_rate",
+     "meets_limit": true,
+     "status": "confirmed",
+     "value": 9.09
+    },
+    "scope": {
+     "scope_id": "scope_1414"
+    },
+    "ad_variant_id": "ad_71"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Campaign objective cost per verified in-store purchase confirmed at $5.21 for ad_72 and $6.78 for ad_71.",
+    "source_id": "case_333"
+   },
+   {
+    "detail": "Shared cap of $135 covers ad_72 and ad_71; $85 allocated to ad_72 and $50 to ad_71.",
+    "source_id": "case_333"
+   },
+   {
+    "source_id": "secondary-report_2429",
+    "detail": "Invalid campaign code rate confirmed at 8% for ad_72 and 9.09% for ad_71, both under 10% limit."
+   },
+   {
+    "detail": "Scope 1413 max_spend_usd is not defined; limited by ad-limit_550 ($85).",
+    "source_id": "ad-limit_550"
+   },
+   {
+    "source_id": "ad-limit_551",
+    "detail": "Scope 1414 max_spend_usd is $150; limited by ad-limit_551 ($65)."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_333",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1413\"},\"allocation_usd\":85},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1414\"},\"allocation_usd\":50}]",
+  "unallocated_budget_usd": "15",
+  "decision_metrics_json": "[{\"secondary\":{\"value\":8,\"meets_limit\":true,\"status\":\"confirmed\",\"name\":\"invalid_campaign_code_rate\",\"operator\":\"<=\",\"limit\":10,\"unit\":\"percent\"},\"ad_variant_id\":\"ad_72\",\"primary\":{\"value\":5.21,\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_1413\"}},{\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":6.78},\"secondary\":{\"unit\":\"percent\",\"limit\":10,\"operator\":\"<=\",\"name\":\"invalid_campaign_code_rate\",\"meets_limit\":true,\"status\":\"confirmed\",\"value\":9.09},\"scope\":{\"scope_id\":\"scope_1414\"},\"ad_variant_id\":\"ad_71\"}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Show the parlour name first in the ad copy.\",\"reference\":null,\"element\":\"parlour name position\",\"ad_variant_id\":null}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"varied\":[\"parlour name positioning\"],\"arms\":[\"current parlour name\",\"correct parlour name first\"],\"finding\":null,\"held_fixed\":[\"audience\",\"offer\",\"copy\",\"placement\"],\"comparison_id\":null,\"decision_rule\":\"Switch if the edit lowers cost per verified in-store purchase and the invalid campaign code rate remains below 10% after both arms settle.\"}]",
+  "evidence_refs_json": "[{\"detail\":\"Campaign objective cost per verified in-store purchase confirmed at $5.21 for ad_72 and $6.78 for ad_71.\",\"source_id\":\"case_333\"},{\"detail\":\"Shared cap of $135 covers ad_72 and ad_71; $85 allocated to ad_72 and $50 to ad_71.\",\"source_id\":\"case_333\"},{\"source_id\":\"secondary-report_2429\",\"detail\":\"Invalid campaign code rate confirmed at 8% for ad_72 and 9.09% for ad_71, both under 10% limit.\"},{\"detail\":\"Scope 1413 max_spend_usd is not defined; limited by ad-limit_550 ($85).\",\"source_id\":\"ad-limit_550\"},{\"source_id\":\"ad-limit_551\",\"detail\":\"Scope 1414 max_spend_usd is $150; limited by ad-limit_551 ($65).\"}]",
+  "rationale": "Ad_72 and ad_71 are the best performers and meet the secondary metric limit. We allocated $85 to ad_72 (ad limit) and $50 to ad_71 to stay within the $135 shared cap. The remaining $15 of the $150 budget is unallocated due to the shared cap constraint. A test is proposed to evaluate the effect of parlour name positioning on location errors."
+ },
+ "loop_log": []
+}

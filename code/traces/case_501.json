@@ -1,0 +1,446 @@
+{
+ "case_id": "case_501",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_14",
+    "case_501"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_14",
+    "campaign_briefs/draftkings.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_501",
+    "scope_181",
+    "scope_182"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66",
+    "campaign_14"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_164",
+    "ad_63",
+    "ad_64",
+    "delivery_605",
+    "delivery_606",
+    "delivery_607",
+    "outcome-report_1265",
+    "outcome-report_1266",
+    "outcome-report_1267",
+    "outcome-report_1268",
+    "outcome-report_1269",
+    "outcome-report_1270",
+    "scope_181",
+    "scope_182",
+    "secondary-report_697",
+    "secondary-report_698",
+    "secondary-report_699"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_501",
+    "arm_01",
+    "arm_02",
+    "delivery_605",
+    "delivery_606"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_697"
+      ],
+      "label": "arm_01",
+      "delivery_ids": [
+       "delivery_605"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1266"
+      ]
+     },
+     {
+      "label": "arm_02",
+      "outcome_report_ids": [
+       "outcome-report_1268"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_698"
+      ],
+      "delivery_ids": [
+       "delivery_606"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_501): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_14",
+    "case_501"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_14",
+    "campaign_briefs/draftkings.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_501",
+    "scope_181",
+    "scope_182"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66",
+    "campaign_14"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_164",
+    "ad_63",
+    "ad_64",
+    "delivery_605",
+    "delivery_606",
+    "delivery_607",
+    "outcome-report_1265",
+    "outcome-report_1266",
+    "outcome-report_1267",
+    "outcome-report_1268",
+    "outcome-report_1269",
+    "outcome-report_1270",
+    "scope_181",
+    "scope_182",
+    "secondary-report_697",
+    "secondary-report_698",
+    "secondary-report_699"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_501",
+    "arm_01",
+    "arm_02",
+    "delivery_605",
+    "delivery_606"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_697"
+      ],
+      "label": "arm_01",
+      "delivery_ids": [
+       "delivery_605"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1266"
+      ]
+     },
+     {
+      "label": "arm_02",
+      "outcome_report_ids": [
+       "outcome-report_1268"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_698"
+      ],
+      "delivery_ids": [
+       "delivery_606"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_501): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 3,
+   "input": 14495,
+   "output": 12757,
+   "cache_read": 6099,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1196.6,
+ "plan": {
+  "rationale": "The A/B test (ab-test_501) showed that adding the opening line 'Eligible adults can open the fantasy app to see the Battle Royale format' significantly improved the cost per eligible first app open from $6.63 to $3.19. We can claim this specific copy edit drives lower acquisition costs while staying within the 5% rejection rate limit. This edit could be repeated in other eligible US regions.",
+  "evidence_refs": [
+   {
+    "detail": "A/B test between arm_01 (ad_63) and arm_02 (ad_164) comparing the addition of an opening line.",
+    "source_id": "ab-test_501"
+   },
+   {
+    "source_id": "outcome-report_1268",
+    "detail": "Arm 02 had 162 eligible first app opens."
+   },
+   {
+    "detail": "Arm 01 had 78 eligible first app opens.",
+    "source_id": "outcome-report_1266"
+   },
+   {
+    "detail": "Arm 02 rejection rate was 3.74%.",
+    "source_id": "secondary-report_698"
+   },
+   {
+    "detail": "Arm 01 rejection rate was 3.66%.",
+    "source_id": "secondary-report_697"
+   },
+   {
+    "source_id": "scope_181",
+    "detail": "Eligible scope with a $140 max spend cap."
+   }
+  ],
+  "comparisons": [
+   {
+    "held_fixed": [
+     "audience eligibility",
+     "platform",
+     "placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label",
+     "total arm spend"
+    ],
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "status": "analyzed",
+    "finding": "Adding the opening line 'Eligible adults can open the fantasy app to see the Battle Royale format' reduced the cost per eligible first app open from $6.63 (arm_01) to $3.19 (arm_02), while maintaining a healthy rejection rate (arm_01: 3.66%, arm_02: 3.74%) below the 5% limit.",
+    "varied": [
+     "opening line"
+    ],
+    "comparison_id": "ab-test_501"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_164",
+    "scope_id": "scope_181",
+    "allocation_usd": 140.0
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "proposed_change": "Keep the opening line 'Eligible adults can open the fantasy app to see the Battle Royale format.'",
+    "element": "opening line",
+    "ad_variant_id": "ad_164"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 162,
+    "secondary": {
+     "limit": 5,
+     "status": "confirmed",
+     "meets_limit": true,
+     "operator": "<=",
+     "unit": "percent",
+     "name": "install_eligibility_rejection_rate",
+     "value": 3.74
+    },
+    "spend_usd": 516.84,
+    "primary": {
+     "value": 3.19,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_181"
+    },
+    "ad_variant_id": "ad_164"
+   },
+   {
+    "secondary": {
+     "status": "confirmed",
+     "operator": "<=",
+     "name": "install_eligibility_rejection_rate",
+     "meets_limit": true,
+     "value": 3.66,
+     "unit": "percent",
+     "limit": 5
+    },
+    "ad_variant_id": "ad_63",
+    "scope": {
+     "scope_id": "scope_181"
+    },
+    "spend_usd": 516.84,
+    "qualifying_outcomes": 78,
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 6.63
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_501",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_164\",\"scope\":{\"scope_id\":\"scope_181\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":162,\"secondary\":{\"limit\":5,\"status\":\"confirmed\",\"meets_limit\":true,\"operator\":\"<=\",\"unit\":\"percent\",\"name\":\"install_eligibility_rejection_rate\",\"value\":3.74},\"spend_usd\":516.84,\"primary\":{\"value\":3.19,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_181\"},\"ad_variant_id\":\"ad_164\"},{\"secondary\":{\"status\":\"confirmed\",\"operator\":\"<=\",\"name\":\"install_eligibility_rejection_rate\",\"meets_limit\":true,\"value\":3.66,\"unit\":\"percent\",\"limit\":5},\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_181\"},\"spend_usd\":516.84,\"qualifying_outcomes\":78,\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.63}}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Keep the opening line 'Eligible adults can open the fantasy app to see the Battle Royale format.'\",\"element\":\"opening line\",\"ad_variant_id\":\"ad_164\"}]",
+  "comparisons_json": "[{\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"arms\":[\"arm_01\",\"arm_02\"],\"status\":\"analyzed\",\"finding\":\"Adding the opening line 'Eligible adults can open the fantasy app to see the Battle Royale format' reduced the cost per eligible first app open from $6.63 (arm_01) to $3.19 (arm_02), while maintaining a healthy rejection rate (arm_01: 3.66%, arm_02: 3.74%) below the 5% limit.\",\"varied\":[\"opening line\"],\"comparison_id\":\"ab-test_501\"}]",
+  "evidence_refs_json": "[{\"detail\":\"A/B test between arm_01 (ad_63) and arm_02 (ad_164) comparing the addition of an opening line.\",\"source_id\":\"ab-test_501\"},{\"source_id\":\"outcome-report_1268\",\"detail\":\"Arm 02 had 162 eligible first app opens.\"},{\"detail\":\"Arm 01 had 78 eligible first app opens.\",\"source_id\":\"outcome-report_1266\"},{\"detail\":\"Arm 02 rejection rate was 3.74%.\",\"source_id\":\"secondary-report_698\"},{\"detail\":\"Arm 01 rejection rate was 3.66%.\",\"source_id\":\"secondary-report_697\"},{\"source_id\":\"scope_181\",\"detail\":\"Eligible scope with a $140 max spend cap.\"}]",
+  "rationale": "The A/B test (ab-test_501) showed that adding the opening line 'Eligible adults can open the fantasy app to see the Battle Royale format' significantly improved the cost per eligible first app open from $6.63 to $3.19. We can claim this specific copy edit drives lower acquisition costs while staying within the 5% rejection rate limit. This edit could be repeated in other eligible US regions."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,423 @@
+{
+ "case_id": "case_59",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "case_59"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 54,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "campaign_briefs/chagee.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_59",
+    "scope_340",
+    "scope_341"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 13,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad-limit_737",
+    "ad-limit_739",
+    "ad_101",
+    "ad_102",
+    "scope_340"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 59,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "delivery_831",
+    "delivery_832",
+    "delivery_833",
+    "outcome-report_1665",
+    "outcome-report_1666",
+    "outcome-report_1667",
+    "outcome-report_1668",
+    "outcome-report_1670",
+    "outcome-report_1671",
+    "scope_340",
+    "scope_341",
+    "secondary-report_900",
+    "secondary-report_901",
+    "secondary-report_902"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 9,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1668"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_901"
+      ],
+      "delivery_ids": [
+       "delivery_832"
+      ],
+      "value_per_outcome_usd": 1,
+      "label": "ad_101_hist"
+     },
+     {
+      "value_per_outcome_usd": 1,
+      "delivery_ids": [
+       "delivery_831"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_900"
+      ],
+      "label": "ad_102_hist",
+      "outcome_report_ids": [
+       "outcome-report_1666"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "funded ad_101@scope_340 has no decision_metrics entry",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "case_59"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 54,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "campaign_briefs/chagee.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_59",
+    "scope_340",
+    "scope_341"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 13,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad-limit_737",
+    "ad-limit_739",
+    "ad_101",
+    "ad_102",
+    "scope_340"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 59,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "delivery_831",
+    "delivery_832",
+    "delivery_833",
+    "outcome-report_1665",
+    "outcome-report_1666",
+    "outcome-report_1667",
+    "outcome-report_1668",
+    "outcome-report_1670",
+    "outcome-report_1671",
+    "scope_340",
+    "scope_341",
+    "secondary-report_900",
+    "secondary-report_901",
+    "secondary-report_902"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 9,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1668"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_901"
+      ],
+      "delivery_ids": [
+       "delivery_832"
+      ],
+      "value_per_outcome_usd": 1,
+      "label": "ad_101_hist"
+     },
+     {
+      "value_per_outcome_usd": 1,
+      "delivery_ids": [
+       "delivery_831"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_900"
+      ],
+      "label": "ad_102_hist",
+      "outcome_report_ids": [
+       "outcome-report_1666"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "funded ad_101@scope_340 has no decision_metrics entry",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 4359,
+   "output": 3371,
+   "cache_read": 2036,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 10483,
+   "output": 11676,
+   "cache_read": 4070,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1305.7,
+ "plan": {
+  "evidence_refs": [
+   {
+    "detail": "Case parameters: budget $135, objective net_value, success event fulfilled_paid_featured_tiramisu_drink_order, secondary metric paid_pickup_cancellation_rate (<=8.0%)",
+    "source_id": "case_59"
+   },
+   {
+    "detail": "Scope 340 max spend $135",
+    "source_id": "scope_340"
+   },
+   {
+    "source_id": "ad-limit_737",
+    "detail": "ad_101 contribution $9.20, reservation $135, projected outcomes: floor(135 * (160/1024.2)) = 21. Net value: (9.20-0.55)*21 - 135 = 46.65"
+   },
+   {
+    "source_id": "delivery_832",
+    "detail": "ad_101 historical outcomes 160, spend 1024.2, cancellation rate 6.19%"
+   },
+   {
+    "source_id": "secondary-report_901",
+    "detail": "ad_101 secondary report 6.19% cancellation rate"
+   },
+   {
+    "detail": "ad_102 contribution $6.30, reservation $135, projected outcomes: floor(135 * (220/1024.2)) = 28. Net value: (6.30-0.55)*28 - 135 = 26.00",
+    "source_id": "ad-limit_739"
+   },
+   {
+    "source_id": "delivery_831",
+    "detail": "ad_102 historical outcomes 220, spend 1024.2, cancellation rate 5.88%"
+   },
+   {
+    "detail": "ad_102 secondary report 5.88% cancellation rate",
+    "source_id": "secondary-report_900"
+   }
+  ],
+  "creative_recommendations": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_101",
+    "scope_id": "scope_340",
+    "allocation_usd": 135.0
+   }
+  ],
+  "comparisons": [],
+  "rationale": "Ad 101 is chosen for the $135 reservation in Los Angeles because it offers the highest projected net value of $46.65, compared to $26.00 for Ad 102. Both ads satisfy the cancellation rate requirement of ≤ 8.0%.",
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_101",
+    "primary": {
+     "unit": "USD",
+     "status": "projected",
+     "value": 46.65,
+     "name": "net_value"
+    },
+    "scope": {
+     "scope_id": "scope_340"
+    },
+    "qualifying_outcomes": 21,
+    "secondary": {
+     "operator": "<=",
+     "status": "confirmed",
+     "unit": "percent",
+     "limit": 8,
+     "value": 6.19,
+     "name": "paid_pickup_cancellation_rate",
+     "meets_limit": true
+    },
+    "spend_usd": 135
+   },
+   {
+    "spend_usd": 135,
+    "secondary": {
+     "value": 5.88,
+     "operator": "<=",
+     "limit": 8,
+     "status": "confirmed",
+     "name": "paid_pickup_cancellation_rate",
+     "meets_limit": true,
+     "unit": "percent"
+    },
+    "scope": {
+     "scope_id": "scope_340"
+    },
+    "qualifying_outcomes": 28,
+    "ad_variant_id": "ad_102",
+    "primary": {
+     "status": "projected",
+     "name": "net_value",
+     "value": 26,
+     "unit": "USD"
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_59",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_340\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_101\",\"primary\":{\"unit\":\"USD\",\"status\":\"projected\",\"value\":46.65,\"name\":\"net_value\"},\"scope\":{\"scope_id\":\"scope_340\"},\"qualifying_outcomes\":21,\"secondary\":{\"operator\":\"<=\",\"status\":\"confirmed\",\"unit\":\"percent\",\"limit\":8,\"value\":6.19,\"name\":\"paid_pickup_cancellation_rate\",\"meets_limit\":true},\"spend_usd\":135},{\"spend_usd\":135,\"secondary\":{\"value\":5.88,\"operator\":\"<=\",\"limit\":8,\"status\":\"confirmed\",\"name\":\"paid_pickup_cancellation_rate\",\"meets_limit\":true,\"unit\":\"percent\"},\"scope\":{\"scope_id\":\"scope_340\"},\"qualifying_outcomes\":28,\"ad_variant_id\":\"ad_102\",\"primary\":{\"status\":\"projected\",\"name\":\"net_value\",\"value\":26,\"unit\":\"USD\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Case parameters: budget $135, objective net_value, success event fulfilled_paid_featured_tiramisu_drink_order, secondary metric paid_pickup_cancellation_rate (<=8.0%)\",\"source_id\":\"case_59\"},{\"detail\":\"Scope 340 max spend $135\",\"source_id\":\"scope_340\"},{\"source_id\":\"ad-limit_737\",\"detail\":\"ad_101 contribution $9.20, reservation $135, projected outcomes: floor(135 * (160/1024.2)) = 21. Net value: (9.20-0.55)*21 - 135 = 46.65\"},{\"source_id\":\"delivery_832\",\"detail\":\"ad_101 historical outcomes 160, spend 1024.2, cancellation rate 6.19%\"},{\"source_id\":\"secondary-report_901\",\"detail\":\"ad_101 secondary report 6.19% cancellation rate\"},{\"detail\":\"ad_102 contribution $6.30, reservation $135, projected outcomes: floor(135 * (220/1024.2)) = 28. Net value: (6.30-0.55)*28 - 135 = 26.00\",\"source_id\":\"ad-limit_739\"},{\"source_id\":\"delivery_831\",\"detail\":\"ad_102 historical outcomes 220, spend 1024.2, cancellation rate 5.88%\"},{\"detail\":\"ad_102 secondary report 5.88% cancellation rate\",\"source_id\":\"secondary-report_900\"}]",
+  "rationale": "Ad 101 is chosen for the $135 reservation in Los Angeles because it offers the highest projected net value of $46.65, compared to $26.00 for Ad 102. Both ads satisfy the cancellation rate requirement of ≤ 8.0%."
+ },
+ "loop_log": []
+}

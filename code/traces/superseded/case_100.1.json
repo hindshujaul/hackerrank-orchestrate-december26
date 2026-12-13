@@ -1,0 +1,519 @@
+{
+ "case_id": "case_100",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_100"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_100",
+    "scope_1383",
+    "scope_1384"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_493",
+    "ad-limit_494",
+    "ad-limit_495",
+    "ad-limit_496",
+    "ad_127",
+    "ad_128",
+    "scope_1383",
+    "scope_1384"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "delivery_2378",
+    "delivery_2379",
+    "delivery_2380",
+    "outcome-report_4991",
+    "outcome-report_4992",
+    "outcome-report_4993",
+    "outcome-report_4994",
+    "outcome-report_4995",
+    "outcome-report_4996",
+    "scope_1383",
+    "scope_1384",
+    "secondary-report_2389",
+    "secondary-report_2390",
+    "secondary-report_2391"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2378"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2389"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4992"
+      ],
+      "label": "ad_127_scope_1383"
+     },
+     {
+      "delivery_ids": [
+       "delivery_2379"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2390"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4994"
+      ],
+      "label": "ad_128_scope_1384"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2391"
+      ],
+      "label": "ad_129_scope_1383",
+      "outcome_report_ids": [
+       "outcome-report_4996"
+      ],
+      "delivery_ids": [
+       "delivery_2380"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1383",
+      "allocation_usd": 95,
+      "ad_id": "ad_127"
+     },
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_1384",
+      "allocation_usd": 65
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "ad_127@scope_1383 $95.0 exceeds ad-limit_493 cap $75.0 (check whether a later limit supersedes it)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_100"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_100",
+    "scope_1383",
+    "scope_1384"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_493",
+    "ad-limit_494",
+    "ad-limit_495",
+    "ad-limit_496",
+    "ad_127",
+    "ad_128",
+    "scope_1383",
+    "scope_1384"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "delivery_2378",
+    "delivery_2379",
+    "delivery_2380",
+    "outcome-report_4991",
+    "outcome-report_4992",
+    "outcome-report_4993",
+    "outcome-report_4994",
+    "outcome-report_4995",
+    "outcome-report_4996",
+    "scope_1383",
+    "scope_1384",
+    "secondary-report_2389",
+    "secondary-report_2390",
+    "secondary-report_2391"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2378"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2389"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4992"
+      ],
+      "label": "ad_127_scope_1383"
+     },
+     {
+      "delivery_ids": [
+       "delivery_2379"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2390"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4994"
+      ],
+      "label": "ad_128_scope_1384"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2391"
+      ],
+      "label": "ad_129_scope_1383",
+      "outcome_report_ids": [
+       "outcome-report_4996"
+      ],
+      "delivery_ids": [
+       "delivery_2380"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1383",
+      "allocation_usd": 95,
+      "ad_id": "ad_127"
+     },
+     {
+      "ad_id": "ad_128",
+      "scope_id": "scope_1384",
+      "allocation_usd": 65
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "ad_127@scope_1383 $95.0 exceeds ad-limit_493 cap $75.0 (check whether a later limit supersedes it)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 3,
+   "input": 21517,
+   "output": 8429,
+   "cache_read": 10182,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 111.0,
+ "plan": {
+  "rationale": "Ad 127 in scope 1383 outperformed Ad 128 in scope 1384 on cost per outcome. We allocated $75 to Ad 127 (respecting the limit) and $85 to Ad 128 in scope 1384. Ad 129 was excluded due to failing the substitution rate limit. We propose a creative test to isolate the first-flavor shot to potentially improve outcomes.",
+  "comparisons": [
+   {
+    "varied": [
+     "opening scene"
+    ],
+    "status": "proposed",
+    "arms": [
+     "current opening",
+     "isolated flavor shot opening"
+    ],
+    "held_fixed": [
+     "copy",
+     "CTA",
+     "offer",
+     "audience",
+     "placement",
+     "spend"
+    ],
+    "decision_rule": "Switch if the edit lowers cost per retained order containing a Creme Bar and the featured bar substitution rate remains at or below 10%."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_127",
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 4.73
+    },
+    "scope": {
+     "scope_id": "scope_1383"
+    },
+    "secondary": {
+     "limit": 10,
+     "unit": "percent",
+     "name": "featured_bar_substitution_rate",
+     "operator": "<=",
+     "value": 7.98,
+     "meets_limit": true,
+     "status": "confirmed"
+    }
+   },
+   {
+    "secondary": {
+     "unit": "percent",
+     "value": 7.62,
+     "meets_limit": true,
+     "operator": "<=",
+     "name": "featured_bar_substitution_rate",
+     "limit": 10,
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_128",
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 7.27
+    },
+    "scope": {
+     "scope_id": "scope_1384"
+    }
+   },
+   {
+    "ad_variant_id": "ad_129",
+    "scope": {
+     "scope_id": "scope_1383"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "name": "featured_bar_substitution_rate",
+     "operator": "<=",
+     "value": 15.38,
+     "meets_limit": false,
+     "limit": 10,
+     "unit": "percent"
+    },
+    "primary": {
+     "value": 3.38,
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed"
+    }
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope_id": "scope_1383",
+    "allocation_usd": 75.0
+   },
+   {
+    "ad_variant_id": "ad_128",
+    "scope_id": "scope_1384",
+    "allocation_usd": 85.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Ad 127 in scope 1383 cost $4.73 per outcome and met the secondary limit (7.98%). Outcome: outcome-report_4992. Secondary: secondary-report_2389.",
+    "source_id": "case_100"
+   },
+   {
+    "detail": "Ad 128 in scope 1384 cost $7.27 per outcome and met the secondary limit (7.62%). Outcome: outcome-report_4994. Secondary: secondary-report_2390.",
+    "source_id": "case_100"
+   },
+   {
+    "source_id": "case_100",
+    "detail": "Ad 129 in scope 1383 had a substitution rate of 15.38%, exceeding the 10% limit. Outcome: outcome-report_4996. Secondary: secondary-report_2391."
+   },
+   {
+    "source_id": "ad-limit_493",
+    "detail": "Ad 127, scope 1383 limit $75.00 effective 2026-04-28 (ad-limit_493)."
+   },
+   {
+    "detail": "Ad 128, scope 1384 limit $90.00 effective 2026-05-04 (ad-limit_495).",
+    "source_id": "ad-limit_495"
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "reference": "00:00-00:03",
+    "proposed_change": "Open with an isolated shot of the featured Creme Bar flavor to highlight the product.",
+    "element": "video opening",
+    "ad_variant_id": "ad_127"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_100",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1383\"},\"allocation_usd\":75},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_1384\"},\"allocation_usd\":85}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":4.73},\"scope\":{\"scope_id\":\"scope_1383\"},\"secondary\":{\"limit\":10,\"unit\":\"percent\",\"name\":\"featured_bar_substitution_rate\",\"operator\":\"<=\",\"value\":7.98,\"meets_limit\":true,\"status\":\"confirmed\"}},{\"secondary\":{\"unit\":\"percent\",\"value\":7.62,\"meets_limit\":true,\"operator\":\"<=\",\"name\":\"featured_bar_substitution_rate\",\"limit\":10,\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_128\",\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.27},\"scope\":{\"scope_id\":\"scope_1384\"}},{\"ad_variant_id\":\"ad_129\",\"scope\":{\"scope_id\":\"scope_1383\"},\"secondary\":{\"status\":\"confirmed\",\"name\":\"featured_bar_substitution_rate\",\"operator\":\"<=\",\"value\":15.38,\"meets_limit\":false,\"limit\":10,\"unit\":\"percent\"},\"primary\":{\"value\":3.38,\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\"}}]",
+  "creative_recommendations_json": "[{\"reference\":\"00:00-00:03\",\"proposed_change\":\"Open with an isolated shot of the featured Creme Bar flavor to highlight the product.\",\"element\":\"video opening\",\"ad_variant_id\":\"ad_127\"}]",
+  "comparisons_json": "[{\"varied\":[\"opening scene\"],\"status\":\"proposed\",\"arms\":[\"current opening\",\"isolated flavor shot opening\"],\"held_fixed\":[\"copy\",\"CTA\",\"offer\",\"audience\",\"placement\",\"spend\"],\"decision_rule\":\"Switch if the edit lowers cost per retained order containing a Creme Bar and the featured bar substitution rate remains at or below 10%.\"}]",
+  "evidence_refs_json": "[{\"detail\":\"Ad 127 in scope 1383 cost $4.73 per outcome and met the secondary limit (7.98%). Outcome: outcome-report_4992. Secondary: secondary-report_2389.\",\"source_id\":\"case_100\"},{\"detail\":\"Ad 128 in scope 1384 cost $7.27 per outcome and met the secondary limit (7.62%). Outcome: outcome-report_4994. Secondary: secondary-report_2390.\",\"source_id\":\"case_100\"},{\"source_id\":\"case_100\",\"detail\":\"Ad 129 in scope 1383 had a substitution rate of 15.38%, exceeding the 10% limit. Outcome: outcome-report_4996. Secondary: secondary-report_2391.\"},{\"source_id\":\"ad-limit_493\",\"detail\":\"Ad 127, scope 1383 limit $75.00 effective 2026-04-28 (ad-limit_493).\"},{\"detail\":\"Ad 128, scope 1384 limit $90.00 effective 2026-05-04 (ad-limit_495).\",\"source_id\":\"ad-limit_495\"}]",
+  "rationale": "Ad 127 in scope 1383 outperformed Ad 128 in scope 1384 on cost per outcome. We allocated $75 to Ad 127 (respecting the limit) and $85 to Ad 128 in scope 1384. Ad 129 was excluded due to failing the substitution rate limit. We propose a creative test to isolate the first-flavor shot to potentially improve outcomes."
+ },
+ "loop_log": []
+}

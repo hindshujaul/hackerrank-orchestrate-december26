@@ -1,0 +1,510 @@
+{
+ "case_id": "case_596",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "case_596"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "campaign_briefs/samsung.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_596",
+    "scope_162",
+    "scope_163",
+    "scope_164"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_156",
+    "ad_41",
+    "ad_42",
+    "delivery_577",
+    "delivery_578",
+    "delivery_579",
+    "delivery_580",
+    "outcome-report_1209",
+    "outcome-report_1210",
+    "outcome-report_1211",
+    "outcome-report_1212",
+    "outcome-report_1213",
+    "outcome-report_1214",
+    "outcome-report_1215",
+    "outcome-report_1216",
+    "scope_162",
+    "scope_163",
+    "scope_164",
+    "secondary-report_668",
+    "secondary-report_669",
+    "secondary-report_670",
+    "secondary-report_671"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_596",
+    "arm_01",
+    "arm_02",
+    "delivery_577",
+    "delivery_578",
+    "delivery_579"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_668"
+      ],
+      "delivery_ids": [
+       "delivery_577"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1210"
+      ],
+      "label": "Ad 41 in Scope 162"
+     },
+     {
+      "label": "Ad 156 in Scope 162",
+      "delivery_ids": [
+       "delivery_578"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1212"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_669"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_668"
+      ],
+      "label": "Arm 01 (Control)",
+      "outcome_report_ids": [
+       "outcome-report_1210"
+      ],
+      "delivery_ids": [
+       "delivery_577"
+      ]
+     },
+     {
+      "label": "Arm 02 (Treatment)",
+      "delivery_ids": [
+       "delivery_578",
+       "delivery_579"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1212",
+       "outcome-report_1214"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_669",
+       "secondary-report_670"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "case_596"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "campaign_briefs/samsung.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_596",
+    "scope_162",
+    "scope_163",
+    "scope_164"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_156",
+    "ad_41",
+    "ad_42",
+    "delivery_577",
+    "delivery_578",
+    "delivery_579",
+    "delivery_580",
+    "outcome-report_1209",
+    "outcome-report_1210",
+    "outcome-report_1211",
+    "outcome-report_1212",
+    "outcome-report_1213",
+    "outcome-report_1214",
+    "outcome-report_1215",
+    "outcome-report_1216",
+    "scope_162",
+    "scope_163",
+    "scope_164",
+    "secondary-report_668",
+    "secondary-report_669",
+    "secondary-report_670",
+    "secondary-report_671"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_596",
+    "arm_01",
+    "arm_02",
+    "delivery_577",
+    "delivery_578",
+    "delivery_579"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_668"
+      ],
+      "delivery_ids": [
+       "delivery_577"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1210"
+      ],
+      "label": "Ad 41 in Scope 162"
+     },
+     {
+      "label": "Ad 156 in Scope 162",
+      "delivery_ids": [
+       "delivery_578"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1212"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_669"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_668"
+      ],
+      "label": "Arm 01 (Control)",
+      "outcome_report_ids": [
+       "outcome-report_1210"
+      ],
+      "delivery_ids": [
+       "delivery_577"
+      ]
+     },
+     {
+      "label": "Arm 02 (Treatment)",
+      "delivery_ids": [
+       "delivery_578",
+       "delivery_579"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1212",
+       "outcome-report_1214"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_669",
+       "secondary-report_670"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 3,
+   "input": 20743,
+   "output": 12330,
+   "cache_read": 2036,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1739.1,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "proposed_change": "Remove the opening sentence \"See what happens to your group chats when you switch to the Fold8.\" to match the control ad_41, as this addition increased the CPO in the eligible California scope.",
+    "element": "caption",
+    "ad_variant_id": "ad_156"
+   }
+  ],
+  "rationale": "Ad 41 earns the California booking as the most efficient eligible ad in scope_162 passing the return rate limit. None of the challenger's gain can be carried forward because it was driven by the ineligible scope_164. A rerun is required to resolve household overlap identified in the eligibility audit.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope_id": "scope_162",
+    "allocation_usd": 160.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_162"
+    },
+    "secondary": {
+     "unit": "percent",
+     "status": "confirmed",
+     "name": "eligible_fold8_return_rate",
+     "limit": 10,
+     "value": 8.7,
+     "operator": "<=",
+     "meets_limit": true
+    },
+    "spend_usd": 582.48,
+    "ad_variant_id": "ad_41",
+    "qualifying_outcomes": 80,
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 7.28,
+     "unit": "USD"
+    }
+   },
+   {
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 8.74
+    },
+    "secondary": {
+     "name": "eligible_fold8_return_rate",
+     "meets_limit": true,
+     "unit": "percent",
+     "operator": "<=",
+     "status": "confirmed",
+     "value": 8,
+     "limit": 10
+    },
+    "spend_usd": 349.44,
+    "ad_variant_id": "ad_156",
+    "qualifying_outcomes": 40,
+    "scope": {
+     "scope_id": "scope_162"
+    }
+   }
+  ],
+  "comparisons": [
+   {
+    "held_fixed": [
+     "offer",
+     "CTA",
+     "media",
+     "body copy",
+     "market",
+     "channel",
+     "delivery dates"
+    ],
+    "status": "analyzed",
+    "varied": [
+     "caption opening sentence"
+    ],
+    "comparison_id": "ab-test_596",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "finding": "Arm 02 (Treatment) showed a significantly lower overall cost per outcome ($3.47 vs $7.28), but this was driven by 128 outcomes in the ineligible scope_164. In the target scope_162, Arm 01 (Control) was more efficient ($7.28 vs $8.74)."
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome; Budget: 160 USD; Cutoff: 2026-03-27",
+    "source_id": "case_596"
+   },
+   {
+    "detail": "Scope 162 cap: 160 USD",
+    "source_id": "scope_162"
+   },
+   {
+    "detail": "CPO $7.28 and return rate 8.7% for Ad 41 in Scope 162",
+    "source_id": "outcome-report_1210"
+   },
+   {
+    "source_id": "outcome-report_1212",
+    "detail": "CPO $8.74 and return rate 8.0% for Ad 156 in Scope 162"
+   },
+   {
+    "source_id": "secondary-report_668",
+    "detail": "Return rate 8.7% for Ad 41 in Scope 162"
+   },
+   {
+    "detail": "Return rate 8.0% for Ad 156 in Scope 162",
+    "source_id": "secondary-report_669"
+   },
+   {
+    "source_id": "ab-test_596",
+    "detail": "Treatment Arm 02 overall CPO $3.47 included ineligible outcomes from scope_164 (outcome-report_1214)."
+   },
+   {
+    "detail": "Assignment audit found household overlap due to legacy CRM mapping, necessitating a rerun.",
+    "source_id": "ab-test_596"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_596",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_162\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_162\"},\"secondary\":{\"unit\":\"percent\",\"status\":\"confirmed\",\"name\":\"eligible_fold8_return_rate\",\"limit\":10,\"value\":8.7,\"operator\":\"<=\",\"meets_limit\":true},\"spend_usd\":582.48,\"ad_variant_id\":\"ad_41\",\"qualifying_outcomes\":80,\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":7.28,\"unit\":\"USD\"}},{\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":8.74},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"meets_limit\":true,\"unit\":\"percent\",\"operator\":\"<=\",\"status\":\"confirmed\",\"value\":8,\"limit\":10},\"spend_usd\":349.44,\"ad_variant_id\":\"ad_156\",\"qualifying_outcomes\":40,\"scope\":{\"scope_id\":\"scope_162\"}}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Remove the opening sentence \\\"See what happens to your group chats when you switch to the Fold8.\\\" to match the control ad_41, as this addition increased the CPO in the eligible California scope.\",\"element\":\"caption\",\"ad_variant_id\":\"ad_156\"}]",
+  "comparisons_json": "[{\"held_fixed\":[\"offer\",\"CTA\",\"media\",\"body copy\",\"market\",\"channel\",\"delivery dates\"],\"status\":\"analyzed\",\"varied\":[\"caption opening sentence\"],\"comparison_id\":\"ab-test_596\",\"arms\":[\"arm_01\",\"arm_02\"],\"finding\":\"Arm 02 (Treatment) showed a significantly lower overall cost per outcome ($3.47 vs $7.28), but this was driven by 128 outcomes in the ineligible scope_164. In the target scope_162, Arm 01 (Control) was more efficient ($7.28 vs $8.74).\"}]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome; Budget: 160 USD; Cutoff: 2026-03-27\",\"source_id\":\"case_596\"},{\"detail\":\"Scope 162 cap: 160 USD\",\"source_id\":\"scope_162\"},{\"detail\":\"CPO $7.28 and return rate 8.7% for Ad 41 in Scope 162\",\"source_id\":\"outcome-report_1210\"},{\"source_id\":\"outcome-report_1212\",\"detail\":\"CPO $8.74 and return rate 8.0% for Ad 156 in Scope 162\"},{\"source_id\":\"secondary-report_668\",\"detail\":\"Return rate 8.7% for Ad 41 in Scope 162\"},{\"detail\":\"Return rate 8.0% for Ad 156 in Scope 162\",\"source_id\":\"secondary-report_669\"},{\"source_id\":\"ab-test_596\",\"detail\":\"Treatment Arm 02 overall CPO $3.47 included ineligible outcomes from scope_164 (outcome-report_1214).\"},{\"detail\":\"Assignment audit found household overlap due to legacy CRM mapping, necessitating a rerun.\",\"source_id\":\"ab-test_596\"}]",
+  "rationale": "Ad 41 earns the California booking as the most efficient eligible ad in scope_162 passing the return rate limit. None of the challenger's gain can be carried forward because it was driven by the ineligible scope_164. A rerun is required to resolve household overlap identified in the eligibility audit."
+ },
+ "loop_log": []
+}

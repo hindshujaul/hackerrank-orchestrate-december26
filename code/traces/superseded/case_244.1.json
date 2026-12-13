@@ -1,0 +1,536 @@
+{
+ "case_id": "case_244",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 5,
+ "repairs": 2,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "case_244"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "campaign_briefs/postman.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_244",
+    "scope_146",
+    "scope_147"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_150",
+    "ad_24",
+    "ad_25",
+    "delivery_552",
+    "delivery_553",
+    "delivery_554",
+    "outcome-report_1159",
+    "outcome-report_1160",
+    "outcome-report_1161",
+    "outcome-report_1162",
+    "outcome-report_1163",
+    "outcome-report_1164",
+    "scope_146",
+    "scope_147",
+    "secondary-report_642",
+    "secondary-report_643",
+    "secondary-report_644"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_244",
+    "arm_01",
+    "arm_02",
+    "delivery_552",
+    "delivery_553"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_642"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1160"
+      ],
+      "label": "ad_24",
+      "delivery_ids": [
+       "delivery_552"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_553"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1162"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_643"
+      ],
+      "label": "ad_150"
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_146",
+      "ad_id": "ad_150",
+      "allocation_usd": 140
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty; decision_metrics for ad_150 in scope_146: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_24 in scope_146: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_150",
+    "question": "What is the exact opening line of the ad copy?"
+   },
+   "ms": 2900,
+   "error": null,
+   "result_ids": [
+    "ad_150"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_150; decision_metrics for ad_150 in scope_146: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_24 in scope_146: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "case_244"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "campaign_briefs/postman.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_244",
+    "scope_146",
+    "scope_147"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_150",
+    "ad_24",
+    "ad_25",
+    "delivery_552",
+    "delivery_553",
+    "delivery_554",
+    "outcome-report_1159",
+    "outcome-report_1160",
+    "outcome-report_1161",
+    "outcome-report_1162",
+    "outcome-report_1163",
+    "outcome-report_1164",
+    "scope_146",
+    "scope_147",
+    "secondary-report_642",
+    "secondary-report_643",
+    "secondary-report_644"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_244",
+    "arm_01",
+    "arm_02",
+    "delivery_552",
+    "delivery_553"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_642"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1160"
+      ],
+      "label": "ad_24",
+      "delivery_ids": [
+       "delivery_552"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_553"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1162"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_643"
+      ],
+      "label": "ad_150"
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_146",
+      "ad_id": "ad_150",
+      "allocation_usd": 140
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty; decision_metrics for ad_150 in scope_146: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_24 in scope_146: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_150",
+    "question": "What is the exact opening line of the ad copy?"
+   },
+   "ms": 2900,
+   "error": null,
+   "result_ids": [
+    "ad_150"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_150; decision_metrics for ad_150 in scope_146: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_24 in scope_146: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 415,
+   "output_tokens": 41
+  }
+ ],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 3,
+   "input": 15815,
+   "output": 5795,
+   "cache_read": 10143,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 13027,
+   "output": 1799,
+   "cache_read": 8126,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 92.1,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_150",
+    "scope_id": "scope_146",
+    "allocation_usd": 140.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 156,
+    "spend_usd": 484.32,
+    "scope": {
+     "scope_id": "scope_146"
+    },
+    "secondary": {
+     "value": 6.84,
+     "limit": 8,
+     "unit": "percent",
+     "name": "failed_guide_delivery_rate",
+     "operator": "<=",
+     "status": "confirmed",
+     "meets_limit": true
+    },
+    "ad_variant_id": "ad_150",
+    "primary": {
+     "qualifying_outcomes": 156,
+     "status": "confirmed",
+     "spend_usd": 484.32,
+     "value": 3.1,
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    }
+   },
+   {
+    "primary": {
+     "qualifying_outcomes": 72,
+     "status": "confirmed",
+     "value": 6.73,
+     "spend_usd": 484.32,
+     "unit": "USD",
+     "name": "cost_per_outcome"
+    },
+    "scope": {
+     "scope_id": "scope_146"
+    },
+    "ad_variant_id": "ad_24",
+    "secondary": {
+     "operator": "<=",
+     "unit": "percent",
+     "name": "failed_guide_delivery_rate",
+     "meets_limit": true,
+     "limit": 8,
+     "value": 7.45,
+     "status": "confirmed"
+    },
+    "qualifying_outcomes": 72,
+    "spend_usd": 484.32
+   }
+  ],
+  "comparisons": [
+   {
+    "held_fixed": [
+     "audience eligibility",
+     "platform and placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "total arm spend"
+    ],
+    "varied": [
+     "opening headline line",
+     "CTA button text"
+    ],
+    "comparison_id": "ab-test_244",
+    "status": "analyzed",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "finding": "Arm B (ad_150) achieved a lower cost per confirmed download ($3.10 vs $6.73) and met the 8% failed delivery rate limit at 6.84% (vs 7.45% for Arm A). However, because both the opening line and CTA changed simultaneously, we cannot isolate a single creative edit."
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "scope_146",
+    "detail": "Case scope 146 is eligible with a maximum spend cap of $140.00."
+   },
+   {
+    "source_id": "delivery_553",
+    "detail": "Ad ad_150 delivered 156 confirmed downloads at $3.10 per outcome in scope_146."
+   },
+   {
+    "source_id": "delivery_552",
+    "detail": "Ad ad_24 delivered 72 confirmed downloads at $6.73 per outcome in scope_146."
+   },
+   {
+    "source_id": "outcome-report_1162",
+    "detail": "Outcome report 1162 confirmed 156 unique confirmed intended guide downloads for ad_150."
+   },
+   {
+    "detail": "Secondary report 643 confirmed a failed guide delivery rate of 6.84% for ad_150.",
+    "source_id": "secondary-report_643"
+   },
+   {
+    "detail": "Outcome report 1160 confirmed 72 unique confirmed intended guide downloads for ad_24.",
+    "source_id": "outcome-report_1160"
+   },
+   {
+    "detail": "Secondary report 642 confirmed a failed guide delivery rate of 7.45% for ad_24.",
+    "source_id": "secondary-report_642"
+   },
+   {
+    "detail": "A/B test 244 compared ad_24 and ad_150, varying both opening headline and CTA simultaneously.",
+    "source_id": "ab-test_244"
+   },
+   {
+    "detail": "Ad copy line for ad_150 verified as 'Find out who owns each API before your next platform review.'",
+    "source_id": "ad_150"
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "proposed_change": "Retain the combined opening headline and Learn More CTA treatment in eligible US platform engineering leads scope, noting that the test varied both elements together.",
+    "element": "opening headline and CTA",
+    "ad_variant_id": "ad_150",
+    "reference": "Find out who owns each API before your next platform review."
+   }
+  ],
+  "rationale": "We allocate the full $140 budget in eligible scope_146 to ad_150, which achieved the lowest cost per confirmed download ($3.10) while meeting the 8% failed guide delivery rate limit (6.84%). Although the account team credits a single creative edit, A/B test 244 varied both the opening line and CTA simultaneously, so we claim the combined treatment performance rather than an isolated single element edit."
+ },
+ "row": {
+  "case_id": "case_244",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_150\",\"scope\":{\"scope_id\":\"scope_146\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":156,\"spend_usd\":484.32,\"scope\":{\"scope_id\":\"scope_146\"},\"secondary\":{\"value\":6.84,\"limit\":8,\"unit\":\"percent\",\"name\":\"failed_guide_delivery_rate\",\"operator\":\"<=\",\"status\":\"confirmed\",\"meets_limit\":true},\"ad_variant_id\":\"ad_150\",\"primary\":{\"qualifying_outcomes\":156,\"status\":\"confirmed\",\"spend_usd\":484.32,\"value\":3.1,\"name\":\"cost_per_outcome\",\"unit\":\"USD\"}},{\"primary\":{\"qualifying_outcomes\":72,\"status\":\"confirmed\",\"value\":6.73,\"spend_usd\":484.32,\"unit\":\"USD\",\"name\":\"cost_per_outcome\"},\"scope\":{\"scope_id\":\"scope_146\"},\"ad_variant_id\":\"ad_24\",\"secondary\":{\"operator\":\"<=\",\"unit\":\"percent\",\"name\":\"failed_guide_delivery_rate\",\"meets_limit\":true,\"limit\":8,\"value\":7.45,\"status\":\"confirmed\"},\"qualifying_outcomes\":72,\"spend_usd\":484.32}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Retain the combined opening headline and Learn More CTA treatment in eligible US platform engineering leads scope, noting that the test varied both elements together.\",\"element\":\"opening headline and CTA\",\"ad_variant_id\":\"ad_150\",\"reference\":\"Find out who owns each API before your next platform review.\"}]",
+  "comparisons_json": "[{\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"total arm spend\"],\"varied\":[\"opening headline line\",\"CTA button text\"],\"comparison_id\":\"ab-test_244\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"],\"finding\":\"Arm B (ad_150) achieved a lower cost per confirmed download ($3.10 vs $6.73) and met the 8% failed delivery rate limit at 6.84% (vs 7.45% for Arm A). However, because both the opening line and CTA changed simultaneously, we cannot isolate a single creative edit.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"scope_146\",\"detail\":\"Case scope 146 is eligible with a maximum spend cap of $140.00.\"},{\"source_id\":\"delivery_553\",\"detail\":\"Ad ad_150 delivered 156 confirmed downloads at $3.10 per outcome in scope_146.\"},{\"source_id\":\"delivery_552\",\"detail\":\"Ad ad_24 delivered 72 confirmed downloads at $6.73 per outcome in scope_146.\"},{\"source_id\":\"outcome-report_1162\",\"detail\":\"Outcome report 1162 confirmed 156 unique confirmed intended guide downloads for ad_150.\"},{\"detail\":\"Secondary report 643 confirmed a failed guide delivery rate of 6.84% for ad_150.\",\"source_id\":\"secondary-report_643\"},{\"detail\":\"Outcome report 1160 confirmed 72 unique confirmed intended guide downloads for ad_24.\",\"source_id\":\"outcome-report_1160\"},{\"detail\":\"Secondary report 642 confirmed a failed guide delivery rate of 7.45% for ad_24.\",\"source_id\":\"secondary-report_642\"},{\"detail\":\"A/B test 244 compared ad_24 and ad_150, varying both opening headline and CTA simultaneously.\",\"source_id\":\"ab-test_244\"},{\"detail\":\"Ad copy line for ad_150 verified as 'Find out who owns each API before your next platform review.'\",\"source_id\":\"ad_150\"}]",
+  "rationale": "We allocate the full $140 budget in eligible scope_146 to ad_150, which achieved the lowest cost per confirmed download ($3.10) while meeting the 8% failed guide delivery rate limit (6.84%). Although the account team credits a single creative edit, A/B test 244 varied both the opening line and CTA simultaneously, so we claim the combined treatment performance rather than an isolated single element edit."
+ },
+ "loop_log": []
+}

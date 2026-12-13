@@ -1,0 +1,428 @@
+{
+ "case_id": "case_372",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "case_372"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "campaign_briefs/jbl.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_372",
+    "scope_885",
+    "scope_886",
+    "scope_887"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_117",
+    "ad_118",
+    "ad_119",
+    "ad_120",
+    "ad_121",
+    "ad_122",
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "campaign_25"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_117",
+    "ad_118",
+    "delivery_1670",
+    "delivery_1671",
+    "delivery_1672",
+    "delivery_1673",
+    "delivery_1674",
+    "delivery_1675",
+    "outcome-report_3510",
+    "outcome-report_3511",
+    "outcome-report_3512",
+    "outcome-report_3513",
+    "outcome-report_3514",
+    "outcome-report_3515",
+    "outcome-report_3516",
+    "outcome-report_3517",
+    "outcome-report_3518",
+    "outcome-report_3519",
+    "outcome-report_3520",
+    "outcome-report_3521",
+    "scope_885",
+    "scope_886",
+    "scope_887",
+    "secondary-report_1739",
+    "secondary-report_1740",
+    "secondary-report_1741",
+    "secondary-report_1742",
+    "secondary-report_1743",
+    "secondary-report_1744"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1741"
+      ],
+      "delivery_ids": [
+       "delivery_1672"
+      ],
+      "label": "ad_117_scope_886",
+      "outcome_report_ids": [
+       "outcome-report_3515"
+      ]
+     },
+     {
+      "label": "ad_118_scope_886",
+      "delivery_ids": [
+       "delivery_1673"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3517"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1742"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_886",
+      "allocation_usd": 150,
+      "ad_id": "ad_118"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "case_372"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "campaign_briefs/jbl.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_372",
+    "scope_885",
+    "scope_886",
+    "scope_887"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_117",
+    "ad_118",
+    "ad_119",
+    "ad_120",
+    "ad_121",
+    "ad_122",
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "campaign_25"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_117",
+    "ad_118",
+    "delivery_1670",
+    "delivery_1671",
+    "delivery_1672",
+    "delivery_1673",
+    "delivery_1674",
+    "delivery_1675",
+    "outcome-report_3510",
+    "outcome-report_3511",
+    "outcome-report_3512",
+    "outcome-report_3513",
+    "outcome-report_3514",
+    "outcome-report_3515",
+    "outcome-report_3516",
+    "outcome-report_3517",
+    "outcome-report_3518",
+    "outcome-report_3519",
+    "outcome-report_3520",
+    "outcome-report_3521",
+    "scope_885",
+    "scope_886",
+    "scope_887",
+    "secondary-report_1739",
+    "secondary-report_1740",
+    "secondary-report_1741",
+    "secondary-report_1742",
+    "secondary-report_1743",
+    "secondary-report_1744"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1741"
+      ],
+      "delivery_ids": [
+       "delivery_1672"
+      ],
+      "label": "ad_117_scope_886",
+      "outcome_report_ids": [
+       "outcome-report_3515"
+      ]
+     },
+     {
+      "label": "ad_118_scope_886",
+      "delivery_ids": [
+       "delivery_1673"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3517"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1742"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_886",
+      "allocation_usd": 150,
+      "ad_id": "ad_118"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 3,
+   "input": 13644,
+   "output": 2334,
+   "cache_read": 10147,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 13.4,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_118",
+    "scope_id": "scope_886",
+    "allocation_usd": 150.0
+   }
+  ],
+  "creative_recommendations": [],
+  "rationale": "Funding scope_886 with ad_118 because it achieves the lowest cost per retained Soundgear Clips order ($4.69) while fully satisfying the return rate limit of 10% (6.00%). Ad_117 is less efficient in the same scope ($14.84 per outcome). The remaining eligible scopes are closed to funding.",
+  "evidence_refs": [
+   {
+    "source_id": "case_372",
+    "detail": "Case request source and budget definition"
+   },
+   {
+    "detail": "Eligible scope cap for scope_886 is USD 150.0",
+    "source_id": "scope_886"
+   },
+   {
+    "detail": "Ad 118 outcome report 3517 and secondary report 1742 in scope 886",
+    "source_id": "outcome-report_3517"
+   },
+   {
+    "source_id": "outcome-report_3515",
+    "detail": "Ad 117 outcome report 3515 and secondary report 1741 in scope 886"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_886"
+    },
+    "secondary": {
+     "unit": "percent",
+     "limit": 10,
+     "name": "eligible_soundgear_clips_return_rate",
+     "meets_limit": true,
+     "operator": "<=",
+     "value": 6,
+     "status": "confirmed"
+    },
+    "spend_usd": 979.77,
+    "ad_variant_id": "ad_118",
+    "qualifying_outcomes": 209,
+    "primary": {
+     "unit": "USD",
+     "value": 4.69,
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    }
+   },
+   {
+    "ad_variant_id": "ad_117",
+    "scope": {
+     "scope_id": "scope_886"
+    },
+    "qualifying_outcomes": 66,
+    "spend_usd": 979.77,
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 14.84
+    },
+    "secondary": {
+     "unit": "percent",
+     "status": "confirmed",
+     "value": 8.11,
+     "name": "eligible_soundgear_clips_return_rate",
+     "operator": "<=",
+     "meets_limit": true,
+     "limit": 10
+    }
+   }
+  ],
+  "comparisons": []
+ },
+ "row": {
+  "case_id": "case_372",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_886\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_886\"},\"secondary\":{\"unit\":\"percent\",\"limit\":10,\"name\":\"eligible_soundgear_clips_return_rate\",\"meets_limit\":true,\"operator\":\"<=\",\"value\":6,\"status\":\"confirmed\"},\"spend_usd\":979.77,\"ad_variant_id\":\"ad_118\",\"qualifying_outcomes\":209,\"primary\":{\"unit\":\"USD\",\"value\":4.69,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"}},{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_886\"},\"qualifying_outcomes\":66,\"spend_usd\":979.77,\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":14.84},\"secondary\":{\"unit\":\"percent\",\"status\":\"confirmed\",\"value\":8.11,\"name\":\"eligible_soundgear_clips_return_rate\",\"operator\":\"<=\",\"meets_limit\":true,\"limit\":10}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_372\",\"detail\":\"Case request source and budget definition\"},{\"detail\":\"Eligible scope cap for scope_886 is USD 150.0\",\"source_id\":\"scope_886\"},{\"detail\":\"Ad 118 outcome report 3517 and secondary report 1742 in scope 886\",\"source_id\":\"outcome-report_3517\"},{\"source_id\":\"outcome-report_3515\",\"detail\":\"Ad 117 outcome report 3515 and secondary report 1741 in scope 886\"}]",
+  "rationale": "Funding scope_886 with ad_118 because it achieves the lowest cost per retained Soundgear Clips order ($4.69) while fully satisfying the return rate limit of 10% (6.00%). Ad_117 is less efficient in the same scope ($14.84 per outcome). The remaining eligible scopes are closed to funding."
+ },
+ "loop_log": []
+}

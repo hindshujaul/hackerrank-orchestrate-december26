@@ -1,0 +1,433 @@
+{
+ "case_id": "case_274",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "case_274"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "campaign_briefs/ikea.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_274",
+    "scope_1201",
+    "scope_1202",
+    "scope_1203"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_05",
+    "delivery_2129",
+    "delivery_2130",
+    "delivery_2131",
+    "delivery_2132",
+    "outcome-report_4471",
+    "outcome-report_4472",
+    "outcome-report_4473",
+    "outcome-report_4474",
+    "outcome-report_4475",
+    "outcome-report_4476",
+    "outcome-report_4477",
+    "outcome-report_4478",
+    "scope_1201",
+    "scope_1202",
+    "scope_1203",
+    "secondary-report_2176",
+    "secondary-report_2177",
+    "secondary-report_2178"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2129"
+      ],
+      "label": "ad_01 in scope_1202",
+      "secondary_report_ids": [
+       "secondary-report_2176"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4472"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2177"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4474"
+      ],
+      "label": "ad_05 in scope_1202",
+      "delivery_ids": [
+       "delivery_2130"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] (proposed) is missing arms, two arms",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "case_274"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "campaign_briefs/ikea.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_274",
+    "scope_1201",
+    "scope_1202",
+    "scope_1203"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_05",
+    "delivery_2129",
+    "delivery_2130",
+    "delivery_2131",
+    "delivery_2132",
+    "outcome-report_4471",
+    "outcome-report_4472",
+    "outcome-report_4473",
+    "outcome-report_4474",
+    "outcome-report_4475",
+    "outcome-report_4476",
+    "outcome-report_4477",
+    "outcome-report_4478",
+    "scope_1201",
+    "scope_1202",
+    "scope_1203",
+    "secondary-report_2176",
+    "secondary-report_2177",
+    "secondary-report_2178"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2129"
+      ],
+      "label": "ad_01 in scope_1202",
+      "secondary_report_ids": [
+       "secondary-report_2176"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4472"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2177"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4474"
+      ],
+      "label": "ad_05 in scope_1202",
+      "delivery_ids": [
+       "delivery_2130"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] (proposed) is missing arms, two arms",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 12213,
+   "output": 1853,
+   "cache_read": 2035,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 6913,
+   "output": 3336,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1999.6,
+ "plan": {
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome, Budget: 120 USD, Cutoff: 2026-01-31.",
+    "source_id": "case_274"
+   },
+   {
+    "source_id": "scope_1202",
+    "detail": "Eligible scope with max spend of 120 USD."
+   },
+   {
+    "detail": "Confirmed 80 eligible kit requests for ad_01.",
+    "source_id": "outcome-report_4472"
+   },
+   {
+    "detail": "Confirmed rejection rate of 9.09% for ad_01.",
+    "source_id": "secondary-report_2176"
+   },
+   {
+    "source_id": "outcome-report_4474",
+    "detail": "Confirmed 60 eligible kit requests for ad_05."
+   },
+   {
+    "detail": "Confirmed rejection rate of 9.23% for ad_05.",
+    "source_id": "secondary-report_2177"
+   },
+   {
+    "source_id": "delivery_2132",
+    "detail": "Delivery 2132 has no confirmed_eligible_kit_request data and cannot be a benchmark for cost per outcome."
+   }
+  ],
+  "rationale": "Ad_01 is the most efficient ad in the only eligible scope (scope_1202), with a cost per outcome of $6.30 and a rejection rate of 9.09% that passes the 12% limit. Delivery_2132 is not a usable benchmark because it lacks data for the required success event (confirmed eligible kit requests). All budget is allocated to ad_01 in scope_1202.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_01",
+    "scope_id": "scope_1202",
+    "allocation_usd": 120.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "value": 9.09,
+     "meets_limit": true,
+     "name": "kit_eligibility_rejection_rate",
+     "limit": 12,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<="
+    },
+    "ad_variant_id": "ad_01",
+    "primary": {
+     "unit": "USD",
+     "value": 6.3,
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_1202"
+    },
+    "qualifying_outcomes": 80,
+    "spend_usd": 504.15
+   },
+   {
+    "secondary": {
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "value": 9.23,
+     "name": "kit_eligibility_rejection_rate",
+     "limit": 12,
+     "meets_limit": true
+    },
+    "qualifying_outcomes": 60,
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_1202"
+    },
+    "spend_usd": 504.15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 8.4
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [
+   {
+    "decision_rule": "Switch if the test proves that the emotional 'safer homes' copy outperforms the direct 'check your model' copy while maintaining a rejection rate <= 12%.",
+    "fits_budget": true,
+    "varied": [
+     "direct eligibility copy vs emotional safety copy"
+    ],
+    "arms": [
+     "ad_01 (direct copy)",
+     "ad_05 (emotional copy)"
+    ],
+    "held_fixed": [
+     "scope_1202",
+     "image (free-kit-family-context)",
+     "CTA"
+    ],
+    "status": "proposed"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_274",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_1202\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"value\":9.09,\"meets_limit\":true,\"name\":\"kit_eligibility_rejection_rate\",\"limit\":12,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\"},\"ad_variant_id\":\"ad_01\",\"primary\":{\"unit\":\"USD\",\"value\":6.3,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_1202\"},\"qualifying_outcomes\":80,\"spend_usd\":504.15},{\"secondary\":{\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"value\":9.23,\"name\":\"kit_eligibility_rejection_rate\",\"limit\":12,\"meets_limit\":true},\"qualifying_outcomes\":60,\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_1202\"},\"spend_usd\":504.15,\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":8.4}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"decision_rule\":\"Switch if the test proves that the emotional 'safer homes' copy outperforms the direct 'check your model' copy while maintaining a rejection rate <= 12%.\",\"fits_budget\":true,\"varied\":[\"direct eligibility copy vs emotional safety copy\"],\"arms\":[\"ad_01 (direct copy)\",\"ad_05 (emotional copy)\"],\"held_fixed\":[\"scope_1202\",\"image (free-kit-family-context)\",\"CTA\"],\"status\":\"proposed\"}]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome, Budget: 120 USD, Cutoff: 2026-01-31.\",\"source_id\":\"case_274\"},{\"source_id\":\"scope_1202\",\"detail\":\"Eligible scope with max spend of 120 USD.\"},{\"detail\":\"Confirmed 80 eligible kit requests for ad_01.\",\"source_id\":\"outcome-report_4472\"},{\"detail\":\"Confirmed rejection rate of 9.09% for ad_01.\",\"source_id\":\"secondary-report_2176\"},{\"source_id\":\"outcome-report_4474\",\"detail\":\"Confirmed 60 eligible kit requests for ad_05.\"},{\"detail\":\"Confirmed rejection rate of 9.23% for ad_05.\",\"source_id\":\"secondary-report_2177\"},{\"source_id\":\"delivery_2132\",\"detail\":\"Delivery 2132 has no confirmed_eligible_kit_request data and cannot be a benchmark for cost per outcome.\"}]",
+  "rationale": "Ad_01 is the most efficient ad in the only eligible scope (scope_1202), with a cost per outcome of $6.30 and a rejection rate of 9.09% that passes the 12% limit. Delivery_2132 is not a usable benchmark because it lacks data for the required success event (confirmed eligible kit requests). All budget is allocated to ad_01 in scope_1202."
+ },
+ "loop_log": []
+}

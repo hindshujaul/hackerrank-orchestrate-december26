@@ -1,0 +1,449 @@
+{
+ "case_id": "case_595",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "case_595"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "campaign_briefs/amul.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_595",
+    "scope_1355",
+    "scope_1356",
+    "scope_1357"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "delivery_2339",
+    "delivery_2340",
+    "delivery_2341",
+    "outcome-report_4911",
+    "outcome-report_4912",
+    "outcome-report_4913",
+    "outcome-report_4914",
+    "outcome-report_4915",
+    "outcome-report_4916",
+    "scope_1355",
+    "scope_1356",
+    "scope_1357",
+    "secondary-report_2353",
+    "secondary-report_2354",
+    "secondary-report_2355"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4912"
+      ],
+      "delivery_ids": [
+       "delivery_2339"
+      ],
+      "value_per_outcome_usd": 0,
+      "secondary_report_ids": [
+       "secondary-report_2353"
+      ],
+      "label": "ad_71 in scope_1355"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2354"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4914"
+      ],
+      "delivery_ids": [
+       "delivery_2340"
+      ],
+      "value_per_outcome_usd": 0,
+      "label": "ad_72 in scope_1356"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the image show an Amul parlour storefront?",
+    "ad_id": "ad_71"
+   },
+   "ms": 42070,
+   "error": null,
+   "result_ids": [
+    "ad_71"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "case_595"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "campaign_briefs/amul.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_595",
+    "scope_1355",
+    "scope_1356",
+    "scope_1357"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "delivery_2339",
+    "delivery_2340",
+    "delivery_2341",
+    "outcome-report_4911",
+    "outcome-report_4912",
+    "outcome-report_4913",
+    "outcome-report_4914",
+    "outcome-report_4915",
+    "outcome-report_4916",
+    "scope_1355",
+    "scope_1356",
+    "scope_1357",
+    "secondary-report_2353",
+    "secondary-report_2354",
+    "secondary-report_2355"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4912"
+      ],
+      "delivery_ids": [
+       "delivery_2339"
+      ],
+      "value_per_outcome_usd": 0,
+      "secondary_report_ids": [
+       "secondary-report_2353"
+      ],
+      "label": "ad_71 in scope_1355"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2354"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4914"
+      ],
+      "delivery_ids": [
+       "delivery_2340"
+      ],
+      "value_per_outcome_usd": 0,
+      "label": "ad_72 in scope_1356"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the image show an Amul parlour storefront?",
+    "ad_id": "ad_71"
+   },
+   "ms": 42070,
+   "error": null,
+   "result_ids": [
+    "ad_71"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 400,
+   "output_tokens": 654
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 8277,
+   "output": 5390,
+   "cache_read": 4069,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 4664,
+   "output": 3654,
+   "cache_read": 2033,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 702.1,
+ "plan": {
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_1355"
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 5.2
+    },
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "operator": "<=",
+     "limit": 10,
+     "value": 7.69,
+     "unit": "percent",
+     "meets_limit": true,
+     "status": "confirmed"
+    },
+    "spend_usd": 249.36,
+    "ad_variant_id": "ad_71",
+    "qualifying_outcomes": 48
+   },
+   {
+    "ad_variant_id": "ad_72",
+    "primary": {
+     "unit": "USD",
+     "value": 5.2,
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "value": 8,
+     "limit": 10,
+     "meets_limit": true,
+     "unit": "percent",
+     "operator": "<=",
+     "name": "invalid_campaign_code_rate"
+    },
+    "spend_usd": 249.36,
+    "qualifying_outcomes": 48,
+    "scope": {
+     "scope_id": "scope_1356"
+    }
+   }
+  ],
+  "rationale": "Ad 71 in Scope 1355 is the only existing ad that meets the placement review requirements (Panchvati, Nashik wording and storefront creative) and passes the secondary limit. Ad 72 was rejected as it lacks the mandatory Nashik wording required for placement approval. A test is proposed to determine if placing the parlour name first reduces location errors.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_71",
+    "scope_id": "scope_1355",
+    "allocation_usd": 150.0
+   }
+  ],
+  "comparisons": [
+   {
+    "held_fixed": [
+     "Nashik audience",
+     "storefront creative",
+     "CTA",
+     "offer"
+    ],
+    "varied": [
+     "position of parlour name in copy"
+    ],
+    "status": "proposed",
+    "decision_rule": "Switch if placing the parlour name at the start of the copy significantly reduces the invalid_campaign_code_rate while maintaining cost per outcome.",
+    "arms": [
+     "Parlour name first (ad_71)",
+     "Parlour name later (ad_74)"
+    ]
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_595",
+    "detail": "Objective cost_per_outcome, budget 150 USD, cutoff 2026-05-21."
+   },
+   {
+    "detail": "Scope cap 150 USD.",
+    "source_id": "scope_1355"
+   },
+   {
+    "detail": "Cost per outcome 5.2 USD from 48 purchases.",
+    "source_id": "outcome-report_4912"
+   },
+   {
+    "source_id": "secondary-report_2353",
+    "detail": "Invalid campaign code rate 7.69% (12/156) meets 10% limit."
+   },
+   {
+    "source_id": "ad_71",
+    "detail": "Confirmed image shows Amul parlour storefront with blue 'Amul' sign and red 'Ice-cream Parlour' tag."
+   },
+   {
+    "detail": "Scope cap 150 USD.",
+    "source_id": "scope_1356"
+   },
+   {
+    "source_id": "secondary-report_2354",
+    "detail": "Invalid campaign code rate 8% (12/150) meets 10% limit, but ad lacks mandatory 'Panchvati, Nashik' wording."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_71",
+    "proposed_change": "Keep the wording 'In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.' and the storefront image.",
+    "element": "copy and image",
+    "reference": "Top center blue sign - 'Amul' (in English and Hindi), Red circular tag on the storefront - 'Ice-cream Parlour'"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_595",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1355\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_1355\"},\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":5.2},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"operator\":\"<=\",\"limit\":10,\"value\":7.69,\"unit\":\"percent\",\"meets_limit\":true,\"status\":\"confirmed\"},\"spend_usd\":249.36,\"ad_variant_id\":\"ad_71\",\"qualifying_outcomes\":48},{\"ad_variant_id\":\"ad_72\",\"primary\":{\"unit\":\"USD\",\"value\":5.2,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"secondary\":{\"status\":\"confirmed\",\"value\":8,\"limit\":10,\"meets_limit\":true,\"unit\":\"percent\",\"operator\":\"<=\",\"name\":\"invalid_campaign_code_rate\"},\"spend_usd\":249.36,\"qualifying_outcomes\":48,\"scope\":{\"scope_id\":\"scope_1356\"}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_71\",\"proposed_change\":\"Keep the wording 'In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.' and the storefront image.\",\"element\":\"copy and image\",\"reference\":\"Top center blue sign - 'Amul' (in English and Hindi), Red circular tag on the storefront - 'Ice-cream Parlour'\"}]",
+  "comparisons_json": "[{\"held_fixed\":[\"Nashik audience\",\"storefront creative\",\"CTA\",\"offer\"],\"varied\":[\"position of parlour name in copy\"],\"status\":\"proposed\",\"decision_rule\":\"Switch if placing the parlour name at the start of the copy significantly reduces the invalid_campaign_code_rate while maintaining cost per outcome.\",\"arms\":[\"Parlour name first (ad_71)\",\"Parlour name later (ad_74)\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_595\",\"detail\":\"Objective cost_per_outcome, budget 150 USD, cutoff 2026-05-21.\"},{\"detail\":\"Scope cap 150 USD.\",\"source_id\":\"scope_1355\"},{\"detail\":\"Cost per outcome 5.2 USD from 48 purchases.\",\"source_id\":\"outcome-report_4912\"},{\"source_id\":\"secondary-report_2353\",\"detail\":\"Invalid campaign code rate 7.69% (12/156) meets 10% limit.\"},{\"source_id\":\"ad_71\",\"detail\":\"Confirmed image shows Amul parlour storefront with blue 'Amul' sign and red 'Ice-cream Parlour' tag.\"},{\"detail\":\"Scope cap 150 USD.\",\"source_id\":\"scope_1356\"},{\"source_id\":\"secondary-report_2354\",\"detail\":\"Invalid campaign code rate 8% (12/150) meets 10% limit, but ad lacks mandatory 'Panchvati, Nashik' wording.\"}]",
+  "rationale": "Ad 71 in Scope 1355 is the only existing ad that meets the placement review requirements (Panchvati, Nashik wording and storefront creative) and passes the secondary limit. Ad 72 was rejected as it lacks the mandatory Nashik wording required for placement approval. A test is proposed to determine if placing the parlour name first reduces location errors."
+ },
+ "loop_log": []
+}

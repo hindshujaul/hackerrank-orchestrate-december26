@@ -1,0 +1,428 @@
+{
+ "case_id": "case_400",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 4,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "case_400"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 158,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "campaign_briefs/nvidia.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_400",
+    "scope_902",
+    "scope_903"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 31,
+   "error": null,
+   "result_ids": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 16,
+   "error": null,
+   "result_ids": [
+    "ad-limit_324",
+    "ad-limit_325",
+    "ad-limit_326",
+    "ad-limit_327",
+    "ad_46",
+    "ad_47",
+    "scope_902",
+    "scope_903"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 45,
+   "error": null,
+   "result_ids": [
+    "ad_46",
+    "ad_47",
+    "delivery_1698",
+    "delivery_1699",
+    "outcome-report_3568",
+    "outcome-report_3569",
+    "outcome-report_3570",
+    "outcome-report_3571",
+    "scope_902",
+    "scope_903",
+    "secondary-report_1767",
+    "secondary-report_1768"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 27,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1698"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3569"
+      ],
+      "label": "ad_46_scope_902",
+      "secondary_report_ids": [
+       "secondary-report_1767"
+      ]
+     },
+     {
+      "label": "ad_47_scope_903",
+      "outcome_report_ids": [
+       "outcome-report_3571"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1768"
+      ],
+      "delivery_ids": [
+       "delivery_1699"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_902",
+      "allocation_usd": 120,
+      "ad_id": "ad_46"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "case_400"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 158,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "campaign_briefs/nvidia.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_400",
+    "scope_902",
+    "scope_903"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 31,
+   "error": null,
+   "result_ids": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 16,
+   "error": null,
+   "result_ids": [
+    "ad-limit_324",
+    "ad-limit_325",
+    "ad-limit_326",
+    "ad-limit_327",
+    "ad_46",
+    "ad_47",
+    "scope_902",
+    "scope_903"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 45,
+   "error": null,
+   "result_ids": [
+    "ad_46",
+    "ad_47",
+    "delivery_1698",
+    "delivery_1699",
+    "outcome-report_3568",
+    "outcome-report_3569",
+    "outcome-report_3570",
+    "outcome-report_3571",
+    "scope_902",
+    "scope_903",
+    "secondary-report_1767",
+    "secondary-report_1768"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 27,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1698"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3569"
+      ],
+      "label": "ad_46_scope_902",
+      "secondary_report_ids": [
+       "secondary-report_1767"
+      ]
+     },
+     {
+      "label": "ad_47_scope_903",
+      "outcome_report_ids": [
+       "outcome-report_3571"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1768"
+      ],
+      "delivery_ids": [
+       "delivery_1699"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_902",
+      "allocation_usd": 120,
+      "ad_id": "ad_46"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 10330,
+   "output": 2563,
+   "cache_read": 2034,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 7871,
+   "output": 7330,
+   "cache_read": 6097,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 488.3,
+ "plan": {
+  "rationale": "ad_46 in scope_902 is the most efficient option with a $5.85 cost per download and a 5.56% failed delivery rate, both of which meet the success criteria. Since its $120 ad limit matches the available budget, the full $120 is allocated to this ad, leaving no remaining funds for ad_47 in scope_903.",
+  "comparisons": [],
+  "creative_recommendations": [],
+  "decision_metrics": [
+   {
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 5.85
+    },
+    "qualifying_outcomes": 108,
+    "ad_variant_id": "ad_46",
+    "secondary": {
+     "unit": "percent",
+     "operator": "<=",
+     "value": 5.56,
+     "status": "confirmed",
+     "name": "failed_guide_delivery_rate",
+     "limit": 8,
+     "meets_limit": true
+    },
+    "spend_usd": 631.86,
+    "scope": {
+     "scope_id": "scope_902"
+    }
+   },
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 8.78,
+     "status": "confirmed"
+    },
+    "qualifying_outcomes": 72,
+    "ad_variant_id": "ad_47",
+    "secondary": {
+     "meets_limit": true,
+     "value": 5.73,
+     "operator": "<=",
+     "status": "confirmed",
+     "name": "failed_guide_delivery_rate",
+     "limit": 8,
+     "unit": "percent"
+    },
+    "scope": {
+     "scope_id": "scope_903"
+    },
+    "spend_usd": 631.86
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_400",
+    "detail": "Objective: minimize cost per unique confirmed AI factory guide download with failed guide delivery rate <= 8%. Budget: $120."
+   },
+   {
+    "detail": "Eligible scope in Northeast.",
+    "source_id": "scope_902"
+   },
+   {
+    "detail": "Eligible scope in West Coast with $95 cap.",
+    "source_id": "scope_903"
+   },
+   {
+    "detail": "Ad limit for ad_46 in scope_902 is $120 (effective 2026-08-19).",
+    "source_id": "ad-limit_325"
+   },
+   {
+    "source_id": "ad-limit_327",
+    "detail": "Ad limit for ad_47 in scope_903 is $60 (effective 2026-08-19)."
+   },
+   {
+    "detail": "ad_46 in scope_902 had 108 confirmed downloads and 5.56% failed delivery rate.",
+    "source_id": "outcome-report_3569"
+   },
+   {
+    "detail": "ad_47 in scope_903 had 72 confirmed downloads and 5.73% failed delivery rate.",
+    "source_id": "outcome-report_3571"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_46",
+    "scope_id": "scope_902",
+    "allocation_usd": 120.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_400",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_902\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.85},\"qualifying_outcomes\":108,\"ad_variant_id\":\"ad_46\",\"secondary\":{\"unit\":\"percent\",\"operator\":\"<=\",\"value\":5.56,\"status\":\"confirmed\",\"name\":\"failed_guide_delivery_rate\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":631.86,\"scope\":{\"scope_id\":\"scope_902\"}},{\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":8.78,\"status\":\"confirmed\"},\"qualifying_outcomes\":72,\"ad_variant_id\":\"ad_47\",\"secondary\":{\"meets_limit\":true,\"value\":5.73,\"operator\":\"<=\",\"status\":\"confirmed\",\"name\":\"failed_guide_delivery_rate\",\"limit\":8,\"unit\":\"percent\"},\"scope\":{\"scope_id\":\"scope_903\"},\"spend_usd\":631.86}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_400\",\"detail\":\"Objective: minimize cost per unique confirmed AI factory guide download with failed guide delivery rate <= 8%. Budget: $120.\"},{\"detail\":\"Eligible scope in Northeast.\",\"source_id\":\"scope_902\"},{\"detail\":\"Eligible scope in West Coast with $95 cap.\",\"source_id\":\"scope_903\"},{\"detail\":\"Ad limit for ad_46 in scope_902 is $120 (effective 2026-08-19).\",\"source_id\":\"ad-limit_325\"},{\"source_id\":\"ad-limit_327\",\"detail\":\"Ad limit for ad_47 in scope_903 is $60 (effective 2026-08-19).\"},{\"detail\":\"ad_46 in scope_902 had 108 confirmed downloads and 5.56% failed delivery rate.\",\"source_id\":\"outcome-report_3569\"},{\"detail\":\"ad_47 in scope_903 had 72 confirmed downloads and 5.73% failed delivery rate.\",\"source_id\":\"outcome-report_3571\"}]",
+  "rationale": "ad_46 in scope_902 is the most efficient option with a $5.85 cost per download and a 5.56% failed delivery rate, both of which meet the success criteria. Since its $120 ad limit matches the available budget, the full $120 is allocated to this ad, leaving no remaining funds for ad_47 in scope_903."
+ },
+ "loop_log": [
+  {
+   "turn": 3,
+   "stop": "no_tool_call"
+  }
+ ]
+}

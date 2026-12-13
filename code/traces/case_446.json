@@ -1,0 +1,560 @@
+{
+ "case_id": "case_446",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "case_446"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "campaign_briefs/chagee.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_446",
+    "scope_323",
+    "scope_324"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_63",
+    "ad-limit_64",
+    "ad_102",
+    "scope_323"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "delivery_804",
+    "delivery_805",
+    "delivery_806",
+    "outcome-report_1607",
+    "outcome-report_1608",
+    "outcome-report_1609",
+    "outcome-report_1610",
+    "outcome-report_1611",
+    "outcome-report_1612",
+    "scope_323",
+    "scope_324",
+    "secondary-report_873",
+    "secondary-report_874",
+    "secondary-report_875"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_873"
+      ],
+      "delivery_ids": [
+       "delivery_804"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1607"
+      ],
+      "label": "LA_ad_102_rollout"
+     },
+     {
+      "label": "OC_ad_101_rollout",
+      "secondary_report_ids": [
+       "secondary-report_874"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1609"
+      ],
+      "delivery_ids": [
+       "delivery_805"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_806"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1611"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_875"
+      ],
+      "label": "LA_ad_101_rejected"
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this image feature a large product crop or a standard product crop?",
+    "ad_id": "ad_101"
+   },
+   "ms": 4366,
+   "error": null,
+   "result_ids": [
+    "ad_101"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_102",
+    "question": "Does this image feature a large product crop or a standard product crop?"
+   },
+   "ms": 2202,
+   "error": null,
+   "result_ids": [
+    "ad_102"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_102",
+      "allocation_usd": 51,
+      "scope_id": "scope_323"
+     },
+     {
+      "allocation_usd": 71,
+      "scope_id": "scope_324",
+      "ad_id": "ad_101"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_102",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "case_446"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "campaign_briefs/chagee.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_446",
+    "scope_323",
+    "scope_324"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_63",
+    "ad-limit_64",
+    "ad_102",
+    "scope_323"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "delivery_804",
+    "delivery_805",
+    "delivery_806",
+    "outcome-report_1607",
+    "outcome-report_1608",
+    "outcome-report_1609",
+    "outcome-report_1610",
+    "outcome-report_1611",
+    "outcome-report_1612",
+    "scope_323",
+    "scope_324",
+    "secondary-report_873",
+    "secondary-report_874",
+    "secondary-report_875"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_873"
+      ],
+      "delivery_ids": [
+       "delivery_804"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1607"
+      ],
+      "label": "LA_ad_102_rollout"
+     },
+     {
+      "label": "OC_ad_101_rollout",
+      "secondary_report_ids": [
+       "secondary-report_874"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1609"
+      ],
+      "delivery_ids": [
+       "delivery_805"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_806"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1611"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_875"
+      ],
+      "label": "LA_ad_101_rejected"
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this image feature a large product crop or a standard product crop?",
+    "ad_id": "ad_101"
+   },
+   "ms": 4366,
+   "error": null,
+   "result_ids": [
+    "ad_101"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_102",
+    "question": "Does this image feature a large product crop or a standard product crop?"
+   },
+   "ms": 2202,
+   "error": null,
+   "result_ids": [
+    "ad_102"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_102",
+      "allocation_usd": 51,
+      "scope_id": "scope_323"
+     },
+     {
+      "allocation_usd": 71,
+      "scope_id": "scope_324",
+      "ad_id": "ad_101"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_102",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.5-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1220,
+   "output_tokens": 831
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1220,
+   "output_tokens": 584
+  }
+ ],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 3,
+   "input": 27145,
+   "output": 7509,
+   "cache_read": 6103,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 116.3,
+ "plan": {
+  "comparisons": [
+   {
+    "held_fixed": [
+     "copy",
+     "CTA",
+     "offer",
+     "Los Angeles audience",
+     "placement"
+    ],
+    "varied": [
+     "product crop size"
+    ],
+    "status": "proposed",
+    "arms": [
+     "Standard Crop (ad_101)",
+     "Large Crop (ad_102)"
+    ],
+    "fits_budget": true,
+    "decision_rule": "Switch to the variant that produces the lower cost per fulfilled featured-drink order, provided the paid pickup cancellation rate remains at or below 8%.",
+    "fits_deadline": true
+   }
+  ],
+  "creative_recommendations": [],
+  "evidence_refs": [
+   {
+    "detail": "ad_102 in scope_323 had 21 outcomes (outcome-report_1607) and 4.17% cancellation rate (secondary-report_873). ad_101 in scope_324 had 15 outcomes (outcome-report_1609) and 6.67% cancellation rate (secondary-report_874). ad_101 in scope_323 had 28 outcomes (outcome-report_1611) but 10.71% cancellation rate (secondary-report_875).",
+    "source_id": "outcome-report_1607"
+   },
+   {
+    "source_id": "ad_102",
+    "detail": "Inspect creative confirmed ad_102 features a large product crop."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 21,
+    "spend_usd": 106,
+    "secondary": {
+     "meets_limit": true,
+     "status": "confirmed",
+     "name": "paid_pickup_cancellation_rate",
+     "value": 4.17,
+     "unit": "percent",
+     "operator": "<=",
+     "limit": 8
+    },
+    "scope": {
+     "scope_id": "scope_323"
+    },
+    "ad_variant_id": "ad_102",
+    "primary": {
+     "unit": "USD",
+     "value": 5.05,
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_324"
+    },
+    "ad_variant_id": "ad_101",
+    "secondary": {
+     "limit": 8,
+     "meets_limit": true,
+     "operator": "<=",
+     "value": 6.67,
+     "name": "paid_pickup_cancellation_rate",
+     "status": "confirmed",
+     "unit": "percent"
+    },
+    "qualifying_outcomes": 15,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.07,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "spend_usd": 106
+   },
+   {
+    "ad_variant_id": "ad_101",
+    "secondary": {
+     "status": "confirmed",
+     "meets_limit": false,
+     "operator": "<=",
+     "unit": "percent",
+     "name": "paid_pickup_cancellation_rate",
+     "value": 10.71,
+     "limit": 8
+    },
+    "spend_usd": 106,
+    "scope": {
+     "scope_id": "scope_323"
+    },
+    "qualifying_outcomes": 28,
+    "primary": {
+     "value": 3.79,
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    }
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_102",
+    "scope_id": "scope_323",
+    "allocation_usd": 51.0
+   },
+   {
+    "ad_variant_id": "ad_101",
+    "scope_id": "scope_324",
+    "allocation_usd": 71.0
+   }
+  ],
+  "rationale": "Rollout funding prioritized the highest-performing compliant ads in Los Angeles and Orange County. ad_102 passed the secondary limit in LA, while ad_101 passed in Orange County. The remaining budget of $54 was allocated to a proposed test in Los Angeles, comparing standard and large product crops to optimize cost per fulfilled order."
+ },
+ "row": {
+  "case_id": "case_446",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_323\"},\"allocation_usd\":51},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_324\"},\"allocation_usd\":71}]",
+  "unallocated_budget_usd": "54",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":21,\"spend_usd\":106,\"secondary\":{\"meets_limit\":true,\"status\":\"confirmed\",\"name\":\"paid_pickup_cancellation_rate\",\"value\":4.17,\"unit\":\"percent\",\"operator\":\"<=\",\"limit\":8},\"scope\":{\"scope_id\":\"scope_323\"},\"ad_variant_id\":\"ad_102\",\"primary\":{\"unit\":\"USD\",\"value\":5.05,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"}},{\"scope\":{\"scope_id\":\"scope_324\"},\"ad_variant_id\":\"ad_101\",\"secondary\":{\"limit\":8,\"meets_limit\":true,\"operator\":\"<=\",\"value\":6.67,\"name\":\"paid_pickup_cancellation_rate\",\"status\":\"confirmed\",\"unit\":\"percent\"},\"qualifying_outcomes\":15,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"spend_usd\":106},{\"ad_variant_id\":\"ad_101\",\"secondary\":{\"status\":\"confirmed\",\"meets_limit\":false,\"operator\":\"<=\",\"unit\":\"percent\",\"name\":\"paid_pickup_cancellation_rate\",\"value\":10.71,\"limit\":8},\"spend_usd\":106,\"scope\":{\"scope_id\":\"scope_323\"},\"qualifying_outcomes\":28,\"primary\":{\"value\":3.79,\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"held_fixed\":[\"copy\",\"CTA\",\"offer\",\"Los Angeles audience\",\"placement\"],\"varied\":[\"product crop size\"],\"status\":\"proposed\",\"arms\":[\"Standard Crop (ad_101)\",\"Large Crop (ad_102)\"],\"fits_budget\":true,\"decision_rule\":\"Switch to the variant that produces the lower cost per fulfilled featured-drink order, provided the paid pickup cancellation rate remains at or below 8%.\",\"fits_deadline\":true}]",
+  "evidence_refs_json": "[{\"detail\":\"ad_102 in scope_323 had 21 outcomes (outcome-report_1607) and 4.17% cancellation rate (secondary-report_873). ad_101 in scope_324 had 15 outcomes (outcome-report_1609) and 6.67% cancellation rate (secondary-report_874). ad_101 in scope_323 had 28 outcomes (outcome-report_1611) but 10.71% cancellation rate (secondary-report_875).\",\"source_id\":\"outcome-report_1607\"},{\"source_id\":\"ad_102\",\"detail\":\"Inspect creative confirmed ad_102 features a large product crop.\"}]",
+  "rationale": "Rollout funding prioritized the highest-performing compliant ads in Los Angeles and Orange County. ad_102 passed the secondary limit in LA, while ad_101 passed in Orange County. The remaining budget of $54 was allocated to a proposed test in Los Angeles, comparing standard and large product crops to optimize cost per fulfilled order."
+ },
+ "loop_log": []
+}

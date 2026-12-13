@@ -1,0 +1,573 @@
+{
+ "case_id": "case_402",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "case_402"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "campaign_briefs/red-bull.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_402",
+    "scope_1425",
+    "scope_1426"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_573",
+    "ad-limit_574",
+    "ad-limit_575",
+    "ad-limit_576",
+    "ad_67",
+    "ad_68",
+    "scope_1425",
+    "scope_1426"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_67",
+    "ad_68",
+    "ad_70",
+    "delivery_2430",
+    "delivery_2431",
+    "delivery_2432",
+    "outcome-report_5095",
+    "outcome-report_5096",
+    "outcome-report_5097",
+    "outcome-report_5098",
+    "outcome-report_5099",
+    "outcome-report_5100",
+    "scope_1425",
+    "scope_1426",
+    "secondary-report_2441",
+    "secondary-report_2442",
+    "secondary-report_2443"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5096"
+      ],
+      "delivery_ids": [
+       "delivery_2430"
+      ],
+      "label": "ad_67 in scope_1425",
+      "secondary_report_ids": [
+       "secondary-report_2441"
+      ]
+     },
+     {
+      "label": "ad_70 in scope_1425",
+      "secondary_report_ids": [
+       "secondary-report_2443"
+      ],
+      "delivery_ids": [
+       "delivery_2432"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5100"
+      ]
+     },
+     {
+      "label": "ad_68 in scope_1426",
+      "secondary_report_ids": [
+       "secondary-report_2442"
+      ],
+      "delivery_ids": [
+       "delivery_2431"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5098"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_67",
+    "question": "In what order do the festive montage and retailer availability appear? Provide timestamps."
+   },
+   "ms": 131443,
+   "error": null,
+   "result_ids": [
+    "ad_67"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_68",
+    "question": "In what order do the festive montage and retailer availability appear? Provide timestamps."
+   },
+   "ms": 6547,
+   "error": null,
+   "result_ids": [
+    "ad_68"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_67, inspect_creative_ad_68",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "case_402"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "campaign_briefs/red-bull.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_402",
+    "scope_1425",
+    "scope_1426"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_573",
+    "ad-limit_574",
+    "ad-limit_575",
+    "ad-limit_576",
+    "ad_67",
+    "ad_68",
+    "scope_1425",
+    "scope_1426"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_67",
+    "ad_68",
+    "ad_70",
+    "delivery_2430",
+    "delivery_2431",
+    "delivery_2432",
+    "outcome-report_5095",
+    "outcome-report_5096",
+    "outcome-report_5097",
+    "outcome-report_5098",
+    "outcome-report_5099",
+    "outcome-report_5100",
+    "scope_1425",
+    "scope_1426",
+    "secondary-report_2441",
+    "secondary-report_2442",
+    "secondary-report_2443"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5096"
+      ],
+      "delivery_ids": [
+       "delivery_2430"
+      ],
+      "label": "ad_67 in scope_1425",
+      "secondary_report_ids": [
+       "secondary-report_2441"
+      ]
+     },
+     {
+      "label": "ad_70 in scope_1425",
+      "secondary_report_ids": [
+       "secondary-report_2443"
+      ],
+      "delivery_ids": [
+       "delivery_2432"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5100"
+      ]
+     },
+     {
+      "label": "ad_68 in scope_1426",
+      "secondary_report_ids": [
+       "secondary-report_2442"
+      ],
+      "delivery_ids": [
+       "delivery_2431"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5098"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_67",
+    "question": "In what order do the festive montage and retailer availability appear? Provide timestamps."
+   },
+   "ms": 131443,
+   "error": null,
+   "result_ids": [
+    "ad_67"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_68",
+    "question": "In what order do the festive montage and retailer availability appear? Provide timestamps."
+   },
+   "ms": 6547,
+   "error": null,
+   "result_ids": [
+    "ad_68"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_67, inspect_creative_ad_68",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3371,
+   "output_tokens": 662
+  },
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3373,
+   "output_tokens": 93
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 11238,
+   "output": 5546,
+   "cache_read": 4068,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 7855,
+   "output": 3458,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 2145.9,
+ "plan": {
+  "creative_recommendations": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_67",
+    "scope_id": "scope_1425",
+    "allocation_usd": 52.0
+   },
+   {
+    "ad_variant_id": "ad_68",
+    "scope_id": "scope_1426",
+    "allocation_usd": 83.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 231,
+    "scope": {
+     "scope_id": "scope_1425"
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 7.02
+    },
+    "ad_variant_id": "ad_67",
+    "spend_usd": 1622.61,
+    "secondary": {
+     "operator": "<=",
+     "value": 5.33,
+     "name": "stock_related_cancellation_rate",
+     "unit": "percent",
+     "status": "confirmed",
+     "meets_limit": true,
+     "limit": 8
+    }
+   },
+   {
+    "primary": {
+     "value": 5.09,
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "unit": "percent",
+     "value": 13.04,
+     "meets_limit": false,
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8,
+     "name": "stock_related_cancellation_rate"
+    },
+    "qualifying_outcomes": 319,
+    "spend_usd": 1622.61,
+    "ad_variant_id": "ad_70",
+    "scope": {
+     "scope_id": "scope_1425"
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_1426"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "meets_limit": true,
+     "unit": "percent",
+     "value": 4.88,
+     "name": "stock_related_cancellation_rate",
+     "limit": 8,
+     "operator": "<="
+    },
+    "ad_variant_id": "ad_68",
+    "spend_usd": 1622.61,
+    "primary": {
+     "value": 10.54,
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "qualifying_outcomes": 154
+   }
+  ],
+  "rationale": "Fund ad_67 and ad_68 as they pass the 8% stock cancellation limit. Allocation is capped by signed spend clearances for these placements ($52 and $83). The proposed creative comparison addresses the question but should not affect today's spend.",
+  "evidence_refs": [
+   {
+    "source_id": "case_402",
+    "detail": "Budget $145, stock cancellation limit <= 8%."
+   },
+   {
+    "detail": "Greater London scope cap $145.",
+    "source_id": "scope_1425"
+   },
+   {
+    "detail": "West Midlands scope cap $145.",
+    "source_id": "scope_1426"
+   },
+   {
+    "source_id": "outcome-report_5096",
+    "detail": "ad_67: 231 fulfilled orders."
+   },
+   {
+    "source_id": "secondary-report_2441",
+    "detail": "ad_67: 5.33% stock cancellation rate."
+   },
+   {
+    "source_id": "outcome-report_5100",
+    "detail": "ad_70: 319 fulfilled orders."
+   },
+   {
+    "source_id": "secondary-report_2443",
+    "detail": "ad_70: 13.04% stock cancellation rate."
+   },
+   {
+    "detail": "ad_68: 154 fulfilled orders.",
+    "source_id": "outcome-report_5098"
+   },
+   {
+    "detail": "ad_68: 4.88% stock cancellation rate.",
+    "source_id": "secondary-report_2442"
+   },
+   {
+    "detail": "ad_67 spend limit in scope_1425 is $52.",
+    "source_id": "ad-limit_574"
+   },
+   {
+    "source_id": "ad-limit_575",
+    "detail": "ad_68 spend limit in scope_1426 is $83."
+   },
+   {
+    "source_id": "ad_67",
+    "detail": "ad_67 festive montage appears first (00:00.25-00:04.26); retailer info in copy only."
+   },
+   {
+    "detail": "ad_68 festive montage appears first (00:00.25-00:04.26); retailer availability at 00:04.76.",
+    "source_id": "ad_68"
+   }
+  ],
+  "comparisons": [
+   {
+    "decision_rule": "Switch if the edit lowers cost per fulfilled order and stock-related cancellations stay at or below 8% after both arms settle.",
+    "held_fixed": [
+     "audience",
+     "copy",
+     "CTA",
+     "offer",
+     "placement"
+    ],
+    "status": "proposed",
+    "varied": [
+     "order of visual elements (retailer availability vs. festive montage)"
+    ],
+    "arms": [
+     "montage first",
+     "retailer availability first"
+    ]
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_402",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1425\"},\"allocation_usd\":52},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1426\"},\"allocation_usd\":83}]",
+  "unallocated_budget_usd": "10",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":231,\"scope\":{\"scope_id\":\"scope_1425\"},\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":7.02},\"ad_variant_id\":\"ad_67\",\"spend_usd\":1622.61,\"secondary\":{\"operator\":\"<=\",\"value\":5.33,\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"status\":\"confirmed\",\"meets_limit\":true,\"limit\":8}},{\"primary\":{\"value\":5.09,\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"unit\":\"percent\",\"value\":13.04,\"meets_limit\":false,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"name\":\"stock_related_cancellation_rate\"},\"qualifying_outcomes\":319,\"spend_usd\":1622.61,\"ad_variant_id\":\"ad_70\",\"scope\":{\"scope_id\":\"scope_1425\"}},{\"scope\":{\"scope_id\":\"scope_1426\"},\"secondary\":{\"status\":\"confirmed\",\"meets_limit\":true,\"unit\":\"percent\",\"value\":4.88,\"name\":\"stock_related_cancellation_rate\",\"limit\":8,\"operator\":\"<=\"},\"ad_variant_id\":\"ad_68\",\"spend_usd\":1622.61,\"primary\":{\"value\":10.54,\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"qualifying_outcomes\":154}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"decision_rule\":\"Switch if the edit lowers cost per fulfilled order and stock-related cancellations stay at or below 8% after both arms settle.\",\"held_fixed\":[\"audience\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"status\":\"proposed\",\"varied\":[\"order of visual elements (retailer availability vs. festive montage)\"],\"arms\":[\"montage first\",\"retailer availability first\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_402\",\"detail\":\"Budget $145, stock cancellation limit <= 8%.\"},{\"detail\":\"Greater London scope cap $145.\",\"source_id\":\"scope_1425\"},{\"detail\":\"West Midlands scope cap $145.\",\"source_id\":\"scope_1426\"},{\"source_id\":\"outcome-report_5096\",\"detail\":\"ad_67: 231 fulfilled orders.\"},{\"source_id\":\"secondary-report_2441\",\"detail\":\"ad_67: 5.33% stock cancellation rate.\"},{\"source_id\":\"outcome-report_5100\",\"detail\":\"ad_70: 319 fulfilled orders.\"},{\"source_id\":\"secondary-report_2443\",\"detail\":\"ad_70: 13.04% stock cancellation rate.\"},{\"detail\":\"ad_68: 154 fulfilled orders.\",\"source_id\":\"outcome-report_5098\"},{\"detail\":\"ad_68: 4.88% stock cancellation rate.\",\"source_id\":\"secondary-report_2442\"},{\"detail\":\"ad_67 spend limit in scope_1425 is $52.\",\"source_id\":\"ad-limit_574\"},{\"source_id\":\"ad-limit_575\",\"detail\":\"ad_68 spend limit in scope_1426 is $83.\"},{\"source_id\":\"ad_67\",\"detail\":\"ad_67 festive montage appears first (00:00.25-00:04.26); retailer info in copy only.\"},{\"detail\":\"ad_68 festive montage appears first (00:00.25-00:04.26); retailer availability at 00:04.76.\",\"source_id\":\"ad_68\"}]",
+  "rationale": "Fund ad_67 and ad_68 as they pass the 8% stock cancellation limit. Allocation is capped by signed spend clearances for these placements ($52 and $83). The proposed creative comparison addresses the question but should not affect today's spend."
+ },
+ "loop_log": []
+}

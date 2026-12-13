@@ -1,0 +1,431 @@
+{
+ "case_id": "case_518",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_518"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_518",
+    "scope_594",
+    "scope_595"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_764",
+    "ad-limit_766",
+    "ad_127",
+    "ad_128",
+    "scope_594"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "delivery_1218",
+    "delivery_1219",
+    "delivery_1220",
+    "outcome-report_2547",
+    "outcome-report_2548",
+    "outcome-report_2549",
+    "outcome-report_2550",
+    "outcome-report_2551",
+    "outcome-report_2552",
+    "outcome-report_2553",
+    "scope_594",
+    "scope_595",
+    "secondary-report_1287",
+    "secondary-report_1288",
+    "secondary-report_1289"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1218"
+      ],
+      "label": "ad_127_scope_594",
+      "outcome_report_ids": [
+       "outcome-report_2551"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1287"
+      ],
+      "value_per_outcome_usd": 8.15
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1288"
+      ],
+      "value_per_outcome_usd": 6.1,
+      "outcome_report_ids": [
+       "outcome-report_2550"
+      ],
+      "label": "ad_128_scope_594",
+      "delivery_ids": [
+       "delivery_1219"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "decision_metrics for ad_127 in scope_594: spend_usd 160 but its 1 visible deliveries spent 630.14; decision_metrics for ad_128 in scope_594: spend_usd 160 but its 1 visible deliveries spent 630.14",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_518"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_518",
+    "scope_594",
+    "scope_595"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_764",
+    "ad-limit_766",
+    "ad_127",
+    "ad_128",
+    "scope_594"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "delivery_1218",
+    "delivery_1219",
+    "delivery_1220",
+    "outcome-report_2547",
+    "outcome-report_2548",
+    "outcome-report_2549",
+    "outcome-report_2550",
+    "outcome-report_2551",
+    "outcome-report_2552",
+    "outcome-report_2553",
+    "scope_594",
+    "scope_595",
+    "secondary-report_1287",
+    "secondary-report_1288",
+    "secondary-report_1289"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1218"
+      ],
+      "label": "ad_127_scope_594",
+      "outcome_report_ids": [
+       "outcome-report_2551"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1287"
+      ],
+      "value_per_outcome_usd": 8.15
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1288"
+      ],
+      "value_per_outcome_usd": 6.1,
+      "outcome_report_ids": [
+       "outcome-report_2550"
+      ],
+      "label": "ad_128_scope_594",
+      "delivery_ids": [
+       "delivery_1219"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "decision_metrics for ad_127 in scope_594: spend_usd 160 but its 1 visible deliveries spent 630.14; decision_metrics for ad_128 in scope_594: spend_usd 160 but its 1 visible deliveries spent 630.14",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 6515,
+   "output": 2247,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 12846,
+   "output": 8069,
+   "cache_read": 2035,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 943.3,
+ "plan": {
+  "creative_recommendations": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope_id": "scope_594",
+    "allocation_usd": 160.0
+   }
+  ],
+  "comparisons": [],
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 31,
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_594"
+    },
+    "spend_usd": 630.14,
+    "secondary": {
+     "limit": 10,
+     "value": 7.69,
+     "name": "featured_bar_substitution_rate",
+     "meets_limit": true,
+     "operator": "<=",
+     "unit": "percent",
+     "status": "confirmed"
+    },
+    "primary": {
+     "name": "net_value",
+     "value": 70.95,
+     "unit": "USD",
+     "status": "projected"
+    }
+   },
+   {
+    "secondary": {
+     "unit": "percent",
+     "limit": 10,
+     "value": 7.46,
+     "operator": "<=",
+     "meets_limit": true,
+     "status": "confirmed",
+     "name": "featured_bar_substitution_rate"
+    },
+    "scope": {
+     "scope_id": "scope_594"
+    },
+    "qualifying_outcomes": 39,
+    "ad_variant_id": "ad_128",
+    "primary": {
+     "unit": "USD",
+     "name": "net_value",
+     "status": "projected",
+     "value": 50.6
+    },
+    "spend_usd": 630.14
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Objective is net_value, budget is 160.0, and secondary limit is 10% substitution rate.",
+    "source_id": "case_518"
+   },
+   {
+    "source_id": "scope_594",
+    "detail": "Eligible Northeast scope with a $160 cap."
+   },
+   {
+    "detail": "Reservation for ad_127: $160 with $8.15 contribution per order.",
+    "source_id": "ad-limit_764"
+   },
+   {
+    "source_id": "ad-limit_766",
+    "detail": "Reservation for ad_128: $160 with $6.10 contribution per order."
+   },
+   {
+    "detail": "ad_127 historical: 126 outcomes.",
+    "source_id": "outcome-report_2551"
+   },
+   {
+    "detail": "ad_127 historical substitution rate: 7.69%.",
+    "source_id": "secondary-report_1287"
+   },
+   {
+    "source_id": "outcome-report_2550",
+    "detail": "ad_128 historical: 154 outcomes."
+   },
+   {
+    "detail": "ad_128 historical substitution rate: 7.46%.",
+    "source_id": "secondary-report_1288"
+   },
+   {
+    "source_id": "delivery_1218",
+    "detail": "ad_127 historical spend: $630.14."
+   },
+   {
+    "detail": "ad_128 historical spend: $630.14.",
+    "source_id": "delivery_1219"
+   }
+  ],
+  "rationale": "ad_127 in scope_594 is projected to provide a net value of $70.95, which is higher than ad_128's projected net value of $50.60. Both options pass the 10% substitution rate limit based on confirmed historical data. I have funded the optimal reservation within the $160 budget."
+ },
+ "row": {
+  "case_id": "case_518",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_594\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":31,\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_594\"},\"spend_usd\":630.14,\"secondary\":{\"limit\":10,\"value\":7.69,\"name\":\"featured_bar_substitution_rate\",\"meets_limit\":true,\"operator\":\"<=\",\"unit\":\"percent\",\"status\":\"confirmed\"},\"primary\":{\"name\":\"net_value\",\"value\":70.95,\"unit\":\"USD\",\"status\":\"projected\"}},{\"secondary\":{\"unit\":\"percent\",\"limit\":10,\"value\":7.46,\"operator\":\"<=\",\"meets_limit\":true,\"status\":\"confirmed\",\"name\":\"featured_bar_substitution_rate\"},\"scope\":{\"scope_id\":\"scope_594\"},\"qualifying_outcomes\":39,\"ad_variant_id\":\"ad_128\",\"primary\":{\"unit\":\"USD\",\"name\":\"net_value\",\"status\":\"projected\",\"value\":50.6},\"spend_usd\":630.14}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Objective is net_value, budget is 160.0, and secondary limit is 10% substitution rate.\",\"source_id\":\"case_518\"},{\"source_id\":\"scope_594\",\"detail\":\"Eligible Northeast scope with a $160 cap.\"},{\"detail\":\"Reservation for ad_127: $160 with $8.15 contribution per order.\",\"source_id\":\"ad-limit_764\"},{\"source_id\":\"ad-limit_766\",\"detail\":\"Reservation for ad_128: $160 with $6.10 contribution per order.\"},{\"detail\":\"ad_127 historical: 126 outcomes.\",\"source_id\":\"outcome-report_2551\"},{\"detail\":\"ad_127 historical substitution rate: 7.69%.\",\"source_id\":\"secondary-report_1287\"},{\"source_id\":\"outcome-report_2550\",\"detail\":\"ad_128 historical: 154 outcomes.\"},{\"detail\":\"ad_128 historical substitution rate: 7.46%.\",\"source_id\":\"secondary-report_1288\"},{\"source_id\":\"delivery_1218\",\"detail\":\"ad_127 historical spend: $630.14.\"},{\"detail\":\"ad_128 historical spend: $630.14.\",\"source_id\":\"delivery_1219\"}]",
+  "rationale": "ad_127 in scope_594 is projected to provide a net value of $70.95, which is higher than ad_128's projected net value of $50.60. Both options pass the 10% substitution rate limit based on confirmed historical data. I have funded the optimal reservation within the $160 budget."
+ },
+ "loop_log": []
+}

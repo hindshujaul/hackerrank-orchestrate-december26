@@ -1,0 +1,422 @@
+{
+ "case_id": "case_462",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "case_462"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "campaign_briefs/target.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_462",
+    "scope_938",
+    "scope_939"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_354",
+    "ad-limit_355",
+    "ad-limit_356",
+    "ad-limit_357",
+    "ad_09",
+    "ad_11",
+    "scope_938",
+    "scope_939"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_09",
+    "ad_11",
+    "delivery_1751",
+    "delivery_1752",
+    "outcome-report_3679",
+    "outcome-report_3680",
+    "outcome-report_3681",
+    "outcome-report_3682",
+    "scope_938",
+    "scope_939",
+    "secondary-report_1820",
+    "secondary-report_1821"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1820"
+      ],
+      "label": "ad_09_scope_938",
+      "delivery_ids": [
+       "delivery_1751"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3680"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3682"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1821"
+      ],
+      "delivery_ids": [
+       "delivery_1752"
+      ],
+      "label": "ad_11_scope_939"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 62,
+      "ad_id": "ad_11",
+      "scope_id": "scope_939"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "decision_metrics for ad_11 in scope_939: spend_usd 62 but its 1 visible deliveries spent 994.18; decision_metrics for ad_09 in scope_938: spend_usd 0 but its 1 visible deliveries spent 994.18",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "case_462"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "campaign_briefs/target.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_462",
+    "scope_938",
+    "scope_939"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_354",
+    "ad-limit_355",
+    "ad-limit_356",
+    "ad-limit_357",
+    "ad_09",
+    "ad_11",
+    "scope_938",
+    "scope_939"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_09",
+    "ad_11",
+    "delivery_1751",
+    "delivery_1752",
+    "outcome-report_3679",
+    "outcome-report_3680",
+    "outcome-report_3681",
+    "outcome-report_3682",
+    "scope_938",
+    "scope_939",
+    "secondary-report_1820",
+    "secondary-report_1821"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1820"
+      ],
+      "label": "ad_09_scope_938",
+      "delivery_ids": [
+       "delivery_1751"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3680"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3682"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1821"
+      ],
+      "delivery_ids": [
+       "delivery_1752"
+      ],
+      "label": "ad_11_scope_939"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 62,
+      "ad_id": "ad_11",
+      "scope_id": "scope_939"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "decision_metrics for ad_11 in scope_939: spend_usd 62 but its 1 visible deliveries spent 994.18; decision_metrics for ad_09 in scope_938: spend_usd 0 but its 1 visible deliveries spent 994.18",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 3,
+   "input": 27143,
+   "output": 6006,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 54.6,
+ "plan": {
+  "comparisons": [],
+  "creative_recommendations": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_11",
+    "scope_id": "scope_939",
+    "allocation_usd": 62.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "spend_usd": 994.18,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "status": "confirmed",
+     "value": 110,
+     "unit": "count"
+    },
+    "qualifying_outcomes": 110,
+    "ad_variant_id": "ad_11",
+    "scope": {
+     "scope_id": "scope_939"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 2.53,
+     "meets_limit": true,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 6
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_938"
+    },
+    "primary": {
+     "value": 176,
+     "unit": "count",
+     "status": "confirmed",
+     "name": "max_confirmed_outcomes"
+    },
+    "secondary": {
+     "limit": 6,
+     "meets_limit": true,
+     "operator": "<=",
+     "name": "late_gift_fulfillment_rate",
+     "status": "confirmed",
+     "value": 1.96,
+     "unit": "percent"
+    },
+    "spend_usd": 994.18,
+    "ad_variant_id": "ad_09",
+    "qualifying_outcomes": 176
+   }
+  ],
+  "rationale": "Scope 938 for ad 09 is effectively closed by ad limit 355 with 0.0 USD max spend. Scope 939 for ad 11 has an approved limit of 62.0 USD, which we fully allocate to maximize fulfilled Apple units within the campaign budget. The remaining 63.0 USD of the budget is unallocated due to ad limits.",
+  "evidence_refs": [
+   {
+    "detail": "Ad limit ad-limit_355 for ad_09 in scope_938 effectively closes the scope with 0.0 USD max spend.",
+    "source_id": "ad-limit_355"
+   },
+   {
+    "detail": "Ad limit ad-limit_357 for ad_11 in scope_939 allows up to 62.0 USD.",
+    "source_id": "ad-limit_357"
+   },
+   {
+    "source_id": "outcome-report_3680",
+    "detail": "Confirmed outcomes and fulfillment rate for ad_09/scope_938."
+   },
+   {
+    "source_id": "outcome-report_3682",
+    "detail": "Confirmed outcomes and fulfillment rate for ad_11/scope_939."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_462",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_939\"},\"allocation_usd\":62}]",
+  "unallocated_budget_usd": "63",
+  "decision_metrics_json": "[{\"spend_usd\":994.18,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"status\":\"confirmed\",\"value\":110,\"unit\":\"count\"},\"qualifying_outcomes\":110,\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_939\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":2.53,\"meets_limit\":true,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6}},{\"scope\":{\"scope_id\":\"scope_938\"},\"primary\":{\"value\":176,\"unit\":\"count\",\"status\":\"confirmed\",\"name\":\"max_confirmed_outcomes\"},\"secondary\":{\"limit\":6,\"meets_limit\":true,\"operator\":\"<=\",\"name\":\"late_gift_fulfillment_rate\",\"status\":\"confirmed\",\"value\":1.96,\"unit\":\"percent\"},\"spend_usd\":994.18,\"ad_variant_id\":\"ad_09\",\"qualifying_outcomes\":176}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Ad limit ad-limit_355 for ad_09 in scope_938 effectively closes the scope with 0.0 USD max spend.\",\"source_id\":\"ad-limit_355\"},{\"detail\":\"Ad limit ad-limit_357 for ad_11 in scope_939 allows up to 62.0 USD.\",\"source_id\":\"ad-limit_357\"},{\"source_id\":\"outcome-report_3680\",\"detail\":\"Confirmed outcomes and fulfillment rate for ad_09/scope_938.\"},{\"source_id\":\"outcome-report_3682\",\"detail\":\"Confirmed outcomes and fulfillment rate for ad_11/scope_939.\"}]",
+  "rationale": "Scope 938 for ad 09 is effectively closed by ad limit 355 with 0.0 USD max spend. Scope 939 for ad 11 has an approved limit of 62.0 USD, which we fully allocate to maximize fulfilled Apple units within the campaign budget. The remaining 63.0 USD of the budget is unallocated due to ad limits."
+ },
+ "loop_log": []
+}

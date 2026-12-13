@@ -1,0 +1,478 @@
+{
+ "case_id": "case_317",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "case_317"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "campaign_briefs/att.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_317",
+    "scope_148",
+    "scope_149"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_151",
+    "ad_28",
+    "ad_29",
+    "delivery_555",
+    "delivery_556",
+    "delivery_557",
+    "outcome-report_1165",
+    "outcome-report_1166",
+    "outcome-report_1167",
+    "outcome-report_1168",
+    "outcome-report_1169",
+    "outcome-report_1170",
+    "scope_148",
+    "scope_149",
+    "secondary-report_645",
+    "secondary-report_646",
+    "secondary-report_647"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ab-test_317",
+    "arm_01",
+    "arm_02",
+    "delivery_555",
+    "delivery_556"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_555"
+      ],
+      "label": "arm_A",
+      "secondary_report_ids": [
+       "secondary-report_645"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1166"
+      ]
+     },
+     {
+      "label": "arm_B",
+      "secondary_report_ids": [
+       "secondary-report_646"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1168"
+      ],
+      "delivery_ids": [
+       "delivery_556"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the exact opening line of the ad copy?",
+    "ad_id": "ad_151"
+   },
+   "ms": 2656,
+   "error": null,
+   "result_ids": [
+    "ad_151"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "case_317"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "campaign_briefs/att.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_317",
+    "scope_148",
+    "scope_149"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_151",
+    "ad_28",
+    "ad_29",
+    "delivery_555",
+    "delivery_556",
+    "delivery_557",
+    "outcome-report_1165",
+    "outcome-report_1166",
+    "outcome-report_1167",
+    "outcome-report_1168",
+    "outcome-report_1169",
+    "outcome-report_1170",
+    "scope_148",
+    "scope_149",
+    "secondary-report_645",
+    "secondary-report_646",
+    "secondary-report_647"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ab-test_317",
+    "arm_01",
+    "arm_02",
+    "delivery_555",
+    "delivery_556"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_555"
+      ],
+      "label": "arm_A",
+      "secondary_report_ids": [
+       "secondary-report_645"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1166"
+      ]
+     },
+     {
+      "label": "arm_B",
+      "secondary_report_ids": [
+       "secondary-report_646"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1168"
+      ],
+      "delivery_ids": [
+       "delivery_556"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the exact opening line of the ad copy?",
+    "ad_id": "ad_151"
+   },
+   "ms": 2656,
+   "error": null,
+   "result_ids": [
+    "ad_151"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.5-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1259,
+   "output_tokens": 449
+  }
+ ],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 8615,
+   "output": 3686,
+   "cache_read": 6100,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 12645,
+   "output": 1040,
+   "cache_read": 8122,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 93.6,
+ "plan": {
+  "decision_metrics": [
+   {
+    "secondary": {
+     "value": 8.57,
+     "name": "number_transfer_failure_rate",
+     "operator": "<=",
+     "limit": 10,
+     "meets_limit": true,
+     "status": "confirmed",
+     "unit": "percent"
+    },
+    "ad_variant_id": "ad_28",
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 9.15,
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_148"
+    }
+   },
+   {
+    "primary": {
+     "value": 4.4,
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "meets_limit": true,
+     "name": "number_transfer_failure_rate",
+     "operator": "<=",
+     "unit": "percent",
+     "limit": 10,
+     "value": 8.73,
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_151",
+    "scope": {
+     "scope_id": "scope_148"
+    }
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "AB test 317 compared ad 28 and ad 151 in Dallas-Fort Worth on 2026-02-27.",
+    "source_id": "ab-test_317"
+   },
+   {
+    "detail": "Delivery 555 for ad 28 had 52 outcomes at $475.56 spend.",
+    "source_id": "delivery_555"
+   },
+   {
+    "detail": "Delivery 556 for ad 151 had 108 outcomes at $475.56 spend.",
+    "source_id": "delivery_556"
+   },
+   {
+    "source_id": "outcome-report_1166",
+    "detail": "Outcome report 1166 confirmed 52 successful outcomes for ad 28."
+   },
+   {
+    "detail": "Outcome report 1168 confirmed 108 successful outcomes for ad 151.",
+    "source_id": "outcome-report_1168"
+   },
+   {
+    "source_id": "secondary-report_645",
+    "detail": "Secondary report 645 confirmed 8.57% failure rate for ad 28."
+   },
+   {
+    "source_id": "secondary-report_646",
+    "detail": "Secondary report 646 confirmed 8.73% failure rate for ad 1-151."
+   },
+   {
+    "source_id": "ad_151",
+    "detail": "Inspected creative confirms opening line text for ad 151."
+   }
+  ],
+  "comparisons": [
+   {
+    "varied": [
+     "added opening line"
+    ],
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "held_fixed": [
+     "audience",
+     "platform",
+     "placement",
+     "media asset",
+     "offer",
+     "copy",
+     "CTA",
+     "spend"
+    ],
+    "status": "analyzed",
+    "comparison_id": "ab-test_317",
+    "finding": "The treatment ad 151 with the added opening line had a significantly lower cost per outcome ($4.40) than the control ad 28 ($9.15) while maintaining a transfer failure rate of 8.73% (within the 10% limit)."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_151",
+    "scope_id": "scope_148",
+    "allocation_usd": 145.0
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "reference": "Check all four devices before you start switching your household.",
+    "ad_variant_id": "ad_151",
+    "proposed_change": "Maintain the opening line added in the successful treatment: 'Check all four devices before you start switching your household.'",
+    "element": "opening line"
+   }
+  ],
+  "rationale": "The addition of the opening line 'Check all four devices before you start switching your household' to the creative reduced the cost per outcome from $9.15 to $4.40 in Dallas-Fort Worth. I recommend rolling out the improved ad (ad_151) in the eligible scope 148, capped at $145."
+ },
+ "row": {
+  "case_id": "case_317",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_151\",\"scope\":{\"scope_id\":\"scope_148\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"value\":8.57,\"name\":\"number_transfer_failure_rate\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true,\"status\":\"confirmed\",\"unit\":\"percent\"},\"ad_variant_id\":\"ad_28\",\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":9.15,\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_148\"}},{\"primary\":{\"value\":4.4,\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"secondary\":{\"meets_limit\":true,\"name\":\"number_transfer_failure_rate\",\"operator\":\"<=\",\"unit\":\"percent\",\"limit\":10,\"value\":8.73,\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_151\",\"scope\":{\"scope_id\":\"scope_148\"}}]",
+  "creative_recommendations_json": "[{\"reference\":\"Check all four devices before you start switching your household.\",\"ad_variant_id\":\"ad_151\",\"proposed_change\":\"Maintain the opening line added in the successful treatment: 'Check all four devices before you start switching your household.'\",\"element\":\"opening line\"}]",
+  "comparisons_json": "[{\"varied\":[\"added opening line\"],\"arms\":[\"arm_01\",\"arm_02\"],\"held_fixed\":[\"audience\",\"platform\",\"placement\",\"media asset\",\"offer\",\"copy\",\"CTA\",\"spend\"],\"status\":\"analyzed\",\"comparison_id\":\"ab-test_317\",\"finding\":\"The treatment ad 151 with the added opening line had a significantly lower cost per outcome ($4.40) than the control ad 28 ($9.15) while maintaining a transfer failure rate of 8.73% (within the 10% limit).\"}]",
+  "evidence_refs_json": "[{\"detail\":\"AB test 317 compared ad 28 and ad 151 in Dallas-Fort Worth on 2026-02-27.\",\"source_id\":\"ab-test_317\"},{\"detail\":\"Delivery 555 for ad 28 had 52 outcomes at $475.56 spend.\",\"source_id\":\"delivery_555\"},{\"detail\":\"Delivery 556 for ad 151 had 108 outcomes at $475.56 spend.\",\"source_id\":\"delivery_556\"},{\"source_id\":\"outcome-report_1166\",\"detail\":\"Outcome report 1166 confirmed 52 successful outcomes for ad 28.\"},{\"detail\":\"Outcome report 1168 confirmed 108 successful outcomes for ad 151.\",\"source_id\":\"outcome-report_1168\"},{\"source_id\":\"secondary-report_645\",\"detail\":\"Secondary report 645 confirmed 8.57% failure rate for ad 28.\"},{\"source_id\":\"secondary-report_646\",\"detail\":\"Secondary report 646 confirmed 8.73% failure rate for ad 1-151.\"},{\"source_id\":\"ad_151\",\"detail\":\"Inspected creative confirms opening line text for ad 151.\"}]",
+  "rationale": "The addition of the opening line 'Check all four devices before you start switching your household' to the creative reduced the cost per outcome from $9.15 to $4.40 in Dallas-Fort Worth. I recommend rolling out the improved ad (ad_151) in the eligible scope 148, capped at $145."
+ },
+ "loop_log": []
+}

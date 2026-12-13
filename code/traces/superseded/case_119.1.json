@@ -1,0 +1,499 @@
+{
+ "case_id": "case_119",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 5,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "case_119"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 63,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "campaign_briefs/ramp.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_119",
+    "scope_377",
+    "scope_378"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 12,
+   "error": null,
+   "result_ids": [
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "campaign_12"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 4,
+   "error": null,
+   "result_ids": [
+    "ad-limit_82",
+    "ad_55",
+    "scope_377"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 72,
+   "error": null,
+   "result_ids": [
+    "ad_54",
+    "ad_55",
+    "delivery_887",
+    "delivery_888",
+    "delivery_889",
+    "outcome-report_1795",
+    "outcome-report_1796",
+    "outcome-report_1797",
+    "outcome-report_1798",
+    "outcome-report_1799",
+    "outcome-report_1800",
+    "outcome-report_1801",
+    "outcome-report_1802",
+    "scope_377",
+    "scope_378",
+    "secondary-report_956",
+    "secondary-report_957",
+    "secondary-report_958"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 25,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_887"
+      ],
+      "label": "ad_54_scope_377",
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_956"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1799"
+      ]
+     },
+     {
+      "label": "ad_55_scope_377",
+      "delivery_ids": [
+       "delivery_888"
+      ],
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_957"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1797"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 65,
+      "ad_id": "ad_55",
+      "scope_id": "scope_377"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_54",
+    "question": "What is the main headline and call to action in ad_54?"
+   },
+   "ms": 2311,
+   "error": null,
+   "result_ids": [
+    "ad_54"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "case_119"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 63,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "campaign_briefs/ramp.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_119",
+    "scope_377",
+    "scope_378"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 12,
+   "error": null,
+   "result_ids": [
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "campaign_12"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 4,
+   "error": null,
+   "result_ids": [
+    "ad-limit_82",
+    "ad_55",
+    "scope_377"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 72,
+   "error": null,
+   "result_ids": [
+    "ad_54",
+    "ad_55",
+    "delivery_887",
+    "delivery_888",
+    "delivery_889",
+    "outcome-report_1795",
+    "outcome-report_1796",
+    "outcome-report_1797",
+    "outcome-report_1798",
+    "outcome-report_1799",
+    "outcome-report_1800",
+    "outcome-report_1801",
+    "outcome-report_1802",
+    "scope_377",
+    "scope_378",
+    "secondary-report_956",
+    "secondary-report_957",
+    "secondary-report_958"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 25,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_887"
+      ],
+      "label": "ad_54_scope_377",
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_956"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1799"
+      ]
+     },
+     {
+      "label": "ad_55_scope_377",
+      "delivery_ids": [
+       "delivery_888"
+      ],
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_957"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1797"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 65,
+      "ad_id": "ad_55",
+      "scope_id": "scope_377"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_54",
+    "question": "What is the main headline and call to action in ad_54?"
+   },
+   "ms": 2311,
+   "error": null,
+   "result_ids": [
+    "ad_54"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.5-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1225,
+   "output_tokens": 581
+  }
+ ],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 4,
+   "input": 24059,
+   "output": 3337,
+   "cache_read": 10147,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 8268,
+   "output": 2150,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 112.7,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_55",
+    "scope_id": "scope_377",
+    "allocation_usd": 65.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_55",
+    "secondary": {
+     "unit": "percent",
+     "status": "confirmed",
+     "meets_limit": true,
+     "value": 18.06,
+     "name": "qualified_demo_no_show_rate",
+     "operator": "<=",
+     "limit": 20
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 10.63
+    },
+    "scope": {
+     "scope_id": "scope_377"
+    }
+   },
+   {
+    "ad_variant_id": "ad_54",
+    "secondary": {
+     "value": 17.65,
+     "status": "confirmed",
+     "operator": "<=",
+     "name": "qualified_demo_no_show_rate",
+     "limit": 20,
+     "unit": "percent",
+     "meets_limit": true
+    },
+    "scope": {
+     "scope_id": "scope_377"
+    },
+    "primary": {
+     "unit": "USD",
+     "status": "unavailable",
+     "name": "cost_per_outcome"
+    }
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Budget for this campaign is $130.0 (case_119).",
+    "source_id": "case_119"
+   },
+   {
+    "detail": "scope_377 is the only eligible scope for funding.",
+    "source_id": "scope_377"
+   },
+   {
+    "detail": "Ad limit ad-limit_82 limits ad_55 in scope_377 to $65.0.",
+    "source_id": "ad-limit_82"
+   },
+   {
+    "source_id": "outcome-report_1799",
+    "detail": "Ad_54 had 0 qualifying outcomes in scope_377, confirmed in outcome-report_1799."
+   },
+   {
+    "detail": "Ad_55 had 30 qualifying outcomes in scope_377, confirmed in outcome-report_1797.",
+    "source_id": "outcome-report_1797"
+   },
+   {
+    "detail": "Ad_54 had a no-show rate of 17.65% (secondary-report_956).",
+    "source_id": "secondary-report_956"
+   },
+   {
+    "detail": "Ad_55 had a no-show rate of 18.06% (secondary-report_957).",
+    "source_id": "secondary-report_957"
+   },
+   {
+    "detail": "Inspect creative result for ad_54 showed headline 'AI costs. Clearer ownership.'",
+    "source_id": "ad_54"
+   }
+  ],
+  "comparisons": [
+   {
+    "arms": [
+     "ad_54",
+     "ad_55"
+    ],
+    "decision_rule": "Run an A/B test comparing ad_54 (current messaging) against ad_55's messaging to see if ad_55's approach results in higher demo attendance, given ad_54's zero-outcome cohort. Switch to the winning variant if it lowers cost per attended demo and keeps the no-show rate <= 20%.",
+    "status": "proposed",
+    "held_fixed": [
+     "scope_377 audience",
+     "placement",
+     "CTA"
+    ],
+    "varied": [
+     "copy and media source"
+    ]
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "element": "copy and media",
+    "proposed_change": "Test ad_54 against ad_55's messaging and media to address the zero-outcome performance.",
+    "reference": "Image headline text - \"AI costs. Clearer ownership.\" (ad_54 inspect_creative answer)",
+    "ad_variant_id": "ad_54"
+   }
+  ],
+  "rationale": "Ad_55 outperformed ad_54 on the primary metric (cost per outcome) in scope_377, while also meeting the secondary metric limit. We are allocating the maximum permitted by the ad limit ($65) to ad_55. Ad_54's cohort has a settled count of zero outcomes, so we are proposing a creative test for it, as requested. The remaining $65 of the $130 total budget is left unallocated due to the ad-limit_82 cap binding ad_55."
+ },
+ "row": {
+  "case_id": "case_119",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_377\"},\"allocation_usd\":65}]",
+  "unallocated_budget_usd": "65",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_55\",\"secondary\":{\"unit\":\"percent\",\"status\":\"confirmed\",\"meets_limit\":true,\"value\":18.06,\"name\":\"qualified_demo_no_show_rate\",\"operator\":\"<=\",\"limit\":20},\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":10.63},\"scope\":{\"scope_id\":\"scope_377\"}},{\"ad_variant_id\":\"ad_54\",\"secondary\":{\"value\":17.65,\"status\":\"confirmed\",\"operator\":\"<=\",\"name\":\"qualified_demo_no_show_rate\",\"limit\":20,\"unit\":\"percent\",\"meets_limit\":true},\"scope\":{\"scope_id\":\"scope_377\"},\"primary\":{\"unit\":\"USD\",\"status\":\"unavailable\",\"name\":\"cost_per_outcome\"}}]",
+  "creative_recommendations_json": "[{\"element\":\"copy and media\",\"proposed_change\":\"Test ad_54 against ad_55's messaging and media to address the zero-outcome performance.\",\"reference\":\"Image headline text - \\\"AI costs. Clearer ownership.\\\" (ad_54 inspect_creative answer)\",\"ad_variant_id\":\"ad_54\"}]",
+  "comparisons_json": "[{\"arms\":[\"ad_54\",\"ad_55\"],\"decision_rule\":\"Run an A/B test comparing ad_54 (current messaging) against ad_55's messaging to see if ad_55's approach results in higher demo attendance, given ad_54's zero-outcome cohort. Switch to the winning variant if it lowers cost per attended demo and keeps the no-show rate <= 20%.\",\"status\":\"proposed\",\"held_fixed\":[\"scope_377 audience\",\"placement\",\"CTA\"],\"varied\":[\"copy and media source\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Budget for this campaign is $130.0 (case_119).\",\"source_id\":\"case_119\"},{\"detail\":\"scope_377 is the only eligible scope for funding.\",\"source_id\":\"scope_377\"},{\"detail\":\"Ad limit ad-limit_82 limits ad_55 in scope_377 to $65.0.\",\"source_id\":\"ad-limit_82\"},{\"source_id\":\"outcome-report_1799\",\"detail\":\"Ad_54 had 0 qualifying outcomes in scope_377, confirmed in outcome-report_1799.\"},{\"detail\":\"Ad_55 had 30 qualifying outcomes in scope_377, confirmed in outcome-report_1797.\",\"source_id\":\"outcome-report_1797\"},{\"detail\":\"Ad_54 had a no-show rate of 17.65% (secondary-report_956).\",\"source_id\":\"secondary-report_956\"},{\"detail\":\"Ad_55 had a no-show rate of 18.06% (secondary-report_957).\",\"source_id\":\"secondary-report_957\"},{\"detail\":\"Inspect creative result for ad_54 showed headline 'AI costs. Clearer ownership.'\",\"source_id\":\"ad_54\"}]",
+  "rationale": "Ad_55 outperformed ad_54 on the primary metric (cost per outcome) in scope_377, while also meeting the secondary metric limit. We are allocating the maximum permitted by the ad limit ($65) to ad_55. Ad_54's cohort has a settled count of zero outcomes, so we are proposing a creative test for it, as requested. The remaining $65 of the $130 total budget is left unallocated due to the ad-limit_82 cap binding ad_55."
+ },
+ "loop_log": []
+}

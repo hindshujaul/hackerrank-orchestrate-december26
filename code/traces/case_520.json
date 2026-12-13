@@ -1,0 +1,417 @@
+{
+ "case_id": "case_520",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "case_520"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 165,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "campaign_briefs/starbucks.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_520",
+    "scope_596",
+    "scope_597"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 35,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 13,
+   "error": null,
+   "result_ids": [
+    "ad-limit_722",
+    "ad-limit_723",
+    "ad-limit_724",
+    "ad_12",
+    "ad_13",
+    "scope_596"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 61,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "delivery_1221",
+    "delivery_1222",
+    "delivery_1223",
+    "outcome-report_2554",
+    "outcome-report_2555",
+    "outcome-report_2556",
+    "outcome-report_2557",
+    "outcome-report_2558",
+    "outcome-report_2559",
+    "outcome-report_2560",
+    "scope_596",
+    "scope_597",
+    "secondary-report_1290",
+    "secondary-report_1291",
+    "secondary-report_1292"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 76,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_13_seattle",
+      "outcome_report_ids": [
+       "outcome-report_2558"
+      ],
+      "delivery_ids": [
+       "delivery_1221"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1290"
+      ]
+     },
+     {
+      "label": "ad_12_seattle",
+      "delivery_ids": [
+       "delivery_1222"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2557"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1291"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "case_520"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 165,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "campaign_briefs/starbucks.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_520",
+    "scope_596",
+    "scope_597"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 35,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 13,
+   "error": null,
+   "result_ids": [
+    "ad-limit_722",
+    "ad-limit_723",
+    "ad-limit_724",
+    "ad_12",
+    "ad_13",
+    "scope_596"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 61,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "delivery_1221",
+    "delivery_1222",
+    "delivery_1223",
+    "outcome-report_2554",
+    "outcome-report_2555",
+    "outcome-report_2556",
+    "outcome-report_2557",
+    "outcome-report_2558",
+    "outcome-report_2559",
+    "outcome-report_2560",
+    "scope_596",
+    "scope_597",
+    "secondary-report_1290",
+    "secondary-report_1291",
+    "secondary-report_1292"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 76,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_13_seattle",
+      "outcome_report_ids": [
+       "outcome-report_2558"
+      ],
+      "delivery_ids": [
+       "delivery_1221"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1290"
+      ]
+     },
+     {
+      "label": "ad_12_seattle",
+      "delivery_ids": [
+       "delivery_1222"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2557"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1291"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 6714,
+   "output": 2136,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 7096,
+   "output": 3037,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 921.7,
+ "plan": {
+  "creative_recommendations": [],
+  "comparisons": [],
+  "rationale": "ad_13 is funded because its complete booking block of $123 projects 13 fulfilled first orders, outperforming ad_12's projection of 8, while remaining within the $130 budget and meeting the 10% uninstall rate limit.",
+  "evidence_refs": [
+   {
+    "source_id": "case_520",
+    "detail": "Budget $130, objective max_confirmed_outcomes, secondary limit 10% uninstall rate."
+   },
+   {
+    "detail": "Eligible Seattle scope.",
+    "source_id": "scope_596"
+   },
+   {
+    "source_id": "ad-limit_724",
+    "detail": "ad_13 indivisible booking block of $123."
+   },
+   {
+    "source_id": "ad-limit_722",
+    "detail": "ad_12 indivisible booking block of $60."
+   },
+   {
+    "detail": "ad_13 historical spend $811.30.",
+    "source_id": "delivery_1221"
+   },
+   {
+    "detail": "ad_13 had 91 fulfilled first orders.",
+    "source_id": "outcome-report_2558"
+   },
+   {
+    "source_id": "secondary-report_1290",
+    "detail": "ad_13 uninstall rate 7.89%."
+   },
+   {
+    "source_id": "delivery_1222",
+    "detail": "ad_12 historical spend $811.30."
+   },
+   {
+    "source_id": "outcome-report_2557",
+    "detail": "ad_12 had 119 fulfilled first orders."
+   },
+   {
+    "source_id": "secondary-report_1291",
+    "detail": "ad_12 uninstall rate 7.14%."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope_id": "scope_596",
+    "allocation_usd": 123.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_13",
+    "secondary": {
+     "operator": "<=",
+     "value": 7.89,
+     "unit": "percent",
+     "limit": 10,
+     "meets_limit": true,
+     "name": "seven_day_uninstall_rate",
+     "status": "confirmed"
+    },
+    "spend_usd": 811.3,
+    "primary": {
+     "unit": "count",
+     "name": "max_confirmed_outcomes",
+     "status": "projected",
+     "value": 13
+    },
+    "qualifying_outcomes": 91,
+    "scope": {
+     "scope_id": "scope_596"
+    }
+   },
+   {
+    "qualifying_outcomes": 119,
+    "ad_variant_id": "ad_12",
+    "spend_usd": 811.3,
+    "scope": {
+     "scope_id": "scope_596"
+    },
+    "primary": {
+     "status": "projected",
+     "value": 8,
+     "unit": "count",
+     "name": "max_confirmed_outcomes"
+    },
+    "secondary": {
+     "unit": "percent",
+     "name": "seven_day_uninstall_rate",
+     "limit": 10,
+     "value": 7.14,
+     "status": "confirmed",
+     "operator": "<=",
+     "meets_limit": true
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_520",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_596\"},\"allocation_usd\":123}]",
+  "unallocated_budget_usd": "7",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"secondary\":{\"operator\":\"<=\",\"value\":7.89,\"unit\":\"percent\",\"limit\":10,\"meets_limit\":true,\"name\":\"seven_day_uninstall_rate\",\"status\":\"confirmed\"},\"spend_usd\":811.3,\"primary\":{\"unit\":\"count\",\"name\":\"max_confirmed_outcomes\",\"status\":\"projected\",\"value\":13},\"qualifying_outcomes\":91,\"scope\":{\"scope_id\":\"scope_596\"}},{\"qualifying_outcomes\":119,\"ad_variant_id\":\"ad_12\",\"spend_usd\":811.3,\"scope\":{\"scope_id\":\"scope_596\"},\"primary\":{\"status\":\"projected\",\"value\":8,\"unit\":\"count\",\"name\":\"max_confirmed_outcomes\"},\"secondary\":{\"unit\":\"percent\",\"name\":\"seven_day_uninstall_rate\",\"limit\":10,\"value\":7.14,\"status\":\"confirmed\",\"operator\":\"<=\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_520\",\"detail\":\"Budget $130, objective max_confirmed_outcomes, secondary limit 10% uninstall rate.\"},{\"detail\":\"Eligible Seattle scope.\",\"source_id\":\"scope_596\"},{\"source_id\":\"ad-limit_724\",\"detail\":\"ad_13 indivisible booking block of $123.\"},{\"source_id\":\"ad-limit_722\",\"detail\":\"ad_12 indivisible booking block of $60.\"},{\"detail\":\"ad_13 historical spend $811.30.\",\"source_id\":\"delivery_1221\"},{\"detail\":\"ad_13 had 91 fulfilled first orders.\",\"source_id\":\"outcome-report_2558\"},{\"source_id\":\"secondary-report_1290\",\"detail\":\"ad_13 uninstall rate 7.89%.\"},{\"source_id\":\"delivery_1222\",\"detail\":\"ad_12 historical spend $811.30.\"},{\"source_id\":\"outcome-report_2557\",\"detail\":\"ad_12 had 119 fulfilled first orders.\"},{\"source_id\":\"secondary-report_1291\",\"detail\":\"ad_12 uninstall rate 7.14%.\"}]",
+  "rationale": "ad_13 is funded because its complete booking block of $123 projects 13 fulfilled first orders, outperforming ad_12's projection of 8, while remaining within the $130 budget and meeting the 10% uninstall rate limit."
+ },
+ "loop_log": []
+}

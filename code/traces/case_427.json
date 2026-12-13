@@ -1,0 +1,528 @@
+{
+ "case_id": "case_427",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 5,
+ "repairs": 2,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_29",
+    "case_427"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_29",
+    "campaign_briefs/cursor.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_427",
+    "scope_244",
+    "scope_245"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_135",
+    "ad_136",
+    "ad_137",
+    "ad_138",
+    "ad_185",
+    "ad_186",
+    "ad_206",
+    "ad_207",
+    "campaign_29"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_135",
+    "ad_136",
+    "ad_185",
+    "delivery_701",
+    "delivery_702",
+    "delivery_703",
+    "outcome-report_1457",
+    "outcome-report_1458",
+    "outcome-report_1459",
+    "outcome-report_1460",
+    "outcome-report_1461",
+    "outcome-report_1462",
+    "scope_244",
+    "scope_245",
+    "secondary-report_799",
+    "secondary-report_800",
+    "secondary-report_801"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_427",
+    "arm_01",
+    "arm_02",
+    "delivery_701",
+    "delivery_702"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_799"
+      ],
+      "label": "ad_135_scope_244",
+      "outcome_report_ids": [
+       "outcome-report_1458"
+      ],
+      "delivery_ids": [
+       "delivery_701"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_702"
+      ],
+      "label": "ad_185_scope_244",
+      "outcome_report_ids": [
+       "outcome-report_1460"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_800"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_244",
+      "ad_id": "ad_185",
+      "allocation_usd": 125
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "funded ad_185@scope_244 has no decision_metrics entry; creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_185",
+    "question": "What is the opening text or visual in the ad?"
+   },
+   "ms": 3400,
+   "error": null,
+   "result_ids": [
+    "ad_185"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "funded ad_185@scope_244 has no decision_metrics entry",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_29",
+    "case_427"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_29",
+    "campaign_briefs/cursor.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_427",
+    "scope_244",
+    "scope_245"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_135",
+    "ad_136",
+    "ad_137",
+    "ad_138",
+    "ad_185",
+    "ad_186",
+    "ad_206",
+    "ad_207",
+    "campaign_29"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_135",
+    "ad_136",
+    "ad_185",
+    "delivery_701",
+    "delivery_702",
+    "delivery_703",
+    "outcome-report_1457",
+    "outcome-report_1458",
+    "outcome-report_1459",
+    "outcome-report_1460",
+    "outcome-report_1461",
+    "outcome-report_1462",
+    "scope_244",
+    "scope_245",
+    "secondary-report_799",
+    "secondary-report_800",
+    "secondary-report_801"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_427",
+    "arm_01",
+    "arm_02",
+    "delivery_701",
+    "delivery_702"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_799"
+      ],
+      "label": "ad_135_scope_244",
+      "outcome_report_ids": [
+       "outcome-report_1458"
+      ],
+      "delivery_ids": [
+       "delivery_701"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_702"
+      ],
+      "label": "ad_185_scope_244",
+      "outcome_report_ids": [
+       "outcome-report_1460"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_800"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_244",
+      "ad_id": "ad_185",
+      "allocation_usd": 125
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "funded ad_185@scope_244 has no decision_metrics entry; creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_185",
+    "question": "What is the opening text or visual in the ad?"
+   },
+   "ms": 3400,
+   "error": null,
+   "result_ids": [
+    "ad_185"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "funded ad_185@scope_244 has no decision_metrics entry",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.5-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 2736,
+   "output_tokens": 240
+  }
+ ],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 3,
+   "input": 14831,
+   "output": 4405,
+   "cache_read": 16260,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 12025,
+   "output": 2097,
+   "cache_read": 8127,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 88.2,
+ "plan": {
+  "evidence_refs": [
+   {
+    "source_id": "case_427",
+    "detail": "Request parameters for campaign_29."
+   },
+   {
+    "detail": "Eligible scope with max spend USD 125.0.",
+    "source_id": "scope_244"
+   },
+   {
+    "source_id": "outcome-report_1458",
+    "detail": "36 outcomes for ad_135."
+   },
+   {
+    "detail": "10.68% failure rate for ad_135.",
+    "source_id": "secondary-report_799"
+   },
+   {
+    "source_id": "outcome-report_1460",
+    "detail": "78 outcomes for ad_185."
+   },
+   {
+    "detail": "10.87% failure rate for ad_185.",
+    "source_id": "secondary-report_800"
+   },
+   {
+    "source_id": "ab-test_427",
+    "detail": "Completed A/B test isolating the creative opening line edit."
+   },
+   {
+    "detail": "ad_copy confirms opening line edit.",
+    "source_id": "ad_185"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_244"
+    },
+    "secondary": {
+     "unit": "percent",
+     "operator": "<=",
+     "meets_limit": true,
+     "limit": 12,
+     "value": 10.68,
+     "name": "first_exercise_test_failure_rate",
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_135",
+    "spend_usd": 212.49,
+    "qualifying_outcomes": 36,
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 5.9
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_244"
+    },
+    "qualifying_outcomes": 78,
+    "spend_usd": 212.49,
+    "ad_variant_id": "ad_185",
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 2.72
+    },
+    "secondary": {
+     "name": "first_exercise_test_failure_rate",
+     "status": "confirmed",
+     "unit": "percent",
+     "operator": "<=",
+     "meets_limit": true,
+     "value": 10.87,
+     "limit": 12
+    }
+   }
+  ],
+  "rationale": "We fund ad_185 in scope_244 up to the USD 125 cap because it outperformed ad_135 with a lower cost per outcome ($2.72 vs $5.90) and more qualifying outcomes (78 vs 36), while both met the secondary test failure rate limit of 12%. The A/B test proves that adding the directive opening line ('Run the starter tests before submitting your first agent-change review.') improves performance and can be repeated in eligible scopes.",
+  "comparisons": [
+   {
+    "varied": [
+     "Added an opening line to the existing ad copy: 'Run the starter tests before submitting your first agent-change review.'"
+    ],
+    "held_fixed": [
+     "audience",
+     "platform and placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label",
+     "total arm spend"
+    ],
+    "comparison_id": "ab-test_427",
+    "finding": "Arm B (ad_185) achieved a lower cost per outcome ($2.72 vs $5.90) and more qualifying outcomes (78 vs 36) while meeting the secondary test failure rate limit (10.87% <= 12%).",
+    "status": "analyzed",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ]
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "proposed_change": "Keep the opening line: 'Run the starter tests before submitting your first agent-change review.'",
+    "element": "caption opening",
+    "reference": "Confirmed via ad_copy returned by inspect_creative for ad_185",
+    "ad_variant_id": "ad_185"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_185",
+    "scope_id": "scope_244",
+    "allocation_usd": 125.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_427",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_185\",\"scope\":{\"scope_id\":\"scope_244\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_244\"},\"secondary\":{\"unit\":\"percent\",\"operator\":\"<=\",\"meets_limit\":true,\"limit\":12,\"value\":10.68,\"name\":\"first_exercise_test_failure_rate\",\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_135\",\"spend_usd\":212.49,\"qualifying_outcomes\":36,\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":5.9}},{\"scope\":{\"scope_id\":\"scope_244\"},\"qualifying_outcomes\":78,\"spend_usd\":212.49,\"ad_variant_id\":\"ad_185\",\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":2.72},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"status\":\"confirmed\",\"unit\":\"percent\",\"operator\":\"<=\",\"meets_limit\":true,\"value\":10.87,\"limit\":12}}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Keep the opening line: 'Run the starter tests before submitting your first agent-change review.'\",\"element\":\"caption opening\",\"reference\":\"Confirmed via ad_copy returned by inspect_creative for ad_185\",\"ad_variant_id\":\"ad_185\"}]",
+  "comparisons_json": "[{\"varied\":[\"Added an opening line to the existing ad copy: 'Run the starter tests before submitting your first agent-change review.'\"],\"held_fixed\":[\"audience\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"comparison_id\":\"ab-test_427\",\"finding\":\"Arm B (ad_185) achieved a lower cost per outcome ($2.72 vs $5.90) and more qualifying outcomes (78 vs 36) while meeting the secondary test failure rate limit (10.87% <= 12%).\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_427\",\"detail\":\"Request parameters for campaign_29.\"},{\"detail\":\"Eligible scope with max spend USD 125.0.\",\"source_id\":\"scope_244\"},{\"source_id\":\"outcome-report_1458\",\"detail\":\"36 outcomes for ad_135.\"},{\"detail\":\"10.68% failure rate for ad_135.\",\"source_id\":\"secondary-report_799\"},{\"source_id\":\"outcome-report_1460\",\"detail\":\"78 outcomes for ad_185.\"},{\"detail\":\"10.87% failure rate for ad_185.\",\"source_id\":\"secondary-report_800\"},{\"source_id\":\"ab-test_427\",\"detail\":\"Completed A/B test isolating the creative opening line edit.\"},{\"detail\":\"ad_copy confirms opening line edit.\",\"source_id\":\"ad_185\"}]",
+  "rationale": "We fund ad_185 in scope_244 up to the USD 125 cap because it outperformed ad_135 with a lower cost per outcome ($2.72 vs $5.90) and more qualifying outcomes (78 vs 36), while both met the secondary test failure rate limit of 12%. The A/B test proves that adding the directive opening line ('Run the starter tests before submitting your first agent-change review.') improves performance and can be repeated in eligible scopes."
+ },
+ "loop_log": []
+}

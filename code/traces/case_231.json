@@ -1,0 +1,387 @@
+{
+ "case_id": "case_231",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "case_231"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "campaign_briefs/postman.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_231",
+    "scope_438",
+    "scope_439"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_24",
+    "ad_25",
+    "delivery_980",
+    "delivery_981",
+    "delivery_982",
+    "outcome-report_2009",
+    "outcome-report_2010",
+    "outcome-report_2011",
+    "outcome-report_2012",
+    "outcome-report_2013",
+    "outcome-report_2014",
+    "scope_438",
+    "scope_439",
+    "secondary-report_1049",
+    "secondary-report_1050",
+    "secondary-report_1051"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_25 in scope_438",
+      "secondary_report_ids": [
+       "secondary-report_1050"
+      ],
+      "delivery_ids": [
+       "delivery_981"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2012"
+      ]
+     },
+     {
+      "label": "ad_24 in scope_438",
+      "outcome_report_ids": [
+       "outcome-report_2010"
+      ],
+      "delivery_ids": [
+       "delivery_980"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1049"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "case_231"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "campaign_briefs/postman.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_231",
+    "scope_438",
+    "scope_439"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_24",
+    "ad_25",
+    "delivery_980",
+    "delivery_981",
+    "delivery_982",
+    "outcome-report_2009",
+    "outcome-report_2010",
+    "outcome-report_2011",
+    "outcome-report_2012",
+    "outcome-report_2013",
+    "outcome-report_2014",
+    "scope_438",
+    "scope_439",
+    "secondary-report_1049",
+    "secondary-report_1050",
+    "secondary-report_1051"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_25 in scope_438",
+      "secondary_report_ids": [
+       "secondary-report_1050"
+      ],
+      "delivery_ids": [
+       "delivery_981"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2012"
+      ]
+     },
+     {
+      "label": "ad_24 in scope_438",
+      "outcome_report_ids": [
+       "outcome-report_2010"
+      ],
+      "delivery_ids": [
+       "delivery_980"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1049"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 4043,
+   "output": 1414,
+   "cache_read": 2035,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 4429,
+   "output": 1741,
+   "cache_read": 2034,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 85.9,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_25",
+    "scope_id": "scope_438",
+    "allocation_usd": 140.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "spend_usd": 251.19,
+    "secondary": {
+     "name": "failed_guide_delivery_rate",
+     "meets_limit": true,
+     "limit": 8,
+     "status": "confirmed",
+     "operator": "<=",
+     "value": 6,
+     "unit": "percent"
+    },
+    "primary": {
+     "unit": "USD",
+     "value": 5.23,
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "ad_variant_id": "ad_25",
+    "qualifying_outcomes": 48,
+    "scope": {
+     "scope_id": "scope_438"
+    }
+   },
+   {
+    "secondary": {
+     "limit": 8,
+     "status": "confirmed",
+     "unit": "percent",
+     "value": 9,
+     "operator": "<=",
+     "meets_limit": false,
+     "name": "failed_guide_delivery_rate"
+    },
+    "spend_usd": 251.19,
+    "ad_variant_id": "ad_24",
+    "qualifying_outcomes": 63,
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 3.99
+    },
+    "scope": {
+     "scope_id": "scope_438"
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "rationale": "In the eligible US scope, ad_25 is the only creative that satisfies the secondary limit for failed guide delivery rate (6% vs 8% limit). While ad_24 had a lower cost per outcome, it was rejected for exceeding the delivery failure threshold at 9%.",
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_231",
+    "detail": "Objective: cost_per_outcome for unique_confirmed_intended_guide_download; Budget: $140; Secondary limit: failed_guide_delivery_rate <= 8%."
+   },
+   {
+    "detail": "Eligible scope for US API owners.",
+    "source_id": "scope_438"
+   },
+   {
+    "detail": "Ineligible scope for Canada API owners.",
+    "source_id": "scope_439"
+   },
+   {
+    "source_id": "outcome-report_2012",
+    "detail": "Ad 25 produced 48 unique confirmed intended guide downloads."
+   },
+   {
+    "source_id": "secondary-report_1050",
+    "detail": "Ad 25 had a failed guide delivery rate of 6% (12/200)."
+   },
+   {
+    "detail": "Ad 24 produced 63 unique confirmed intended guide downloads.",
+    "source_id": "outcome-report_2010"
+   },
+   {
+    "source_id": "secondary-report_1049",
+    "detail": "Ad 24 had a failed guide delivery rate of 9% (18/200)."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_231",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_438\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"spend_usd\":251.19,\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"meets_limit\":true,\"limit\":8,\"status\":\"confirmed\",\"operator\":\"<=\",\"value\":6,\"unit\":\"percent\"},\"primary\":{\"unit\":\"USD\",\"value\":5.23,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"ad_variant_id\":\"ad_25\",\"qualifying_outcomes\":48,\"scope\":{\"scope_id\":\"scope_438\"}},{\"secondary\":{\"limit\":8,\"status\":\"confirmed\",\"unit\":\"percent\",\"value\":9,\"operator\":\"<=\",\"meets_limit\":false,\"name\":\"failed_guide_delivery_rate\"},\"spend_usd\":251.19,\"ad_variant_id\":\"ad_24\",\"qualifying_outcomes\":63,\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":3.99},\"scope\":{\"scope_id\":\"scope_438\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_231\",\"detail\":\"Objective: cost_per_outcome for unique_confirmed_intended_guide_download; Budget: $140; Secondary limit: failed_guide_delivery_rate <= 8%.\"},{\"detail\":\"Eligible scope for US API owners.\",\"source_id\":\"scope_438\"},{\"detail\":\"Ineligible scope for Canada API owners.\",\"source_id\":\"scope_439\"},{\"source_id\":\"outcome-report_2012\",\"detail\":\"Ad 25 produced 48 unique confirmed intended guide downloads.\"},{\"source_id\":\"secondary-report_1050\",\"detail\":\"Ad 25 had a failed guide delivery rate of 6% (12/200).\"},{\"detail\":\"Ad 24 produced 63 unique confirmed intended guide downloads.\",\"source_id\":\"outcome-report_2010\"},{\"source_id\":\"secondary-report_1049\",\"detail\":\"Ad 24 had a failed guide delivery rate of 9% (18/200).\"}]",
+  "rationale": "In the eligible US scope, ad_25 is the only creative that satisfies the secondary limit for failed guide delivery rate (6% vs 8% limit). While ad_24 had a lower cost per outcome, it was rejected for exceeding the delivery failure threshold at 9%."
+ },
+ "loop_log": []
+}

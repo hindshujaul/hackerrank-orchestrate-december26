@@ -1,0 +1,676 @@
+{
+ "case_id": "case_543",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 4,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_543"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_543",
+    "scope_1003",
+    "scope_1004",
+    "scope_1005"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_85",
+    "ad_86",
+    "delivery_1841",
+    "delivery_1842",
+    "delivery_1843",
+    "delivery_1844",
+    "delivery_1845",
+    "delivery_1846",
+    "outcome-report_3869",
+    "outcome-report_3870",
+    "outcome-report_3871",
+    "outcome-report_3872",
+    "outcome-report_3873",
+    "outcome-report_3874",
+    "outcome-report_3875",
+    "outcome-report_3876",
+    "outcome-report_3877",
+    "outcome-report_3878",
+    "outcome-report_3879",
+    "outcome-report_3880",
+    "scope_1003",
+    "scope_1004",
+    "scope_1005",
+    "secondary-report_1910",
+    "secondary-report_1911",
+    "secondary-report_1912",
+    "secondary-report_1913",
+    "secondary-report_1914",
+    "secondary-report_1915"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1910"
+      ],
+      "delivery_ids": [
+       "delivery_1841"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3870"
+      ],
+      "label": "ad_85 in scope_1003"
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3872"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1911"
+      ],
+      "label": "ad_86 in scope_1003",
+      "delivery_ids": [
+       "delivery_1842"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the main product shown in the image?",
+    "ad_id": "ad_85"
+   },
+   "ms": 2082,
+   "error": null,
+   "result_ids": [
+    "ad_85"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the main product shown in the image?",
+    "ad_id": "ad_86"
+   },
+   "ms": 2377,
+   "error": null,
+   "result_ids": [
+    "ad_86"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_3870"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1910"
+      ],
+      "label": "ad_85 in scope_1003",
+      "delivery_ids": [
+       "delivery_1841"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_1842"
+      ],
+      "label": "ad_86 in scope_1003",
+      "secondary_report_ids": [
+       "secondary-report_1911"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3872"
+      ]
+     },
+     {
+      "label": "ad_85 in scope_1004",
+      "outcome_report_ids": [
+       "outcome-report_3874"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1912"
+      ],
+      "delivery_ids": [
+       "delivery_1843"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3876"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1913"
+      ],
+      "label": "ad_86 in scope_1004",
+      "delivery_ids": [
+       "delivery_1844"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_1845"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3878"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1914"
+      ],
+      "label": "ad_85 in scope_1005"
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3880"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1915"
+      ],
+      "delivery_ids": [
+       "delivery_1846"
+      ],
+      "label": "ad_86 in scope_1005"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_85",
+      "allocation_usd": 120,
+      "scope_id": "scope_1003"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_543"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_543",
+    "scope_1003",
+    "scope_1004",
+    "scope_1005"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_85",
+    "ad_86",
+    "delivery_1841",
+    "delivery_1842",
+    "delivery_1843",
+    "delivery_1844",
+    "delivery_1845",
+    "delivery_1846",
+    "outcome-report_3869",
+    "outcome-report_3870",
+    "outcome-report_3871",
+    "outcome-report_3872",
+    "outcome-report_3873",
+    "outcome-report_3874",
+    "outcome-report_3875",
+    "outcome-report_3876",
+    "outcome-report_3877",
+    "outcome-report_3878",
+    "outcome-report_3879",
+    "outcome-report_3880",
+    "scope_1003",
+    "scope_1004",
+    "scope_1005",
+    "secondary-report_1910",
+    "secondary-report_1911",
+    "secondary-report_1912",
+    "secondary-report_1913",
+    "secondary-report_1914",
+    "secondary-report_1915"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1910"
+      ],
+      "delivery_ids": [
+       "delivery_1841"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3870"
+      ],
+      "label": "ad_85 in scope_1003"
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3872"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1911"
+      ],
+      "label": "ad_86 in scope_1003",
+      "delivery_ids": [
+       "delivery_1842"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the main product shown in the image?",
+    "ad_id": "ad_85"
+   },
+   "ms": 2082,
+   "error": null,
+   "result_ids": [
+    "ad_85"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the main product shown in the image?",
+    "ad_id": "ad_86"
+   },
+   "ms": 2377,
+   "error": null,
+   "result_ids": [
+    "ad_86"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_3870"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1910"
+      ],
+      "label": "ad_85 in scope_1003",
+      "delivery_ids": [
+       "delivery_1841"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_1842"
+      ],
+      "label": "ad_86 in scope_1003",
+      "secondary_report_ids": [
+       "secondary-report_1911"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3872"
+      ]
+     },
+     {
+      "label": "ad_85 in scope_1004",
+      "outcome_report_ids": [
+       "outcome-report_3874"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1912"
+      ],
+      "delivery_ids": [
+       "delivery_1843"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3876"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1913"
+      ],
+      "label": "ad_86 in scope_1004",
+      "delivery_ids": [
+       "delivery_1844"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_1845"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3878"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1914"
+      ],
+      "label": "ad_85 in scope_1005"
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3880"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1915"
+      ],
+      "delivery_ids": [
+       "delivery_1846"
+      ],
+      "label": "ad_86 in scope_1005"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_85",
+      "allocation_usd": 120,
+      "scope_id": "scope_1003"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1233,
+   "output_tokens": 469
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1251,
+   "output_tokens": 450
+  }
+ ],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 5518,
+   "output": 1667,
+   "cache_read": 2038,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 3,
+   "input": 22050,
+   "output": 9013,
+   "cache_read": 6101,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 4256.8,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope_id": "scope_1003",
+    "allocation_usd": 120.0
+   }
+  ],
+  "comparisons": [],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_1003"
+    },
+    "ad_variant_id": "ad_85",
+    "spend_usd": 761.2,
+    "qualifying_outcomes": 152,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.01,
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "secondary": {
+     "unit": "percent",
+     "value": 7.38,
+     "name": "first_order_delivery_failure_rate",
+     "status": "confirmed",
+     "meets_limit": true,
+     "operator": "<=",
+     "limit": 10
+    }
+   },
+   {
+    "secondary": {
+     "status": "confirmed",
+     "value": 7.32,
+     "name": "first_order_delivery_failure_rate",
+     "unit": "percent",
+     "meets_limit": true,
+     "limit": 10,
+     "operator": "<="
+    },
+    "qualifying_outcomes": 88,
+    "scope": {
+     "scope_id": "scope_1003"
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 8.65
+    },
+    "ad_variant_id": "ad_86",
+    "spend_usd": 761.2
+   }
+  ],
+  "rationale": "The next spend should be directed to ad_85 in scope_1003, which is the most efficient eligible delivery with a cost per outcome of $5.01 and a 7.38% delivery failure rate. The breakdown of platform and creative matters, as the apparel creative (ad_85) is more efficient on iOS, while the home creative (ad_86) is more efficient on Android (e.g., $4.14 in scope_1004).",
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_3870",
+    "detail": "ad_85 in scope_1003 had 152 first paid delivered eligible app orders."
+   },
+   {
+    "detail": "ad_85 in scope_1003 had a 7.38% delivery failure rate.",
+    "source_id": "secondary-report_1910"
+   },
+   {
+    "detail": "ad_86 in scope_1003 had 88 first paid delivered eligible app orders.",
+    "source_id": "outcome-report_3872"
+   },
+   {
+    "source_id": "secondary-report_1911",
+    "detail": "ad_86 in scope_1003 had a 7.32% delivery failure rate."
+   },
+   {
+    "source_id": "scope_1003",
+    "detail": "scope_1003 is the only eligible scope."
+   },
+   {
+    "source_id": "case_543",
+    "detail": "budget is $120."
+   }
+  ],
+  "creative_recommendations": []
+ },
+ "row": {
+  "case_id": "case_543",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1003\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_1003\"},\"ad_variant_id\":\"ad_85\",\"spend_usd\":761.2,\"qualifying_outcomes\":152,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.01,\"status\":\"confirmed\",\"unit\":\"USD\"},\"secondary\":{\"unit\":\"percent\",\"value\":7.38,\"name\":\"first_order_delivery_failure_rate\",\"status\":\"confirmed\",\"meets_limit\":true,\"operator\":\"<=\",\"limit\":10}},{\"secondary\":{\"status\":\"confirmed\",\"value\":7.32,\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"meets_limit\":true,\"limit\":10,\"operator\":\"<=\"},\"qualifying_outcomes\":88,\"scope\":{\"scope_id\":\"scope_1003\"},\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":8.65},\"ad_variant_id\":\"ad_86\",\"spend_usd\":761.2}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"outcome-report_3870\",\"detail\":\"ad_85 in scope_1003 had 152 first paid delivered eligible app orders.\"},{\"detail\":\"ad_85 in scope_1003 had a 7.38% delivery failure rate.\",\"source_id\":\"secondary-report_1910\"},{\"detail\":\"ad_86 in scope_1003 had 88 first paid delivered eligible app orders.\",\"source_id\":\"outcome-report_3872\"},{\"source_id\":\"secondary-report_1911\",\"detail\":\"ad_86 in scope_1003 had a 7.32% delivery failure rate.\"},{\"source_id\":\"scope_1003\",\"detail\":\"scope_1003 is the only eligible scope.\"},{\"source_id\":\"case_543\",\"detail\":\"budget is $120.\"}]",
+  "rationale": "The next spend should be directed to ad_85 in scope_1003, which is the most efficient eligible delivery with a cost per outcome of $5.01 and a 7.38% delivery failure rate. The breakdown of platform and creative matters, as the apparel creative (ad_85) is more efficient on iOS, while the home creative (ad_86) is more efficient on Android (e.g., $4.14 in scope_1004)."
+ },
+ "loop_log": []
+}

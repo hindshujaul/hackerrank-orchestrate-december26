@@ -1,0 +1,489 @@
+{
+ "case_id": "case_375",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 5,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "case_375"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "campaign_briefs/lovable.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_375",
+    "scope_1415",
+    "scope_1416"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "campaign_24"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_553",
+    "ad-limit_554",
+    "ad-limit_555",
+    "ad-limit_556",
+    "ad_113",
+    "ad_114",
+    "scope_1415",
+    "scope_1416"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "delivery_2420",
+    "delivery_2421",
+    "outcome-report_5075",
+    "outcome-report_5076",
+    "outcome-report_5077",
+    "outcome-report_5078",
+    "scope_1415",
+    "scope_1416",
+    "secondary-report_2431",
+    "secondary-report_2432"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2431"
+      ],
+      "label": "ad_113_scope_1415",
+      "delivery_ids": [
+       "delivery_2420"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5076"
+      ]
+     },
+     {
+      "label": "ad_114_scope_1416",
+      "delivery_ids": [
+       "delivery_2421"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5078"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2432"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2420"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2420"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_113",
+    "question": "when does the workflow check appear in the video?"
+   },
+   "ms": 7993,
+   "error": null,
+   "result_ids": [
+    "ad_113"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "case_375"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "campaign_briefs/lovable.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_375",
+    "scope_1415",
+    "scope_1416"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "campaign_24"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_553",
+    "ad-limit_554",
+    "ad-limit_555",
+    "ad-limit_556",
+    "ad_113",
+    "ad_114",
+    "scope_1415",
+    "scope_1416"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "delivery_2420",
+    "delivery_2421",
+    "outcome-report_5075",
+    "outcome-report_5076",
+    "outcome-report_5077",
+    "outcome-report_5078",
+    "scope_1415",
+    "scope_1416",
+    "secondary-report_2431",
+    "secondary-report_2432"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2431"
+      ],
+      "label": "ad_113_scope_1415",
+      "delivery_ids": [
+       "delivery_2420"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5076"
+      ]
+     },
+     {
+      "label": "ad_114_scope_1416",
+      "delivery_ids": [
+       "delivery_2421"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5078"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2432"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2420"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2420"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_113",
+    "question": "when does the workflow check appear in the video?"
+   },
+   "ms": 7993,
+   "error": null,
+   "result_ids": [
+    "ad_113"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1484,
+   "output_tokens": 166
+  }
+ ],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 3,
+   "input": 13844,
+   "output": 2529,
+   "cache_read": 12183,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 8990,
+   "output": 2086,
+   "cache_read": 8121,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 65.0,
+ "plan": {
+  "evidence_refs": [
+   {
+    "detail": "Case 375 specifies $145 budget and objective cost_per_outcome.",
+    "source_id": "case_375"
+   },
+   {
+    "source_id": "case_375",
+    "detail": "Shared spend cap of $130 effective 2026-02-03 constrains total allocation."
+   },
+   {
+    "detail": "Ad limit 554 sets max spend to $82 for ad_113 in scope_1415.",
+    "source_id": "ad-limit_554"
+   },
+   {
+    "detail": "Ad limit 555 sets max spend to $63 for ad_114 in scope_1416.",
+    "source_id": "ad-limit_555"
+   },
+   {
+    "source_id": "outcome-report_5076",
+    "detail": "Ad 113 achieved cost per outcome of $6.51 and 7.69% failure rate."
+   },
+   {
+    "source_id": "outcome-report_5078",
+    "detail": "Ad 114 achieved cost per outcome of $10.06 and 7.45% failure rate."
+   }
+  ],
+  "rationale": "We fund ad_113 in scope_1415 with $82 (its ad limit) and ad_114 in scope_1416 with $48 (using the remaining portion of the $130 shared cap). Both ads satisfy the secondary verification failure rate limit of 10%. The remaining $15 of the total $145 budget is unallocated due to the shared cap constraint. A proposed test evaluates adding a visual workflow check to the video to address the creative question.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_113",
+    "scope_id": "scope_1415",
+    "allocation_usd": 82.0
+   },
+   {
+    "ad_variant_id": "ad_114",
+    "scope_id": "scope_1416",
+    "allocation_usd": 48.0
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "proposed_change": "Add a visual of the workflow check appearing in the video.",
+    "element": "video opening",
+    "ad_variant_id": "ad_113",
+    "reference": "00:03-00:04"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "value": 6.51,
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "secondary": {
+     "unit": "percent",
+     "meets_limit": true,
+     "value": 7.69,
+     "name": "post_publish_verification_failure_rate",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10
+    },
+    "scope": {
+     "scope_id": "scope_1415"
+    },
+    "ad_variant_id": "ad_113"
+   },
+   {
+    "secondary": {
+     "status": "confirmed",
+     "operator": "<=",
+     "name": "post_publish_verification_failure_rate",
+     "limit": 10,
+     "unit": "percent",
+     "meets_limit": true,
+     "value": 7.45
+    },
+    "scope": {
+     "scope_id": "scope_1416"
+    },
+    "ad_variant_id": "ad_114",
+    "primary": {
+     "unit": "USD",
+     "value": 10.06,
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    }
+   }
+  ],
+  "comparisons": [
+   {
+    "held_fixed": [
+     "US audience",
+     "copy",
+     "CTA",
+     "offer",
+     "placement"
+    ],
+    "decision_rule": "Switch if the early workflow check lowers cost per verified first published project and post-publish verification failure rate stays at or below 10% after both arms settle.",
+    "arms": [
+     "current opening (no workflow check)",
+     "early workflow check opening"
+    ],
+    "status": "proposed",
+    "varied": [
+     "timing of the workflow check in the video opening"
+    ]
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_375",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_1415\"},\"allocation_usd\":82},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_1416\"},\"allocation_usd\":48}]",
+  "unallocated_budget_usd": "15",
+  "decision_metrics_json": "[{\"primary\":{\"value\":6.51,\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"secondary\":{\"unit\":\"percent\",\"meets_limit\":true,\"value\":7.69,\"name\":\"post_publish_verification_failure_rate\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10},\"scope\":{\"scope_id\":\"scope_1415\"},\"ad_variant_id\":\"ad_113\"},{\"secondary\":{\"status\":\"confirmed\",\"operator\":\"<=\",\"name\":\"post_publish_verification_failure_rate\",\"limit\":10,\"unit\":\"percent\",\"meets_limit\":true,\"value\":7.45},\"scope\":{\"scope_id\":\"scope_1416\"},\"ad_variant_id\":\"ad_114\",\"primary\":{\"unit\":\"USD\",\"value\":10.06,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"}}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Add a visual of the workflow check appearing in the video.\",\"element\":\"video opening\",\"ad_variant_id\":\"ad_113\",\"reference\":\"00:03-00:04\"}]",
+  "comparisons_json": "[{\"held_fixed\":[\"US audience\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"decision_rule\":\"Switch if the early workflow check lowers cost per verified first published project and post-publish verification failure rate stays at or below 10% after both arms settle.\",\"arms\":[\"current opening (no workflow check)\",\"early workflow check opening\"],\"status\":\"proposed\",\"varied\":[\"timing of the workflow check in the video opening\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Case 375 specifies $145 budget and objective cost_per_outcome.\",\"source_id\":\"case_375\"},{\"source_id\":\"case_375\",\"detail\":\"Shared spend cap of $130 effective 2026-02-03 constrains total allocation.\"},{\"detail\":\"Ad limit 554 sets max spend to $82 for ad_113 in scope_1415.\",\"source_id\":\"ad-limit_554\"},{\"detail\":\"Ad limit 555 sets max spend to $63 for ad_114 in scope_1416.\",\"source_id\":\"ad-limit_555\"},{\"source_id\":\"outcome-report_5076\",\"detail\":\"Ad 113 achieved cost per outcome of $6.51 and 7.69% failure rate.\"},{\"source_id\":\"outcome-report_5078\",\"detail\":\"Ad 114 achieved cost per outcome of $10.06 and 7.45% failure rate.\"}]",
+  "rationale": "We fund ad_113 in scope_1415 with $82 (its ad limit) and ad_114 in scope_1416 with $48 (using the remaining portion of the $130 shared cap). Both ads satisfy the secondary verification failure rate limit of 10%. The remaining $15 of the total $145 budget is unallocated due to the shared cap constraint. A proposed test evaluates adding a visual workflow check to the video to address the creative question."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,508 @@
+{
+ "case_id": "case_131",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "case_131"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 142,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "campaign_briefs/target.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_131",
+    "scope_1125",
+    "scope_1126"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 28,
+   "error": null,
+   "result_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 3,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 38,
+   "error": null,
+   "result_ids": [
+    "ad_09",
+    "ad_11",
+    "delivery_2021",
+    "delivery_2022",
+    "delivery_2023",
+    "outcome-report_4245",
+    "outcome-report_4246",
+    "outcome-report_4247",
+    "outcome-report_4248",
+    "outcome-report_4249",
+    "outcome-report_4250",
+    "outcome-report_4251",
+    "scope_1125",
+    "scope_1126",
+    "secondary-report_2083",
+    "secondary-report_2084",
+    "secondary-report_2085"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 79,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_10",
+    "campaign_02",
+    "delivery_2024",
+    "delivery_2290",
+    "delivery_722",
+    "delivery_723",
+    "outcome-report_1045",
+    "outcome-report_1046",
+    "outcome-report_1047",
+    "outcome-report_1048",
+    "outcome-report_4252",
+    "outcome-report_4253",
+    "outcome-report_4809",
+    "outcome-report_4810",
+    "scope_1124",
+    "scope_1317",
+    "scope_259",
+    "scope_260",
+    "secondary-report_584",
+    "secondary-report_585"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_10",
+    "question": "What is the main product being featured and any specific visual or text details that can be used for a creative idea?"
+   },
+   "ms": 70110,
+   "error": null,
+   "result_ids": [
+    "ad_10"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2083"
+      ],
+      "delivery_ids": [
+       "delivery_2021"
+      ],
+      "label": "ad_09 in scope_1125",
+      "outcome_report_ids": [
+       "outcome-report_4246"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2022"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4248"
+      ],
+      "label": "ad_11 in scope_1125",
+      "secondary_report_ids": [
+       "secondary-report_2084"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "case_131"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 142,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "campaign_briefs/target.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_131",
+    "scope_1125",
+    "scope_1126"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 28,
+   "error": null,
+   "result_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 3,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 38,
+   "error": null,
+   "result_ids": [
+    "ad_09",
+    "ad_11",
+    "delivery_2021",
+    "delivery_2022",
+    "delivery_2023",
+    "outcome-report_4245",
+    "outcome-report_4246",
+    "outcome-report_4247",
+    "outcome-report_4248",
+    "outcome-report_4249",
+    "outcome-report_4250",
+    "outcome-report_4251",
+    "scope_1125",
+    "scope_1126",
+    "secondary-report_2083",
+    "secondary-report_2084",
+    "secondary-report_2085"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 79,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_10",
+    "campaign_02",
+    "delivery_2024",
+    "delivery_2290",
+    "delivery_722",
+    "delivery_723",
+    "outcome-report_1045",
+    "outcome-report_1046",
+    "outcome-report_1047",
+    "outcome-report_1048",
+    "outcome-report_4252",
+    "outcome-report_4253",
+    "outcome-report_4809",
+    "outcome-report_4810",
+    "scope_1124",
+    "scope_1317",
+    "scope_259",
+    "scope_260",
+    "secondary-report_584",
+    "secondary-report_585"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_10",
+    "question": "What is the main product being featured and any specific visual or text details that can be used for a creative idea?"
+   },
+   "ms": 70110,
+   "error": null,
+   "result_ids": [
+    "ad_10"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2083"
+      ],
+      "delivery_ids": [
+       "delivery_2021"
+      ],
+      "label": "ad_09 in scope_1125",
+      "outcome_report_ids": [
+       "outcome-report_4246"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2022"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4248"
+      ],
+      "label": "ad_11 in scope_1125",
+      "secondary_report_ids": [
+       "secondary-report_2084"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 423,
+   "output_tokens": 794
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 6155,
+   "output": 1897,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 6686,
+   "output": 3447,
+   "cache_read": 2034,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1763.4,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "proposed_change": "Use a holiday-themed background with the product centered on a yellow price tag shape showing the discount amount to drive urgency.",
+    "reference": "Watch positioned on a yellow price tag shape (Image)",
+    "element": "visual design",
+    "ad_variant_id": "ad_09"
+   }
+  ],
+  "rationale": "ad_09 is funded as it delivered the most confirmed net fulfilled units (200) while meeting the late fulfillment limit. Best Buy's delivery_2024 establishes an engagement target of 4.5% for the next creative test. The proposed creative edit incorporates the peer's use of a prominent price tag to highlight savings.",
+  "evidence_refs": [
+   {
+    "detail": "Objective: max_confirmed_outcomes; Budget: 125.0 USD; Cutoff: 2026-12-20.",
+    "source_id": "case_131"
+   },
+   {
+    "detail": "Scope 1125 eligible with max spend of 125.0 USD.",
+    "source_id": "scope_1125"
+   },
+   {
+    "detail": "ad_09 produced 200 net fulfilled featured Apple units.",
+    "source_id": "outcome-report_4246"
+   },
+   {
+    "source_id": "secondary-report_2083",
+    "detail": "ad_09 late gift fulfillment rate was 2.7% (10/370)."
+   },
+   {
+    "source_id": "outcome-report_4248",
+    "detail": "ad_11 produced 160 net fulfilled featured Apple units."
+   },
+   {
+    "detail": "ad_11 late gift fulfillment rate was 4.0% (20/500).",
+    "source_id": "secondary-report_2084"
+   },
+   {
+    "source_id": "delivery_2024",
+    "detail": "Best Buy delivery_2024 had 39,837 impressions."
+   },
+   {
+    "detail": "Best Buy delivery_2024 had 1,792 outbound clicks (4.5% engagement rate).",
+    "source_id": "outcome-report_4252"
+   },
+   {
+    "source_id": "ad_10",
+    "detail": "Peer creative ad_10 featured a watch on a yellow price tag shape."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope_id": "scope_1125",
+    "allocation_usd": 125.0
+   }
+  ],
+  "comparisons": [
+   {
+    "held_fixed": [
+     "scope_1125 audience",
+     "copy",
+     "CTA",
+     "offer",
+     "placement"
+    ],
+    "decision_rule": "Switch if the new creative achieves an engagement rate of at least 4.5% (Best Buy benchmark) and maintains a late gift fulfillment rate <= 6% after settling.",
+    "arms": [
+     "ad_09 (current)",
+     "holiday price-tag creative"
+    ],
+    "status": "proposed",
+    "varied": [
+     "visual design (standard vs price-tag highlight)"
+    ]
+   }
+  ],
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 200,
+    "scope": {
+     "scope_id": "scope_1125"
+    },
+    "secondary": {
+     "unit": "percent",
+     "value": 2.7,
+     "meets_limit": true,
+     "operator": "<=",
+     "limit": 6,
+     "name": "late_gift_fulfillment_rate",
+     "status": "confirmed"
+    },
+    "primary": {
+     "unit": "count",
+     "value": 200,
+     "status": "confirmed",
+     "name": "max_confirmed_outcomes"
+    },
+    "ad_variant_id": "ad_09",
+    "spend_usd": 815.2
+   },
+   {
+    "primary": {
+     "status": "confirmed",
+     "name": "max_confirmed_outcomes",
+     "value": 160,
+     "unit": "count"
+    },
+    "scope": {
+     "scope_id": "scope_1125"
+    },
+    "qualifying_outcomes": 160,
+    "spend_usd": 815.2,
+    "ad_variant_id": "ad_11",
+    "secondary": {
+     "value": 4,
+     "meets_limit": true,
+     "status": "confirmed",
+     "name": "late_gift_fulfillment_rate",
+     "unit": "percent",
+     "limit": 6,
+     "operator": "<="
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_131",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1125\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":200,\"scope\":{\"scope_id\":\"scope_1125\"},\"secondary\":{\"unit\":\"percent\",\"value\":2.7,\"meets_limit\":true,\"operator\":\"<=\",\"limit\":6,\"name\":\"late_gift_fulfillment_rate\",\"status\":\"confirmed\"},\"primary\":{\"unit\":\"count\",\"value\":200,\"status\":\"confirmed\",\"name\":\"max_confirmed_outcomes\"},\"ad_variant_id\":\"ad_09\",\"spend_usd\":815.2},{\"primary\":{\"status\":\"confirmed\",\"name\":\"max_confirmed_outcomes\",\"value\":160,\"unit\":\"count\"},\"scope\":{\"scope_id\":\"scope_1125\"},\"qualifying_outcomes\":160,\"spend_usd\":815.2,\"ad_variant_id\":\"ad_11\",\"secondary\":{\"value\":4,\"meets_limit\":true,\"status\":\"confirmed\",\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"limit\":6,\"operator\":\"<=\"}}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Use a holiday-themed background with the product centered on a yellow price tag shape showing the discount amount to drive urgency.\",\"reference\":\"Watch positioned on a yellow price tag shape (Image)\",\"element\":\"visual design\",\"ad_variant_id\":\"ad_09\"}]",
+  "comparisons_json": "[{\"held_fixed\":[\"scope_1125 audience\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"decision_rule\":\"Switch if the new creative achieves an engagement rate of at least 4.5% (Best Buy benchmark) and maintains a late gift fulfillment rate <= 6% after settling.\",\"arms\":[\"ad_09 (current)\",\"holiday price-tag creative\"],\"status\":\"proposed\",\"varied\":[\"visual design (standard vs price-tag highlight)\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: max_confirmed_outcomes; Budget: 125.0 USD; Cutoff: 2026-12-20.\",\"source_id\":\"case_131\"},{\"detail\":\"Scope 1125 eligible with max spend of 125.0 USD.\",\"source_id\":\"scope_1125\"},{\"detail\":\"ad_09 produced 200 net fulfilled featured Apple units.\",\"source_id\":\"outcome-report_4246\"},{\"source_id\":\"secondary-report_2083\",\"detail\":\"ad_09 late gift fulfillment rate was 2.7% (10/370).\"},{\"source_id\":\"outcome-report_4248\",\"detail\":\"ad_11 produced 160 net fulfilled featured Apple units.\"},{\"detail\":\"ad_11 late gift fulfillment rate was 4.0% (20/500).\",\"source_id\":\"secondary-report_2084\"},{\"source_id\":\"delivery_2024\",\"detail\":\"Best Buy delivery_2024 had 39,837 impressions.\"},{\"detail\":\"Best Buy delivery_2024 had 1,792 outbound clicks (4.5% engagement rate).\",\"source_id\":\"outcome-report_4252\"},{\"source_id\":\"ad_10\",\"detail\":\"Peer creative ad_10 featured a watch on a yellow price tag shape.\"}]",
+  "rationale": "ad_09 is funded as it delivered the most confirmed net fulfilled units (200) while meeting the late fulfillment limit. Best Buy's delivery_2024 establishes an engagement target of 4.5% for the next creative test. The proposed creative edit incorporates the peer's use of a prominent price tag to highlight savings."
+ },
+ "loop_log": []
+}

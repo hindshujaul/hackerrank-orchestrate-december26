@@ -1,0 +1,445 @@
+{
+ "case_id": "case_52",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "case_52"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "campaign_briefs/amul.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_52",
+    "scope_191",
+    "scope_192",
+    "scope_193"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_703",
+    "ad-limit_704",
+    "ad_167",
+    "ad_71",
+    "scope_191"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_71",
+    "ad_72",
+    "delivery_621",
+    "delivery_622",
+    "delivery_623",
+    "delivery_624",
+    "outcome-report_1297",
+    "outcome-report_1298",
+    "outcome-report_1299",
+    "outcome-report_1300",
+    "outcome-report_1301",
+    "outcome-report_1302",
+    "outcome-report_1303",
+    "outcome-report_1304",
+    "scope_191",
+    "scope_192",
+    "scope_193",
+    "secondary-report_714",
+    "secondary-report_715",
+    "secondary-report_716",
+    "secondary-report_717"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_52",
+    "arm_01",
+    "arm_02",
+    "delivery_621",
+    "delivery_622",
+    "delivery_623"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_621"
+      ],
+      "label": "ad_71_scope_191",
+      "secondary_report_ids": [
+       "secondary-report_714"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1298"
+      ]
+     },
+     {
+      "label": "ad_167_scope_191",
+      "outcome_report_ids": [
+       "outcome-report_1300"
+      ],
+      "delivery_ids": [
+       "delivery_622"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_715"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "case_52"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "campaign_briefs/amul.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_52",
+    "scope_191",
+    "scope_192",
+    "scope_193"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_703",
+    "ad-limit_704",
+    "ad_167",
+    "ad_71",
+    "scope_191"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_71",
+    "ad_72",
+    "delivery_621",
+    "delivery_622",
+    "delivery_623",
+    "delivery_624",
+    "outcome-report_1297",
+    "outcome-report_1298",
+    "outcome-report_1299",
+    "outcome-report_1300",
+    "outcome-report_1301",
+    "outcome-report_1302",
+    "outcome-report_1303",
+    "outcome-report_1304",
+    "scope_191",
+    "scope_192",
+    "scope_193",
+    "secondary-report_714",
+    "secondary-report_715",
+    "secondary-report_716",
+    "secondary-report_717"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_52",
+    "arm_01",
+    "arm_02",
+    "delivery_621",
+    "delivery_622",
+    "delivery_623"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_621"
+      ],
+      "label": "ad_71_scope_191",
+      "secondary_report_ids": [
+       "secondary-report_714"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1298"
+      ]
+     },
+     {
+      "label": "ad_167_scope_191",
+      "outcome_report_ids": [
+       "outcome-report_1300"
+      ],
+      "delivery_ids": [
+       "delivery_622"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_715"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 11353,
+   "output": 7696,
+   "cache_read": 2035,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 404.2,
+ "plan": {
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome, Budget: $150, Cutoff: 2026-05-22",
+    "source_id": "case_52"
+   },
+   {
+    "source_id": "scope_191",
+    "detail": "Scope cap $150.0"
+   },
+   {
+    "source_id": "outcome-report_1298",
+    "detail": "Cost per outcome $7.34, Invalid code rate 9.17% (Passes <= 10%)"
+   },
+   {
+    "source_id": "secondary-report_714",
+    "detail": "Invalid code rate 9.17%"
+   },
+   {
+    "source_id": "outcome-report_1300",
+    "detail": "Cost per outcome $8.80, Invalid code rate 8.33% (Passes <= 10%)"
+   },
+   {
+    "source_id": "secondary-report_715",
+    "detail": "Invalid code rate 8.33%"
+   },
+   {
+    "detail": "Treatment arm (arm_02) includes delivery_622 and delivery_623; cross-list reconciliation not signed off.",
+    "source_id": "ab-test_52"
+   },
+   {
+    "source_id": "ad-limit_703",
+    "detail": "Required render: top 76% of storefront photo height."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_71",
+    "scope_id": "scope_191",
+    "allocation_usd": 150.0
+   }
+  ],
+  "rationale": "Ad 71 is funded in scope 191 as it is the most efficient ad ($7.34 CPA) that passes the secondary limit within the eligible scope. The treatment's overall dashboard lead is attributed to the ineligible prospecting delivery (delivery_623), which cannot be credited to the eligible cohort due to lack of cross-list reconciliation. Funded artwork must use the cleared 76% height crop of the storefront photo.",
+  "creative_recommendations": [
+   {
+    "proposed_change": "Crop the image to the top 76% of its height.",
+    "reference": "ad-limit_703",
+    "element": "storefront photo",
+    "ad_variant_id": "ad_71"
+   }
+  ],
+  "comparisons": [
+   {
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "status": "analyzed",
+    "varied": [
+     "opening line"
+    ],
+    "comparison_id": "ab-test_52",
+    "finding": "Treatment (arm_02) appears better on the dashboard with a pooled CPA of $4.35 (81 outcomes / $352.23 spend) vs Control (arm_01) at $7.34 (48 outcomes / $352.23 spend). However, the treatment's lead is driven entirely by delivery_623 in an ineligible prospecting scope ($2.47 CPA). In the eligible Nashik scope (scope_191), the Control (ad_71) is more efficient at $7.34 CPA vs Treatment (ad_167) at $8.80 CPA. Both arms passed the 10% invalid code rate limit.",
+    "held_fixed": [
+     "offer",
+     "CTA",
+     "media",
+     "body copy",
+     "market",
+     "channel",
+     "delivery dates"
+    ]
+   }
+  ],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "unit": "percent",
+     "meets_limit": true,
+     "value": 9.17,
+     "name": "invalid_campaign_code_rate",
+     "operator": "<=",
+     "status": "confirmed",
+     "limit": 10
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 7.34,
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "ad_variant_id": "ad_71",
+    "scope": {
+     "scope_id": "scope_191"
+    }
+   },
+   {
+    "ad_variant_id": "ad_167",
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.8,
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_191"
+    },
+    "secondary": {
+     "meets_limit": true,
+     "name": "invalid_campaign_code_rate",
+     "limit": 10,
+     "unit": "percent",
+     "operator": "<=",
+     "status": "confirmed",
+     "value": 8.33
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_52",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_191\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"unit\":\"percent\",\"meets_limit\":true,\"value\":9.17,\"name\":\"invalid_campaign_code_rate\",\"operator\":\"<=\",\"status\":\"confirmed\",\"limit\":10},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.34,\"status\":\"confirmed\",\"unit\":\"USD\"},\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_191\"}},{\"ad_variant_id\":\"ad_167\",\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.8,\"status\":\"confirmed\",\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_191\"},\"secondary\":{\"meets_limit\":true,\"name\":\"invalid_campaign_code_rate\",\"limit\":10,\"unit\":\"percent\",\"operator\":\"<=\",\"status\":\"confirmed\",\"value\":8.33}}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Crop the image to the top 76% of its height.\",\"reference\":\"ad-limit_703\",\"element\":\"storefront photo\",\"ad_variant_id\":\"ad_71\"}]",
+  "comparisons_json": "[{\"arms\":[\"arm_01\",\"arm_02\"],\"status\":\"analyzed\",\"varied\":[\"opening line\"],\"comparison_id\":\"ab-test_52\",\"finding\":\"Treatment (arm_02) appears better on the dashboard with a pooled CPA of $4.35 (81 outcomes / $352.23 spend) vs Control (arm_01) at $7.34 (48 outcomes / $352.23 spend). However, the treatment's lead is driven entirely by delivery_623 in an ineligible prospecting scope ($2.47 CPA). In the eligible Nashik scope (scope_191), the Control (ad_71) is more efficient at $7.34 CPA vs Treatment (ad_167) at $8.80 CPA. Both arms passed the 10% invalid code rate limit.\",\"held_fixed\":[\"offer\",\"CTA\",\"media\",\"body copy\",\"market\",\"channel\",\"delivery dates\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome, Budget: $150, Cutoff: 2026-05-22\",\"source_id\":\"case_52\"},{\"source_id\":\"scope_191\",\"detail\":\"Scope cap $150.0\"},{\"source_id\":\"outcome-report_1298\",\"detail\":\"Cost per outcome $7.34, Invalid code rate 9.17% (Passes <= 10%)\"},{\"source_id\":\"secondary-report_714\",\"detail\":\"Invalid code rate 9.17%\"},{\"source_id\":\"outcome-report_1300\",\"detail\":\"Cost per outcome $8.80, Invalid code rate 8.33% (Passes <= 10%)\"},{\"source_id\":\"secondary-report_715\",\"detail\":\"Invalid code rate 8.33%\"},{\"detail\":\"Treatment arm (arm_02) includes delivery_622 and delivery_623; cross-list reconciliation not signed off.\",\"source_id\":\"ab-test_52\"},{\"source_id\":\"ad-limit_703\",\"detail\":\"Required render: top 76% of storefront photo height.\"}]",
+  "rationale": "Ad 71 is funded in scope 191 as it is the most efficient ad ($7.34 CPA) that passes the secondary limit within the eligible scope. The treatment's overall dashboard lead is attributed to the ineligible prospecting delivery (delivery_623), which cannot be credited to the eligible cohort due to lack of cross-list reconciliation. Funded artwork must use the cleared 76% height crop of the storefront photo."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,474 @@
+{
+ "case_id": "case_296",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 5,
+ "repairs": 2,
+ "unresolved_issues": [
+  "decision_metrics for ad_124 in scope_1402: add spend_usd and qualifying_outcomes (null if unknown)",
+  "decision_metrics for ad_123 in scope_1402: add spend_usd and qualifying_outcomes (null if unknown)"
+ ],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "case_296"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "campaign_briefs/bose.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_296",
+    "scope_1402"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "delivery_2402",
+    "delivery_2403",
+    "outcome-report_5039",
+    "outcome-report_5040",
+    "outcome-report_5041",
+    "outcome-report_5042",
+    "scope_1402",
+    "secondary-report_2413",
+    "secondary-report_2414"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "value_per_outcome_usd": 18,
+      "secondary_report_ids": [
+       "secondary-report_2413"
+      ],
+      "delivery_ids": [
+       "delivery_2402"
+      ],
+      "label": "ad_123",
+      "outcome_report_ids": [
+       "outcome-report_5040"
+      ]
+     },
+     {
+      "label": "ad_124",
+      "secondary_report_ids": [
+       "secondary-report_2414"
+      ],
+      "value_per_outcome_usd": 25,
+      "delivery_ids": [
+       "delivery_2403"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5042"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1402",
+      "allocation_usd": 155,
+      "ad_id": "ad_123"
+     },
+     {
+      "allocation_usd": 155,
+      "scope_id": "scope_1402",
+      "ad_id": "ad_124"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1402",
+      "ad_id": "ad_124",
+      "allocation_usd": 155
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "decision_metrics for ad_124 in scope_1402: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_123 in scope_1402: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "decision_metrics for ad_124 in scope_1402: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_123 in scope_1402: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "decision_metrics for ad_124 in scope_1402: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_123 in scope_1402: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "case_296"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "campaign_briefs/bose.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_296",
+    "scope_1402"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "delivery_2402",
+    "delivery_2403",
+    "outcome-report_5039",
+    "outcome-report_5040",
+    "outcome-report_5041",
+    "outcome-report_5042",
+    "scope_1402",
+    "secondary-report_2413",
+    "secondary-report_2414"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "value_per_outcome_usd": 18,
+      "secondary_report_ids": [
+       "secondary-report_2413"
+      ],
+      "delivery_ids": [
+       "delivery_2402"
+      ],
+      "label": "ad_123",
+      "outcome_report_ids": [
+       "outcome-report_5040"
+      ]
+     },
+     {
+      "label": "ad_124",
+      "secondary_report_ids": [
+       "secondary-report_2414"
+      ],
+      "value_per_outcome_usd": 25,
+      "delivery_ids": [
+       "delivery_2403"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5042"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1402",
+      "allocation_usd": 155,
+      "ad_id": "ad_123"
+     },
+     {
+      "allocation_usd": 155,
+      "scope_id": "scope_1402",
+      "ad_id": "ad_124"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1402",
+      "ad_id": "ad_124",
+      "allocation_usd": 155
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "decision_metrics for ad_124 in scope_1402: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_123 in scope_1402: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "decision_metrics for ad_124 in scope_1402: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_123 in scope_1402: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "decision_metrics for ad_124 in scope_1402: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_123 in scope_1402: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 3,
+   "input": 11044,
+   "output": 2547,
+   "cache_read": 10122,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 9470,
+   "output": 2072,
+   "cache_read": 6080,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 79.6,
+ "plan": {
+  "creative_recommendations": [],
+  "rationale": "Ad 124 leads in net contribution ($3709.92 vs $3229.92) and maintains a lower return rate (4.17%) well under the 8% limit. With a budget of $155 and an equivalent scope cap, ad 124 is funded for the full amount in scope 1402.",
+  "comparisons": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_124",
+    "scope_id": "scope_1402",
+    "allocation_usd": 155.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_296",
+    "detail": "Request to maximize net contribution for Coastal Collection products with a $155 budget and 8% return limit."
+   },
+   {
+    "detail": "Scope 1402 max spend USD 155.0.",
+    "source_id": "case_296"
+   },
+   {
+    "source_id": "outcome-report_5042",
+    "detail": "ad_124 outcomes 192 (delivery_2403)."
+   },
+   {
+    "source_id": "secondary-report_2414",
+    "detail": "ad_124 return rate 4.17% (delivery_2403)."
+   },
+   {
+    "detail": "ad_123 outcomes 240 (delivery_2402).",
+    "source_id": "outcome-report_5040"
+   },
+   {
+    "detail": "ad_123 return rate 5.13% (delivery_2402).",
+    "source_id": "secondary-report_2413"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_1402"
+    },
+    "secondary": {
+     "operator": "<=",
+     "status": "confirmed",
+     "value": 4.17,
+     "unit": "percent",
+     "limit": 8,
+     "meets_limit": true,
+     "name": "coastal_collection_return_rate"
+    },
+    "primary": {
+     "qualifying_outcomes": 192,
+     "value": 3709.92,
+     "status": "confirmed",
+     "spend_usd": 1090.08,
+     "name": "net_value",
+     "unit": "USD"
+    },
+    "ad_variant_id": "ad_124"
+   },
+   {
+    "ad_variant_id": "ad_123",
+    "primary": {
+     "spend_usd": 1090.08,
+     "qualifying_outcomes": 240,
+     "value": 3229.92,
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "net_value"
+    },
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "status": "confirmed",
+     "limit": 8,
+     "unit": "percent",
+     "value": 5.13,
+     "operator": "<=",
+     "meets_limit": true
+    },
+    "scope": {
+     "scope_id": "scope_1402"
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_296",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1402\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_1402\"},\"secondary\":{\"operator\":\"<=\",\"status\":\"confirmed\",\"value\":4.17,\"unit\":\"percent\",\"limit\":8,\"meets_limit\":true,\"name\":\"coastal_collection_return_rate\"},\"primary\":{\"qualifying_outcomes\":192,\"value\":3709.92,\"status\":\"confirmed\",\"spend_usd\":1090.08,\"name\":\"net_value\",\"unit\":\"USD\"},\"ad_variant_id\":\"ad_124\"},{\"ad_variant_id\":\"ad_123\",\"primary\":{\"spend_usd\":1090.08,\"qualifying_outcomes\":240,\"value\":3229.92,\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"net_value\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"status\":\"confirmed\",\"limit\":8,\"unit\":\"percent\",\"value\":5.13,\"operator\":\"<=\",\"meets_limit\":true},\"scope\":{\"scope_id\":\"scope_1402\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_296\",\"detail\":\"Request to maximize net contribution for Coastal Collection products with a $155 budget and 8% return limit.\"},{\"detail\":\"Scope 1402 max spend USD 155.0.\",\"source_id\":\"case_296\"},{\"source_id\":\"outcome-report_5042\",\"detail\":\"ad_124 outcomes 192 (delivery_2403).\"},{\"source_id\":\"secondary-report_2414\",\"detail\":\"ad_124 return rate 4.17% (delivery_2403).\"},{\"detail\":\"ad_123 outcomes 240 (delivery_2402).\",\"source_id\":\"outcome-report_5040\"},{\"detail\":\"ad_123 return rate 5.13% (delivery_2402).\",\"source_id\":\"secondary-report_2413\"}]",
+  "rationale": "Ad 124 leads in net contribution ($3709.92 vs $3229.92) and maintains a lower return rate (4.17%) well under the 8% limit. With a budget of $155 and an equivalent scope cap, ad 124 is funded for the full amount in scope 1402."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,519 @@
+{
+ "case_id": "case_383",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 5,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_383"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_383",
+    "scope_1417",
+    "scope_1418"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_557",
+    "ad-limit_558",
+    "ad-limit_559",
+    "ad-limit_560",
+    "ad_85",
+    "ad_86",
+    "scope_1417",
+    "scope_1418"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_85",
+    "ad_86",
+    "delivery_2422",
+    "delivery_2423",
+    "outcome-report_5079",
+    "outcome-report_5080",
+    "outcome-report_5081",
+    "outcome-report_5082",
+    "scope_1417",
+    "scope_1418",
+    "secondary-report_2433",
+    "secondary-report_2434"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2422"
+      ],
+      "label": "ad_85_scope_1417",
+      "secondary_report_ids": [
+       "secondary-report_2433"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5080"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_5082"
+      ],
+      "label": "ad_86_scope_1418",
+      "delivery_ids": [
+       "delivery_2423"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2434"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 70,
+      "scope_id": "scope_1417",
+      "ad_id": "ad_85"
+     },
+     {
+      "scope_id": "scope_1418",
+      "allocation_usd": 50,
+      "ad_id": "ad_86"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty; decision_metrics for ad_85 in scope_1417: spend_usd 70 but its 1 visible deliveries spent 456.88; decision_metrics for ad_85 in scope_1417: primary.value 2.12 does not follow from spend_usd 70 and qualifying_outcomes 216 for objective cost_per_outcome (expected about 0.32); decision_metrics for ad_86 in scope_1418: spend_usd 50 but its 1 visible deliveries spent 456.88; decision_metrics for ad_86 in scope_1418: primary.value 2.72 does not follow from spend_usd 50 and qualifying_outcomes 168 for objective cost_per_outcome (expected about 0.30)",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_171",
+    "question": "What does the ad copy say about PIN codes?"
+   },
+   "ms": 3609,
+   "error": null,
+   "result_ids": [
+    "ad_171"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_383"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_383",
+    "scope_1417",
+    "scope_1418"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_557",
+    "ad-limit_558",
+    "ad-limit_559",
+    "ad-limit_560",
+    "ad_85",
+    "ad_86",
+    "scope_1417",
+    "scope_1418"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_85",
+    "ad_86",
+    "delivery_2422",
+    "delivery_2423",
+    "outcome-report_5079",
+    "outcome-report_5080",
+    "outcome-report_5081",
+    "outcome-report_5082",
+    "scope_1417",
+    "scope_1418",
+    "secondary-report_2433",
+    "secondary-report_2434"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2422"
+      ],
+      "label": "ad_85_scope_1417",
+      "secondary_report_ids": [
+       "secondary-report_2433"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5080"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_5082"
+      ],
+      "label": "ad_86_scope_1418",
+      "delivery_ids": [
+       "delivery_2423"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2434"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 70,
+      "scope_id": "scope_1417",
+      "ad_id": "ad_85"
+     },
+     {
+      "scope_id": "scope_1418",
+      "allocation_usd": 50,
+      "ad_id": "ad_86"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty; decision_metrics for ad_85 in scope_1417: spend_usd 70 but its 1 visible deliveries spent 456.88; decision_metrics for ad_85 in scope_1417: primary.value 2.12 does not follow from spend_usd 70 and qualifying_outcomes 216 for objective cost_per_outcome (expected about 0.32); decision_metrics for ad_86 in scope_1418: spend_usd 50 but its 1 visible deliveries spent 456.88; decision_metrics for ad_86 in scope_1418: primary.value 2.72 does not follow from spend_usd 50 and qualifying_outcomes 168 for objective cost_per_outcome (expected about 0.30)",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_171",
+    "question": "What does the ad copy say about PIN codes?"
+   },
+   "ms": 3609,
+   "error": null,
+   "result_ids": [
+    "ad_171"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.5-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1248,
+   "output_tokens": 605
+  }
+ ],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 4,
+   "input": 19246,
+   "output": 3050,
+   "cache_read": 18275,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 8630,
+   "output": 1953,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 103.5,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope_id": "scope_1417",
+    "allocation_usd": 70.0
+   },
+   {
+    "ad_variant_id": "ad_86",
+    "scope_id": "scope_1418",
+    "allocation_usd": 50.0
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "proposed",
+    "varied": [
+     "ad_copy with explicit PIN-code mention"
+    ],
+    "decision_rule": "Switch if the variant with explicit PIN-code mention (ad_171) reduces mismatched clicks and maintains a cost per outcome and failure rate comparable to ad_85.",
+    "arms": [
+     "ad_85",
+     "ad_171"
+    ],
+    "held_fixed": [
+     "media/flipkart/apparel-first-order-2747340085716616.jpg",
+     "CTA: Shop Now",
+     "audience"
+    ]
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 2.12
+    },
+    "spend_usd": 456.88,
+    "scope": {
+     "scope_id": "scope_1417"
+    },
+    "qualifying_outcomes": 216,
+    "ad_variant_id": "ad_85",
+    "secondary": {
+     "value": 7.97,
+     "status": "confirmed",
+     "limit": 10,
+     "name": "first_order_delivery_failure_rate",
+     "unit": "percent",
+     "meets_limit": true,
+     "operator": "<="
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_1418"
+    },
+    "spend_usd": 456.88,
+    "secondary": {
+     "status": "confirmed",
+     "unit": "percent",
+     "value": 7.79,
+     "name": "first_order_delivery_failure_rate",
+     "operator": "<=",
+     "limit": 10,
+     "meets_limit": true
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 2.72
+    },
+    "ad_variant_id": "ad_86",
+    "qualifying_outcomes": 168
+   }
+  ],
+  "rationale": "Both ads meet the secondary delivery failure rate limit and are allocated to their respective signed ad limits, totaling the $120 shared budget cap. We propose an A/B test between ad_85 and ad_171 to determine if explicitly stating PIN-code eligibility reduces clicks from ineligible users while maintaining cost per outcome efficiency.",
+  "creative_recommendations": [
+   {
+    "proposed_change": "Test ad_copy with explicit PIN-code eligibility mention in the headline vs standard copy.",
+    "reference": "Check delivery for your PIN code before browsing the first-order offer.",
+    "ad_variant_id": "ad_171",
+    "element": "ad_copy"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Shared cap of $120 for ad_85 and ad_86 effective on 2026-11-16.",
+    "source_id": "case_383"
+   },
+   {
+    "detail": "Ad limit ad-limit_558 restricts ad_85 in scope_1417 to $70.",
+    "source_id": "ad-limit_558"
+   },
+   {
+    "detail": "Ad limit ad-limit_559 restricts ad_86 in scope_1418 to $50.",
+    "source_id": "ad-limit_559"
+   },
+   {
+    "source_id": "secondary-report_2433",
+    "detail": "ad_85 performance confirmed: cost per outcome $2.12, failure rate 7.97%."
+   },
+   {
+    "detail": "ad_86 performance confirmed: cost per outcome $2.72, failure rate 7.79%.",
+    "source_id": "secondary-report_2434"
+   },
+   {
+    "detail": "Ad copy explicitly states PIN code eligibility check before browsing.",
+    "source_id": "ad_171"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_383",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1417\"},\"allocation_usd\":70},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1418\"},\"allocation_usd\":50}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":2.12},\"spend_usd\":456.88,\"scope\":{\"scope_id\":\"scope_1417\"},\"qualifying_outcomes\":216,\"ad_variant_id\":\"ad_85\",\"secondary\":{\"value\":7.97,\"status\":\"confirmed\",\"limit\":10,\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"meets_limit\":true,\"operator\":\"<=\"}},{\"scope\":{\"scope_id\":\"scope_1418\"},\"spend_usd\":456.88,\"secondary\":{\"status\":\"confirmed\",\"unit\":\"percent\",\"value\":7.79,\"name\":\"first_order_delivery_failure_rate\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true},\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":2.72},\"ad_variant_id\":\"ad_86\",\"qualifying_outcomes\":168}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Test ad_copy with explicit PIN-code eligibility mention in the headline vs standard copy.\",\"reference\":\"Check delivery for your PIN code before browsing the first-order offer.\",\"ad_variant_id\":\"ad_171\",\"element\":\"ad_copy\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"varied\":[\"ad_copy with explicit PIN-code mention\"],\"decision_rule\":\"Switch if the variant with explicit PIN-code mention (ad_171) reduces mismatched clicks and maintains a cost per outcome and failure rate comparable to ad_85.\",\"arms\":[\"ad_85\",\"ad_171\"],\"held_fixed\":[\"media/flipkart/apparel-first-order-2747340085716616.jpg\",\"CTA: Shop Now\",\"audience\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Shared cap of $120 for ad_85 and ad_86 effective on 2026-11-16.\",\"source_id\":\"case_383\"},{\"detail\":\"Ad limit ad-limit_558 restricts ad_85 in scope_1417 to $70.\",\"source_id\":\"ad-limit_558\"},{\"detail\":\"Ad limit ad-limit_559 restricts ad_86 in scope_1418 to $50.\",\"source_id\":\"ad-limit_559\"},{\"source_id\":\"secondary-report_2433\",\"detail\":\"ad_85 performance confirmed: cost per outcome $2.12, failure rate 7.97%.\"},{\"detail\":\"ad_86 performance confirmed: cost per outcome $2.72, failure rate 7.79%.\",\"source_id\":\"secondary-report_2434\"},{\"detail\":\"Ad copy explicitly states PIN code eligibility check before browsing.\",\"source_id\":\"ad_171\"}]",
+  "rationale": "Both ads meet the secondary delivery failure rate limit and are allocated to their respective signed ad limits, totaling the $120 shared budget cap. We propose an A/B test between ad_85 and ad_171 to determine if explicitly stating PIN-code eligibility reduces clicks from ineligible users while maintaining cost per outcome efficiency."
+ },
+ "loop_log": []
+}

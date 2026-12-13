@@ -1,0 +1,413 @@
+{
+ "case_id": "case_277",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "case_277"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "campaign_briefs/github.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_277",
+    "scope_1206",
+    "scope_1207",
+    "scope_1208"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "delivery_2136",
+    "delivery_2137",
+    "delivery_2138",
+    "delivery_2139",
+    "outcome-report_4485",
+    "outcome-report_4486",
+    "outcome-report_4487",
+    "outcome-report_4488",
+    "outcome-report_4489",
+    "outcome-report_4490",
+    "outcome-report_4491",
+    "outcome-report_4492",
+    "scope_1206",
+    "scope_1207",
+    "scope_1208",
+    "secondary-report_2182",
+    "secondary-report_2183",
+    "secondary-report_2184"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_139_scope_1207",
+      "delivery_ids": [
+       "delivery_2136"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4486"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2182"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_4488"
+      ],
+      "label": "ad_140_scope_1207",
+      "delivery_ids": [
+       "delivery_2137"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2183"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_139",
+      "allocation_usd": 130,
+      "scope_id": "scope_1207"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "case_277"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "campaign_briefs/github.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_277",
+    "scope_1206",
+    "scope_1207",
+    "scope_1208"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "delivery_2136",
+    "delivery_2137",
+    "delivery_2138",
+    "delivery_2139",
+    "outcome-report_4485",
+    "outcome-report_4486",
+    "outcome-report_4487",
+    "outcome-report_4488",
+    "outcome-report_4489",
+    "outcome-report_4490",
+    "outcome-report_4491",
+    "outcome-report_4492",
+    "scope_1206",
+    "scope_1207",
+    "scope_1208",
+    "secondary-report_2182",
+    "secondary-report_2183",
+    "secondary-report_2184"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_139_scope_1207",
+      "delivery_ids": [
+       "delivery_2136"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4486"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2182"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_4488"
+      ],
+      "label": "ad_140_scope_1207",
+      "delivery_ids": [
+       "delivery_2137"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2183"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_139",
+      "allocation_usd": 130,
+      "scope_id": "scope_1207"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 9256,
+   "output": 1926,
+   "cache_read": 4062,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 8193,
+   "output": 617,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 51.2,
+ "plan": {
+  "evidence_refs": [
+   {
+    "detail": "Case 277 defines success as the first verified assigned workflow after install with a failure rate <= 12%.",
+    "source_id": "case_277"
+   },
+   {
+    "source_id": "scope_1207",
+    "detail": "Scope 1207 is eligible in the Northeast with a max spend of $130."
+   },
+   {
+    "detail": "Ad 139 in scope 1207 achieved a cost per outcome of $4.51 and 10.53% verification failure rate.",
+    "source_id": "delivery_2136"
+   },
+   {
+    "source_id": "delivery_2137",
+    "detail": "Ad 140 in scope 1207 achieved a cost per outcome of $6.01 and 9.38% verification failure rate."
+   },
+   {
+    "detail": "Delivery 2139 served as reference extract for review.",
+    "source_id": "delivery_2139"
+   }
+  ],
+  "creative_recommendations": [],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_1207"
+    },
+    "secondary": {
+     "name": "workflow_verification_failure_rate",
+     "limit": 12,
+     "unit": "percent",
+     "operator": "<=",
+     "status": "confirmed",
+     "meets_limit": true,
+     "value": 10.53
+    },
+    "ad_variant_id": "ad_139",
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 4.51
+    }
+   },
+   {
+    "secondary": {
+     "value": 9.38,
+     "meets_limit": true,
+     "unit": "percent",
+     "status": "confirmed",
+     "limit": 12,
+     "operator": "<=",
+     "name": "workflow_verification_failure_rate"
+    },
+    "primary": {
+     "unit": "USD",
+     "value": 6.01,
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_140",
+    "scope": {
+     "scope_id": "scope_1207"
+    }
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_139",
+    "scope_id": "scope_1207",
+    "allocation_usd": 130.0
+   }
+  ],
+  "rationale": "We evaluated eligible scope 1207 for campaign 30. Ad 139 achieved a lower cost per first verified workflow ($4.51) than Ad 140 ($6.01) while comfortably passing the workflow verification failure rate limit of 12% (at 10.53%). We allocated the entire remaining $130 budget to Ad 139 in scope 1207.",
+  "comparisons": []
+ },
+ "row": {
+  "case_id": "case_277",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1207\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_1207\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"limit\":12,\"unit\":\"percent\",\"operator\":\"<=\",\"status\":\"confirmed\",\"meets_limit\":true,\"value\":10.53},\"ad_variant_id\":\"ad_139\",\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":4.51}},{\"secondary\":{\"value\":9.38,\"meets_limit\":true,\"unit\":\"percent\",\"status\":\"confirmed\",\"limit\":12,\"operator\":\"<=\",\"name\":\"workflow_verification_failure_rate\"},\"primary\":{\"unit\":\"USD\",\"value\":6.01,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_1207\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Case 277 defines success as the first verified assigned workflow after install with a failure rate <= 12%.\",\"source_id\":\"case_277\"},{\"source_id\":\"scope_1207\",\"detail\":\"Scope 1207 is eligible in the Northeast with a max spend of $130.\"},{\"detail\":\"Ad 139 in scope 1207 achieved a cost per outcome of $4.51 and 10.53% verification failure rate.\",\"source_id\":\"delivery_2136\"},{\"source_id\":\"delivery_2137\",\"detail\":\"Ad 140 in scope 1207 achieved a cost per outcome of $6.01 and 9.38% verification failure rate.\"},{\"detail\":\"Delivery 2139 served as reference extract for review.\",\"source_id\":\"delivery_2139\"}]",
+  "rationale": "We evaluated eligible scope 1207 for campaign 30. Ad 139 achieved a lower cost per first verified workflow ($4.51) than Ad 140 ($6.01) while comfortably passing the workflow verification failure rate limit of 12% (at 10.53%). We allocated the entire remaining $130 budget to Ad 139 in scope 1207."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,506 @@
+{
+ "case_id": "case_107",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 4,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "case_107"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "campaign_briefs/samsung.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_107",
+    "scope_160",
+    "scope_161"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 2,
+   "error": null,
+   "result_ids": [
+    "ad_156",
+    "ad_41",
+    "ad_42",
+    "delivery_573",
+    "delivery_574",
+    "delivery_575",
+    "delivery_576",
+    "outcome-report_1201",
+    "outcome-report_1202",
+    "outcome-report_1203",
+    "outcome-report_1204",
+    "outcome-report_1205",
+    "outcome-report_1206",
+    "outcome-report_1207",
+    "outcome-report_1208",
+    "scope_160",
+    "scope_161",
+    "secondary-report_664",
+    "secondary-report_665",
+    "secondary-report_666",
+    "secondary-report_667"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_107",
+    "arm_01",
+    "arm_02",
+    "delivery_573",
+    "delivery_574",
+    "delivery_575"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "arm_01",
+      "secondary_report_ids": [
+       "secondary-report_664"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1202"
+      ],
+      "delivery_ids": [
+       "delivery_573"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_574",
+       "delivery_575"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1204",
+       "outcome-report_1206"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_665",
+       "secondary-report_666"
+      ],
+      "label": "arm_02"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_160",
+      "ad_id": "ad_156",
+      "allocation_usd": 160
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "case_107"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "campaign_briefs/samsung.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_107",
+    "scope_160",
+    "scope_161"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 2,
+   "error": null,
+   "result_ids": [
+    "ad_156",
+    "ad_41",
+    "ad_42",
+    "delivery_573",
+    "delivery_574",
+    "delivery_575",
+    "delivery_576",
+    "outcome-report_1201",
+    "outcome-report_1202",
+    "outcome-report_1203",
+    "outcome-report_1204",
+    "outcome-report_1205",
+    "outcome-report_1206",
+    "outcome-report_1207",
+    "outcome-report_1208",
+    "scope_160",
+    "scope_161",
+    "secondary-report_664",
+    "secondary-report_665",
+    "secondary-report_666",
+    "secondary-report_667"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_107",
+    "arm_01",
+    "arm_02",
+    "delivery_573",
+    "delivery_574",
+    "delivery_575"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "arm_01",
+      "secondary_report_ids": [
+       "secondary-report_664"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1202"
+      ],
+      "delivery_ids": [
+       "delivery_573"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_574",
+       "delivery_575"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1204",
+       "outcome-report_1206"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_665",
+       "secondary-report_666"
+      ],
+      "label": "arm_02"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_160",
+      "ad_id": "ad_156",
+      "allocation_usd": 160
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 3,
+   "input": 17114,
+   "output": 5482,
+   "cache_read": 4066,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 6735,
+   "output": 1614,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 454.4,
+ "plan": {
+  "rationale": "Arm 02 (ad_156) is the winner, providing a much lower cost per retained order ($3.47 vs $7.28) while maintaining a return rate well below the 10% limit. The efficiency gain is attributed to the added group chat caption, which should be carried forward. No rerun is required as the experiment audit confirms unique subject assignment and reliable event exports.",
+  "evidence_refs": [
+   {
+    "source_id": "ab-test_107",
+    "detail": "Comparison of Arm 01 (ad_41) and Arm 02 (ad_156) showed Arm 02 is more efficient."
+   },
+   {
+    "detail": "Arm 01 achieved 80 retained orders.",
+    "source_id": "outcome-report_1202"
+   },
+   {
+    "source_id": "outcome-report_1204",
+    "detail": "Arm 02 delivery 574 achieved 40 retained orders."
+   },
+   {
+    "source_id": "outcome-report_1206",
+    "detail": "Arm 02 delivery 575 achieved 128 retained orders."
+   },
+   {
+    "detail": "Arm 01 return rate was 8.7%.",
+    "source_id": "secondary-report_664"
+   },
+   {
+    "detail": "Arm 02 delivery 574 return rate component.",
+    "source_id": "secondary-report_665"
+   },
+   {
+    "detail": "Arm 02 delivery 575 return rate component.",
+    "source_id": "secondary-report_666"
+   },
+   {
+    "detail": "Eligible California scope with $160 cap.",
+    "source_id": "scope_160"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_156",
+    "scope": {
+     "scope_id": "scope_160"
+    },
+    "secondary": {
+     "unit": "percent",
+     "meets_limit": true,
+     "status": "confirmed",
+     "name": "eligible_fold8_return_rate",
+     "value": 8.55,
+     "operator": "<=",
+     "limit": 10
+    },
+    "primary": {
+     "value": 3.47,
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD"
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_160"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "operator": "<=",
+     "unit": "percent",
+     "value": 8.7,
+     "name": "eligible_fold8_return_rate",
+     "limit": 10,
+     "meets_limit": true
+    },
+    "ad_variant_id": "ad_41",
+    "primary": {
+     "value": 7.28,
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD"
+    }
+   }
+  ],
+  "comparisons": [
+   {
+    "held_fixed": [
+     "design controls",
+     "offer",
+     "CTA",
+     "media",
+     "body copy",
+     "market",
+     "channel",
+     "delivery dates"
+    ],
+    "status": "analyzed",
+    "varied": [
+     "caption addition"
+    ],
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "finding": "Arm 01 (ad_41) had a cost per retained order of $7.28 and an 8.7% return rate.",
+    "comparison_id": "ab-test_107",
+    "arm_id": "arm_01"
+   },
+   {
+    "comparison_id": "ab-test_107",
+    "arm_id": "arm_02",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "held_fixed": [
+     "design controls",
+     "offer",
+     "CTA",
+     "media",
+     "body copy",
+     "market",
+     "channel",
+     "delivery dates"
+    ],
+    "finding": "Arm 02 (ad_156) had a cost per retained order of $3.47 and an 8.55% return rate.",
+    "varied": [
+     "caption addition"
+    ],
+    "status": "analyzed"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_156",
+    "scope_id": "scope_160",
+    "allocation_usd": 160.0
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "reference": "Arm 02 treatment",
+    "ad_variant_id": "ad_156",
+    "element": "caption",
+    "proposed_change": "Keep the added caption 'See what happens to your group chats when you switch to the Fold8.' as it drove the efficiency gain."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_107",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_156\",\"scope\":{\"scope_id\":\"scope_160\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_156\",\"scope\":{\"scope_id\":\"scope_160\"},\"secondary\":{\"unit\":\"percent\",\"meets_limit\":true,\"status\":\"confirmed\",\"name\":\"eligible_fold8_return_rate\",\"value\":8.55,\"operator\":\"<=\",\"limit\":10},\"primary\":{\"value\":3.47,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\"}},{\"scope\":{\"scope_id\":\"scope_160\"},\"secondary\":{\"status\":\"confirmed\",\"operator\":\"<=\",\"unit\":\"percent\",\"value\":8.7,\"name\":\"eligible_fold8_return_rate\",\"limit\":10,\"meets_limit\":true},\"ad_variant_id\":\"ad_41\",\"primary\":{\"value\":7.28,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\"}}]",
+  "creative_recommendations_json": "[{\"reference\":\"Arm 02 treatment\",\"ad_variant_id\":\"ad_156\",\"element\":\"caption\",\"proposed_change\":\"Keep the added caption 'See what happens to your group chats when you switch to the Fold8.' as it drove the efficiency gain.\"}]",
+  "comparisons_json": "[{\"held_fixed\":[\"design controls\",\"offer\",\"CTA\",\"media\",\"body copy\",\"market\",\"channel\",\"delivery dates\"],\"status\":\"analyzed\",\"varied\":[\"caption addition\"],\"arms\":[\"arm_01\",\"arm_02\"],\"finding\":\"Arm 01 (ad_41) had a cost per retained order of $7.28 and an 8.7% return rate.\",\"comparison_id\":\"ab-test_107\",\"arm_id\":\"arm_01\"},{\"comparison_id\":\"ab-test_107\",\"arm_id\":\"arm_02\",\"arms\":[\"arm_01\",\"arm_02\"],\"held_fixed\":[\"design controls\",\"offer\",\"CTA\",\"media\",\"body copy\",\"market\",\"channel\",\"delivery dates\"],\"finding\":\"Arm 02 (ad_156) had a cost per retained order of $3.47 and an 8.55% return rate.\",\"varied\":[\"caption addition\"],\"status\":\"analyzed\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"ab-test_107\",\"detail\":\"Comparison of Arm 01 (ad_41) and Arm 02 (ad_156) showed Arm 02 is more efficient.\"},{\"detail\":\"Arm 01 achieved 80 retained orders.\",\"source_id\":\"outcome-report_1202\"},{\"source_id\":\"outcome-report_1204\",\"detail\":\"Arm 02 delivery 574 achieved 40 retained orders.\"},{\"source_id\":\"outcome-report_1206\",\"detail\":\"Arm 02 delivery 575 achieved 128 retained orders.\"},{\"detail\":\"Arm 01 return rate was 8.7%.\",\"source_id\":\"secondary-report_664\"},{\"detail\":\"Arm 02 delivery 574 return rate component.\",\"source_id\":\"secondary-report_665\"},{\"detail\":\"Arm 02 delivery 575 return rate component.\",\"source_id\":\"secondary-report_666\"},{\"detail\":\"Eligible California scope with $160 cap.\",\"source_id\":\"scope_160\"}]",
+  "rationale": "Arm 02 (ad_156) is the winner, providing a much lower cost per retained order ($3.47 vs $7.28) while maintaining a return rate well below the 10% limit. The efficiency gain is attributed to the added group chat caption, which should be carried forward. No rerun is required as the experiment audit confirms unique subject assignment and reliable event exports."
+ },
+ "loop_log": [
+  {
+   "turn": 3,
+   "stop": "no_tool_call"
+  }
+ ]
+}

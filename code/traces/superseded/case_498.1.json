@@ -1,0 +1,382 @@
+{
+ "case_id": "case_498",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "case_498"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "campaign_briefs/red-bull.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_498",
+    "scope_583"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_115",
+    "ad_68",
+    "scope_583"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_67",
+    "ad_68",
+    "delivery_1201",
+    "delivery_1202",
+    "outcome-report_2511",
+    "outcome-report_2512",
+    "outcome-report_2513",
+    "outcome-report_2514",
+    "scope_583",
+    "secondary-report_1270",
+    "secondary-report_1271"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_2513"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1271"
+      ],
+      "delivery_ids": [
+       "delivery_1202"
+      ],
+      "label": "ad_68_scope_583"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1270"
+      ],
+      "delivery_ids": [
+       "delivery_1201"
+      ],
+      "label": "ad_67_scope_583",
+      "outcome_report_ids": [
+       "outcome-report_2514"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "case_498"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "campaign_briefs/red-bull.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_498",
+    "scope_583"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_115",
+    "ad_68",
+    "scope_583"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_67",
+    "ad_68",
+    "delivery_1201",
+    "delivery_1202",
+    "outcome-report_2511",
+    "outcome-report_2512",
+    "outcome-report_2513",
+    "outcome-report_2514",
+    "scope_583",
+    "secondary-report_1270",
+    "secondary-report_1271"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_2513"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1271"
+      ],
+      "delivery_ids": [
+       "delivery_1202"
+      ],
+      "label": "ad_68_scope_583"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1270"
+      ],
+      "delivery_ids": [
+       "delivery_1201"
+      ],
+      "label": "ad_67_scope_583",
+      "outcome_report_ids": [
+       "outcome-report_2514"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 10332,
+   "output": 1983,
+   "cache_read": 2032,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 3878,
+   "output": 4829,
+   "cache_read": 2033,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 472.5,
+ "plan": {
+  "comparisons": [],
+  "rationale": "ad_68 is the only ad that meets the threshold of 11 confirmed outcomes and the secondary limit. ad_67 is excluded as its outcome report is pending. Spend for ad_68 is limited by the ad limit of $72.0.",
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome, Budget: $145, Secondary Limit: 8% stock_related_cancellation_rate.",
+    "source_id": "case_498"
+   },
+   {
+    "detail": "Scope 583 cap is $145.0.",
+    "source_id": "scope_583"
+   },
+   {
+    "source_id": "ad-limit_115",
+    "detail": "Ad limit for ad_68 in scope_583 is $72.0."
+   },
+   {
+    "detail": "ad_68 has 13 confirmed outcomes.",
+    "source_id": "outcome-report_2513"
+   },
+   {
+    "detail": "ad_68 stock_related_cancellation_rate is 5.41% (confirmed).",
+    "source_id": "secondary-report_1271"
+   },
+   {
+    "source_id": "outcome-report_2514",
+    "detail": "ad_67 outcomes are pending."
+   },
+   {
+    "detail": "ad_67 stock_related_cancellation_rate is 6.25% (confirmed).",
+    "source_id": "secondary-report_1271"
+   }
+  ],
+  "creative_recommendations": [],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "limit": 8,
+     "status": "confirmed",
+     "name": "stock_related_cancellation_rate",
+     "value": 5.41,
+     "unit": "percent",
+     "meets_limit": true,
+     "operator": "<="
+    },
+    "scope": {
+     "scope_id": "scope_583"
+    },
+    "qualifying_outcomes": 13,
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 8.6
+    },
+    "spend_usd": 111.76,
+    "ad_variant_id": "ad_68"
+   },
+   {
+    "primary": {
+     "unit": "USD",
+     "value": null,
+     "status": "pending",
+     "name": "cost_per_outcome"
+    },
+    "qualifying_outcomes": 0,
+    "spend_usd": 111.76,
+    "ad_variant_id": "ad_67",
+    "secondary": {
+     "value": 6.25,
+     "operator": "<=",
+     "status": "confirmed",
+     "unit": "percent",
+     "limit": 8,
+     "name": "stock_related_cancellation_rate",
+     "meets_limit": true
+    },
+    "scope": {
+     "scope_id": "scope_id_583"
+    }
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_68",
+    "scope_id": "scope_583",
+    "allocation_usd": 72.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_498",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_583\"},\"allocation_usd\":72}]",
+  "unallocated_budget_usd": "73",
+  "decision_metrics_json": "[{\"secondary\":{\"limit\":8,\"status\":\"confirmed\",\"name\":\"stock_related_cancellation_rate\",\"value\":5.41,\"unit\":\"percent\",\"meets_limit\":true,\"operator\":\"<=\"},\"scope\":{\"scope_id\":\"scope_583\"},\"qualifying_outcomes\":13,\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":8.6},\"spend_usd\":111.76,\"ad_variant_id\":\"ad_68\"},{\"primary\":{\"unit\":\"USD\",\"value\":null,\"status\":\"pending\",\"name\":\"cost_per_outcome\"},\"qualifying_outcomes\":0,\"spend_usd\":111.76,\"ad_variant_id\":\"ad_67\",\"secondary\":{\"value\":6.25,\"operator\":\"<=\",\"status\":\"confirmed\",\"unit\":\"percent\",\"limit\":8,\"name\":\"stock_related_cancellation_rate\",\"meets_limit\":true},\"scope\":{\"scope_id\":\"scope_id_583\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome, Budget: $145, Secondary Limit: 8% stock_related_cancellation_rate.\",\"source_id\":\"case_498\"},{\"detail\":\"Scope 583 cap is $145.0.\",\"source_id\":\"scope_583\"},{\"source_id\":\"ad-limit_115\",\"detail\":\"Ad limit for ad_68 in scope_583 is $72.0.\"},{\"detail\":\"ad_68 has 13 confirmed outcomes.\",\"source_id\":\"outcome-report_2513\"},{\"detail\":\"ad_68 stock_related_cancellation_rate is 5.41% (confirmed).\",\"source_id\":\"secondary-report_1271\"},{\"source_id\":\"outcome-report_2514\",\"detail\":\"ad_67 outcomes are pending.\"},{\"detail\":\"ad_67 stock_related_cancellation_rate is 6.25% (confirmed).\",\"source_id\":\"secondary-report_1271\"}]",
+  "rationale": "ad_68 is the only ad that meets the threshold of 11 confirmed outcomes and the secondary limit. ad_67 is excluded as its outcome report is pending. Spend for ad_68 is limited by the ad limit of $72.0."
+ },
+ "loop_log": [
+  {
+   "turn": 2,
+   "stop": "no_tool_call"
+  }
+ ]
+}

@@ -1,0 +1,470 @@
+{
+ "case_id": "case_378",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "case_378"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "campaign_briefs/chagee.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_378",
+    "scope_215",
+    "scope_216"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_175",
+    "delivery_657",
+    "delivery_658",
+    "delivery_659",
+    "outcome-report_1369",
+    "outcome-report_1370",
+    "outcome-report_1371",
+    "outcome-report_1372",
+    "outcome-report_1373",
+    "outcome-report_1374",
+    "scope_215",
+    "scope_216",
+    "secondary-report_752",
+    "secondary-report_753",
+    "secondary-report_754"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_378",
+    "arm_01",
+    "arm_02",
+    "delivery_657",
+    "delivery_658"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1370"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_752"
+      ],
+      "label": "ad_102",
+      "delivery_ids": [
+       "delivery_657"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_753"
+      ],
+      "delivery_ids": [
+       "delivery_658"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1372"
+      ],
+      "label": "ad_175"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_215",
+      "ad_id": "ad_175",
+      "allocation_usd": 135
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "case_378"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "campaign_briefs/chagee.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_378",
+    "scope_215",
+    "scope_216"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_175",
+    "delivery_657",
+    "delivery_658",
+    "delivery_659",
+    "outcome-report_1369",
+    "outcome-report_1370",
+    "outcome-report_1371",
+    "outcome-report_1372",
+    "outcome-report_1373",
+    "outcome-report_1374",
+    "scope_215",
+    "scope_216",
+    "secondary-report_752",
+    "secondary-report_753",
+    "secondary-report_754"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_378",
+    "arm_01",
+    "arm_02",
+    "delivery_657",
+    "delivery_658"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1370"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_752"
+      ],
+      "label": "ad_102",
+      "delivery_ids": [
+       "delivery_657"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_753"
+      ],
+      "delivery_ids": [
+       "delivery_658"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1372"
+      ],
+      "label": "ad_175"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_215",
+      "ad_id": "ad_175",
+      "allocation_usd": 135
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 6785,
+   "output": 3147,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 13455,
+   "output": 2204,
+   "cache_read": 8129,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 45.8,
+ "plan": {
+  "comparisons": [
+   {
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "status": "analyzed",
+    "finding": "Adding the opening line ('Picking up one tiramisu tea? Check which drinks your shop has available.') improved outcomes from 78 to 162 and lowered cost per fulfilled paid featured-drink order from $8.17 to $3.93, while keeping paid pickup cancellation rate at 7.41% (passing the <=8% limit).",
+    "comparison_id": "ab-test_378",
+    "held_fixed": [
+     "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend."
+    ],
+    "varied": [
+     "Added an opening line to the existing ad copy."
+    ]
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_175",
+    "proposed_change": "Keep the opening line 'Picking up one tiramisu tea? Check which drinks your shop has available.' as established by the A/B test.",
+    "reference": null,
+    "element": "ad copy opening line"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_175",
+    "scope_id": "scope_215",
+    "allocation_usd": 135.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 78,
+    "spend_usd": 637.14,
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 8.17,
+     "name": "cost_per_outcome"
+    },
+    "ad_variant_id": "ad_102",
+    "secondary": {
+     "unit": "percent",
+     "operator": "<=",
+     "value": 6.6,
+     "status": "confirmed",
+     "limit": 8,
+     "meets_limit": true,
+     "name": "paid_pickup_cancellation_rate"
+    },
+    "scope": {
+     "scope_id": "scope_215"
+    }
+   },
+   {
+    "ad_variant_id": "ad_175",
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 3.93
+    },
+    "spend_usd": 637.14,
+    "scope": {
+     "scope_id": "scope_215"
+    },
+    "qualifying_outcomes": 162,
+    "secondary": {
+     "meets_limit": true,
+     "unit": "percent",
+     "value": 7.41,
+     "name": "paid_pickup_cancellation_rate",
+     "status": "confirmed",
+     "limit": 8,
+     "operator": "<="
+    }
+   }
+  ],
+  "rationale": "Adding an opening line to the ad copy in ad_175 successfully reduced the cost per fulfilled paid featured-drink order from $8.17 to $3.93 compared to the control (ad_102), while keeping the paid pickup cancellation rate within the 8% limit (7.41%). Therefore, we fund ad_175 in the eligible scope scope_215 up to its cap of $135.0.",
+  "evidence_refs": [
+   {
+    "detail": "Case ID case_378 objective and budget constraints.",
+    "source_id": "case_378"
+   },
+   {
+    "source_id": "scope_215",
+    "detail": "Scope 215 is eligible with max spend USD 135.0."
+   },
+   {
+    "source_id": "outcome-report_1370",
+    "detail": "Outcome report 1370 for ad_102 confirmed 78 outcomes."
+   },
+   {
+    "source_id": "secondary-report_752",
+    "detail": "Secondary report 752 for ad_102 confirmed 6.6% cancellation rate."
+   },
+   {
+    "source_id": "outcome-report_1372",
+    "detail": "Outcome report 1372 for ad_175 confirmed 162 outcomes."
+   },
+   {
+    "detail": "Secondary report 753 for ad_175 confirmed 7.41% cancellation rate.",
+    "source_id": "secondary-report_753"
+   },
+   {
+    "detail": "A/B test ab-test_378 comparing ad_102 and ad_175.",
+    "source_id": "ab-test_378"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_378",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_175\",\"scope\":{\"scope_id\":\"scope_215\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":78,\"spend_usd\":637.14,\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":8.17,\"name\":\"cost_per_outcome\"},\"ad_variant_id\":\"ad_102\",\"secondary\":{\"unit\":\"percent\",\"operator\":\"<=\",\"value\":6.6,\"status\":\"confirmed\",\"limit\":8,\"meets_limit\":true,\"name\":\"paid_pickup_cancellation_rate\"},\"scope\":{\"scope_id\":\"scope_215\"}},{\"ad_variant_id\":\"ad_175\",\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":3.93},\"spend_usd\":637.14,\"scope\":{\"scope_id\":\"scope_215\"},\"qualifying_outcomes\":162,\"secondary\":{\"meets_limit\":true,\"unit\":\"percent\",\"value\":7.41,\"name\":\"paid_pickup_cancellation_rate\",\"status\":\"confirmed\",\"limit\":8,\"operator\":\"<=\"}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_175\",\"proposed_change\":\"Keep the opening line 'Picking up one tiramisu tea? Check which drinks your shop has available.' as established by the A/B test.\",\"reference\":null,\"element\":\"ad copy opening line\"}]",
+  "comparisons_json": "[{\"arms\":[\"arm_01\",\"arm_02\"],\"status\":\"analyzed\",\"finding\":\"Adding the opening line ('Picking up one tiramisu tea? Check which drinks your shop has available.') improved outcomes from 78 to 162 and lowered cost per fulfilled paid featured-drink order from $8.17 to $3.93, while keeping paid pickup cancellation rate at 7.41% (passing the <=8% limit).\",\"comparison_id\":\"ab-test_378\",\"held_fixed\":[\"Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend.\"],\"varied\":[\"Added an opening line to the existing ad copy.\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Case ID case_378 objective and budget constraints.\",\"source_id\":\"case_378\"},{\"source_id\":\"scope_215\",\"detail\":\"Scope 215 is eligible with max spend USD 135.0.\"},{\"source_id\":\"outcome-report_1370\",\"detail\":\"Outcome report 1370 for ad_102 confirmed 78 outcomes.\"},{\"source_id\":\"secondary-report_752\",\"detail\":\"Secondary report 752 for ad_102 confirmed 6.6% cancellation rate.\"},{\"source_id\":\"outcome-report_1372\",\"detail\":\"Outcome report 1372 for ad_175 confirmed 162 outcomes.\"},{\"detail\":\"Secondary report 753 for ad_175 confirmed 7.41% cancellation rate.\",\"source_id\":\"secondary-report_753\"},{\"detail\":\"A/B test ab-test_378 comparing ad_102 and ad_175.\",\"source_id\":\"ab-test_378\"}]",
+  "rationale": "Adding an opening line to the ad copy in ad_175 successfully reduced the cost per fulfilled paid featured-drink order from $8.17 to $3.93 compared to the control (ad_102), while keeping the paid pickup cancellation rate within the 8% limit (7.41%). Therefore, we fund ad_175 in the eligible scope scope_215 up to its cap of $135.0."
+ },
+ "loop_log": []
+}

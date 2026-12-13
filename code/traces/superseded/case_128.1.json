@@ -1,0 +1,451 @@
+{
+ "case_id": "case_128",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "case_128"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "campaign_briefs/target.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_128",
+    "scope_133",
+    "scope_134"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_09",
+    "ad_11",
+    "ad_145",
+    "delivery_532",
+    "delivery_533",
+    "delivery_534",
+    "outcome-report_1119",
+    "outcome-report_1120",
+    "outcome-report_1121",
+    "outcome-report_1122",
+    "outcome-report_1123",
+    "outcome-report_1124",
+    "scope_133",
+    "scope_134",
+    "secondary-report_621",
+    "secondary-report_622",
+    "secondary-report_624"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_128",
+    "arm_01",
+    "arm_02",
+    "delivery_532",
+    "delivery_533"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1120"
+      ],
+      "label": "ad_09",
+      "delivery_ids": [
+       "delivery_532"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_621"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_533"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1122"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_622"
+      ],
+      "label": "ad_145"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_09",
+      "scope_id": "scope_133",
+      "allocation_usd": 125
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "case_128"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "campaign_briefs/target.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_128",
+    "scope_133",
+    "scope_134"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_09",
+    "ad_11",
+    "ad_145",
+    "delivery_532",
+    "delivery_533",
+    "delivery_534",
+    "outcome-report_1119",
+    "outcome-report_1120",
+    "outcome-report_1121",
+    "outcome-report_1122",
+    "outcome-report_1123",
+    "outcome-report_1124",
+    "scope_133",
+    "scope_134",
+    "secondary-report_621",
+    "secondary-report_622",
+    "secondary-report_624"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_128",
+    "arm_01",
+    "arm_02",
+    "delivery_532",
+    "delivery_533"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1120"
+      ],
+      "label": "ad_09",
+      "delivery_ids": [
+       "delivery_532"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_621"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_533"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1122"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_622"
+      ],
+      "label": "ad_145"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_09",
+      "scope_id": "scope_133",
+      "allocation_usd": 125
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 6031,
+   "output": 5494,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 11789,
+   "output": 821,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 63.1,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope_id": "scope_133",
+    "allocation_usd": 125.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Case 128 context including objective max_confirmed_outcomes and as_of cutoff 2026-12-19.",
+    "source_id": "case_128"
+   },
+   {
+    "detail": "Eligible scope for Twin Cities with max spend cap $125.0.",
+    "source_id": "scope_133"
+   },
+   {
+    "source_id": "outcome-report_1120",
+    "detail": "Ad 09 outcome report showing 91 confirmed net fulfilled units."
+   },
+   {
+    "source_id": "secondary-report_621",
+    "detail": "Ad 09 secondary report showing confirmed late gift fulfillment rate of 5.49%."
+   },
+   {
+    "detail": "Ad 145 outcome report showing 154 confirmed net fulfilled units.",
+    "source_id": "outcome-report_1122"
+   },
+   {
+    "source_id": "secondary-report_622",
+    "detail": "Ad 145 secondary report showing pending late gift fulfillment rate status."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_133"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "meets_limit": true,
+     "operator": "<=",
+     "status": "confirmed",
+     "limit": 6,
+     "value": 5.49,
+     "unit": "percent"
+    },
+    "primary": {
+     "unit": "count",
+     "status": "confirmed",
+     "value": 91,
+     "name": "max_confirmed_outcomes"
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_133"
+    },
+    "primary": {
+     "unit": "count",
+     "name": "max_confirmed_outcomes",
+     "value": 154,
+     "status": "confirmed"
+    },
+    "secondary": {
+     "meets_limit": null,
+     "name": "late_gift_fulfillment_rate",
+     "status": "pending",
+     "operator": "<=",
+     "limit": 6,
+     "value": null,
+     "unit": "percent"
+    },
+    "ad_variant_id": "ad_145"
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "proposed_change": "Apply the proposed creative edit (adding holiday pickup availability) once the pending secondary metric settles and meets the limit.",
+    "reference": "ad_145 ad_copy",
+    "ad_variant_id": "ad_145",
+    "element": "ad copy opening line"
+   }
+  ],
+  "comparisons": [
+   {
+    "varied": [
+     "added an opening line to the existing ad copy regarding holiday pickup availability"
+    ],
+    "comparison_id": "ab-test_128",
+    "arms": [
+     "Arm A (ad_09)",
+     "Arm B (ad_145)"
+    ],
+    "status": "analyzed",
+    "finding": "Arm B (ad_145) generated 154 net fulfilled units compared to 91 for Arm A (ad_09), but its late gift fulfillment rate is still pending settlement until December 23, 2026.",
+    "held_fixed": [
+     "audience eligibility",
+     "platform and placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label",
+     "total arm spend"
+    ]
+   }
+  ],
+  "rationale": "The team cannot apply the proposed creative edit (ad_145) in Twin Cities before the decision deadline because its secondary late gift fulfillment rate is pending settlement until December 23, 2026. Therefore, the budget is allocated to the confirmed variant ad_09, which meets the fulfillment rate limit and maximizes confirmed outcomes under the scope cap."
+ },
+ "row": {
+  "case_id": "case_128",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_133\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_133\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"meets_limit\":true,\"operator\":\"<=\",\"status\":\"confirmed\",\"limit\":6,\"value\":5.49,\"unit\":\"percent\"},\"primary\":{\"unit\":\"count\",\"status\":\"confirmed\",\"value\":91,\"name\":\"max_confirmed_outcomes\"}},{\"scope\":{\"scope_id\":\"scope_133\"},\"primary\":{\"unit\":\"count\",\"name\":\"max_confirmed_outcomes\",\"value\":154,\"status\":\"confirmed\"},\"secondary\":{\"meets_limit\":null,\"name\":\"late_gift_fulfillment_rate\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":6,\"value\":null,\"unit\":\"percent\"},\"ad_variant_id\":\"ad_145\"}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Apply the proposed creative edit (adding holiday pickup availability) once the pending secondary metric settles and meets the limit.\",\"reference\":\"ad_145 ad_copy\",\"ad_variant_id\":\"ad_145\",\"element\":\"ad copy opening line\"}]",
+  "comparisons_json": "[{\"varied\":[\"added an opening line to the existing ad copy regarding holiday pickup availability\"],\"comparison_id\":\"ab-test_128\",\"arms\":[\"Arm A (ad_09)\",\"Arm B (ad_145)\"],\"status\":\"analyzed\",\"finding\":\"Arm B (ad_145) generated 154 net fulfilled units compared to 91 for Arm A (ad_09), but its late gift fulfillment rate is still pending settlement until December 23, 2026.\",\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Case 128 context including objective max_confirmed_outcomes and as_of cutoff 2026-12-19.\",\"source_id\":\"case_128\"},{\"detail\":\"Eligible scope for Twin Cities with max spend cap $125.0.\",\"source_id\":\"scope_133\"},{\"source_id\":\"outcome-report_1120\",\"detail\":\"Ad 09 outcome report showing 91 confirmed net fulfilled units.\"},{\"source_id\":\"secondary-report_621\",\"detail\":\"Ad 09 secondary report showing confirmed late gift fulfillment rate of 5.49%.\"},{\"detail\":\"Ad 145 outcome report showing 154 confirmed net fulfilled units.\",\"source_id\":\"outcome-report_1122\"},{\"source_id\":\"secondary-report_622\",\"detail\":\"Ad 145 secondary report showing pending late gift fulfillment rate status.\"}]",
+  "rationale": "The team cannot apply the proposed creative edit (ad_145) in Twin Cities before the decision deadline because its secondary late gift fulfillment rate is pending settlement until December 23, 2026. Therefore, the budget is allocated to the confirmed variant ad_09, which meets the fulfillment rate limit and maximizes confirmed outcomes under the scope cap."
+ },
+ "loop_log": []
+}

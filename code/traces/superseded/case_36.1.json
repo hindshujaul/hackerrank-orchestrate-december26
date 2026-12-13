@@ -1,0 +1,418 @@
+{
+ "case_id": "case_36",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 4,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "case_36"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 46,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "campaign_briefs/target.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_36",
+    "scope_1379"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 3,
+   "error": null,
+   "result_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 3,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 9,
+   "error": null,
+   "result_ids": [
+    "ad_09",
+    "ad_11",
+    "delivery_2372",
+    "delivery_2373",
+    "outcome-report_4979",
+    "outcome-report_4980",
+    "outcome-report_4981",
+    "outcome-report_4982",
+    "scope_1379",
+    "secondary-report_2383",
+    "secondary-report_2384"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 31,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_09",
+      "delivery_ids": [
+       "delivery_2372"
+      ],
+      "value_per_outcome_usd": 22,
+      "outcome_report_ids": [
+       "outcome-report_4980"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2383"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_4982"
+      ],
+      "label": "ad_11",
+      "delivery_ids": [
+       "delivery_2373"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2384"
+      ],
+      "value_per_outcome_usd": 25
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_09",
+      "allocation_usd": 125,
+      "scope_id": "scope_1379"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "case_36"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 46,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "campaign_briefs/target.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_36",
+    "scope_1379"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 3,
+   "error": null,
+   "result_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 3,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 9,
+   "error": null,
+   "result_ids": [
+    "ad_09",
+    "ad_11",
+    "delivery_2372",
+    "delivery_2373",
+    "outcome-report_4979",
+    "outcome-report_4980",
+    "outcome-report_4981",
+    "outcome-report_4982",
+    "scope_1379",
+    "secondary-report_2383",
+    "secondary-report_2384"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 31,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_09",
+      "delivery_ids": [
+       "delivery_2372"
+      ],
+      "value_per_outcome_usd": 22,
+      "outcome_report_ids": [
+       "outcome-report_4980"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2383"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_4982"
+      ],
+      "label": "ad_11",
+      "delivery_ids": [
+       "delivery_2373"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2384"
+      ],
+      "value_per_outcome_usd": 25
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_09",
+      "allocation_usd": 125,
+      "scope_id": "scope_1379"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 3,
+   "input": 9967,
+   "output": 11193,
+   "cache_read": 8118,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 5877,
+   "output": 1542,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 823.7,
+ "plan": {
+  "creative_recommendations": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope_id": "scope_1379",
+    "allocation_usd": 125.0
+   }
+  ],
+  "rationale": "To maximize contribution within the $125 budget, ad_09 is selected because it offers a higher expected contribution per dollar spent ($4.59 vs $4.17), calculated by dividing the unit contribution by the cost per outcome. Both ads pass the late gift fulfillment rate limit of 6.0%.",
+  "comparisons": [],
+  "decision_metrics": [
+   {
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "net_value",
+     "value": 4819.36
+    },
+    "scope": {
+     "scope_id": "scope_1379"
+    },
+    "ad_variant_id": "ad_09",
+    "secondary": {
+     "limit": 6,
+     "value": 3.61,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "meets_limit": true,
+     "name": "late_gift_fulfillment_rate"
+    }
+   },
+   {
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "net_value",
+     "value": 4259.36
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 3.85,
+     "limit": 6,
+     "meets_limit": true,
+     "status": "confirmed",
+     "unit": "percent",
+     "operator": "<="
+    },
+    "scope": {
+     "scope_id": "scope_1379"
+    },
+    "ad_variant_id": "ad_11"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Request to maximize contribution from retained eligible units ($22/unit for ad_09, $25/unit for ad_11).",
+    "source_id": "case_36"
+   },
+   {
+    "source_id": "scope_1379",
+    "detail": "Scope cap is $125.0."
+   },
+   {
+    "source_id": "outcome-report_4980",
+    "detail": "ad_09 net value $4819.36 and 280 outcomes."
+   },
+   {
+    "detail": "ad_09 late gift fulfillment rate 3.61%.",
+    "source_id": "secondary-report_2383"
+   },
+   {
+    "source_id": "outcome-report_4982",
+    "detail": "ad_11 net value $4259.36 and 224 outcomes."
+   },
+   {
+    "source_id": "secondary-report_2384",
+    "detail": "ad_11 late gift fulfillment rate 3.85%."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_36",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1379\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"net_value\",\"value\":4819.36},\"scope\":{\"scope_id\":\"scope_1379\"},\"ad_variant_id\":\"ad_09\",\"secondary\":{\"limit\":6,\"value\":3.61,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"meets_limit\":true,\"name\":\"late_gift_fulfillment_rate\"}},{\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"net_value\",\"value\":4259.36},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.85,\"limit\":6,\"meets_limit\":true,\"status\":\"confirmed\",\"unit\":\"percent\",\"operator\":\"<=\"},\"scope\":{\"scope_id\":\"scope_1379\"},\"ad_variant_id\":\"ad_11\"}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Request to maximize contribution from retained eligible units ($22/unit for ad_09, $25/unit for ad_11).\",\"source_id\":\"case_36\"},{\"source_id\":\"scope_1379\",\"detail\":\"Scope cap is $125.0.\"},{\"source_id\":\"outcome-report_4980\",\"detail\":\"ad_09 net value $4819.36 and 280 outcomes.\"},{\"detail\":\"ad_09 late gift fulfillment rate 3.61%.\",\"source_id\":\"secondary-report_2383\"},{\"source_id\":\"outcome-report_4982\",\"detail\":\"ad_11 net value $4259.36 and 224 outcomes.\"},{\"source_id\":\"secondary-report_2384\",\"detail\":\"ad_11 late gift fulfillment rate 3.85%.\"}]",
+  "rationale": "To maximize contribution within the $125 budget, ad_09 is selected because it offers a higher expected contribution per dollar spent ($4.59 vs $4.17), calculated by dividing the unit contribution by the cost per outcome. Both ads pass the late gift fulfillment rate limit of 6.0%."
+ },
+ "loop_log": [
+  {
+   "turn": 3,
+   "stop": "no_tool_call"
+  }
+ ]
+}

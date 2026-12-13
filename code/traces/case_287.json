@@ -1,0 +1,413 @@
+{
+ "case_id": "case_287",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "case_287"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 88,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "campaign_briefs/amul.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_287",
+    "scope_1215",
+    "scope_1216",
+    "scope_1217",
+    "scope_1218"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 22,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 3,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 49,
+   "error": null,
+   "result_ids": [
+    "ad_71",
+    "ad_72",
+    "delivery_2148",
+    "delivery_2149",
+    "delivery_2150",
+    "delivery_2151",
+    "outcome-report_4510",
+    "outcome-report_4511",
+    "outcome-report_4512",
+    "outcome-report_4513",
+    "outcome-report_4514",
+    "outcome-report_4515",
+    "outcome-report_4516",
+    "outcome-report_4517",
+    "outcome-report_4518",
+    "scope_1215",
+    "scope_1216",
+    "scope_1217",
+    "scope_1218",
+    "secondary-report_2191",
+    "secondary-report_2192",
+    "secondary-report_2193"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 93,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "scope_1216_ad_72",
+      "delivery_ids": [
+       "delivery_2148"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2191"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4511"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2192"
+      ],
+      "label": "scope_1217_ad_71",
+      "delivery_ids": [
+       "delivery_2149"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4513"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1216",
+      "allocation_usd": 150,
+      "ad_id": "ad_72"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "case_287"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 88,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "campaign_briefs/amul.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_287",
+    "scope_1215",
+    "scope_1216",
+    "scope_1217",
+    "scope_1218"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 22,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 3,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 49,
+   "error": null,
+   "result_ids": [
+    "ad_71",
+    "ad_72",
+    "delivery_2148",
+    "delivery_2149",
+    "delivery_2150",
+    "delivery_2151",
+    "outcome-report_4510",
+    "outcome-report_4511",
+    "outcome-report_4512",
+    "outcome-report_4513",
+    "outcome-report_4514",
+    "outcome-report_4515",
+    "outcome-report_4516",
+    "outcome-report_4517",
+    "outcome-report_4518",
+    "scope_1215",
+    "scope_1216",
+    "scope_1217",
+    "scope_1218",
+    "secondary-report_2191",
+    "secondary-report_2192",
+    "secondary-report_2193"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 93,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "scope_1216_ad_72",
+      "delivery_ids": [
+       "delivery_2148"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2191"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4511"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2192"
+      ],
+      "label": "scope_1217_ad_71",
+      "delivery_ids": [
+       "delivery_2149"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4513"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1216",
+      "allocation_usd": 150,
+      "ad_id": "ad_72"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 10056,
+   "output": 1418,
+   "cache_read": 4059,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 8076,
+   "output": 878,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 100.6,
+ "plan": {
+  "comparisons": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_72",
+    "scope_id": "scope_1216",
+    "allocation_usd": 150.0
+   }
+  ],
+  "rationale": "Delivery 2151 is not a usable benchmark as it does not measure the success event. Ad 72 in scope 1216 is the most efficient choice at $5.52 cost per verified purchase, meeting the secondary limit. The full remaining budget of $150.0 is allocated to ad 72 in scope 1216 to maximize outcomes.",
+  "decision_metrics": [
+   {
+    "primary": {
+     "value": 5.52,
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "ad_variant_id": "ad_72",
+    "secondary": {
+     "unit": "percent",
+     "value": 7.5,
+     "operator": "<=",
+     "name": "invalid_campaign_code_rate",
+     "meets_limit": true,
+     "limit": 10,
+     "status": "confirmed"
+    },
+    "qualifying_outcomes": 60,
+    "spend_usd": 331.12,
+    "scope": {
+     "scope_id": "scope_1216"
+    }
+   },
+   {
+    "ad_variant_id": "ad_71",
+    "qualifying_outcomes": 44,
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "meets_limit": true,
+     "unit": "percent",
+     "value": 7.69,
+     "operator": "<=",
+     "limit": 10,
+     "status": "confirmed"
+    },
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 7.53
+    },
+    "scope": {
+     "scope_id": "scope_1217"
+    },
+    "spend_usd": 331.12
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "scope_1216",
+    "detail": "Scope 1216 cap is USD 150.0. Ad 72 in Scope 1216 passed the secondary limit (7.5% <= 10%)."
+   },
+   {
+    "detail": "Ad 72 cost per outcome is $5.52, while ad 71 cost per outcome is $7.53. Scope 1216 ad 72 prioritized due to lower cost per outcome.",
+    "source_id": "delivery_2148"
+   },
+   {
+    "detail": "Delivery 2151 does not track verified_eligible_in_store_purchase and is not a usable benchmark.",
+    "source_id": "delivery_2151"
+   }
+  ],
+  "creative_recommendations": []
+ },
+ "row": {
+  "case_id": "case_287",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1216\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"value\":5.52,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\"},\"ad_variant_id\":\"ad_72\",\"secondary\":{\"unit\":\"percent\",\"value\":7.5,\"operator\":\"<=\",\"name\":\"invalid_campaign_code_rate\",\"meets_limit\":true,\"limit\":10,\"status\":\"confirmed\"},\"qualifying_outcomes\":60,\"spend_usd\":331.12,\"scope\":{\"scope_id\":\"scope_1216\"}},{\"ad_variant_id\":\"ad_71\",\"qualifying_outcomes\":44,\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"meets_limit\":true,\"unit\":\"percent\",\"value\":7.69,\"operator\":\"<=\",\"limit\":10,\"status\":\"confirmed\"},\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":7.53},\"scope\":{\"scope_id\":\"scope_1217\"},\"spend_usd\":331.12}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"scope_1216\",\"detail\":\"Scope 1216 cap is USD 150.0. Ad 72 in Scope 1216 passed the secondary limit (7.5% <= 10%).\"},{\"detail\":\"Ad 72 cost per outcome is $5.52, while ad 71 cost per outcome is $7.53. Scope 1216 ad 72 prioritized due to lower cost per outcome.\",\"source_id\":\"delivery_2148\"},{\"detail\":\"Delivery 2151 does not track verified_eligible_in_store_purchase and is not a usable benchmark.\",\"source_id\":\"delivery_2151\"}]",
+  "rationale": "Delivery 2151 is not a usable benchmark as it does not measure the success event. Ad 72 in scope 1216 is the most efficient choice at $5.52 cost per verified purchase, meeting the secondary limit. The full remaining budget of $150.0 is allocated to ad 72 in scope 1216 to maximize outcomes."
+ },
+ "loop_log": []
+}

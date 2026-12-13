@@ -1,0 +1,15 @@
+{
+  "cases_judged": 30,
+  "by_model": {
+    "gemini-3.5-flash-lite": {
+      "calls": 22,
+      "input": 75048,
+      "output": 29329
+    },
+    "gemini-3.1-flash-lite": {
+      "calls": 8,
+      "input": 28349,
+      "output": 6246
+    }
+  }
+}

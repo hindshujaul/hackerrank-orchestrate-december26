@@ -1,0 +1,384 @@
+{
+ "case_id": "case_621",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_621"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_621",
+    "scope_648"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_128",
+    "ad_86",
+    "scope_648"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_85",
+    "ad_86",
+    "delivery_1302",
+    "delivery_1303",
+    "outcome-report_2739",
+    "outcome-report_2740",
+    "outcome-report_2741",
+    "outcome-report_2742",
+    "outcome-report_2743",
+    "scope_648",
+    "secondary-report_1371",
+    "secondary-report_1372"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "Ad 85 - Scope 648",
+      "outcome_report_ids": [
+       "outcome-report_2743"
+      ],
+      "delivery_ids": [
+       "delivery_1302"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1371"
+      ]
+     },
+     {
+      "label": "Ad 86 - Scope 648",
+      "delivery_ids": [
+       "delivery_1303"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1372"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2741"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_621"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_621",
+    "scope_648"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_128",
+    "ad_86",
+    "scope_648"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_85",
+    "ad_86",
+    "delivery_1302",
+    "delivery_1303",
+    "outcome-report_2739",
+    "outcome-report_2740",
+    "outcome-report_2741",
+    "outcome-report_2742",
+    "outcome-report_2743",
+    "scope_648",
+    "secondary-report_1371",
+    "secondary-report_1372"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "Ad 85 - Scope 648",
+      "outcome_report_ids": [
+       "outcome-report_2743"
+      ],
+      "delivery_ids": [
+       "delivery_1302"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1371"
+      ]
+     },
+     {
+      "label": "Ad 86 - Scope 648",
+      "delivery_ids": [
+       "delivery_1303"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1372"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2741"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 7227,
+   "output": 3535,
+   "cache_read": 6105,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 291.3,
+ "plan": {
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome, Budget: $120, Cutoff: 2026-11-17.",
+    "source_id": "case_621"
+   },
+   {
+    "source_id": "scope_648",
+    "detail": "Scope cap: $120.0."
+   },
+   {
+    "detail": "Outcomes: 22 confirmed.",
+    "source_id": "outcome-report_2743"
+   },
+   {
+    "detail": "Failure rate: 7.08% confirmed.",
+    "source_id": "secondary-report_1371"
+   },
+   {
+    "source_id": "outcome-report_2741",
+    "detail": "Outcomes: 13 confirmed."
+   },
+   {
+    "detail": "Failure rate: 8.22% confirmed.",
+    "source_id": "secondary-report_1372"
+   }
+  ],
+  "comparisons": [],
+  "decision_metrics": [
+   {
+    "spend_usd": 98.05,
+    "primary": {
+     "value": 4.46,
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_648"
+    },
+    "ad_variant_id": "ad_85",
+    "qualifying_outcomes": 22,
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "operator": "<=",
+     "limit": 10,
+     "meets_limit": true,
+     "status": "confirmed",
+     "value": 7.08,
+     "unit": "percent"
+    }
+   },
+   {
+    "ad_variant_id": "ad_86",
+    "secondary": {
+     "unit": "percent",
+     "operator": "<=",
+     "status": "confirmed",
+     "limit": 10,
+     "meets_limit": true,
+     "name": "first_order_delivery_failure_rate",
+     "value": 8.22
+    },
+    "scope": {
+     "scope_id": "scope_648"
+    },
+    "qualifying_outcomes": 13,
+    "spend_usd": 98.05,
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 7.54
+    }
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope_id": "scope_648",
+    "allocation_usd": 120.0
+   }
+  ],
+  "creative_recommendations": [],
+  "rationale": "Ad 85 is funded in scope 648 as it has the lowest cost per outcome ($4.46) among proven ads that meet the secondary delivery failure rate limit (7.08% <= 10%). The allocation is limited by the scope cap and the remaining budget."
+ },
+ "row": {
+  "case_id": "case_621",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_648\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"spend_usd\":98.05,\"primary\":{\"value\":4.46,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_648\"},\"ad_variant_id\":\"ad_85\",\"qualifying_outcomes\":22,\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true,\"status\":\"confirmed\",\"value\":7.08,\"unit\":\"percent\"}},{\"ad_variant_id\":\"ad_86\",\"secondary\":{\"unit\":\"percent\",\"operator\":\"<=\",\"status\":\"confirmed\",\"limit\":10,\"meets_limit\":true,\"name\":\"first_order_delivery_failure_rate\",\"value\":8.22},\"scope\":{\"scope_id\":\"scope_648\"},\"qualifying_outcomes\":13,\"spend_usd\":98.05,\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":7.54}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome, Budget: $120, Cutoff: 2026-11-17.\",\"source_id\":\"case_621\"},{\"source_id\":\"scope_648\",\"detail\":\"Scope cap: $120.0.\"},{\"detail\":\"Outcomes: 22 confirmed.\",\"source_id\":\"outcome-report_2743\"},{\"detail\":\"Failure rate: 7.08% confirmed.\",\"source_id\":\"secondary-report_1371\"},{\"source_id\":\"outcome-report_2741\",\"detail\":\"Outcomes: 13 confirmed.\"},{\"detail\":\"Failure rate: 8.22% confirmed.\",\"source_id\":\"secondary-report_1372\"}]",
+  "rationale": "Ad 85 is funded in scope 648 as it has the lowest cost per outcome ($4.46) among proven ads that meet the secondary delivery failure rate limit (7.08% <= 10%). The allocation is limited by the scope cap and the remaining budget."
+ },
+ "loop_log": []
+}

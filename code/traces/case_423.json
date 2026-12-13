@@ -1,0 +1,384 @@
+{
+ "case_id": "case_423",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_14",
+    "case_423"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_14",
+    "campaign_briefs/draftkings.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_423",
+    "scope_908",
+    "scope_909"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66",
+    "campaign_14"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_334",
+    "ad-limit_335",
+    "ad-limit_336",
+    "ad-limit_337",
+    "ad_63",
+    "ad_64",
+    "scope_908",
+    "scope_909"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_63",
+    "ad_64",
+    "delivery_1705",
+    "delivery_1706",
+    "outcome-report_3583",
+    "outcome-report_3584",
+    "outcome-report_3585",
+    "outcome-report_3586",
+    "scope_908",
+    "scope_909",
+    "secondary-report_1774",
+    "secondary-report_1775"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1775"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3586"
+      ],
+      "delivery_ids": [
+       "delivery_1706"
+      ],
+      "label": "Scope 909 / Ad 64"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 70,
+      "ad_id": "ad_64",
+      "scope_id": "scope_909"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_14",
+    "case_423"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_14",
+    "campaign_briefs/draftkings.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_423",
+    "scope_908",
+    "scope_909"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66",
+    "campaign_14"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_334",
+    "ad-limit_335",
+    "ad-limit_336",
+    "ad-limit_337",
+    "ad_63",
+    "ad_64",
+    "scope_908",
+    "scope_909"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_63",
+    "ad_64",
+    "delivery_1705",
+    "delivery_1706",
+    "outcome-report_3583",
+    "outcome-report_3584",
+    "outcome-report_3585",
+    "outcome-report_3586",
+    "scope_908",
+    "scope_909",
+    "secondary-report_1774",
+    "secondary-report_1775"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1775"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3586"
+      ],
+      "delivery_ids": [
+       "delivery_1706"
+      ],
+      "label": "Scope 909 / Ad 64"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 70,
+      "ad_id": "ad_64",
+      "scope_id": "scope_909"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 9769,
+   "output": 3749,
+   "cache_read": 4060,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 30.3,
+ "plan": {
+  "decision_metrics": [
+   {
+    "secondary": {
+     "operator": "<=",
+     "unit": "percent",
+     "status": "confirmed",
+     "meets_limit": true,
+     "value": 2.54,
+     "limit": 5,
+     "name": "install_eligibility_rejection_rate"
+    },
+    "scope": {
+     "scope_id": "scope_908"
+    },
+    "qualifying_outcomes": 126,
+    "primary": {
+     "value": 3.857,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "spend_usd": 486,
+    "ad_variant_id": "ad_63"
+   },
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 5.4,
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "qualifying_outcomes": 90,
+    "spend_usd": 486,
+    "ad_variant_id": "ad_64",
+    "secondary": {
+     "meets_limit": true,
+     "limit": 5,
+     "unit": "percent",
+     "operator": "<=",
+     "value": 1.92,
+     "name": "install_eligibility_rejection_rate",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_909"
+    }
+   }
+  ],
+  "rationale": "Ad 64 in Scope 909 had a confirmed cost per outcome of USD 5.4 and met the secondary limit of 1.92% (<= 5%). Ad 64 is funded up to its USD 70.0 ad limit. Scope 908 is closed for Ad 63 due to a zero-spend ad limit. The remaining USD 70.0 of the budget is unallocated due to the ad limit binding.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_64",
+    "scope_id": "scope_909",
+    "allocation_usd": 70.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_423",
+    "detail": "Objective: cost_per_outcome, budget: USD 140.0, cutoff: 2026-09-16."
+   },
+   {
+    "detail": "Scope 908 cap: null, Scope 909 cap: 140.0.",
+    "source_id": "case_423"
+   },
+   {
+    "source_id": "ad-limit_335",
+    "detail": "Ad 63 (Scope 908) is closed by ad-limit_335 (max_spend=0.0)."
+   },
+   {
+    "source_id": "ad-limit_337",
+    "detail": "Ad 64 (Scope 909) is capped by ad-limit_337 (max_spend=70.0)."
+   },
+   {
+    "detail": "Ad 64 historical performance: outcome 90, rate 1.92%, cost_per_outcome USD 5.4.",
+    "source_id": "delivery_1706"
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": []
+ },
+ "row": {
+  "case_id": "case_423",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_909\"},\"allocation_usd\":70}]",
+  "unallocated_budget_usd": "70",
+  "decision_metrics_json": "[{\"secondary\":{\"operator\":\"<=\",\"unit\":\"percent\",\"status\":\"confirmed\",\"meets_limit\":true,\"value\":2.54,\"limit\":5,\"name\":\"install_eligibility_rejection_rate\"},\"scope\":{\"scope_id\":\"scope_908\"},\"qualifying_outcomes\":126,\"primary\":{\"value\":3.857,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"spend_usd\":486,\"ad_variant_id\":\"ad_63\"},{\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.4,\"status\":\"confirmed\",\"unit\":\"USD\"},\"qualifying_outcomes\":90,\"spend_usd\":486,\"ad_variant_id\":\"ad_64\",\"secondary\":{\"meets_limit\":true,\"limit\":5,\"unit\":\"percent\",\"operator\":\"<=\",\"value\":1.92,\"name\":\"install_eligibility_rejection_rate\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_909\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_423\",\"detail\":\"Objective: cost_per_outcome, budget: USD 140.0, cutoff: 2026-09-16.\"},{\"detail\":\"Scope 908 cap: null, Scope 909 cap: 140.0.\",\"source_id\":\"case_423\"},{\"source_id\":\"ad-limit_335\",\"detail\":\"Ad 63 (Scope 908) is closed by ad-limit_335 (max_spend=0.0).\"},{\"source_id\":\"ad-limit_337\",\"detail\":\"Ad 64 (Scope 909) is capped by ad-limit_337 (max_spend=70.0).\"},{\"detail\":\"Ad 64 historical performance: outcome 90, rate 1.92%, cost_per_outcome USD 5.4.\",\"source_id\":\"delivery_1706\"}]",
+  "rationale": "Ad 64 in Scope 909 had a confirmed cost per outcome of USD 5.4 and met the secondary limit of 1.92% (<= 5%). Ad 64 is funded up to its USD 70.0 ad limit. Scope 908 is closed for Ad 63 due to a zero-spend ad limit. The remaining USD 70.0 of the budget is unallocated due to the ad limit binding."
+ },
+ "loop_log": []
+}

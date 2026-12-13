@@ -1,0 +1,588 @@
+{
+ "case_id": "case_359",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 5,
+ "repairs": 2,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "case_359"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "campaign_briefs/jbl.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_359",
+    "scope_1255",
+    "scope_1256"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_117",
+    "ad_118",
+    "ad_119",
+    "ad_120",
+    "ad_121",
+    "ad_122",
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "campaign_25"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_117",
+    "ad_118",
+    "delivery_2200",
+    "delivery_2201",
+    "delivery_2202",
+    "outcome-report_4621",
+    "outcome-report_4622",
+    "outcome-report_4623",
+    "outcome-report_4624",
+    "outcome-report_4625",
+    "outcome-report_4626",
+    "outcome-report_4627",
+    "scope_1255",
+    "scope_1256",
+    "secondary-report_2233",
+    "secondary-report_2234",
+    "secondary-report_2235"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2233"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4622"
+      ],
+      "delivery_ids": [
+       "delivery_2200"
+      ],
+      "label": "ad_117_scope_1255"
+     },
+     {
+      "delivery_ids": [
+       "delivery_2201"
+      ],
+      "label": "ad_118_scope_1255",
+      "outcome_report_ids": [
+       "outcome-report_4624"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2234"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2203"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2203"
+   ]
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_119",
+    "ad_122",
+    "campaign_25",
+    "delivery_2014",
+    "delivery_2203",
+    "delivery_746",
+    "delivery_747",
+    "delivery_748",
+    "delivery_749",
+    "outcome-report_1093",
+    "outcome-report_1094",
+    "outcome-report_1095",
+    "outcome-report_1096",
+    "outcome-report_1097",
+    "outcome-report_1098",
+    "outcome-report_1099",
+    "outcome-report_1100",
+    "outcome-report_4231",
+    "outcome-report_4232",
+    "outcome-report_4628",
+    "outcome-report_4629",
+    "scope_1117",
+    "scope_1254",
+    "scope_283",
+    "scope_284",
+    "scope_285",
+    "scope_286",
+    "secondary-report_608",
+    "secondary-report_609",
+    "secondary-report_610",
+    "secondary-report_611"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_119",
+    "question": "What is the visual style and copy focus?"
+   },
+   "ms": 48676,
+   "error": null,
+   "result_ids": [
+    "ad_119"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1255",
+      "allocation_usd": 150,
+      "ad_id": "ad_117"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_119",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: get_peer_benchmarks",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "case_359"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "campaign_briefs/jbl.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_359",
+    "scope_1255",
+    "scope_1256"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_117",
+    "ad_118",
+    "ad_119",
+    "ad_120",
+    "ad_121",
+    "ad_122",
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "campaign_25"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_117",
+    "ad_118",
+    "delivery_2200",
+    "delivery_2201",
+    "delivery_2202",
+    "outcome-report_4621",
+    "outcome-report_4622",
+    "outcome-report_4623",
+    "outcome-report_4624",
+    "outcome-report_4625",
+    "outcome-report_4626",
+    "outcome-report_4627",
+    "scope_1255",
+    "scope_1256",
+    "secondary-report_2233",
+    "secondary-report_2234",
+    "secondary-report_2235"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2233"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4622"
+      ],
+      "delivery_ids": [
+       "delivery_2200"
+      ],
+      "label": "ad_117_scope_1255"
+     },
+     {
+      "delivery_ids": [
+       "delivery_2201"
+      ],
+      "label": "ad_118_scope_1255",
+      "outcome_report_ids": [
+       "outcome-report_4624"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2234"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2203"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2203"
+   ]
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_119",
+    "ad_122",
+    "campaign_25",
+    "delivery_2014",
+    "delivery_2203",
+    "delivery_746",
+    "delivery_747",
+    "delivery_748",
+    "delivery_749",
+    "outcome-report_1093",
+    "outcome-report_1094",
+    "outcome-report_1095",
+    "outcome-report_1096",
+    "outcome-report_1097",
+    "outcome-report_1098",
+    "outcome-report_1099",
+    "outcome-report_1100",
+    "outcome-report_4231",
+    "outcome-report_4232",
+    "outcome-report_4628",
+    "outcome-report_4629",
+    "scope_1117",
+    "scope_1254",
+    "scope_283",
+    "scope_284",
+    "scope_285",
+    "scope_286",
+    "secondary-report_608",
+    "secondary-report_609",
+    "secondary-report_610",
+    "secondary-report_611"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_119",
+    "question": "What is the visual style and copy focus?"
+   },
+   "ms": 48676,
+   "error": null,
+   "result_ids": [
+    "ad_119"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1255",
+      "allocation_usd": 150,
+      "ad_id": "ad_117"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_119",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: get_peer_benchmarks",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 409,
+   "output_tokens": 730
+  }
+ ],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 3,
+   "input": 15987,
+   "output": 2946,
+   "cache_read": 14206,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 13662,
+   "output": 2215,
+   "cache_read": 10155,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 144.7,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_117",
+    "scope_id": "scope_1255",
+    "allocation_usd": 150.0
+   }
+  ],
+  "rationale": "Ad 117 is the most cost-effective option for scope 1255, meeting the return rate target of 10%. We have allocated the full $150 budget to this ad in this scope. Based on peer performance (ad 122/delivery 2203) as an engagement benchmark, we recommend enhancing the fit-focused creative to be more fashion-forward and high-detail.",
+  "comparisons": [
+   {
+    "held_fixed": [
+     "California 18+ iOS audience",
+     "Facebook feed placement",
+     "CTA Shop now"
+    ],
+    "arms": [
+     "ad_117 (current fit demonstration)",
+     "ad_118 (alternative everyday training setting)"
+    ],
+    "varied": [
+     "Video creative emphasis on fit vs training context"
+    ],
+    "status": "proposed",
+    "decision_rule": "Stick with the ad that offers the lowest cost per retained order, provided it meets the return rate limit of 10%. Currently, ad_117 is performing better with a cost of $4.72 compared to ad_118 at $6.44."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_117",
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 4.72
+    },
+    "scope": {
+     "scope_id": "scope_1255"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "operator": "<=",
+     "name": "eligible_soundgear_clips_return_rate",
+     "unit": "percent",
+     "value": 8.33,
+     "limit": 10,
+     "meets_limit": true
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_1255"
+    },
+    "ad_variant_id": "ad_118",
+    "secondary": {
+     "meets_limit": true,
+     "name": "eligible_soundgear_clips_return_rate",
+     "operator": "<=",
+     "status": "confirmed",
+     "value": 7.14,
+     "unit": "percent",
+     "limit": 10
+    },
+    "primary": {
+     "value": 6.44,
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "reference": "Close-up of a person's ear and hand positioning a crystal-like decorative piece over a dark purple earbud (source: Anker soundcore ad_119).",
+    "ad_variant_id": "ad_117",
+    "proposed_change": "Enhance the fit demonstration with a high-detail close-up, inspired by Anker's peer creative, focusing on fashion and styling to better connect with earbud shoppers.",
+    "element": "video visual style"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_2203",
+    "detail": "Anker soundcore delivery 2203 recorded 3036 engagement interactions and 88 retained orders, serving as an engagement benchmark."
+   },
+   {
+    "detail": "Ad 117 in scope 1255 achieved a cost per outcome of $4.72 with a return rate of 8.33%, passing the 10% limit.",
+    "source_id": "secondary-report_2233"
+   },
+   {
+    "source_id": "outcome-report_4628",
+    "detail": "Ad 119 close-up fashion style inspires new fit-focused creative."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_359",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1255\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_117\",\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":4.72},\"scope\":{\"scope_id\":\"scope_1255\"},\"secondary\":{\"status\":\"confirmed\",\"operator\":\"<=\",\"name\":\"eligible_soundgear_clips_return_rate\",\"unit\":\"percent\",\"value\":8.33,\"limit\":10,\"meets_limit\":true}},{\"scope\":{\"scope_id\":\"scope_1255\"},\"ad_variant_id\":\"ad_118\",\"secondary\":{\"meets_limit\":true,\"name\":\"eligible_soundgear_clips_return_rate\",\"operator\":\"<=\",\"status\":\"confirmed\",\"value\":7.14,\"unit\":\"percent\",\"limit\":10},\"primary\":{\"value\":6.44,\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"}}]",
+  "creative_recommendations_json": "[{\"reference\":\"Close-up of a person's ear and hand positioning a crystal-like decorative piece over a dark purple earbud (source: Anker soundcore ad_119).\",\"ad_variant_id\":\"ad_117\",\"proposed_change\":\"Enhance the fit demonstration with a high-detail close-up, inspired by Anker's peer creative, focusing on fashion and styling to better connect with earbud shoppers.\",\"element\":\"video visual style\"}]",
+  "comparisons_json": "[{\"held_fixed\":[\"California 18+ iOS audience\",\"Facebook feed placement\",\"CTA Shop now\"],\"arms\":[\"ad_117 (current fit demonstration)\",\"ad_118 (alternative everyday training setting)\"],\"varied\":[\"Video creative emphasis on fit vs training context\"],\"status\":\"proposed\",\"decision_rule\":\"Stick with the ad that offers the lowest cost per retained order, provided it meets the return rate limit of 10%. Currently, ad_117 is performing better with a cost of $4.72 compared to ad_118 at $6.44.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"delivery_2203\",\"detail\":\"Anker soundcore delivery 2203 recorded 3036 engagement interactions and 88 retained orders, serving as an engagement benchmark.\"},{\"detail\":\"Ad 117 in scope 1255 achieved a cost per outcome of $4.72 with a return rate of 8.33%, passing the 10% limit.\",\"source_id\":\"secondary-report_2233\"},{\"source_id\":\"outcome-report_4628\",\"detail\":\"Ad 119 close-up fashion style inspires new fit-focused creative.\"}]",
+  "rationale": "Ad 117 is the most cost-effective option for scope 1255, meeting the return rate target of 10%. We have allocated the full $150 budget to this ad in this scope. Based on peer performance (ad 122/delivery 2203) as an engagement benchmark, we recommend enhancing the fit-focused creative to be more fashion-forward and high-detail."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,566 @@
+{
+ "case_id": "case_241",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "case_241"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "campaign_briefs/postman.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_241",
+    "scope_1186",
+    "scope_1187"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_875",
+    "ad-limit_877",
+    "ad-limit_879",
+    "ad-limit_880",
+    "ad_210",
+    "ad_211",
+    "scope_1186"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_210",
+    "ad_211",
+    "ad_26",
+    "delivery_2107",
+    "delivery_2108",
+    "delivery_2109",
+    "outcome-report_4426",
+    "outcome-report_4427",
+    "outcome-report_4428",
+    "outcome-report_4429",
+    "outcome-report_4430",
+    "outcome-report_4431",
+    "outcome-report_5254",
+    "outcome-report_5255",
+    "scope_1186",
+    "scope_1187",
+    "secondary-report_2155",
+    "secondary-report_2156",
+    "secondary-report_2157"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_241",
+    "arm_01",
+    "arm_02",
+    "delivery_2107",
+    "delivery_2108"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_211_scope_1186",
+      "delivery_ids": [
+       "delivery_2107"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5254"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2155"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2108"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5255"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2156"
+      ],
+      "label": "ad_210_scope_1186"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_211",
+    "question": "Describe the cover of the guide and any labels or edition names visible on it."
+   },
+   "ms": 41811,
+   "error": null,
+   "result_ids": [
+    "ad_211"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Describe the cover of the guide and any labels or edition names visible on it.",
+    "ad_id": "ad_210"
+   },
+   "ms": 8229,
+   "error": null,
+   "result_ids": [
+    "ad_210"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative:ad_210, inspect_creative:ad_211; comparisons[0].arms must list the recorded arm ids of ab-test_241 exactly (arm_01, arm_02), not [\"arm_01 (ad_211)\", \"arm_02 (ad_210)\"]",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "case_241"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "campaign_briefs/postman.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_241",
+    "scope_1186",
+    "scope_1187"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_875",
+    "ad-limit_877",
+    "ad-limit_879",
+    "ad-limit_880",
+    "ad_210",
+    "ad_211",
+    "scope_1186"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_210",
+    "ad_211",
+    "ad_26",
+    "delivery_2107",
+    "delivery_2108",
+    "delivery_2109",
+    "outcome-report_4426",
+    "outcome-report_4427",
+    "outcome-report_4428",
+    "outcome-report_4429",
+    "outcome-report_4430",
+    "outcome-report_4431",
+    "outcome-report_5254",
+    "outcome-report_5255",
+    "scope_1186",
+    "scope_1187",
+    "secondary-report_2155",
+    "secondary-report_2156",
+    "secondary-report_2157"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_241",
+    "arm_01",
+    "arm_02",
+    "delivery_2107",
+    "delivery_2108"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_211_scope_1186",
+      "delivery_ids": [
+       "delivery_2107"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5254"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2155"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2108"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5255"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2156"
+      ],
+      "label": "ad_210_scope_1186"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_211",
+    "question": "Describe the cover of the guide and any labels or edition names visible on it."
+   },
+   "ms": 41811,
+   "error": null,
+   "result_ids": [
+    "ad_211"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Describe the cover of the guide and any labels or edition names visible on it.",
+    "ad_id": "ad_210"
+   },
+   "ms": 8229,
+   "error": null,
+   "result_ids": [
+    "ad_210"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative:ad_210, inspect_creative:ad_211; comparisons[0].arms must list the recorded arm ids of ab-test_241 exactly (arm_01, arm_02), not [\"arm_01 (ad_211)\", \"arm_02 (ad_210)\"]",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 393,
+   "output_tokens": 155
+  },
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 393,
+   "output_tokens": 153
+  }
+ ],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 11674,
+   "output": 6352,
+   "cache_read": 4068,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 7496,
+   "output": 4348,
+   "cache_read": 2032,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1912.8,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "element": "ad copy",
+    "ad_variant_id": "ad_211",
+    "proposed_change": "Use more specific, value-driven copy like 'Find out who owns each API before your next platform review...' to better address the audience's pain points."
+   }
+  ],
+  "comparisons": [
+   {
+    "varied": [
+     "advertised PDF edition and destination"
+    ],
+    "comparison_id": "ab-test_241",
+    "held_fixed": [
+     "audience",
+     "placement",
+     "delivery dates",
+     "qualifying cohort"
+    ],
+    "finding": "The FinServ edition (arm_02/ad_210) achieved a lower cost per outcome ($6.07) than the general edition (arm_01/ad_211, $8.21), with both passing the 8% failure rate limit.",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "status": "analyzed"
+   },
+   {
+    "status": "proposed",
+    "arms": [
+     "current generic copy",
+     "value-driven copy"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer",
+     "destination",
+     "CTA",
+     "image"
+    ],
+    "decision_rule": "Switch if the value-driven copy lowers cost per download and failed guide delivery rate stays at or below 8% after both arms settle.",
+    "varied": [
+     "ad copy"
+    ]
+   }
+  ],
+  "rationale": "The FinServ edition (ad_210) was more efficient, but is ineligible for this flight as the signed handoff (ad-limit_880) mandates using the general engineering edition. Ad_211 is the best eligible ad, passing the 8% failure rate limit.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_211",
+    "scope_id": "scope_1186",
+    "allocation_usd": 140.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_211",
+    "secondary": {
+     "value": 5.56,
+     "status": "confirmed",
+     "meets_limit": true,
+     "limit": 8,
+     "unit": "percent",
+     "name": "failed_guide_delivery_rate",
+     "operator": "<="
+    },
+    "spend_usd": 558.46,
+    "qualifying_outcomes": 68,
+    "scope": {
+     "scope_id": "scope_1186"
+    },
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 8.21,
+     "name": "cost_per_outcome"
+    }
+   },
+   {
+    "qualifying_outcomes": 92,
+    "scope": {
+     "scope_id": "scope_1186"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "limit": 8,
+     "operator": "<=",
+     "value": 5.88,
+     "meets_limit": true,
+     "name": "failed_guide_delivery_rate",
+     "unit": "percent"
+    },
+    "spend_usd": 558.46,
+    "ad_variant_id": "ad_210",
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 6.07,
+     "name": "cost_per_outcome"
+    }
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Budget $140 and primary objective cost_per_outcome.",
+    "source_id": "case_241"
+   },
+   {
+    "source_id": "scope_1186",
+    "detail": "Scope 1186 cap of $140.00."
+   },
+   {
+    "source_id": "outcome-report_5254",
+    "detail": "ad_211: 68 outcomes, $8.21 cost per outcome, 5.56% failure rate."
+   },
+   {
+    "detail": "ad_211: 5.56% failure rate.",
+    "source_id": "secondary-report_2155"
+   },
+   {
+    "detail": "ad_210: 92 outcomes, $6.07 cost per outcome, 5.88% failure rate.",
+    "source_id": "outcome-report_5255"
+   },
+   {
+    "source_id": "secondary-report_2156",
+    "detail": "ad_210: 5.88% failure rate."
+   },
+   {
+    "detail": "ad_210 rejected because the signed handoff (ad-limit_880) requires the general engineering edition, not the FinServ edition.",
+    "source_id": "ad-limit_880"
+   },
+   {
+    "source_id": "ab-test_241",
+    "detail": "Comparison of general vs FinServ editions."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_241",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_211\",\"scope\":{\"scope_id\":\"scope_1186\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_211\",\"secondary\":{\"value\":5.56,\"status\":\"confirmed\",\"meets_limit\":true,\"limit\":8,\"unit\":\"percent\",\"name\":\"failed_guide_delivery_rate\",\"operator\":\"<=\"},\"spend_usd\":558.46,\"qualifying_outcomes\":68,\"scope\":{\"scope_id\":\"scope_1186\"},\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":8.21,\"name\":\"cost_per_outcome\"}},{\"qualifying_outcomes\":92,\"scope\":{\"scope_id\":\"scope_1186\"},\"secondary\":{\"status\":\"confirmed\",\"limit\":8,\"operator\":\"<=\",\"value\":5.88,\"meets_limit\":true,\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\"},\"spend_usd\":558.46,\"ad_variant_id\":\"ad_210\",\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":6.07,\"name\":\"cost_per_outcome\"}}]",
+  "creative_recommendations_json": "[{\"element\":\"ad copy\",\"ad_variant_id\":\"ad_211\",\"proposed_change\":\"Use more specific, value-driven copy like 'Find out who owns each API before your next platform review...' to better address the audience's pain points.\"}]",
+  "comparisons_json": "[{\"varied\":[\"advertised PDF edition and destination\"],\"comparison_id\":\"ab-test_241\",\"held_fixed\":[\"audience\",\"placement\",\"delivery dates\",\"qualifying cohort\"],\"finding\":\"The FinServ edition (arm_02/ad_210) achieved a lower cost per outcome ($6.07) than the general edition (arm_01/ad_211, $8.21), with both passing the 8% failure rate limit.\",\"arms\":[\"arm_01\",\"arm_02\"],\"status\":\"analyzed\"},{\"status\":\"proposed\",\"arms\":[\"current generic copy\",\"value-driven copy\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"image\"],\"decision_rule\":\"Switch if the value-driven copy lowers cost per download and failed guide delivery rate stays at or below 8% after both arms settle.\",\"varied\":[\"ad copy\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Budget $140 and primary objective cost_per_outcome.\",\"source_id\":\"case_241\"},{\"source_id\":\"scope_1186\",\"detail\":\"Scope 1186 cap of $140.00.\"},{\"source_id\":\"outcome-report_5254\",\"detail\":\"ad_211: 68 outcomes, $8.21 cost per outcome, 5.56% failure rate.\"},{\"detail\":\"ad_211: 5.56% failure rate.\",\"source_id\":\"secondary-report_2155\"},{\"detail\":\"ad_210: 92 outcomes, $6.07 cost per outcome, 5.88% failure rate.\",\"source_id\":\"outcome-report_5255\"},{\"source_id\":\"secondary-report_2156\",\"detail\":\"ad_210: 5.88% failure rate.\"},{\"detail\":\"ad_210 rejected because the signed handoff (ad-limit_880) requires the general engineering edition, not the FinServ edition.\",\"source_id\":\"ad-limit_880\"},{\"source_id\":\"ab-test_241\",\"detail\":\"Comparison of general vs FinServ editions.\"}]",
+  "rationale": "The FinServ edition (ad_210) was more efficient, but is ineligible for this flight as the signed handoff (ad-limit_880) mandates using the general engineering edition. Ad_211 is the best eligible ad, passing the 8% failure rate limit."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,420 @@
+{
+ "case_id": "case_260",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "case_260"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "campaign_briefs/nvidia.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_260",
+    "scope_457",
+    "scope_458"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_98",
+    "ad_47",
+    "scope_457"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_46",
+    "ad_47",
+    "delivery_1010",
+    "delivery_1011",
+    "delivery_1012",
+    "outcome-report_2079",
+    "outcome-report_2080",
+    "outcome-report_2081",
+    "outcome-report_2082",
+    "outcome-report_2084",
+    "outcome-report_2085",
+    "outcome-report_2086",
+    "scope_457",
+    "scope_458",
+    "secondary-report_1079",
+    "secondary-report_1080",
+    "secondary-report_1081"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1080"
+      ],
+      "delivery_ids": [
+       "delivery_1011"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2081"
+      ],
+      "label": "ad_47_scope_457"
+     },
+     {
+      "label": "ad_46_scope_457",
+      "secondary_report_ids": [
+       "secondary-report_1079"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2082"
+      ],
+      "delivery_ids": [
+       "delivery_1010"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_457",
+      "ad_id": "ad_47",
+      "allocation_usd": 60
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "case_260"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "campaign_briefs/nvidia.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_260",
+    "scope_457",
+    "scope_458"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_98",
+    "ad_47",
+    "scope_457"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_46",
+    "ad_47",
+    "delivery_1010",
+    "delivery_1011",
+    "delivery_1012",
+    "outcome-report_2079",
+    "outcome-report_2080",
+    "outcome-report_2081",
+    "outcome-report_2082",
+    "outcome-report_2084",
+    "outcome-report_2085",
+    "outcome-report_2086",
+    "scope_457",
+    "scope_458",
+    "secondary-report_1079",
+    "secondary-report_1080",
+    "secondary-report_1081"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1080"
+      ],
+      "delivery_ids": [
+       "delivery_1011"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2081"
+      ],
+      "label": "ad_47_scope_457"
+     },
+     {
+      "label": "ad_46_scope_457",
+      "secondary_report_ids": [
+       "secondary-report_1079"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2082"
+      ],
+      "delivery_ids": [
+       "delivery_1010"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_457",
+      "ad_id": "ad_47",
+      "allocation_usd": 60
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 8492,
+   "output": 3888,
+   "cache_read": 4067,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 380.7,
+ "plan": {
+  "creative_recommendations": [],
+  "rationale": "Ad 47 is the only candidate with confirmed performance that meets the secondary limit in the eligible scope. The allocation is capped at $60 by the specific ad limit for this delivery line. A follow-up creative test for ad 46 is not recommended as its most recent cohort has not yet settled.",
+  "evidence_refs": [
+   {
+    "source_id": "case_260",
+    "detail": "Budget $120, objective cost_per_outcome, secondary limit failed_guide_delivery_rate <= 8.0%."
+   },
+   {
+    "detail": "Eligible scope with cap of $120.0.",
+    "source_id": "scope_457"
+   },
+   {
+    "detail": "Ineligible scope.",
+    "source_id": "scope_458"
+   },
+   {
+    "detail": "Confirmed 36 outcomes for ad_47 in scope_457.",
+    "source_id": "outcome-report_2081"
+   },
+   {
+    "source_id": "secondary-report_1080",
+    "detail": "Confirmed failed_guide_delivery_rate of 5.31% for ad_47 in scope_457."
+   },
+   {
+    "detail": "Outcome report for ad_46 in scope_457 is pending (settles 2026-08-23).",
+    "source_id": "outcome-report_2082"
+   },
+   {
+    "source_id": "secondary-report_1079",
+    "detail": "Confirmed failed_guide_delivery_rate of 5.52% for ad_46 in scope_457."
+   },
+   {
+    "source_id": "ad-limit_98",
+    "detail": "Ad limit for ad_47 in scope_457 is $60.0."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 5.29
+    },
+    "qualifying_outcomes": 36,
+    "secondary": {
+     "unit": "percent",
+     "value": 5.31,
+     "operator": "<=",
+     "name": "failed_guide_delivery_rate",
+     "limit": 8,
+     "meets_limit": true,
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_457"
+    },
+    "spend_usd": 190.41,
+    "ad_variant_id": "ad_47"
+   },
+   {
+    "spend_usd": 160.35,
+    "scope": {
+     "scope_id": "scope_457"
+    },
+    "ad_variant_id": "ad_46",
+    "secondary": {
+     "value": 5.52,
+     "status": "confirmed",
+     "unit": "percent",
+     "operator": "<=",
+     "limit": 8,
+     "name": "failed_guide_delivery_rate",
+     "meets_limit": true
+    },
+    "primary": {
+     "value": null,
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "pending"
+    },
+    "qualifying_outcomes": 0
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_47",
+    "scope_id": "scope_457",
+    "allocation_usd": 60.0
+   }
+  ],
+  "comparisons": []
+ },
+ "row": {
+  "case_id": "case_260",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_457\"},\"allocation_usd\":60}]",
+  "unallocated_budget_usd": "60",
+  "decision_metrics_json": "[{\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.29},\"qualifying_outcomes\":36,\"secondary\":{\"unit\":\"percent\",\"value\":5.31,\"operator\":\"<=\",\"name\":\"failed_guide_delivery_rate\",\"limit\":8,\"meets_limit\":true,\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_457\"},\"spend_usd\":190.41,\"ad_variant_id\":\"ad_47\"},{\"spend_usd\":160.35,\"scope\":{\"scope_id\":\"scope_457\"},\"ad_variant_id\":\"ad_46\",\"secondary\":{\"value\":5.52,\"status\":\"confirmed\",\"unit\":\"percent\",\"operator\":\"<=\",\"limit\":8,\"name\":\"failed_guide_delivery_rate\",\"meets_limit\":true},\"primary\":{\"value\":null,\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"pending\"},\"qualifying_outcomes\":0}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_260\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary limit failed_guide_delivery_rate <= 8.0%.\"},{\"detail\":\"Eligible scope with cap of $120.0.\",\"source_id\":\"scope_457\"},{\"detail\":\"Ineligible scope.\",\"source_id\":\"scope_458\"},{\"detail\":\"Confirmed 36 outcomes for ad_47 in scope_457.\",\"source_id\":\"outcome-report_2081\"},{\"source_id\":\"secondary-report_1080\",\"detail\":\"Confirmed failed_guide_delivery_rate of 5.31% for ad_47 in scope_457.\"},{\"detail\":\"Outcome report for ad_46 in scope_457 is pending (settles 2026-08-23).\",\"source_id\":\"outcome-report_2082\"},{\"source_id\":\"secondary-report_1079\",\"detail\":\"Confirmed failed_guide_delivery_rate of 5.52% for ad_46 in scope_457.\"},{\"source_id\":\"ad-limit_98\",\"detail\":\"Ad limit for ad_47 in scope_457 is $60.0.\"}]",
+  "rationale": "Ad 47 is the only candidate with confirmed performance that meets the secondary limit in the eligible scope. The allocation is capped at $60 by the specific ad limit for this delivery line. A follow-up creative test for ad 46 is not recommended as its most recent cohort has not yet settled."
+ },
+ "loop_log": []
+}

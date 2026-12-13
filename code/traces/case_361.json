@@ -1,0 +1,634 @@
+{
+ "case_id": "case_361",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 4,
+ "repairs": 2,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_361"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_361",
+    "scope_513",
+    "scope_514"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_85",
+    "ad_86",
+    "delivery_1095",
+    "delivery_1096",
+    "delivery_1097",
+    "outcome-report_2275",
+    "outcome-report_2276",
+    "outcome-report_2277",
+    "outcome-report_2278",
+    "outcome-report_2279",
+    "outcome-report_2280",
+    "scope_513",
+    "scope_514",
+    "secondary-report_1164",
+    "secondary-report_1165",
+    "secondary-report_1166"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_2276"
+      ],
+      "label": "ad_85_scope_513",
+      "secondary_report_ids": [
+       "secondary-report_1164"
+      ],
+      "delivery_ids": [
+       "delivery_1095"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_2278"
+      ],
+      "delivery_ids": [
+       "delivery_1096"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1165"
+      ],
+      "label": "ad_86_scope_513"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1166"
+      ],
+      "label": "ad_85_scope_514",
+      "delivery_ids": [
+       "delivery_1097"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2280"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_513",
+      "ad_id": "ad_85",
+      "allocation_usd": 120
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_88",
+    "ad_91",
+    "campaign_19",
+    "delivery_1984",
+    "delivery_2187",
+    "delivery_734",
+    "delivery_735",
+    "delivery_736",
+    "delivery_737",
+    "outcome-report_1069",
+    "outcome-report_1070",
+    "outcome-report_1071",
+    "outcome-report_1072",
+    "outcome-report_1073",
+    "outcome-report_1074",
+    "outcome-report_1075",
+    "outcome-report_1076",
+    "outcome-report_4169",
+    "outcome-report_4170",
+    "outcome-report_4594",
+    "outcome-report_4595",
+    "scope_1096",
+    "scope_1242",
+    "scope_271",
+    "scope_272",
+    "scope_273",
+    "scope_274",
+    "secondary-report_596",
+    "secondary-report_597",
+    "secondary-report_598",
+    "secondary-report_599"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_85",
+    "question": "What visual content and text are shown in this ad image?"
+   },
+   "ms": 9723,
+   "error": null,
+   "result_ids": [
+    "ad_85"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What visual content and text are shown in this ad image?",
+    "ad_id": "ad_86"
+   },
+   "ms": 2209,
+   "error": null,
+   "result_ids": [
+    "ad_86"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "funded ad_85@scope_513 has no decision_metrics entry; comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (none for this case): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] (proposed) is missing decision_rule",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_361"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_361",
+    "scope_513",
+    "scope_514"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_85",
+    "ad_86",
+    "delivery_1095",
+    "delivery_1096",
+    "delivery_1097",
+    "outcome-report_2275",
+    "outcome-report_2276",
+    "outcome-report_2277",
+    "outcome-report_2278",
+    "outcome-report_2279",
+    "outcome-report_2280",
+    "scope_513",
+    "scope_514",
+    "secondary-report_1164",
+    "secondary-report_1165",
+    "secondary-report_1166"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_2276"
+      ],
+      "label": "ad_85_scope_513",
+      "secondary_report_ids": [
+       "secondary-report_1164"
+      ],
+      "delivery_ids": [
+       "delivery_1095"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_2278"
+      ],
+      "delivery_ids": [
+       "delivery_1096"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1165"
+      ],
+      "label": "ad_86_scope_513"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1166"
+      ],
+      "label": "ad_85_scope_514",
+      "delivery_ids": [
+       "delivery_1097"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2280"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_513",
+      "ad_id": "ad_85",
+      "allocation_usd": 120
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_88",
+    "ad_91",
+    "campaign_19",
+    "delivery_1984",
+    "delivery_2187",
+    "delivery_734",
+    "delivery_735",
+    "delivery_736",
+    "delivery_737",
+    "outcome-report_1069",
+    "outcome-report_1070",
+    "outcome-report_1071",
+    "outcome-report_1072",
+    "outcome-report_1073",
+    "outcome-report_1074",
+    "outcome-report_1075",
+    "outcome-report_1076",
+    "outcome-report_4169",
+    "outcome-report_4170",
+    "outcome-report_4594",
+    "outcome-report_4595",
+    "scope_1096",
+    "scope_1242",
+    "scope_271",
+    "scope_272",
+    "scope_273",
+    "scope_274",
+    "secondary-report_596",
+    "secondary-report_597",
+    "secondary-report_598",
+    "secondary-report_599"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_85",
+    "question": "What visual content and text are shown in this ad image?"
+   },
+   "ms": 9723,
+   "error": null,
+   "result_ids": [
+    "ad_85"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What visual content and text are shown in this ad image?",
+    "ad_id": "ad_86"
+   },
+   "ms": 2209,
+   "error": null,
+   "result_ids": [
+    "ad_86"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "funded ad_85@scope_513 has no decision_metrics entry; comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (none for this case): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] (proposed) is missing decision_rule",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.5-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1235,
+   "output_tokens": 821
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1253,
+   "output_tokens": 630
+  }
+ ],
+ "usage": {
+  "gemini-3.8-flash": {
+   "calls": 1,
+   "input": 6676,
+   "output": 1452,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 3,
+   "input": 16379,
+   "output": 2152,
+   "cache_read": 18258,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 95.9,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope_id": "scope_513",
+    "allocation_usd": 120.0
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "proposed_change": "Keep using ad_85 as it provides the lowest cost per outcome ($3.79) while meeting the 10% first-order delivery failure rate limit in Hyderabad.",
+    "reference": "ad_85 copy and image details",
+    "ad_variant_id": "ad_85",
+    "element": "ad copy and image"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "value": 3.79,
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "unit": "percent",
+     "operator": "<=",
+     "value": 10,
+     "status": "confirmed",
+     "meets_limit": true,
+     "limit": 10
+    },
+    "ad_variant_id": "ad_85",
+    "qualifying_outcomes": 187,
+    "scope": {
+     "scope_id": "scope_513"
+    },
+    "spend_usd": 708.62
+   },
+   {
+    "scope": {
+     "scope_id": "scope_513"
+    },
+    "ad_variant_id": "ad_86",
+    "secondary": {
+     "limit": 10,
+     "meets_limit": true,
+     "value": 8,
+     "operator": "<=",
+     "unit": "percent",
+     "name": "first_order_delivery_failure_rate",
+     "status": "confirmed"
+    },
+    "qualifying_outcomes": 132,
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "outcome",
+     "value": 5.37
+    },
+    "spend_usd": 708.62
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2276",
+    "detail": "Ad 85 in scope_513 cost $3.79 per qualifying outcome with a 10% delivery failure rate."
+   },
+   {
+    "source_id": "outcome-report_2278",
+    "detail": "Ad 86 in scope_513 cost $5.37 per qualifying outcome with an 8% delivery failure rate."
+   },
+   {
+    "source_id": "case_361",
+    "detail": "Scope 513 is eligible and has a max spend of $120.0."
+   }
+  ],
+  "comparisons": [
+   {
+    "varied": [
+     "creative image and copy"
+    ],
+    "held_fixed": [
+     "audience",
+     "platform",
+     "channel",
+     "device",
+     "os",
+     "language",
+     "age_band"
+    ],
+    "decision_rule": "Switch if ad_86 achieves a lower cost per outcome while maintaining delivery failure rate under 10%.",
+    "arms": [
+     "ad_85",
+     "ad_86"
+    ],
+    "status": "proposed"
+   }
+  ],
+  "rationale": "We allocate the full $120 budget to ad_85 in scope_513 because it achieved the lowest cost per outcome ($3.79) among candidates that successfully met the 10% first-order delivery failure rate limit. Ad_86 had a higher cost per outcome ($5.37). Scope_514 is ineligible, so no funds are allocated there."
+ },
+ "row": {
+  "case_id": "case_361",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_513\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"value\":3.79,\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"unit\":\"percent\",\"operator\":\"<=\",\"value\":10,\"status\":\"confirmed\",\"meets_limit\":true,\"limit\":10},\"ad_variant_id\":\"ad_85\",\"qualifying_outcomes\":187,\"scope\":{\"scope_id\":\"scope_513\"},\"spend_usd\":708.62},{\"scope\":{\"scope_id\":\"scope_513\"},\"ad_variant_id\":\"ad_86\",\"secondary\":{\"limit\":10,\"meets_limit\":true,\"value\":8,\"operator\":\"<=\",\"unit\":\"percent\",\"name\":\"first_order_delivery_failure_rate\",\"status\":\"confirmed\"},\"qualifying_outcomes\":132,\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"outcome\",\"value\":5.37},\"spend_usd\":708.62}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Keep using ad_85 as it provides the lowest cost per outcome ($3.79) while meeting the 10% first-order delivery failure rate limit in Hyderabad.\",\"reference\":\"ad_85 copy and image details\",\"ad_variant_id\":\"ad_85\",\"element\":\"ad copy and image\"}]",
+  "comparisons_json": "[{\"varied\":[\"creative image and copy\"],\"held_fixed\":[\"audience\",\"platform\",\"channel\",\"device\",\"os\",\"language\",\"age_band\"],\"decision_rule\":\"Switch if ad_86 achieves a lower cost per outcome while maintaining delivery failure rate under 10%.\",\"arms\":[\"ad_85\",\"ad_86\"],\"status\":\"proposed\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"outcome-report_2276\",\"detail\":\"Ad 85 in scope_513 cost $3.79 per qualifying outcome with a 10% delivery failure rate.\"},{\"source_id\":\"outcome-report_2278\",\"detail\":\"Ad 86 in scope_513 cost $5.37 per qualifying outcome with an 8% delivery failure rate.\"},{\"source_id\":\"case_361\",\"detail\":\"Scope 513 is eligible and has a max spend of $120.0.\"}]",
+  "rationale": "We allocate the full $120 budget to ad_85 in scope_513 because it achieved the lowest cost per outcome ($3.79) among candidates that successfully met the 10% first-order delivery failure rate limit. Ad_86 had a higher cost per outcome ($5.37). Scope_514 is ineligible, so no funds are allocated there."
+ },
+ "loop_log": []
+}

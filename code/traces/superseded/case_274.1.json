@@ -1,0 +1,410 @@
+{
+ "case_id": "case_274",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "case_274"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "campaign_briefs/ikea.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_274",
+    "scope_1201",
+    "scope_1202",
+    "scope_1203"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_05",
+    "delivery_2129",
+    "delivery_2130",
+    "delivery_2131",
+    "delivery_2132",
+    "outcome-report_4471",
+    "outcome-report_4472",
+    "outcome-report_4473",
+    "outcome-report_4474",
+    "outcome-report_4475",
+    "outcome-report_4476",
+    "outcome-report_4477",
+    "outcome-report_4478",
+    "scope_1201",
+    "scope_1202",
+    "scope_1203",
+    "secondary-report_2176",
+    "secondary-report_2177",
+    "secondary-report_2178"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4472"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2176"
+      ],
+      "delivery_ids": [
+       "delivery_2129"
+      ],
+      "label": "ad_01_scope_1202"
+     },
+     {
+      "delivery_ids": [
+       "delivery_2130"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2177"
+      ],
+      "label": "ad_05_scope_1202",
+      "outcome_report_ids": [
+       "outcome-report_4474"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 120,
+      "ad_id": "ad_01",
+      "scope_id": "scope_1202"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "case_274"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "campaign_briefs/ikea.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_274",
+    "scope_1201",
+    "scope_1202",
+    "scope_1203"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_05",
+    "delivery_2129",
+    "delivery_2130",
+    "delivery_2131",
+    "delivery_2132",
+    "outcome-report_4471",
+    "outcome-report_4472",
+    "outcome-report_4473",
+    "outcome-report_4474",
+    "outcome-report_4475",
+    "outcome-report_4476",
+    "outcome-report_4477",
+    "outcome-report_4478",
+    "scope_1201",
+    "scope_1202",
+    "scope_1203",
+    "secondary-report_2176",
+    "secondary-report_2177",
+    "secondary-report_2178"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4472"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2176"
+      ],
+      "delivery_ids": [
+       "delivery_2129"
+      ],
+      "label": "ad_01_scope_1202"
+     },
+     {
+      "delivery_ids": [
+       "delivery_2130"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2177"
+      ],
+      "label": "ad_05_scope_1202",
+      "outcome_report_ids": [
+       "outcome-report_4474"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 120,
+      "ad_id": "ad_01",
+      "scope_id": "scope_1202"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 3,
+   "input": 11594,
+   "output": 3103,
+   "cache_read": 10142,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 14.4,
+ "plan": {
+  "rationale": "Delivery 2132 measures outbound clicks rather than confirmed eligible kit requests in an ineligible scope, making it unsuitable as a benchmark for this client's success metric. Within the only eligible scope (scope_1202), ad_01 outperformed ad_05 with a lower cost per outcome ($6.30 vs $8.40) while both met the secondary rejection rate limit. Accordingly, the full $120.00 budget is allocated to ad_01 in scope_1202.",
+  "evidence_refs": [
+   {
+    "detail": "Request specifies objective cost_per_outcome and secondary metric kit_eligibility_rejection_rate <= 12.0%.",
+    "source_id": "case_274"
+   },
+   {
+    "detail": "Scope scope_1202 (New York City) is eligible with a max spend of $120.00.",
+    "source_id": "scope_1202"
+   },
+   {
+    "source_id": "delivery_2132",
+    "detail": "Delivery 2132 measures outbound clicks in an ineligible scope and does not provide a valid benchmark for confirmed kit requests."
+   },
+   {
+    "detail": "Ad ad_01 in scope_1202 achieved a confirmed cost per outcome of $6.30 with a 9.09% rejection rate.",
+    "source_id": "delivery_2129"
+   },
+   {
+    "source_id": "delivery_2130",
+    "detail": "Ad ad_05 in scope_1202 achieved a confirmed cost per outcome of $8.40 with a 9.23% rejection rate."
+   }
+  ],
+  "comparisons": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_01",
+    "scope_id": "scope_1202",
+    "allocation_usd": 120.0
+   }
+  ],
+  "creative_recommendations": [],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_01",
+    "secondary": {
+     "limit": 12,
+     "value": 9.09,
+     "status": "confirmed",
+     "operator": "<=",
+     "meets_limit": true,
+     "name": "kit_eligibility_rejection_rate",
+     "unit": "percent"
+    },
+    "scope": {
+     "scope_id": "scope_1202"
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 6.3,
+     "status": "confirmed"
+    }
+   },
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 8.4
+    },
+    "secondary": {
+     "operator": "<=",
+     "value": 9.23,
+     "meets_limit": true,
+     "name": "kit_eligibility_rejection_rate",
+     "unit": "percent",
+     "limit": 12,
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_1202"
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_274",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_1202\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"secondary\":{\"limit\":12,\"value\":9.09,\"status\":\"confirmed\",\"operator\":\"<=\",\"meets_limit\":true,\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\"},\"scope\":{\"scope_id\":\"scope_1202\"},\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.3,\"status\":\"confirmed\"}},{\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":8.4},\"secondary\":{\"operator\":\"<=\",\"value\":9.23,\"meets_limit\":true,\"name\":\"kit_eligibility_rejection_rate\",\"unit\":\"percent\",\"limit\":12,\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_1202\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Request specifies objective cost_per_outcome and secondary metric kit_eligibility_rejection_rate <= 12.0%.\",\"source_id\":\"case_274\"},{\"detail\":\"Scope scope_1202 (New York City) is eligible with a max spend of $120.00.\",\"source_id\":\"scope_1202\"},{\"source_id\":\"delivery_2132\",\"detail\":\"Delivery 2132 measures outbound clicks in an ineligible scope and does not provide a valid benchmark for confirmed kit requests.\"},{\"detail\":\"Ad ad_01 in scope_1202 achieved a confirmed cost per outcome of $6.30 with a 9.09% rejection rate.\",\"source_id\":\"delivery_2129\"},{\"source_id\":\"delivery_2130\",\"detail\":\"Ad ad_05 in scope_1202 achieved a confirmed cost per outcome of $8.40 with a 9.23% rejection rate.\"}]",
+  "rationale": "Delivery 2132 measures outbound clicks rather than confirmed eligible kit requests in an ineligible scope, making it unsuitable as a benchmark for this client's success metric. Within the only eligible scope (scope_1202), ad_01 outperformed ad_05 with a lower cost per outcome ($6.30 vs $8.40) while both met the secondary rejection rate limit. Accordingly, the full $120.00 budget is allocated to ad_01 in scope_1202."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,388 @@
+{
+ "case_id": "case_288",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "case_288"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "campaign_briefs/att.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_288",
+    "scope_1219",
+    "scope_1220",
+    "scope_1221"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_28",
+    "ad_29",
+    "delivery_2152",
+    "delivery_2153",
+    "delivery_2154",
+    "delivery_2155",
+    "outcome-report_4519",
+    "outcome-report_4520",
+    "outcome-report_4521",
+    "outcome-report_4522",
+    "outcome-report_4523",
+    "outcome-report_4524",
+    "outcome-report_4525",
+    "outcome-report_4526",
+    "outcome-report_4527",
+    "scope_1219",
+    "scope_1220",
+    "scope_1221",
+    "secondary-report_2194",
+    "secondary-report_2195",
+    "secondary-report_2196"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4520"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2194"
+      ],
+      "label": "ad_28 in scope_1220",
+      "delivery_ids": [
+       "delivery_2152"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2153"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4522"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2195"
+      ],
+      "label": "ad_29 in scope_1220"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "case_288"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "campaign_briefs/att.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_288",
+    "scope_1219",
+    "scope_1220",
+    "scope_1221"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_28",
+    "ad_29",
+    "delivery_2152",
+    "delivery_2153",
+    "delivery_2154",
+    "delivery_2155",
+    "outcome-report_4519",
+    "outcome-report_4520",
+    "outcome-report_4521",
+    "outcome-report_4522",
+    "outcome-report_4523",
+    "outcome-report_4524",
+    "outcome-report_4525",
+    "outcome-report_4526",
+    "outcome-report_4527",
+    "scope_1219",
+    "scope_1220",
+    "scope_1221",
+    "secondary-report_2194",
+    "secondary-report_2195",
+    "secondary-report_2196"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4520"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2194"
+      ],
+      "label": "ad_28 in scope_1220",
+      "delivery_ids": [
+       "delivery_2152"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2153"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4522"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2195"
+      ],
+      "label": "ad_29 in scope_1220"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 9586,
+   "output": 6092,
+   "cache_read": 4071,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 341.5,
+ "plan": {
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_28",
+    "spend_usd": 566.5,
+    "primary": {
+     "value": 5.4,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "secondary": {
+     "meets_limit": true,
+     "limit": 10,
+     "unit": "percent",
+     "operator": "<=",
+     "name": "number_transfer_failure_rate",
+     "status": "confirmed",
+     "value": 6.67
+    },
+    "scope": {
+     "scope_id": "scope_1220"
+    },
+    "qualifying_outcomes": 105
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "secondary": {
+     "operator": "<=",
+     "value": 6.67,
+     "meets_limit": true,
+     "name": "number_transfer_failure_rate",
+     "limit": 10,
+     "status": "confirmed",
+     "unit": "percent"
+    },
+    "scope": {
+     "scope_id": "scope_1220"
+    },
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 6.66,
+     "name": "cost_per_outcome"
+    },
+    "spend_usd": 566.5,
+    "qualifying_outcomes": 85
+   }
+  ],
+  "comparisons": [],
+  "creative_recommendations": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope_id": "scope_1220",
+    "allocation_usd": 145.0
+   }
+  ],
+  "rationale": "delivery_2155 is not a usable benchmark because it lacks the success event 'four_distinct_lines_active_and_ports_complete'. In the eligible scope_1220, ad_28 is the most efficient ad with a $5.40 cost per outcome and a 6.67% transfer failure rate, which meets the 10% limit. Allocation is capped by the remaining $145 budget.",
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_4520",
+    "detail": "105 successful household switches for ad_28 in scope_1220."
+   },
+   {
+    "detail": "6.67% transfer failure rate for ad_28 in scope_1220.",
+    "source_id": "secondary-report_2194"
+   },
+   {
+    "source_id": "outcome-report_4522",
+    "detail": "85 successful household switches for ad_29 in scope_1220."
+   },
+   {
+    "detail": "6.67% transfer failure rate for ad_29 in scope_1220.",
+    "source_id": "secondary-report_2195"
+   },
+   {
+    "source_id": "outcome-report_4526",
+    "detail": "delivery_2155 lacks the success event 'four_distinct_lines_active_and_ports_complete', making it an unusable benchmark."
+   },
+   {
+    "source_id": "scope_1220",
+    "detail": "Scope cap is 145.0 USD."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_288",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_1220\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"spend_usd\":566.5,\"primary\":{\"value\":5.4,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"secondary\":{\"meets_limit\":true,\"limit\":10,\"unit\":\"percent\",\"operator\":\"<=\",\"name\":\"number_transfer_failure_rate\",\"status\":\"confirmed\",\"value\":6.67},\"scope\":{\"scope_id\":\"scope_1220\"},\"qualifying_outcomes\":105},{\"ad_variant_id\":\"ad_29\",\"secondary\":{\"operator\":\"<=\",\"value\":6.67,\"meets_limit\":true,\"name\":\"number_transfer_failure_rate\",\"limit\":10,\"status\":\"confirmed\",\"unit\":\"percent\"},\"scope\":{\"scope_id\":\"scope_1220\"},\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":6.66,\"name\":\"cost_per_outcome\"},\"spend_usd\":566.5,\"qualifying_outcomes\":85}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"outcome-report_4520\",\"detail\":\"105 successful household switches for ad_28 in scope_1220.\"},{\"detail\":\"6.67% transfer failure rate for ad_28 in scope_1220.\",\"source_id\":\"secondary-report_2194\"},{\"source_id\":\"outcome-report_4522\",\"detail\":\"85 successful household switches for ad_29 in scope_1220.\"},{\"detail\":\"6.67% transfer failure rate for ad_29 in scope_1220.\",\"source_id\":\"secondary-report_2195\"},{\"source_id\":\"outcome-report_4526\",\"detail\":\"delivery_2155 lacks the success event 'four_distinct_lines_active_and_ports_complete', making it an unusable benchmark.\"},{\"source_id\":\"scope_1220\",\"detail\":\"Scope cap is 145.0 USD.\"}]",
+  "rationale": "delivery_2155 is not a usable benchmark because it lacks the success event 'four_distinct_lines_active_and_ports_complete'. In the eligible scope_1220, ad_28 is the most efficient ad with a $5.40 cost per outcome and a 6.67% transfer failure rate, which meets the 10% limit. Allocation is capped by the remaining $145 budget."
+ },
+ "loop_log": []
+}

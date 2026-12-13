@@ -1,0 +1,552 @@
+{
+ "case_id": "case_374",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 5,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "case_374"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "campaign_briefs/dailyobjects.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_374",
+    "scope_305",
+    "scope_306"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "campaign_07"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_36",
+    "ad-limit_37",
+    "ad_33",
+    "scope_305"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_33",
+    "ad_34",
+    "delivery_777",
+    "delivery_778",
+    "delivery_779",
+    "outcome-report_1553",
+    "outcome-report_1554",
+    "outcome-report_1555",
+    "outcome-report_1556",
+    "outcome-report_1557",
+    "outcome-report_1558",
+    "scope_305",
+    "scope_306",
+    "secondary-report_846",
+    "secondary-report_847",
+    "secondary-report_848"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "Mumbai_ad_33_rollout",
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_1553"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_846"
+      ],
+      "delivery_ids": [
+       "delivery_777"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_778"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1555"
+      ],
+      "label": "DelhiNCR_ad_34_rollout",
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_847"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_848"
+      ],
+      "label": "Mumbai_ad_34_rollout",
+      "outcome_report_ids": [
+       "outcome-report_1557"
+      ],
+      "value_per_outcome_usd": null,
+      "delivery_ids": [
+       "delivery_779"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_33",
+      "scope_id": "scope_305",
+      "allocation_usd": 88
+     },
+     {
+      "allocation_usd": 82,
+      "scope_id": "scope_306",
+      "ad_id": "ad_34"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty; decision_metrics for ad_33 in scope_305: spend_usd 88 but its 1 visible deliveries spent 100; decision_metrics for ad_33 in scope_305: primary.value 5 does not follow from spend_usd 88 and qualifying_outcomes 20 for objective cost_per_outcome (expected about 4.40); decision_metrics for ad_34 in scope_306: spend_usd 82 but its 1 visible deliveries spent 100; decision_metrics for ad_34 in scope_306: primary.value 7.14 does not follow from spend_usd 82 and qualifying_outcomes 14 for objective cost_per_outcome (expected about 5.86)",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_153",
+    "question": "What does the ad copy say about checking the phone model?"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_153"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "case_374"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "campaign_briefs/dailyobjects.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_374",
+    "scope_305",
+    "scope_306"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "campaign_07"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_36",
+    "ad-limit_37",
+    "ad_33",
+    "scope_305"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_33",
+    "ad_34",
+    "delivery_777",
+    "delivery_778",
+    "delivery_779",
+    "outcome-report_1553",
+    "outcome-report_1554",
+    "outcome-report_1555",
+    "outcome-report_1556",
+    "outcome-report_1557",
+    "outcome-report_1558",
+    "scope_305",
+    "scope_306",
+    "secondary-report_846",
+    "secondary-report_847",
+    "secondary-report_848"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "Mumbai_ad_33_rollout",
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_1553"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_846"
+      ],
+      "delivery_ids": [
+       "delivery_777"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_778"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1555"
+      ],
+      "label": "DelhiNCR_ad_34_rollout",
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_847"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_848"
+      ],
+      "label": "Mumbai_ad_34_rollout",
+      "outcome_report_ids": [
+       "outcome-report_1557"
+      ],
+      "value_per_outcome_usd": null,
+      "delivery_ids": [
+       "delivery_779"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_33",
+      "scope_id": "scope_305",
+      "allocation_usd": 88
+     },
+     {
+      "allocation_usd": 82,
+      "scope_id": "scope_306",
+      "ad_id": "ad_34"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty; decision_metrics for ad_33 in scope_305: spend_usd 88 but its 1 visible deliveries spent 100; decision_metrics for ad_33 in scope_305: primary.value 5 does not follow from spend_usd 88 and qualifying_outcomes 20 for objective cost_per_outcome (expected about 4.40); decision_metrics for ad_34 in scope_306: spend_usd 82 but its 1 visible deliveries spent 100; decision_metrics for ad_34 in scope_306: primary.value 7.14 does not follow from spend_usd 82 and qualifying_outcomes 14 for objective cost_per_outcome (expected about 5.86)",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_153",
+    "question": "What does the ad copy say about checking the phone model?"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_153"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 3,
+   "input": 13984,
+   "output": 4734,
+   "cache_read": 14235,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 14232,
+   "output": 1944,
+   "cache_read": 8130,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 97.5,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_153",
+    "element": "opening copy",
+    "reference": "'Check your iPhone model before choosing a Stack Leatherette color.'",
+    "proposed_change": "Explicitly mention checking phone model compatibility to reduce returns."
+   }
+  ],
+  "rationale": "Ad 33 is funded in Mumbai (scope 305) as it passes the secondary limit (6.38% return rate), while Ad 34 fails (12.73%). Ad 34 is funded in Delhi NCR (scope 306) with a 6.82% return rate. Total rollout spend is $170 of the $207 budget. The proposed compatibility test in Mumbai does not fit the remaining $37 budget (requires $56).",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_33",
+    "scope_id": "scope_305",
+    "allocation_usd": 88.0
+   },
+   {
+    "ad_variant_id": "ad_34",
+    "scope_id": "scope_306",
+    "allocation_usd": 82.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "value": 6.38,
+     "meets_limit": true,
+     "unit": "percent",
+     "name": "eligible_case_return_rate",
+     "status": "confirmed",
+     "limit": 10,
+     "operator": "<="
+    },
+    "qualifying_outcomes": 20,
+    "scope": {
+     "scope_id": "scope_305"
+    },
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 5,
+     "status": "confirmed"
+    },
+    "spend_usd": 100,
+    "ad_variant_id": "ad_33"
+   },
+   {
+    "qualifying_outcomes": 14,
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 7.14,
+     "status": "confirmed"
+    },
+    "spend_usd": 100,
+    "ad_variant_id": "ad_34",
+    "scope": {
+     "scope_id": "scope_306"
+    },
+    "secondary": {
+     "limit": 10,
+     "status": "confirmed",
+     "value": 6.82,
+     "operator": "<=",
+     "name": "eligible_case_return_rate",
+     "unit": "percent",
+     "meets_limit": true
+    }
+   },
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 3.7
+    },
+    "qualifying_outcomes": 27,
+    "secondary": {
+     "meets_limit": false,
+     "name": "eligible_case_return_rate",
+     "unit": "percent",
+     "limit": 10,
+     "status": "confirmed",
+     "value": 12.73,
+     "operator": "<="
+    },
+    "ad_variant_id": "ad_34",
+    "spend_usd": 100,
+    "scope": {
+     "scope_id": "scope_305"
+    }
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "secondary-report_846",
+    "detail": "Ad 33 in scope 305 passed secondary limit with 6.38% return rate (delivery_777)."
+   },
+   {
+    "detail": "Ad 34 in scope 306 passed secondary limit with 6.82% return rate (delivery_778).",
+    "source_id": "secondary-report_847"
+   },
+   {
+    "detail": "Ad 33 scope 305 limited to $88.0 by signed clearance limit-37.",
+    "source_id": "ad-limit_37"
+   },
+   {
+    "source_id": "case_374",
+    "detail": "Scope 305 capped at $106.0, Scope 306 capped at $82.0."
+   },
+   {
+    "source_id": "ad_153",
+    "detail": "Inspect creative copy for ad_153."
+   }
+  ],
+  "comparisons": [
+   {
+    "varied": [
+     "opening copy emphasizing compatibility"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer",
+     "CTA",
+     "spend per arm"
+    ],
+    "fits_budget": false,
+    "finding": "The proposed test requires $56 ($20/arm + $16 fee), which exceeds the $37 remaining budget after rollout.",
+    "estimated_cost_usd": 56,
+    "status": "proposed",
+    "arms": [
+     "current (ad_33)",
+     "compatibility focus (ad_153)"
+    ],
+    "decision_rule": "Switch if the new ad lowers the cost per retained order while keeping the return rate <= 10% after 3 days."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_374",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_305\"},\"allocation_usd\":88},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_306\"},\"allocation_usd\":82}]",
+  "unallocated_budget_usd": "37",
+  "decision_metrics_json": "[{\"secondary\":{\"value\":6.38,\"meets_limit\":true,\"unit\":\"percent\",\"name\":\"eligible_case_return_rate\",\"status\":\"confirmed\",\"limit\":10,\"operator\":\"<=\"},\"qualifying_outcomes\":20,\"scope\":{\"scope_id\":\"scope_305\"},\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":5,\"status\":\"confirmed\"},\"spend_usd\":100,\"ad_variant_id\":\"ad_33\"},{\"qualifying_outcomes\":14,\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":7.14,\"status\":\"confirmed\"},\"spend_usd\":100,\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_306\"},\"secondary\":{\"limit\":10,\"status\":\"confirmed\",\"value\":6.82,\"operator\":\"<=\",\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"meets_limit\":true}},{\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":3.7},\"qualifying_outcomes\":27,\"secondary\":{\"meets_limit\":false,\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\",\"limit\":10,\"status\":\"confirmed\",\"value\":12.73,\"operator\":\"<=\"},\"ad_variant_id\":\"ad_34\",\"spend_usd\":100,\"scope\":{\"scope_id\":\"scope_305\"}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_153\",\"element\":\"opening copy\",\"reference\":\"'Check your iPhone model before choosing a Stack Leatherette color.'\",\"proposed_change\":\"Explicitly mention checking phone model compatibility to reduce returns.\"}]",
+  "comparisons_json": "[{\"varied\":[\"opening copy emphasizing compatibility\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"CTA\",\"spend per arm\"],\"fits_budget\":false,\"finding\":\"The proposed test requires $56 ($20/arm + $16 fee), which exceeds the $37 remaining budget after rollout.\",\"estimated_cost_usd\":56,\"status\":\"proposed\",\"arms\":[\"current (ad_33)\",\"compatibility focus (ad_153)\"],\"decision_rule\":\"Switch if the new ad lowers the cost per retained order while keeping the return rate <= 10% after 3 days.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"secondary-report_846\",\"detail\":\"Ad 33 in scope 305 passed secondary limit with 6.38% return rate (delivery_777).\"},{\"detail\":\"Ad 34 in scope 306 passed secondary limit with 6.82% return rate (delivery_778).\",\"source_id\":\"secondary-report_847\"},{\"detail\":\"Ad 33 scope 305 limited to $88.0 by signed clearance limit-37.\",\"source_id\":\"ad-limit_37\"},{\"source_id\":\"case_374\",\"detail\":\"Scope 305 capped at $106.0, Scope 306 capped at $82.0.\"},{\"source_id\":\"ad_153\",\"detail\":\"Inspect creative copy for ad_153.\"}]",
+  "rationale": "Ad 33 is funded in Mumbai (scope 305) as it passes the secondary limit (6.38% return rate), while Ad 34 fails (12.73%). Ad 34 is funded in Delhi NCR (scope 306) with a 6.82% return rate. Total rollout spend is $170 of the $207 budget. The proposed compatibility test in Mumbai does not fit the remaining $37 budget (requires $56)."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,535 @@
+{
+ "case_id": "case_332",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "case_332"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "campaign_briefs/nvidia.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_332",
+    "scope_1411",
+    "scope_1412"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_545",
+    "ad-limit_546",
+    "ad-limit_547",
+    "ad-limit_548",
+    "ad_46",
+    "ad_47",
+    "scope_1411",
+    "scope_1412"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_46",
+    "ad_47",
+    "delivery_2416",
+    "delivery_2417",
+    "outcome-report_5067",
+    "outcome-report_5068",
+    "outcome-report_5069",
+    "outcome-report_5070",
+    "scope_1411",
+    "scope_1412",
+    "secondary-report_2427",
+    "secondary-report_2428"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5068"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2427"
+      ],
+      "delivery_ids": [
+       "delivery_2416"
+      ],
+      "value_per_outcome_usd": null,
+      "label": "ad_46_scope_1411"
+     },
+     {
+      "delivery_ids": [
+       "delivery_2417"
+      ],
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_5070"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2428"
+      ],
+      "label": "ad_47_scope_1412"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_46",
+    "question": "Does the ad explicitly show the audience?"
+   },
+   "ms": 2222,
+   "error": null,
+   "result_ids": [
+    "ad_46"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_47",
+    "question": "Does the ad explicitly show the audience?"
+   },
+   "ms": 50296,
+   "error": null,
+   "result_ids": [
+    "ad_47"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_46",
+      "scope_id": "scope_1411",
+      "allocation_usd": 70
+     },
+     {
+      "allocation_usd": 35,
+      "scope_id": "scope_1412",
+      "ad_id": "ad_47"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: check_allocation, compute_metrics; decision_metrics for ad_46 in scope_1411: spend_usd 70 but its 1 visible deliveries spent 464.12; decision_metrics for ad_46 in scope_1411: primary.value 4.83 does not follow from spend_usd 70 and qualifying_outcomes 96 for objective cost_per_outcome (expected about 0.73); decision_metrics for ad_47 in scope_1412: spend_usd 35 but its 1 visible deliveries spent 464.12; decision_metrics for ad_47 in scope_1412: primary.value 6.45 does not follow from spend_usd 35 and qualifying_outcomes 72 for objective cost_per_outcome (expected about 0.49)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "case_332"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "campaign_briefs/nvidia.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_332",
+    "scope_1411",
+    "scope_1412"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_545",
+    "ad-limit_546",
+    "ad-limit_547",
+    "ad-limit_548",
+    "ad_46",
+    "ad_47",
+    "scope_1411",
+    "scope_1412"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_46",
+    "ad_47",
+    "delivery_2416",
+    "delivery_2417",
+    "outcome-report_5067",
+    "outcome-report_5068",
+    "outcome-report_5069",
+    "outcome-report_5070",
+    "scope_1411",
+    "scope_1412",
+    "secondary-report_2427",
+    "secondary-report_2428"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5068"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2427"
+      ],
+      "delivery_ids": [
+       "delivery_2416"
+      ],
+      "value_per_outcome_usd": null,
+      "label": "ad_46_scope_1411"
+     },
+     {
+      "delivery_ids": [
+       "delivery_2417"
+      ],
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_5070"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2428"
+      ],
+      "label": "ad_47_scope_1412"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_46",
+    "question": "Does the ad explicitly show the audience?"
+   },
+   "ms": 2222,
+   "error": null,
+   "result_ids": [
+    "ad_46"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_47",
+    "question": "Does the ad explicitly show the audience?"
+   },
+   "ms": 50296,
+   "error": null,
+   "result_ids": [
+    "ad_47"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_46",
+      "scope_id": "scope_1411",
+      "allocation_usd": 70
+     },
+     {
+      "allocation_usd": 35,
+      "scope_id": "scope_1412",
+      "ad_id": "ad_47"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: check_allocation, compute_metrics; decision_metrics for ad_46 in scope_1411: spend_usd 70 but its 1 visible deliveries spent 464.12; decision_metrics for ad_46 in scope_1411: primary.value 4.83 does not follow from spend_usd 70 and qualifying_outcomes 96 for objective cost_per_outcome (expected about 0.73); decision_metrics for ad_47 in scope_1412: spend_usd 35 but its 1 visible deliveries spent 464.12; decision_metrics for ad_47 in scope_1412: primary.value 6.45 does not follow from spend_usd 35 and qualifying_outcomes 72 for objective cost_per_outcome (expected about 0.49)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1217,
+   "output_tokens": 556
+  },
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 398,
+   "output_tokens": 400
+  }
+ ],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 3,
+   "input": 14652,
+   "output": 4147,
+   "cache_read": 10151,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 11305,
+   "output": 1603,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 103.1,
+ "plan": {
+  "evidence_refs": [
+   {
+    "detail": "$105 shared cap covers ad_46 and ad_47 effective 2026-08-18.",
+    "source_id": "case_332"
+   },
+   {
+    "detail": "ad_46 in scope_1411 had 96 outcomes and 3.03% failed delivery rate from delivery_2416, outcome-report_5068, secondary-report_2427.",
+    "source_id": "delivery_2416"
+   },
+   {
+    "detail": "ad_47 in scope_1412 had 72 outcomes and 5.26% failed delivery rate from delivery_2417, outcome-report_5070, secondary-report_2428.",
+    "source_id": "delivery_2417"
+   },
+   {
+    "source_id": "ad-limit_546",
+    "detail": "ad-limit_546 limits ad_46 in scope_1411 to $70."
+   },
+   {
+    "detail": "ad-limit_547 limits ad_47 in scope_1412 to $50.",
+    "source_id": "ad-limit_547"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 4.83
+    },
+    "scope": {
+     "scope_id": "scope_1411"
+    },
+    "ad_variant_id": "ad_46",
+    "qualifying_outcomes": 96,
+    "secondary": {
+     "value": 3.03,
+     "meets_limit": true,
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8,
+     "unit": "percent",
+     "name": "failed_guide_delivery_rate"
+    },
+    "spend_usd": 464.12
+   },
+   {
+    "secondary": {
+     "limit": 8,
+     "meets_limit": true,
+     "value": 5.26,
+     "name": "failed_guide_delivery_rate",
+     "status": "confirmed",
+     "operator": "<=",
+     "unit": "percent"
+    },
+    "spend_usd": 464.12,
+    "scope": {
+     "scope_id": "scope_1412"
+    },
+    "ad_variant_id": "ad_47",
+    "qualifying_outcomes": 72,
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 6.45,
+     "status": "confirmed"
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "element": "audience identification",
+    "reference": "ad_46 and ad_47 inspect_creative results",
+    "proposed_change": "Add explicit text identifying the target audience (e.g., 'For Infrastructure Architects') in the ad copy."
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "proposed",
+    "arms": [
+     "current ad_46",
+     "explicitly identified audience variant"
+    ],
+    "held_fixed": [
+     "audience",
+     "CTA",
+     "offer",
+     "placement"
+    ],
+    "varied": [
+     "audience identification in ad copy or imagery"
+    ],
+    "decision_rule": "Switch if the version explicitly identifying the audience (e.g., 'For Infrastructure Architects') lowers cost per unique confirmed guide download while maintaining a failed guide delivery rate at or below 8%."
+   }
+  ],
+  "rationale": "Ad_46 outperformed Ad_47 in cost per outcome, so it was prioritized up to its $70 limit. Ad_47 was funded with the remaining $35 of the $105 shared cap, well within its $50 limit. Both ads met the 8% secondary metric threshold. $15 remains unallocated for next week.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_46",
+    "scope_id": "scope_1411",
+    "allocation_usd": 70.0
+   },
+   {
+    "ad_variant_id": "ad_47",
+    "scope_id": "scope_1412",
+    "allocation_usd": 35.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_332",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1411\"},\"allocation_usd\":70},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1412\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": "15",
+  "decision_metrics_json": "[{\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":4.83},\"scope\":{\"scope_id\":\"scope_1411\"},\"ad_variant_id\":\"ad_46\",\"qualifying_outcomes\":96,\"secondary\":{\"value\":3.03,\"meets_limit\":true,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"unit\":\"percent\",\"name\":\"failed_guide_delivery_rate\"},\"spend_usd\":464.12},{\"secondary\":{\"limit\":8,\"meets_limit\":true,\"value\":5.26,\"name\":\"failed_guide_delivery_rate\",\"status\":\"confirmed\",\"operator\":\"<=\",\"unit\":\"percent\"},\"spend_usd\":464.12,\"scope\":{\"scope_id\":\"scope_1412\"},\"ad_variant_id\":\"ad_47\",\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.45,\"status\":\"confirmed\"}}]",
+  "creative_recommendations_json": "[{\"element\":\"audience identification\",\"reference\":\"ad_46 and ad_47 inspect_creative results\",\"proposed_change\":\"Add explicit text identifying the target audience (e.g., 'For Infrastructure Architects') in the ad copy.\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"arms\":[\"current ad_46\",\"explicitly identified audience variant\"],\"held_fixed\":[\"audience\",\"CTA\",\"offer\",\"placement\"],\"varied\":[\"audience identification in ad copy or imagery\"],\"decision_rule\":\"Switch if the version explicitly identifying the audience (e.g., 'For Infrastructure Architects') lowers cost per unique confirmed guide download while maintaining a failed guide delivery rate at or below 8%.\"}]",
+  "evidence_refs_json": "[{\"detail\":\"$105 shared cap covers ad_46 and ad_47 effective 2026-08-18.\",\"source_id\":\"case_332\"},{\"detail\":\"ad_46 in scope_1411 had 96 outcomes and 3.03% failed delivery rate from delivery_2416, outcome-report_5068, secondary-report_2427.\",\"source_id\":\"delivery_2416\"},{\"detail\":\"ad_47 in scope_1412 had 72 outcomes and 5.26% failed delivery rate from delivery_2417, outcome-report_5070, secondary-report_2428.\",\"source_id\":\"delivery_2417\"},{\"source_id\":\"ad-limit_546\",\"detail\":\"ad-limit_546 limits ad_46 in scope_1411 to $70.\"},{\"detail\":\"ad-limit_547 limits ad_47 in scope_1412 to $50.\",\"source_id\":\"ad-limit_547\"}]",
+  "rationale": "Ad_46 outperformed Ad_47 in cost per outcome, so it was prioritized up to its $70 limit. Ad_47 was funded with the remaining $35 of the $105 shared cap, well within its $50 limit. Both ads met the 8% secondary metric threshold. $15 remains unallocated for next week."
+ },
+ "loop_log": []
+}

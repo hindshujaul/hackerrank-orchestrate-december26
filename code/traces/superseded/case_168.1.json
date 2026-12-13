@@ -1,0 +1,486 @@
+{
+ "case_id": "case_168",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 5,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "case_168"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 60,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "campaign_briefs/att.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_168",
+    "scope_404",
+    "scope_405"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 16,
+   "error": null,
+   "result_ids": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 3,
+   "error": null,
+   "result_ids": [
+    "ad-limit_87",
+    "ad_29",
+    "scope_404"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 50,
+   "error": null,
+   "result_ids": [
+    "ad_28",
+    "ad_29",
+    "delivery_929",
+    "delivery_930",
+    "delivery_931",
+    "outcome-report_1891",
+    "outcome-report_1892",
+    "outcome-report_1893",
+    "outcome-report_1894",
+    "outcome-report_1895",
+    "outcome-report_1896",
+    "outcome-report_1897",
+    "outcome-report_1898",
+    "scope_404",
+    "scope_405",
+    "secondary-report_1000",
+    "secondary-report_998",
+    "secondary-report_999"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 50,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1893"
+      ],
+      "label": "ad_29_scope_404",
+      "delivery_ids": [
+       "delivery_930"
+      ],
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_999"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1895"
+      ],
+      "delivery_ids": [
+       "delivery_929"
+      ],
+      "value_per_outcome_usd": null,
+      "label": "ad_28_scope_404",
+      "secondary_report_ids": [
+       "secondary-report_998"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_404",
+      "allocation_usd": 72
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_28",
+    "question": "What is shown in the image for ad_28?"
+   },
+   "ms": 38709,
+   "error": null,
+   "result_ids": [
+    "ad_28"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "case_168"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 60,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "campaign_briefs/att.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_168",
+    "scope_404",
+    "scope_405"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 16,
+   "error": null,
+   "result_ids": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 3,
+   "error": null,
+   "result_ids": [
+    "ad-limit_87",
+    "ad_29",
+    "scope_404"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 50,
+   "error": null,
+   "result_ids": [
+    "ad_28",
+    "ad_29",
+    "delivery_929",
+    "delivery_930",
+    "delivery_931",
+    "outcome-report_1891",
+    "outcome-report_1892",
+    "outcome-report_1893",
+    "outcome-report_1894",
+    "outcome-report_1895",
+    "outcome-report_1896",
+    "outcome-report_1897",
+    "outcome-report_1898",
+    "scope_404",
+    "scope_405",
+    "secondary-report_1000",
+    "secondary-report_998",
+    "secondary-report_999"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 50,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1893"
+      ],
+      "label": "ad_29_scope_404",
+      "delivery_ids": [
+       "delivery_930"
+      ],
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_999"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1895"
+      ],
+      "delivery_ids": [
+       "delivery_929"
+      ],
+      "value_per_outcome_usd": null,
+      "label": "ad_28_scope_404",
+      "secondary_report_ids": [
+       "secondary-report_998"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_29",
+      "scope_id": "scope_404",
+      "allocation_usd": 72
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_28",
+    "question": "What is shown in the image for ad_28?"
+   },
+   "ms": 38709,
+   "error": null,
+   "result_ids": [
+    "ad_28"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 406,
+   "output_tokens": 827
+  }
+ ],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 3,
+   "input": 12905,
+   "output": 2516,
+   "cache_read": 14206,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 11273,
+   "output": 2231,
+   "cache_read": 6099,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 179.8,
+ "plan": {
+  "evidence_refs": [
+   {
+    "detail": "ad_28 had zero confirmed outcomes in scope_404.",
+    "source_id": "outcome-report_1895"
+   },
+   {
+    "detail": "ad_29 limited to 72.0 USD in scope_404.",
+    "source_id": "ad-limit_87"
+   },
+   {
+    "detail": "ad_29 number transfer failure rate 7.55%.",
+    "source_id": "secondary-report_999"
+   },
+   {
+    "detail": "Test required for ad_28 due to zero confirmed outcomes.",
+    "source_id": "case_168"
+   }
+  ],
+  "comparisons": [
+   {
+    "decision_rule": "Switch if the new variant improves the outcome count from zero for ad_28 and maintains a transfer failure rate <= 10%.",
+    "held_fixed": [
+     "scope_404",
+     "audience"
+    ],
+    "arms": [
+     "current ad_28",
+     "new creative variant"
+    ],
+    "varied": [
+     "ad_copy/creative"
+    ],
+    "status": "proposed"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "operator": "<=",
+     "value": 7.55,
+     "meets_limit": true,
+     "status": "confirmed",
+     "unit": "percent",
+     "name": "number_transfer_failure_rate",
+     "limit": 10
+    },
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_404"
+    },
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 9.32,
+     "unit": "USD"
+    }
+   },
+   {
+    "secondary": {
+     "operator": "<=",
+     "limit": 10,
+     "meets_limit": true,
+     "unit": "percent",
+     "name": "number_transfer_failure_rate",
+     "value": 7.87,
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_404"
+    },
+    "ad_variant_id": "ad_28",
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD"
+    }
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_29",
+    "scope_id": "scope_404",
+    "allocation_usd": 72.0
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_28",
+    "reference": "image text: 'Learn how to get AT&T unlimited starting at $25 mo per line for 4 lines'",
+    "proposed_change": "Test a new headline or offer highlight focusing on the simplicity of the switch process to improve outcomes.",
+    "element": "ad_copy"
+   }
+  ],
+  "rationale": "Ad_29 is performing well at 9.32 USD per outcome in scope_404 and meets the secondary metric limit. We allocate 72.0 USD, reaching the ad limit. Ad_28 has zero confirmed outcomes, so we propose a creative test for it as required by the account note."
+ },
+ "row": {
+  "case_id": "case_168",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_404\"},\"allocation_usd\":72}]",
+  "unallocated_budget_usd": "73",
+  "decision_metrics_json": "[{\"secondary\":{\"operator\":\"<=\",\"value\":7.55,\"meets_limit\":true,\"status\":\"confirmed\",\"unit\":\"percent\",\"name\":\"number_transfer_failure_rate\",\"limit\":10},\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_404\"},\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":9.32,\"unit\":\"USD\"}},{\"secondary\":{\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true,\"unit\":\"percent\",\"name\":\"number_transfer_failure_rate\",\"value\":7.87,\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_404\"},\"ad_variant_id\":\"ad_28\",\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\"}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_28\",\"reference\":\"image text: 'Learn how to get AT&T unlimited starting at $25 mo per line for 4 lines'\",\"proposed_change\":\"Test a new headline or offer highlight focusing on the simplicity of the switch process to improve outcomes.\",\"element\":\"ad_copy\"}]",
+  "comparisons_json": "[{\"decision_rule\":\"Switch if the new variant improves the outcome count from zero for ad_28 and maintains a transfer failure rate <= 10%.\",\"held_fixed\":[\"scope_404\",\"audience\"],\"arms\":[\"current ad_28\",\"new creative variant\"],\"varied\":[\"ad_copy/creative\"],\"status\":\"proposed\"}]",
+  "evidence_refs_json": "[{\"detail\":\"ad_28 had zero confirmed outcomes in scope_404.\",\"source_id\":\"outcome-report_1895\"},{\"detail\":\"ad_29 limited to 72.0 USD in scope_404.\",\"source_id\":\"ad-limit_87\"},{\"detail\":\"ad_29 number transfer failure rate 7.55%.\",\"source_id\":\"secondary-report_999\"},{\"detail\":\"Test required for ad_28 due to zero confirmed outcomes.\",\"source_id\":\"case_168\"}]",
+  "rationale": "Ad_29 is performing well at 9.32 USD per outcome in scope_404 and meets the secondary metric limit. We allocate 72.0 USD, reaching the ad limit. Ad_28 has zero confirmed outcomes, so we propose a creative test for it as required by the account note."
+ },
+ "loop_log": []
+}

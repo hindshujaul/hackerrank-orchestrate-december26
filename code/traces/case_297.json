@@ -1,0 +1,442 @@
+{
+ "case_id": "case_297",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_297"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_297",
+    "scope_831",
+    "scope_832",
+    "scope_833"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "delivery_1592",
+    "delivery_1593",
+    "delivery_1594",
+    "delivery_1595",
+    "delivery_1596",
+    "delivery_1597",
+    "outcome-report_3348",
+    "outcome-report_3349",
+    "outcome-report_3350",
+    "outcome-report_3351",
+    "outcome-report_3352",
+    "outcome-report_3353",
+    "outcome-report_3354",
+    "outcome-report_3355",
+    "outcome-report_3356",
+    "outcome-report_3357",
+    "outcome-report_3358",
+    "outcome-report_3359",
+    "scope_831",
+    "scope_832",
+    "scope_833",
+    "secondary-report_1661",
+    "secondary-report_1662",
+    "secondary-report_1663",
+    "secondary-report_1664",
+    "secondary-report_1665",
+    "secondary-report_1666"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1592"
+      ],
+      "label": "ad_127 in scope_831",
+      "outcome_report_ids": [
+       "outcome-report_3349"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1661"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_1593"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3351"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1662"
+      ],
+      "label": "ad_128 in scope_831"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_297"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_297",
+    "scope_831",
+    "scope_832",
+    "scope_833"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "delivery_1592",
+    "delivery_1593",
+    "delivery_1594",
+    "delivery_1595",
+    "delivery_1596",
+    "delivery_1597",
+    "outcome-report_3348",
+    "outcome-report_3349",
+    "outcome-report_3350",
+    "outcome-report_3351",
+    "outcome-report_3352",
+    "outcome-report_3353",
+    "outcome-report_3354",
+    "outcome-report_3355",
+    "outcome-report_3356",
+    "outcome-report_3357",
+    "outcome-report_3358",
+    "outcome-report_3359",
+    "scope_831",
+    "scope_832",
+    "scope_833",
+    "secondary-report_1661",
+    "secondary-report_1662",
+    "secondary-report_1663",
+    "secondary-report_1664",
+    "secondary-report_1665",
+    "secondary-report_1666"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1592"
+      ],
+      "label": "ad_127 in scope_831",
+      "outcome_report_ids": [
+       "outcome-report_3349"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1661"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_1593"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3351"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1662"
+      ],
+      "label": "ad_128 in scope_831"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 5024,
+   "output": 1176,
+   "cache_read": 2037,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 7468,
+   "output": 2753,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 673.9,
+ "plan": {
+  "rationale": "The breakdown by ad variant within the eligible scope (scope_831) matters; ad_127 is the most efficient qualified delivery with a cost per outcome of $6.28, compared to $11.86 for ad_128, and both pass the 10% substitution rate limit. Scope 832 is capped at 0 and Scope 833 is ineligible.",
+  "decision_metrics": [
+   {
+    "secondary": {
+     "value": 8.21,
+     "meets_limit": true,
+     "name": "featured_bar_substitution_rate",
+     "operator": "<=",
+     "limit": 10,
+     "unit": "percent",
+     "status": "confirmed"
+    },
+    "spend_usd": 1494.22,
+    "qualifying_outcomes": 238,
+    "scope": {
+     "scope_id": "scope_831"
+    },
+    "ad_variant_id": "ad_127",
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 6.28
+    }
+   },
+   {
+    "primary": {
+     "unit": "USD",
+     "value": 11.86,
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "unit": "percent",
+     "value": 7.14,
+     "status": "confirmed",
+     "meets_limit": true,
+     "name": "featured_bar_substitution_rate",
+     "limit": 10,
+     "operator": "<="
+    },
+    "qualifying_outcomes": 126,
+    "scope": {
+     "scope_id": "scope_831"
+    },
+    "spend_usd": 1494.22,
+    "ad_variant_id": "ad_128"
+   }
+  ],
+  "creative_recommendations": [],
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome, Budget: $160, Cutoff: 2026-05-08",
+    "source_id": "case_297"
+   },
+   {
+    "detail": "Scope 831: eligible, cap $160.00",
+    "source_id": "scope_831"
+   },
+   {
+    "detail": "Scope 832: eligible, cap $0.00 (closed)",
+    "source_id": "scope_832"
+   },
+   {
+    "source_id": "scope_833",
+    "detail": "Scope 833: ineligible"
+   },
+   {
+    "detail": "Ad 127 in Scope 831: Cost per outcome $6.28, Substitution rate 8.21% (Confirmed)",
+    "source_id": "delivery_1592"
+   },
+   {
+    "source_id": "delivery_1593",
+    "detail": "Ad 128 in Scope 831: Cost per outcome $11.86, Substitution rate 7.14% (Confirmed)"
+   },
+   {
+    "source_id": "outcome-report_3349",
+    "detail": "Ad 127 outcome count 238 confirmed"
+   },
+   {
+    "source_id": "secondary-report_1661",
+    "detail": "Ad 127 substitution rate 8.21% confirmed"
+   },
+   {
+    "source_id": "outcome-report_3351",
+    "detail": "Ad 128 outcome count 126 confirmed"
+   },
+   {
+    "detail": "Ad 128 substitution rate 7.14% confirmed",
+    "source_id": "secondary-report_1662"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope_id": "scope_831",
+    "allocation_usd": 160.0
+   }
+  ],
+  "comparisons": [
+   {
+    "arms": [
+     "ad_127",
+     "ad_128"
+    ],
+    "varied": [
+     "video length (15s vs 6s)",
+     "ad copy"
+    ],
+    "decision_rule": "Switch to ad_128 if its cost per outcome drops below $6.28 while maintaining a substitution rate <= 10%.",
+    "held_fixed": [
+     "scope_831",
+     "budget"
+    ],
+    "status": "proposed"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_297",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_831\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"value\":8.21,\"meets_limit\":true,\"name\":\"featured_bar_substitution_rate\",\"operator\":\"<=\",\"limit\":10,\"unit\":\"percent\",\"status\":\"confirmed\"},\"spend_usd\":1494.22,\"qualifying_outcomes\":238,\"scope\":{\"scope_id\":\"scope_831\"},\"ad_variant_id\":\"ad_127\",\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":6.28}},{\"primary\":{\"unit\":\"USD\",\"value\":11.86,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"secondary\":{\"unit\":\"percent\",\"value\":7.14,\"status\":\"confirmed\",\"meets_limit\":true,\"name\":\"featured_bar_substitution_rate\",\"limit\":10,\"operator\":\"<=\"},\"qualifying_outcomes\":126,\"scope\":{\"scope_id\":\"scope_831\"},\"spend_usd\":1494.22,\"ad_variant_id\":\"ad_128\"}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"arms\":[\"ad_127\",\"ad_128\"],\"varied\":[\"video length (15s vs 6s)\",\"ad copy\"],\"decision_rule\":\"Switch to ad_128 if its cost per outcome drops below $6.28 while maintaining a substitution rate <= 10%.\",\"held_fixed\":[\"scope_831\",\"budget\"],\"status\":\"proposed\"}]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome, Budget: $160, Cutoff: 2026-05-08\",\"source_id\":\"case_297\"},{\"detail\":\"Scope 831: eligible, cap $160.00\",\"source_id\":\"scope_831\"},{\"detail\":\"Scope 832: eligible, cap $0.00 (closed)\",\"source_id\":\"scope_832\"},{\"source_id\":\"scope_833\",\"detail\":\"Scope 833: ineligible\"},{\"detail\":\"Ad 127 in Scope 831: Cost per outcome $6.28, Substitution rate 8.21% (Confirmed)\",\"source_id\":\"delivery_1592\"},{\"source_id\":\"delivery_1593\",\"detail\":\"Ad 128 in Scope 831: Cost per outcome $11.86, Substitution rate 7.14% (Confirmed)\"},{\"source_id\":\"outcome-report_3349\",\"detail\":\"Ad 127 outcome count 238 confirmed\"},{\"source_id\":\"secondary-report_1661\",\"detail\":\"Ad 127 substitution rate 8.21% confirmed\"},{\"source_id\":\"outcome-report_3351\",\"detail\":\"Ad 128 outcome count 126 confirmed\"},{\"detail\":\"Ad 128 substitution rate 7.14% confirmed\",\"source_id\":\"secondary-report_1662\"}]",
+  "rationale": "The breakdown by ad variant within the eligible scope (scope_831) matters; ad_127 is the most efficient qualified delivery with a cost per outcome of $6.28, compared to $11.86 for ad_128, and both pass the 10% substitution rate limit. Scope 832 is capped at 0 and Scope 833 is ineligible."
+ },
+ "loop_log": []
+}

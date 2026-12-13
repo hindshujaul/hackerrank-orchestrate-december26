@@ -1,0 +1,488 @@
+{
+ "case_id": "case_610",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "case_610"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "campaign_briefs/bose.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_610",
+    "scope_1369",
+    "scope_1370"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_126",
+    "delivery_2357",
+    "delivery_2358",
+    "delivery_2359",
+    "outcome-report_4949",
+    "outcome-report_4950",
+    "outcome-report_4951",
+    "outcome-report_4952",
+    "outcome-report_4953",
+    "outcome-report_4954",
+    "scope_1369",
+    "scope_1370",
+    "secondary-report_2368",
+    "secondary-report_2369",
+    "secondary-report_2370"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2368"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4950"
+      ],
+      "value_per_outcome_usd": 42,
+      "label": "ad_123_scope_1369",
+      "delivery_ids": [
+       "delivery_2357"
+      ]
+     },
+     {
+      "value_per_outcome_usd": 42,
+      "outcome_report_ids": [
+       "outcome-report_4952"
+      ],
+      "delivery_ids": [
+       "delivery_2358"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2369"
+      ],
+      "label": "ad_124_scope_1369"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this image show the Bose Sport Open Earbuds from the Coastal Collection? What specific visual elements are present?",
+    "ad_id": "ad_123"
+   },
+   "ms": 30784,
+   "error": null,
+   "result_ids": [
+    "ad_123"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 155,
+      "ad_id": "ad_123",
+      "scope_id": "scope_1369"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_123; comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (none for this case): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "case_610"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "campaign_briefs/bose.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_610",
+    "scope_1369",
+    "scope_1370"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_126",
+    "delivery_2357",
+    "delivery_2358",
+    "delivery_2359",
+    "outcome-report_4949",
+    "outcome-report_4950",
+    "outcome-report_4951",
+    "outcome-report_4952",
+    "outcome-report_4953",
+    "outcome-report_4954",
+    "scope_1369",
+    "scope_1370",
+    "secondary-report_2368",
+    "secondary-report_2369",
+    "secondary-report_2370"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2368"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4950"
+      ],
+      "value_per_outcome_usd": 42,
+      "label": "ad_123_scope_1369",
+      "delivery_ids": [
+       "delivery_2357"
+      ]
+     },
+     {
+      "value_per_outcome_usd": 42,
+      "outcome_report_ids": [
+       "outcome-report_4952"
+      ],
+      "delivery_ids": [
+       "delivery_2358"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2369"
+      ],
+      "label": "ad_124_scope_1369"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this image show the Bose Sport Open Earbuds from the Coastal Collection? What specific visual elements are present?",
+    "ad_id": "ad_123"
+   },
+   "ms": 30784,
+   "error": null,
+   "result_ids": [
+    "ad_123"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 155,
+      "ad_id": "ad_123",
+      "scope_id": "scope_1369"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_123; comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (none for this case): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 410,
+   "output_tokens": 760
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 9390,
+   "output": 7899,
+   "cache_read": 4066,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 4814,
+   "output": 4068,
+   "cache_read": 8125,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1328.1,
+ "plan": {
+  "decision_metrics": [
+   {
+    "primary": {
+     "value": 4185.28,
+     "name": "net_value",
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_1369"
+    },
+    "qualifying_outcomes": 112,
+    "ad_variant_id": "ad_123",
+    "spend_usd": 518.72,
+    "secondary": {
+     "limit": 8,
+     "operator": "<=",
+     "meets_limit": true,
+     "name": "coastal_collection_return_rate",
+     "status": "confirmed",
+     "unit": "percent",
+     "value": 5
+    }
+   },
+   {
+    "secondary": {
+     "meets_limit": true,
+     "limit": 8,
+     "operator": "<=",
+     "name": "coastal_collection_return_rate",
+     "unit": "percent",
+     "status": "confirmed",
+     "value": 4.84
+    },
+    "spend_usd": 518.72,
+    "scope": {
+     "scope_id": "scope_1369"
+    },
+    "primary": {
+     "value": 4185.28,
+     "name": "net_value",
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "ad_variant_id": "ad_124",
+    "qualifying_outcomes": 112
+   }
+  ],
+  "comparisons": [
+   {
+    "varied": [
+     "copy order"
+    ],
+    "status": "proposed",
+    "decision_rule": "Switch if the edit improves net_value and the return rate stays at or below 8% after both arms settle.",
+    "held_fixed": [
+     "audience",
+     "placement",
+     "product"
+    ],
+    "arms": [
+     "current copy",
+     "availability-first copy"
+    ]
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_610",
+    "detail": "Objective net_value, Return Rate limit 8%, Budget $155.0."
+   },
+   {
+    "detail": "Scope cap $155.0.",
+    "source_id": "scope_1369"
+   },
+   {
+    "source_id": "outcome-report_4950",
+    "detail": "ad_123: $4,185.28 net value, 5.0% return rate."
+   },
+   {
+    "source_id": "secondary-report_2368",
+    "detail": "ad_123: 5.0% return rate."
+   },
+   {
+    "detail": "ad_124: $4,185.28 net value, 4.84% return rate.",
+    "source_id": "outcome-report_4952"
+   },
+   {
+    "detail": "ad_124: 4.84% return rate.",
+    "source_id": "secondary-report_2369"
+   },
+   {
+    "source_id": "ad_123",
+    "detail": "Visuals show blue open-ear earbuds with BOSE logo."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope_id": "scope_1369",
+    "allocation_usd": 155.0
+   }
+  ],
+  "rationale": "ad_123 and ad_124 had identical net value, but ad_123 is the only one meeting the requirement to use Coastal Collection open-ear earbuds. ad_123 is funded to the scope cap of $155.0, and a copy order test is proposed to address the client's question.",
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_123",
+    "element": "visuals",
+    "proposed_change": "Keep the blue open-ear earbuds with the BOSE logo visible to meet placement requirements.",
+    "reference": "top frame visual - blue earbud in wearer's ear"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_610",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1369\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"value\":4185.28,\"name\":\"net_value\",\"status\":\"confirmed\",\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_1369\"},\"qualifying_outcomes\":112,\"ad_variant_id\":\"ad_123\",\"spend_usd\":518.72,\"secondary\":{\"limit\":8,\"operator\":\"<=\",\"meets_limit\":true,\"name\":\"coastal_collection_return_rate\",\"status\":\"confirmed\",\"unit\":\"percent\",\"value\":5}},{\"secondary\":{\"meets_limit\":true,\"limit\":8,\"operator\":\"<=\",\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"status\":\"confirmed\",\"value\":4.84},\"spend_usd\":518.72,\"scope\":{\"scope_id\":\"scope_1369\"},\"primary\":{\"value\":4185.28,\"name\":\"net_value\",\"status\":\"confirmed\",\"unit\":\"USD\"},\"ad_variant_id\":\"ad_124\",\"qualifying_outcomes\":112}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_123\",\"element\":\"visuals\",\"proposed_change\":\"Keep the blue open-ear earbuds with the BOSE logo visible to meet placement requirements.\",\"reference\":\"top frame visual - blue earbud in wearer's ear\"}]",
+  "comparisons_json": "[{\"varied\":[\"copy order\"],\"status\":\"proposed\",\"decision_rule\":\"Switch if the edit improves net_value and the return rate stays at or below 8% after both arms settle.\",\"held_fixed\":[\"audience\",\"placement\",\"product\"],\"arms\":[\"current copy\",\"availability-first copy\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_610\",\"detail\":\"Objective net_value, Return Rate limit 8%, Budget $155.0.\"},{\"detail\":\"Scope cap $155.0.\",\"source_id\":\"scope_1369\"},{\"source_id\":\"outcome-report_4950\",\"detail\":\"ad_123: $4,185.28 net value, 5.0% return rate.\"},{\"source_id\":\"secondary-report_2368\",\"detail\":\"ad_123: 5.0% return rate.\"},{\"detail\":\"ad_124: $4,185.28 net value, 4.84% return rate.\",\"source_id\":\"outcome-report_4952\"},{\"detail\":\"ad_124: 4.84% return rate.\",\"source_id\":\"secondary-report_2369\"},{\"source_id\":\"ad_123\",\"detail\":\"Visuals show blue open-ear earbuds with BOSE logo.\"}]",
+  "rationale": "ad_123 and ad_124 had identical net value, but ad_123 is the only one meeting the requirement to use Coastal Collection open-ear earbuds. ad_123 is funded to the scope cap of $155.0, and a copy order test is proposed to address the client's question."
+ },
+ "loop_log": []
+}

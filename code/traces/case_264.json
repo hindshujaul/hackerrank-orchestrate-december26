@@ -1,0 +1,464 @@
+{
+ "case_id": "case_264",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "case_264"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "campaign_briefs/postman.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_264",
+    "scope_1400",
+    "scope_1401"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_525",
+    "ad-limit_526",
+    "ad-limit_527",
+    "ad-limit_528",
+    "ad_24",
+    "ad_25",
+    "scope_1400",
+    "scope_1401"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_24",
+    "ad_25",
+    "delivery_2400",
+    "delivery_2401",
+    "outcome-report_5035",
+    "outcome-report_5036",
+    "outcome-report_5037",
+    "outcome-report_5038",
+    "scope_1400",
+    "scope_1401",
+    "secondary-report_2411",
+    "secondary-report_2412"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_24_scope_1400",
+      "delivery_ids": [
+       "delivery_2400"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2411"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5036"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2412"
+      ],
+      "delivery_ids": [
+       "delivery_2401"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5038"
+      ],
+      "label": "ad_25_scope_1401"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_24",
+      "allocation_usd": 80,
+      "scope_id": "scope_1400"
+     },
+     {
+      "allocation_usd": 60,
+      "ad_id": "ad_25",
+      "scope_id": "scope_1401"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "case_264"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "campaign_briefs/postman.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_264",
+    "scope_1400",
+    "scope_1401"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_525",
+    "ad-limit_526",
+    "ad-limit_527",
+    "ad-limit_528",
+    "ad_24",
+    "ad_25",
+    "scope_1400",
+    "scope_1401"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_24",
+    "ad_25",
+    "delivery_2400",
+    "delivery_2401",
+    "outcome-report_5035",
+    "outcome-report_5036",
+    "outcome-report_5037",
+    "outcome-report_5038",
+    "scope_1400",
+    "scope_1401",
+    "secondary-report_2411",
+    "secondary-report_2412"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_24_scope_1400",
+      "delivery_ids": [
+       "delivery_2400"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2411"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5036"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2412"
+      ],
+      "delivery_ids": [
+       "delivery_2401"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5038"
+      ],
+      "label": "ad_25_scope_1401"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_24",
+      "allocation_usd": 80,
+      "scope_id": "scope_1400"
+     },
+     {
+      "allocation_usd": 60,
+      "ad_id": "ad_25",
+      "scope_id": "scope_1401"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 5106,
+   "output": 7372,
+   "cache_read": 8134,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 874.7,
+ "plan": {
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_24",
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 5.6
+    },
+    "spend_usd": 336.12,
+    "secondary": {
+     "unit": "percent",
+     "limit": 8,
+     "value": 4.6,
+     "status": "confirmed",
+     "meets_limit": true,
+     "operator": "<=",
+     "name": "failed_guide_delivery_rate"
+    },
+    "qualifying_outcomes": 60,
+    "scope": {
+     "scope_id": "scope_1400"
+    }
+   },
+   {
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 8,
+     "name": "cost_per_outcome"
+    },
+    "ad_variant_id": "ad_25",
+    "qualifying_outcomes": 42,
+    "scope": {
+     "scope_id": "scope_1401"
+    },
+    "spend_usd": 336.12,
+    "secondary": {
+     "meets_limit": true,
+     "operator": "<=",
+     "status": "confirmed",
+     "name": "failed_guide_delivery_rate",
+     "unit": "percent",
+     "limit": 8,
+     "value": 5.68
+    }
+   }
+  ],
+  "comparisons": [
+   {
+    "decision_rule": "Switch to the finance-specific variant if it lowers cost per unique confirmed guide download and failed delivery rate stays at or below 8.0% after both arms settle.",
+    "status": "proposed",
+    "arms": [
+     "ad_24 (General)",
+     "ad_25 (FinServ)"
+    ],
+    "held_fixed": [
+     "audience (scope_1400)",
+     "placement",
+     "budget"
+    ],
+    "varied": [
+     "guide content and ad copy (general vs finance-specific)"
+    ]
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_24",
+    "scope_id": "scope_1400",
+    "allocation_usd": 80.0
+   },
+   {
+    "ad_variant_id": "ad_25",
+    "scope_id": "scope_1401",
+    "allocation_usd": 60.0
+   }
+  ],
+  "rationale": "The full $140 budget is allocated to ad_24 in scope_1400 ($80) and ad_25 in scope_1401 ($60), as both passed the secondary limit and are restricted by their individual ad limits and the shared cap. ad_24 is the most efficient variant available for scope_1400, and ad_25 for scope_1401. A proposed A/B test between the general and finance-specific variants in a single scope will determine if finance-specific examples improve guide recognition.",
+  "evidence_refs": [
+   {
+    "source_id": "case_264",
+    "detail": "Budget $140, objective cost_per_outcome, secondary limit 8.0% failed_guide_delivery_rate."
+   },
+   {
+    "source_id": "scope_1400",
+    "detail": "Scope cap $115.0."
+   },
+   {
+    "source_id": "scope_1401",
+    "detail": "Scope cap $140.0."
+   },
+   {
+    "source_id": "ad-limit_526",
+    "detail": "Ad limit for ad_24 in scope_1400 is $80.0 effective 2026-02-17."
+   },
+   {
+    "source_id": "ad-limit_527",
+    "detail": "Ad limit for ad_25 in scope_1401 is $60.0 effective 2026-02-17."
+   },
+   {
+    "detail": "Confirmed 60 unique confirmed intended guide downloads.",
+    "source_id": "outcome-report_5036"
+   },
+   {
+    "detail": "Confirmed failed guide delivery rate of 4.6% (12/261).",
+    "source_id": "secondary-report_2411"
+   },
+   {
+    "detail": "Confirmed 42 unique confirmed intended guide downloads.",
+    "source_id": "outcome-report_5038"
+   },
+   {
+    "detail": "Confirmed failed guide delivery rate of 5.68% (15/264).",
+    "source_id": "secondary-report_2412"
+   },
+   {
+    "detail": "Shared cap for ad_24 and ad_25 is $140 effective 2026-02-17.",
+    "source_id": "case_264"
+   }
+  ],
+  "creative_recommendations": []
+ },
+ "row": {
+  "case_id": "case_264",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_1400\"},\"allocation_usd\":80},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_1401\"},\"allocation_usd\":60}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":5.6},\"spend_usd\":336.12,\"secondary\":{\"unit\":\"percent\",\"limit\":8,\"value\":4.6,\"status\":\"confirmed\",\"meets_limit\":true,\"operator\":\"<=\",\"name\":\"failed_guide_delivery_rate\"},\"qualifying_outcomes\":60,\"scope\":{\"scope_id\":\"scope_1400\"}},{\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":8,\"name\":\"cost_per_outcome\"},\"ad_variant_id\":\"ad_25\",\"qualifying_outcomes\":42,\"scope\":{\"scope_id\":\"scope_1401\"},\"spend_usd\":336.12,\"secondary\":{\"meets_limit\":true,\"operator\":\"<=\",\"status\":\"confirmed\",\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"limit\":8,\"value\":5.68}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"decision_rule\":\"Switch to the finance-specific variant if it lowers cost per unique confirmed guide download and failed delivery rate stays at or below 8.0% after both arms settle.\",\"status\":\"proposed\",\"arms\":[\"ad_24 (General)\",\"ad_25 (FinServ)\"],\"held_fixed\":[\"audience (scope_1400)\",\"placement\",\"budget\"],\"varied\":[\"guide content and ad copy (general vs finance-specific)\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_264\",\"detail\":\"Budget $140, objective cost_per_outcome, secondary limit 8.0% failed_guide_delivery_rate.\"},{\"source_id\":\"scope_1400\",\"detail\":\"Scope cap $115.0.\"},{\"source_id\":\"scope_1401\",\"detail\":\"Scope cap $140.0.\"},{\"source_id\":\"ad-limit_526\",\"detail\":\"Ad limit for ad_24 in scope_1400 is $80.0 effective 2026-02-17.\"},{\"source_id\":\"ad-limit_527\",\"detail\":\"Ad limit for ad_25 in scope_1401 is $60.0 effective 2026-02-17.\"},{\"detail\":\"Confirmed 60 unique confirmed intended guide downloads.\",\"source_id\":\"outcome-report_5036\"},{\"detail\":\"Confirmed failed guide delivery rate of 4.6% (12/261).\",\"source_id\":\"secondary-report_2411\"},{\"detail\":\"Confirmed 42 unique confirmed intended guide downloads.\",\"source_id\":\"outcome-report_5038\"},{\"detail\":\"Confirmed failed guide delivery rate of 5.68% (15/264).\",\"source_id\":\"secondary-report_2412\"},{\"detail\":\"Shared cap for ad_24 and ad_25 is $140 effective 2026-02-17.\",\"source_id\":\"case_264\"}]",
+  "rationale": "The full $140 budget is allocated to ad_24 in scope_1400 ($80) and ad_25 in scope_1401 ($60), as both passed the secondary limit and are restricted by their individual ad limits and the shared cap. ad_24 is the most efficient variant available for scope_1400, and ad_25 for scope_1401. A proposed A/B test between the general and finance-specific variants in a single scope will determine if finance-specific examples improve guide recognition."
+ },
+ "loop_log": []
+}

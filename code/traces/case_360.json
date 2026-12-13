@@ -1,0 +1,403 @@
+{
+ "case_id": "case_360",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "case_360"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "campaign_briefs/red-bull.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_360",
+    "scope_511",
+    "scope_512"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_67",
+    "ad_68",
+    "delivery_1092",
+    "delivery_1093",
+    "delivery_1094",
+    "outcome-report_2269",
+    "outcome-report_2270",
+    "outcome-report_2271",
+    "outcome-report_2272",
+    "outcome-report_2273",
+    "outcome-report_2274",
+    "scope_511",
+    "scope_512",
+    "secondary-report_1161",
+    "secondary-report_1162",
+    "secondary-report_1163"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1092"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2270"
+      ],
+      "label": "ad_67_scope_511",
+      "secondary_report_ids": [
+       "secondary-report_1161"
+      ]
+     },
+     {
+      "label": "ad_68_scope_511",
+      "secondary_report_ids": [
+       "secondary-report_1162"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2272"
+      ],
+      "delivery_ids": [
+       "delivery_1093"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 145,
+      "scope_id": "scope_511",
+      "ad_id": "ad_68"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "case_360"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "campaign_briefs/red-bull.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_360",
+    "scope_511",
+    "scope_512"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_67",
+    "ad_68",
+    "delivery_1092",
+    "delivery_1093",
+    "delivery_1094",
+    "outcome-report_2269",
+    "outcome-report_2270",
+    "outcome-report_2271",
+    "outcome-report_2272",
+    "outcome-report_2273",
+    "outcome-report_2274",
+    "scope_511",
+    "scope_512",
+    "secondary-report_1161",
+    "secondary-report_1162",
+    "secondary-report_1163"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1092"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2270"
+      ],
+      "label": "ad_67_scope_511",
+      "secondary_report_ids": [
+       "secondary-report_1161"
+      ]
+     },
+     {
+      "label": "ad_68_scope_511",
+      "secondary_report_ids": [
+       "secondary-report_1162"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2272"
+      ],
+      "delivery_ids": [
+       "delivery_1093"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 145,
+      "scope_id": "scope_511",
+      "ad_id": "ad_68"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 5756,
+   "output": 3356,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 9402,
+   "output": 764,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 41.3,
+ "plan": {
+  "evidence_refs": [
+   {
+    "detail": "Ad 67 in scope_511 has a stock-related cancellation rate of 9.0%, which exceeds the 8% limit.",
+    "source_id": "secondary-report_1161"
+   },
+   {
+    "source_id": "secondary-report_1162",
+    "detail": "Ad 68 in scope_511 has a stock-related cancellation rate of 6.0%, which meets the 8% limit."
+   },
+   {
+    "source_id": "outcome-report_2270",
+    "detail": "Ad 67 delivered 312 fulfilled outcomes for $786.76 in scope_511."
+   },
+   {
+    "source_id": "outcome-report_2272",
+    "detail": "Ad 68 delivered 247 fulfilled outcomes for $786.76 in scope_511."
+   },
+   {
+    "source_id": "case_360",
+    "detail": "Case 360 budget is $145 with an 8% cancellation rate limit and cost_per_outcome objective."
+   }
+  ],
+  "comparisons": [],
+  "decision_metrics": [
+   {
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 2.52,
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_511"
+    },
+    "secondary": {
+     "unit": "percent",
+     "status": "confirmed",
+     "name": "stock_related_cancellation_rate",
+     "value": 9,
+     "limit": 8,
+     "meets_limit": false,
+     "operator": "<="
+    },
+    "spend_usd": 786.76,
+    "ad_variant_id": "ad_67",
+    "qualifying_outcomes": 312
+   },
+   {
+    "secondary": {
+     "unit": "percent",
+     "meets_limit": true,
+     "status": "confirmed",
+     "value": 6,
+     "limit": 8,
+     "operator": "<=",
+     "name": "stock_related_cancellation_rate"
+    },
+    "scope": {
+     "scope_id": "scope_511"
+    },
+    "primary": {
+     "value": 3.19,
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "ad_variant_id": "ad_68",
+    "qualifying_outcomes": 247,
+    "spend_usd": 786.76
+   }
+  ],
+  "creative_recommendations": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_68",
+    "scope_id": "scope_511",
+    "allocation_usd": 145.0
+   }
+  ],
+  "rationale": "Ad 68 is funded in scope_511 because it is the only campaign ad in the eligible scope that successfully meets the stock-related cancellation rate limit of 8% (achieving 6%). Ad 67 is rejected because its cancellation rate of 9% violates the limit, despite its lower cost per outcome. The entire $145 budget is allocated to ad 68."
+ },
+ "row": {
+  "case_id": "case_360",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_511\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":2.52,\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_511\"},\"secondary\":{\"unit\":\"percent\",\"status\":\"confirmed\",\"name\":\"stock_related_cancellation_rate\",\"value\":9,\"limit\":8,\"meets_limit\":false,\"operator\":\"<=\"},\"spend_usd\":786.76,\"ad_variant_id\":\"ad_67\",\"qualifying_outcomes\":312},{\"secondary\":{\"unit\":\"percent\",\"meets_limit\":true,\"status\":\"confirmed\",\"value\":6,\"limit\":8,\"operator\":\"<=\",\"name\":\"stock_related_cancellation_rate\"},\"scope\":{\"scope_id\":\"scope_511\"},\"primary\":{\"value\":3.19,\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"ad_variant_id\":\"ad_68\",\"qualifying_outcomes\":247,\"spend_usd\":786.76}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Ad 67 in scope_511 has a stock-related cancellation rate of 9.0%, which exceeds the 8% limit.\",\"source_id\":\"secondary-report_1161\"},{\"source_id\":\"secondary-report_1162\",\"detail\":\"Ad 68 in scope_511 has a stock-related cancellation rate of 6.0%, which meets the 8% limit.\"},{\"source_id\":\"outcome-report_2270\",\"detail\":\"Ad 67 delivered 312 fulfilled outcomes for $786.76 in scope_511.\"},{\"source_id\":\"outcome-report_2272\",\"detail\":\"Ad 68 delivered 247 fulfilled outcomes for $786.76 in scope_511.\"},{\"source_id\":\"case_360\",\"detail\":\"Case 360 budget is $145 with an 8% cancellation rate limit and cost_per_outcome objective.\"}]",
+  "rationale": "Ad 68 is funded in scope_511 because it is the only campaign ad in the eligible scope that successfully meets the stock-related cancellation rate limit of 8% (achieving 6%). Ad 67 is rejected because its cancellation rate of 9% violates the limit, despite its lower cost per outcome. The entire $145 budget is allocated to ad 68."
+ },
+ "loop_log": []
+}

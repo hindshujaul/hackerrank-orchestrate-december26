@@ -1,0 +1,496 @@
+{
+ "case_id": "case_183",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "case_183"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "campaign_briefs/barnes-and-noble.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_183",
+    "scope_749",
+    "scope_750",
+    "scope_751"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "campaign_11"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_50",
+    "ad_51",
+    "delivery_1461",
+    "delivery_1462",
+    "delivery_1463",
+    "delivery_1464",
+    "delivery_1465",
+    "delivery_1466",
+    "outcome-report_3073",
+    "outcome-report_3074",
+    "outcome-report_3075",
+    "outcome-report_3076",
+    "outcome-report_3077",
+    "outcome-report_3078",
+    "outcome-report_3079",
+    "outcome-report_3080",
+    "outcome-report_3081",
+    "outcome-report_3082",
+    "outcome-report_3083",
+    "outcome-report_3084",
+    "scope_749",
+    "scope_750",
+    "scope_751",
+    "secondary-report_1530",
+    "secondary-report_1531",
+    "secondary-report_1532",
+    "secondary-report_1533",
+    "secondary-report_1534",
+    "secondary-report_1535"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1530"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3074"
+      ],
+      "delivery_ids": [
+       "delivery_1461"
+      ],
+      "value_per_outcome_usd": 26,
+      "label": "ad_50 in scope_749"
+     },
+     {
+      "delivery_ids": [
+       "delivery_1462"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1531"
+      ],
+      "value_per_outcome_usd": 26,
+      "label": "ad_51 in scope_749",
+      "outcome_report_ids": [
+       "outcome-report_3076"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1532"
+      ],
+      "delivery_ids": [
+       "delivery_1463"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3078"
+      ],
+      "value_per_outcome_usd": 26,
+      "label": "ad_50 in scope_750"
+     },
+     {
+      "value_per_outcome_usd": 26,
+      "label": "ad_51 in scope_750",
+      "secondary_report_ids": [
+       "secondary-report_1533"
+      ],
+      "delivery_ids": [
+       "delivery_1464"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3080"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "case_183"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "campaign_briefs/barnes-and-noble.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_183",
+    "scope_749",
+    "scope_750",
+    "scope_751"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "campaign_11"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_50",
+    "ad_51",
+    "delivery_1461",
+    "delivery_1462",
+    "delivery_1463",
+    "delivery_1464",
+    "delivery_1465",
+    "delivery_1466",
+    "outcome-report_3073",
+    "outcome-report_3074",
+    "outcome-report_3075",
+    "outcome-report_3076",
+    "outcome-report_3077",
+    "outcome-report_3078",
+    "outcome-report_3079",
+    "outcome-report_3080",
+    "outcome-report_3081",
+    "outcome-report_3082",
+    "outcome-report_3083",
+    "outcome-report_3084",
+    "scope_749",
+    "scope_750",
+    "scope_751",
+    "secondary-report_1530",
+    "secondary-report_1531",
+    "secondary-report_1532",
+    "secondary-report_1533",
+    "secondary-report_1534",
+    "secondary-report_1535"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1530"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3074"
+      ],
+      "delivery_ids": [
+       "delivery_1461"
+      ],
+      "value_per_outcome_usd": 26,
+      "label": "ad_50 in scope_749"
+     },
+     {
+      "delivery_ids": [
+       "delivery_1462"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1531"
+      ],
+      "value_per_outcome_usd": 26,
+      "label": "ad_51 in scope_749",
+      "outcome_report_ids": [
+       "outcome-report_3076"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1532"
+      ],
+      "delivery_ids": [
+       "delivery_1463"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3078"
+      ],
+      "value_per_outcome_usd": 26,
+      "label": "ad_50 in scope_750"
+     },
+     {
+      "value_per_outcome_usd": 26,
+      "label": "ad_51 in scope_750",
+      "secondary_report_ids": [
+       "secondary-report_1533"
+      ],
+      "delivery_ids": [
+       "delivery_1464"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3080"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 12576,
+   "output": 6603,
+   "cache_read": 2037,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 2066.9,
+ "plan": {
+  "rationale": "The most efficient delivery is ad_51 in scope_750 (Desktop) with $3.89 cost per outcome, but this scope is capped at $0. The next most efficient eligible scope is scope_749 (Mobile), where ad_50 is the best performer with $4.59 cost per outcome and 132 retained orders. The device breakdown matters as Desktop is more efficient but un-fundable.",
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_3074",
+    "detail": "ad_50 in scope_749 had 132 retained orders."
+   },
+   {
+    "source_id": "secondary-report_1530",
+    "detail": "ad_50 in scope_749 had a 3.57% late delivery rate."
+   },
+   {
+    "source_id": "outcome-report_3080",
+    "detail": "ad_51 in scope_750 had 156 retained orders and the highest net value ($3449.58)."
+   },
+   {
+    "source_id": "secondary-report_1533",
+    "detail": "ad_51 in scope_750 had a 4.55% late delivery rate."
+   },
+   {
+    "detail": "scope_750 is capped at $0 max spend.",
+    "source_id": "scope_750"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope_id": "scope_749",
+    "allocation_usd": 125.0
+   }
+  ],
+  "comparisons": [],
+  "creative_recommendations": [],
+  "decision_metrics": [
+   {
+    "primary": {
+     "name": "net_value",
+     "value": 2825.58,
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "secondary": {
+     "unit": "percent",
+     "status": "confirmed",
+     "limit": 8,
+     "name": "late_gift_delivery_rate",
+     "value": 3.57,
+     "meets_limit": true,
+     "operator": "<="
+    },
+    "spend_usd": 606.42,
+    "qualifying_outcomes": 132,
+    "ad_variant_id": "ad_50",
+    "scope": {
+     "scope_id": "scope_749"
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_749"
+    },
+    "primary": {
+     "value": 1577.58,
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "net_value"
+    },
+    "ad_variant_id": "ad_51",
+    "secondary": {
+     "meets_limit": true,
+     "unit": "percent",
+     "name": "late_gift_delivery_rate",
+     "limit": 8,
+     "value": 5.88,
+     "status": "confirmed",
+     "operator": "<="
+    },
+    "spend_usd": 606.42,
+    "qualifying_outcomes": 84
+   },
+   {
+    "ad_variant_id": "ad_51",
+    "primary": {
+     "name": "net_value",
+     "status": "confirmed",
+     "value": 3449.58,
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_750"
+    },
+    "secondary": {
+     "meets_limit": true,
+     "unit": "percent",
+     "name": "late_gift_delivery_rate",
+     "limit": 8,
+     "operator": "<=",
+     "value": 4.55,
+     "status": "confirmed"
+    },
+    "spend_usd": 606.42,
+    "qualifying_outcomes": 156
+   },
+   {
+    "secondary": {
+     "meets_limit": true,
+     "value": 6.02,
+     "status": "confirmed",
+     "operator": "<=",
+     "unit": "percent",
+     "limit": 8,
+     "name": "late_gift_delivery_rate"
+    },
+    "spend_usd": 606.42,
+    "scope": {
+     "scope_id": "scope_750"
+    },
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 1421.58,
+     "name": "net_value"
+    },
+    "ad_variant_id": "ad_50",
+    "qualifying_outcomes": 78
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_183",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_749\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"name\":\"net_value\",\"value\":2825.58,\"status\":\"confirmed\",\"unit\":\"USD\"},\"secondary\":{\"unit\":\"percent\",\"status\":\"confirmed\",\"limit\":8,\"name\":\"late_gift_delivery_rate\",\"value\":3.57,\"meets_limit\":true,\"operator\":\"<=\"},\"spend_usd\":606.42,\"qualifying_outcomes\":132,\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_749\"}},{\"scope\":{\"scope_id\":\"scope_749\"},\"primary\":{\"value\":1577.58,\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"net_value\"},\"ad_variant_id\":\"ad_51\",\"secondary\":{\"meets_limit\":true,\"unit\":\"percent\",\"name\":\"late_gift_delivery_rate\",\"limit\":8,\"value\":5.88,\"status\":\"confirmed\",\"operator\":\"<=\"},\"spend_usd\":606.42,\"qualifying_outcomes\":84},{\"ad_variant_id\":\"ad_51\",\"primary\":{\"name\":\"net_value\",\"status\":\"confirmed\",\"value\":3449.58,\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_750\"},\"secondary\":{\"meets_limit\":true,\"unit\":\"percent\",\"name\":\"late_gift_delivery_rate\",\"limit\":8,\"operator\":\"<=\",\"value\":4.55,\"status\":\"confirmed\"},\"spend_usd\":606.42,\"qualifying_outcomes\":156},{\"secondary\":{\"meets_limit\":true,\"value\":6.02,\"status\":\"confirmed\",\"operator\":\"<=\",\"unit\":\"percent\",\"limit\":8,\"name\":\"late_gift_delivery_rate\"},\"spend_usd\":606.42,\"scope\":{\"scope_id\":\"scope_750\"},\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":1421.58,\"name\":\"net_value\"},\"ad_variant_id\":\"ad_50\",\"qualifying_outcomes\":78}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"outcome-report_3074\",\"detail\":\"ad_50 in scope_749 had 132 retained orders.\"},{\"source_id\":\"secondary-report_1530\",\"detail\":\"ad_50 in scope_749 had a 3.57% late delivery rate.\"},{\"source_id\":\"outcome-report_3080\",\"detail\":\"ad_51 in scope_750 had 156 retained orders and the highest net value ($3449.58).\"},{\"source_id\":\"secondary-report_1533\",\"detail\":\"ad_51 in scope_750 had a 4.55% late delivery rate.\"},{\"detail\":\"scope_750 is capped at $0 max spend.\",\"source_id\":\"scope_750\"}]",
+  "rationale": "The most efficient delivery is ad_51 in scope_750 (Desktop) with $3.89 cost per outcome, but this scope is capped at $0. The next most efficient eligible scope is scope_749 (Mobile), where ad_50 is the best performer with $4.59 cost per outcome and 132 retained orders. The device breakdown matters as Desktop is more efficient but un-fundable."
+ },
+ "loop_log": []
+}

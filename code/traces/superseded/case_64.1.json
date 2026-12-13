@@ -1,0 +1,466 @@
+{
+ "case_id": "case_64",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 6,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "case_64"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 61,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "campaign_briefs/linkedin.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_64",
+    "scope_1089",
+    "scope_1090"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 5,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "campaign_28"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 2,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 80,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "ad_134",
+    "delivery_1971",
+    "delivery_1972",
+    "delivery_1973",
+    "outcome-report_4141",
+    "outcome-report_4142",
+    "outcome-report_4143",
+    "outcome-report_4144",
+    "outcome-report_4145",
+    "outcome-report_4146",
+    "scope_1089",
+    "scope_1090",
+    "secondary-report_2038",
+    "secondary-report_2039",
+    "secondary-report_2040"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 12,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_132_scope_1089",
+      "delivery_ids": [
+       "delivery_1972"
+      ],
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_2039"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4144"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the image contain any text? If so, what does it say and where is it located? Does it mention a 'draft-to-publish' step or a 'high-level benefit'?",
+    "ad_id": "ad_132"
+   },
+   "ms": 40227,
+   "error": null,
+   "result_ids": [
+    "ad_132"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1089",
+      "ad_id": "ad_132",
+      "allocation_usd": 120
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1971"
+      ],
+      "label": "ad_131_scope_1089",
+      "outcome_report_ids": [
+       "outcome-report_4142"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2038"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "case_64"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 61,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "campaign_briefs/linkedin.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_64",
+    "scope_1089",
+    "scope_1090"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 5,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "campaign_28"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 2,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 80,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "ad_134",
+    "delivery_1971",
+    "delivery_1972",
+    "delivery_1973",
+    "outcome-report_4141",
+    "outcome-report_4142",
+    "outcome-report_4143",
+    "outcome-report_4144",
+    "outcome-report_4145",
+    "outcome-report_4146",
+    "scope_1089",
+    "scope_1090",
+    "secondary-report_2038",
+    "secondary-report_2039",
+    "secondary-report_2040"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 12,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_132_scope_1089",
+      "delivery_ids": [
+       "delivery_1972"
+      ],
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_2039"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4144"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the image contain any text? If so, what does it say and where is it located? Does it mention a 'draft-to-publish' step or a 'high-level benefit'?",
+    "ad_id": "ad_132"
+   },
+   "ms": 40227,
+   "error": null,
+   "result_ids": [
+    "ad_132"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1089",
+      "ad_id": "ad_132",
+      "allocation_usd": 120
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1971"
+      ],
+      "label": "ad_131_scope_1089",
+      "outcome_report_ids": [
+       "outcome-report_4142"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2038"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.7-flash",
+   "purpose": "inspect_creative",
+   "input_tokens": 1270,
+   "output_tokens": 246
+  }
+ ],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 3,
+   "input": 19637,
+   "output": 7901,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 3,
+   "input": 15199,
+   "output": 20404,
+   "cache_read": 4058,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1132.2,
+ "plan": {
+  "evidence_refs": [
+   {
+    "detail": "Objective cost_per_outcome, budget $120, cutoff 2026-08-27.",
+    "source_id": "case_64"
+   },
+   {
+    "detail": "Eligible scope with max spend of $120.0.",
+    "source_id": "scope_1089"
+   },
+   {
+    "source_id": "outcome-report_4144",
+    "detail": "Ad 132 in scope 1089 had 36 verified first sandbox campaign publications."
+   },
+   {
+    "source_id": "secondary-report_2039",
+    "detail": "Ad 132 in scope 1089 had a first sandbox publish failure rate of 6.35%."
+   },
+   {
+    "source_id": "ad_132",
+    "detail": "Creative for ad_132 contains 'Cut the bull$pend.' and 'LinkedIn [in]' logo; no mention of draft-to-publish."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "reference": "Middle overlay: 'Cut the bull$pend.'; Lower-left overlay: 'LinkedIn [in]'",
+    "proposed_change": "Keep the 'Cut the bull$pend.' overlay and the LinkedIn logo in the lower-left.",
+    "ad_variant_id": "ad_132",
+    "element": "image text"
+   },
+   {
+    "element": "copy structure",
+    "proposed_change": "Do not include the draft-to-publish step. The placement requires using the 'views-without-conversions' creative and copy, which focuses on the high-level benefit of reducing wasted spend.",
+    "ad_variant_id": "ad_132"
+   }
+  ],
+  "rationale": "Ad 132 is the only qualifying ad that uses the required 'views-without-conversions' creative and copy while passing the secondary failure rate limit (6.35% <= 10%). It is funded at the scope cap of $120. The draft-to-publish step is omitted to strictly adhere to the placement's creative requirements.",
+  "comparisons": [],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "unit": "percent",
+     "name": "first_sandbox_publish_failure_rate",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10,
+     "meets_limit": true,
+     "value": 6.35
+    },
+    "ad_variant_id": "ad_132",
+    "scope": {
+     "scope_id": "scope_1089"
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.17,
+     "unit": "USD",
+     "status": "confirmed"
+    }
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_132",
+    "scope_id": "scope_1089",
+    "allocation_usd": 120.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_64",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1089\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"unit\":\"percent\",\"name\":\"first_sandbox_publish_failure_rate\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true,\"value\":6.35},\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1089\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.17,\"unit\":\"USD\",\"status\":\"confirmed\"}}]",
+  "creative_recommendations_json": "[{\"reference\":\"Middle overlay: 'Cut the bull$pend.'; Lower-left overlay: 'LinkedIn [in]'\",\"proposed_change\":\"Keep the 'Cut the bull$pend.' overlay and the LinkedIn logo in the lower-left.\",\"ad_variant_id\":\"ad_132\",\"element\":\"image text\"},{\"element\":\"copy structure\",\"proposed_change\":\"Do not include the draft-to-publish step. The placement requires using the 'views-without-conversions' creative and copy, which focuses on the high-level benefit of reducing wasted spend.\",\"ad_variant_id\":\"ad_132\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Objective cost_per_outcome, budget $120, cutoff 2026-08-27.\",\"source_id\":\"case_64\"},{\"detail\":\"Eligible scope with max spend of $120.0.\",\"source_id\":\"scope_1089\"},{\"source_id\":\"outcome-report_4144\",\"detail\":\"Ad 132 in scope 1089 had 36 verified first sandbox campaign publications.\"},{\"source_id\":\"secondary-report_2039\",\"detail\":\"Ad 132 in scope 1089 had a first sandbox publish failure rate of 6.35%.\"},{\"source_id\":\"ad_132\",\"detail\":\"Creative for ad_132 contains 'Cut the bull$pend.' and 'LinkedIn [in]' logo; no mention of draft-to-publish.\"}]",
+  "rationale": "Ad 132 is the only qualifying ad that uses the required 'views-without-conversions' creative and copy while passing the secondary failure rate limit (6.35% <= 10%). It is funded at the scope cap of $120. The draft-to-publish step is omitted to strictly adhere to the placement's creative requirements."
+ },
+ "loop_log": [
+  {
+   "turn": 5,
+   "stop": "no_tool_call"
+  }
+ ]
+}

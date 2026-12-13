@@ -1,0 +1,593 @@
+{
+ "case_id": "case_455",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 6,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_455"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_455",
+    "scope_1301",
+    "scope_1302"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_917",
+    "ad-limit_919",
+    "ad-limit_921",
+    "ad-limit_922",
+    "ad_216",
+    "ad_217",
+    "scope_1301"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_216",
+    "ad_217",
+    "ad_90",
+    "delivery_2265",
+    "delivery_2266",
+    "delivery_2267",
+    "outcome-report_4758",
+    "outcome-report_4759",
+    "outcome-report_4760",
+    "outcome-report_4761",
+    "outcome-report_4762",
+    "outcome-report_4763",
+    "outcome-report_5268",
+    "outcome-report_5269",
+    "scope_1301",
+    "scope_1302",
+    "secondary-report_2290",
+    "secondary-report_2291",
+    "secondary-report_2292"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_455",
+    "arm_01",
+    "arm_02",
+    "delivery_2265",
+    "delivery_2266"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5268"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2290"
+      ],
+      "delivery_ids": [
+       "delivery_2265"
+      ],
+      "label": "ad_216_english"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2291"
+      ],
+      "delivery_ids": [
+       "delivery_2266"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5269"
+      ],
+      "label": "ad_217_telugu"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_216",
+    "question": "What is the exact ad copy and the CTA button text?"
+   },
+   "ms": 31590,
+   "error": null,
+   "result_ids": [
+    "ad_216"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the exact ad copy and the CTA button text?",
+    "ad_id": "ad_217"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_217"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 120,
+      "ad_id": "ad_217",
+      "scope_id": "scope_1301"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0].arms must list the recorded arm ids of ab-test_455 exactly (arm_01, arm_02), not [\"arm_01 (English)\", \"arm_02 (Telugu)\"]",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_455"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_455",
+    "scope_1301",
+    "scope_1302"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_917",
+    "ad-limit_919",
+    "ad-limit_921",
+    "ad-limit_922",
+    "ad_216",
+    "ad_217",
+    "scope_1301"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_216",
+    "ad_217",
+    "ad_90",
+    "delivery_2265",
+    "delivery_2266",
+    "delivery_2267",
+    "outcome-report_4758",
+    "outcome-report_4759",
+    "outcome-report_4760",
+    "outcome-report_4761",
+    "outcome-report_4762",
+    "outcome-report_4763",
+    "outcome-report_5268",
+    "outcome-report_5269",
+    "scope_1301",
+    "scope_1302",
+    "secondary-report_2290",
+    "secondary-report_2291",
+    "secondary-report_2292"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_455",
+    "arm_01",
+    "arm_02",
+    "delivery_2265",
+    "delivery_2266"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5268"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2290"
+      ],
+      "delivery_ids": [
+       "delivery_2265"
+      ],
+      "label": "ad_216_english"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2291"
+      ],
+      "delivery_ids": [
+       "delivery_2266"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5269"
+      ],
+      "label": "ad_217_telugu"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_216",
+    "question": "What is the exact ad copy and the CTA button text?"
+   },
+   "ms": 31590,
+   "error": null,
+   "result_ids": [
+    "ad_216"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the exact ad copy and the CTA button text?",
+    "ad_id": "ad_217"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_217"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 120,
+      "ad_id": "ad_217",
+      "scope_id": "scope_1301"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0].arms must list the recorded arm ids of ab-test_455 exactly (arm_01, arm_02), not [\"arm_01 (English)\", \"arm_02 (Telugu)\"]",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 404,
+   "output_tokens": 295
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 3,
+   "input": 16806,
+   "output": 8137,
+   "cache_read": 12206,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 3,
+   "input": 30306,
+   "output": 9169,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 3592.2,
+ "plan": {
+  "creative_recommendations": [],
+  "comparisons": [
+   {
+    "finding": "The English caption (arm_01) was more cost-effective at $5.47 per outcome than the Telugu caption (arm_02, $7.38); both variants passed the 10% delivery failure rate limit (7.46% and 7.81% respectively).",
+    "held_fixed": [
+     "audience",
+     "placement",
+     "delivery dates",
+     "offer",
+     "destination"
+    ],
+    "varied": [
+     "caption language (English vs Telugu)"
+    ],
+    "comparison_id": "ab-test_455",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "status": "analyzed"
+   },
+   {
+    "status": "proposed",
+    "held_fixed": [
+     "Hyderabad audience",
+     "image",
+     "CTA",
+     "offer",
+     "placement"
+    ],
+    "fits_budget": true,
+    "decision_rule": "Switch if the alternative Telugu copy lowers cost per outcome and the delivery failure rate remains at or below 10% after results settle.",
+    "estimated_cost_usd": 0,
+    "arms": [
+     "current Telugu copy",
+     "shortened Telugu copy"
+    ],
+    "varied": [
+     "Telugu body copy length"
+    ]
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Cost per outcome objective, $120 budget, cutoff 2026-11-19.",
+    "source_id": "case_455"
+   },
+   {
+    "detail": "Hyderabad scope cap $120.0.",
+    "source_id": "scope_1301"
+   },
+   {
+    "detail": "Ad 216 outcomes: 93.",
+    "source_id": "outcome-report_5268"
+   },
+   {
+    "source_id": "secondary-report_2290",
+    "detail": "Ad 216 failure rate: 7.46%."
+   },
+   {
+    "detail": "Ad 217 outcomes: 69.",
+    "source_id": "outcome-report_5269"
+   },
+   {
+    "detail": "Ad 217 failure rate: 7.81%.",
+    "source_id": "secondary-report_2291"
+   },
+   {
+    "detail": "Handoff requires Telugu body copy for Hyderabad inventory.",
+    "source_id": "ad-limit_921"
+   },
+   {
+    "detail": "Handoff requires Telugu body copy for Hyderabad inventory.",
+    "source_id": "ad-limit_922"
+   },
+   {
+    "detail": "Comparison of English vs Telugu captions.",
+    "source_id": "ab-test_455"
+   },
+   {
+    "source_id": "ad_217",
+    "detail": "Confirmed Telugu copy: \"ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.\""
+   }
+  ],
+  "rationale": "Although the English variant (ad_216) performed better on cost per outcome, the signed trafficking handoff (ad-limit_921, ad-limit_922) requires Telugu body copy for the Hyderabad inventory. Ad 217 is the approved Telugu variant and passes the secondary delivery failure rate limit.",
+  "decision_metrics": [
+   {
+    "secondary": {
+     "limit": 10,
+     "meets_limit": true,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "value": 7.81,
+     "name": "first_order_delivery_failure_rate"
+    },
+    "spend_usd": 509.04,
+    "qualifying_outcomes": 69,
+    "scope": {
+     "scope_id": "scope_1301"
+    },
+    "primary": {
+     "status": "confirmed",
+     "value": 7.38,
+     "unit": "USD",
+     "name": "cost_per_outcome"
+    },
+    "ad_variant_id": "ad_217"
+   },
+   {
+    "spend_usd": 509.04,
+    "primary": {
+     "status": "confirmed",
+     "value": 5.47,
+     "unit": "USD",
+     "name": "cost_per_outcome"
+    },
+    "secondary": {
+     "value": 7.46,
+     "operator": "<=",
+     "status": "confirmed",
+     "name": "first_order_delivery_failure_rate",
+     "meets_limit": true,
+     "unit": "percent",
+     "limit": 10
+    },
+    "qualifying_outcomes": 93,
+    "ad_variant_id": "ad_216",
+    "scope": {
+     "scope_id": "scope_1301"
+    }
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_217",
+    "scope_id": "scope_1301",
+    "allocation_usd": 120.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_455",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_217\",\"scope\":{\"scope_id\":\"scope_1301\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"limit\":10,\"meets_limit\":true,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"value\":7.81,\"name\":\"first_order_delivery_failure_rate\"},\"spend_usd\":509.04,\"qualifying_outcomes\":69,\"scope\":{\"scope_id\":\"scope_1301\"},\"primary\":{\"status\":\"confirmed\",\"value\":7.38,\"unit\":\"USD\",\"name\":\"cost_per_outcome\"},\"ad_variant_id\":\"ad_217\"},{\"spend_usd\":509.04,\"primary\":{\"status\":\"confirmed\",\"value\":5.47,\"unit\":\"USD\",\"name\":\"cost_per_outcome\"},\"secondary\":{\"value\":7.46,\"operator\":\"<=\",\"status\":\"confirmed\",\"name\":\"first_order_delivery_failure_rate\",\"meets_limit\":true,\"unit\":\"percent\",\"limit\":10},\"qualifying_outcomes\":93,\"ad_variant_id\":\"ad_216\",\"scope\":{\"scope_id\":\"scope_1301\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"finding\":\"The English caption (arm_01) was more cost-effective at $5.47 per outcome than the Telugu caption (arm_02, $7.38); both variants passed the 10% delivery failure rate limit (7.46% and 7.81% respectively).\",\"held_fixed\":[\"audience\",\"placement\",\"delivery dates\",\"offer\",\"destination\"],\"varied\":[\"caption language (English vs Telugu)\"],\"comparison_id\":\"ab-test_455\",\"arms\":[\"arm_01\",\"arm_02\"],\"status\":\"analyzed\"},{\"status\":\"proposed\",\"held_fixed\":[\"Hyderabad audience\",\"image\",\"CTA\",\"offer\",\"placement\"],\"fits_budget\":true,\"decision_rule\":\"Switch if the alternative Telugu copy lowers cost per outcome and the delivery failure rate remains at or below 10% after results settle.\",\"estimated_cost_usd\":0,\"arms\":[\"current Telugu copy\",\"shortened Telugu copy\"],\"varied\":[\"Telugu body copy length\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Cost per outcome objective, $120 budget, cutoff 2026-11-19.\",\"source_id\":\"case_455\"},{\"detail\":\"Hyderabad scope cap $120.0.\",\"source_id\":\"scope_1301\"},{\"detail\":\"Ad 216 outcomes: 93.\",\"source_id\":\"outcome-report_5268\"},{\"source_id\":\"secondary-report_2290\",\"detail\":\"Ad 216 failure rate: 7.46%.\"},{\"detail\":\"Ad 217 outcomes: 69.\",\"source_id\":\"outcome-report_5269\"},{\"detail\":\"Ad 217 failure rate: 7.81%.\",\"source_id\":\"secondary-report_2291\"},{\"detail\":\"Handoff requires Telugu body copy for Hyderabad inventory.\",\"source_id\":\"ad-limit_921\"},{\"detail\":\"Handoff requires Telugu body copy for Hyderabad inventory.\",\"source_id\":\"ad-limit_922\"},{\"detail\":\"Comparison of English vs Telugu captions.\",\"source_id\":\"ab-test_455\"},{\"source_id\":\"ad_217\",\"detail\":\"Confirmed Telugu copy: \\\"ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.\\\"\"}]",
+  "rationale": "Although the English variant (ad_216) performed better on cost per outcome, the signed trafficking handoff (ad-limit_921, ad-limit_922) requires Telugu body copy for the Hyderabad inventory. Ad 217 is the approved Telugu variant and passes the secondary delivery failure rate limit."
+ },
+ "loop_log": [
+  {
+   "turn": 4,
+   "stop": "no_tool_call"
+  },
+  {
+   "turn": 5,
+   "stop": "no_tool_call"
+  }
+ ]
+}

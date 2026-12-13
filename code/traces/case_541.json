@@ -1,0 +1,519 @@
+{
+ "case_id": "case_541",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 4,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "case_541"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "campaign_briefs/github.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_541",
+    "scope_250",
+    "scope_251",
+    "scope_252"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_187",
+    "delivery_711",
+    "delivery_712",
+    "delivery_713",
+    "delivery_714",
+    "outcome-report_1477",
+    "outcome-report_1478",
+    "outcome-report_1479",
+    "outcome-report_1480",
+    "outcome-report_1481",
+    "outcome-report_1482",
+    "outcome-report_1483",
+    "outcome-report_1484",
+    "scope_250",
+    "scope_251",
+    "scope_252",
+    "secondary-report_809",
+    "secondary-report_810",
+    "secondary-report_811",
+    "secondary-report_812"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_541",
+    "arm_01",
+    "arm_02",
+    "delivery_711",
+    "delivery_712",
+    "delivery_713"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "arm_01 (incumbent)",
+      "secondary_report_ids": [
+       "secondary-report_809"
+      ],
+      "delivery_ids": [
+       "delivery_711"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1478"
+      ]
+     },
+     {
+      "label": "arm_02 (new line)",
+      "outcome_report_ids": [
+       "outcome-report_1480"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_810"
+      ],
+      "delivery_ids": [
+       "delivery_712"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_712",
+       "delivery_713"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1480",
+       "outcome-report_1482"
+      ],
+      "label": "arm_02 (new line, mixed scopes)",
+      "secondary_report_ids": [
+       "secondary-report_810",
+       "secondary-report_811"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "case_541"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "campaign_briefs/github.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_541",
+    "scope_250",
+    "scope_251",
+    "scope_252"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_187",
+    "delivery_711",
+    "delivery_712",
+    "delivery_713",
+    "delivery_714",
+    "outcome-report_1477",
+    "outcome-report_1478",
+    "outcome-report_1479",
+    "outcome-report_1480",
+    "outcome-report_1481",
+    "outcome-report_1482",
+    "outcome-report_1483",
+    "outcome-report_1484",
+    "scope_250",
+    "scope_251",
+    "scope_252",
+    "secondary-report_809",
+    "secondary-report_810",
+    "secondary-report_811",
+    "secondary-report_812"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_541",
+    "arm_01",
+    "arm_02",
+    "delivery_711",
+    "delivery_712",
+    "delivery_713"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "arm_01 (incumbent)",
+      "secondary_report_ids": [
+       "secondary-report_809"
+      ],
+      "delivery_ids": [
+       "delivery_711"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1478"
+      ]
+     },
+     {
+      "label": "arm_02 (new line)",
+      "outcome_report_ids": [
+       "outcome-report_1480"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_810"
+      ],
+      "delivery_ids": [
+       "delivery_712"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_712",
+       "delivery_713"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1480",
+       "outcome-report_1482"
+      ],
+      "label": "arm_02 (new line, mixed scopes)",
+      "secondary_report_ids": [
+       "secondary-report_810",
+       "secondary-report_811"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 3,
+   "input": 16825,
+   "output": 13262,
+   "cache_read": 4070,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 8627,
+   "output": 2240,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1679.3,
+ "plan": {
+  "rationale": "The new opening line failed to improve performance in the Northeast, increasing cost per outcome from $6.55 to $8.52. The overall experiment evidence was inconclusive because Arm 02 was polluted by the ineligible Scope 252; I recommend fixing the design by restricting arms to identical scopes and propose testing the instruction placement at the end of the video.",
+  "evidence_refs": [
+   {
+    "source_id": "case_541",
+    "detail": "Request context: Northeast cohort, objective cost_per_outcome, budget $130."
+   },
+   {
+    "detail": "Target cohort cap is $130.",
+    "source_id": "scope_250"
+   },
+   {
+    "detail": "Ad 139 (Arm 01) had 65 successful outcomes in Scope 250.",
+    "source_id": "outcome-report_1478"
+   },
+   {
+    "detail": "Ad 139 (Arm 01) had a 10.87% failure rate in Scope 250.",
+    "source_id": "secondary-report_809"
+   },
+   {
+    "detail": "Ad 187 (Arm 02) had 30 successful outcomes in Scope 250.",
+    "source_id": "outcome-report_1480"
+   },
+   {
+    "source_id": "secondary-report_810",
+    "detail": "Ad 187 (Arm 02) had a 11.11% failure rate in Scope 250."
+   },
+   {
+    "detail": "Scope 252 (ineligible) polluted Arm 02 results with a $1.89 cost per outcome.",
+    "source_id": "delivery_713"
+   },
+   {
+    "source_id": "ab-test_541",
+    "detail": "Experiment design compared incumbent (arm_01) to a new opening line (arm_02)."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_139",
+    "scope_id": "scope_250",
+    "allocation_usd": 130.0
+   }
+  ],
+  "comparisons": [
+   {
+    "held_fixed": [
+     "offer",
+     "CTA",
+     "media",
+     "market",
+     "channel",
+     "delivery dates"
+    ],
+    "finding": "The new opening line increased cost per outcome in the Northeast cohort ($8.52 vs $6.55). While the overall Arm 02 result looked better ($3.55 CP outcome), this was due to the inclusion of ineligible Scope 252, invalidating the high-level comparison.",
+    "status": "analyzed",
+    "comparison_id": "ab-test_541",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "opening line"
+    ]
+   },
+   {
+    "status": "proposed",
+    "decision_rule": "Switch if the edit lowers cost per outcome and the failure rate remains <= 12% after both arms settle.",
+    "arms": [
+     "current opening",
+     "end-of-video instruction"
+    ],
+    "held_fixed": [
+     "Northeast audience",
+     "copy",
+     "CTA",
+     "offer",
+     "placement"
+    ],
+    "varied": [
+     "instruction placement"
+    ],
+    "comparison_id": null
+   }
+  ],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "limit": 12,
+     "operator": "<=",
+     "meets_limit": true,
+     "value": 10.87,
+     "unit": "percent",
+     "status": "confirmed",
+     "name": "workflow_verification_failure_rate"
+    },
+    "ad_variant_id": "ad_139",
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 6.55
+    },
+    "scope": {
+     "scope_id": "scope_250"
+    },
+    "qualifying_outcomes": 65,
+    "spend_usd": 425.85
+   },
+   {
+    "scope": {
+     "scope_id": "scope_250"
+    },
+    "secondary": {
+     "unit": "percent",
+     "meets_limit": true,
+     "value": 11.11,
+     "name": "workflow_verification_failure_rate",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12
+    },
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 8.52,
+     "unit": "USD"
+    },
+    "ad_variant_id": "ad_187",
+    "spend_usd": 255.5,
+    "qualifying_outcomes": 30
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "element": "opening line",
+    "reference": null,
+    "proposed_change": "Move the 'Verify the assigned workflow result...' instruction to the end of the video to avoid distracting users at the start.",
+    "ad_variant_id": null
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_541",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_250\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"limit\":12,\"operator\":\"<=\",\"meets_limit\":true,\"value\":10.87,\"unit\":\"percent\",\"status\":\"confirmed\",\"name\":\"workflow_verification_failure_rate\"},\"ad_variant_id\":\"ad_139\",\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":6.55},\"scope\":{\"scope_id\":\"scope_250\"},\"qualifying_outcomes\":65,\"spend_usd\":425.85},{\"scope\":{\"scope_id\":\"scope_250\"},\"secondary\":{\"unit\":\"percent\",\"meets_limit\":true,\"value\":11.11,\"name\":\"workflow_verification_failure_rate\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12},\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":8.52,\"unit\":\"USD\"},\"ad_variant_id\":\"ad_187\",\"spend_usd\":255.5,\"qualifying_outcomes\":30}]",
+  "creative_recommendations_json": "[{\"element\":\"opening line\",\"reference\":null,\"proposed_change\":\"Move the 'Verify the assigned workflow result...' instruction to the end of the video to avoid distracting users at the start.\",\"ad_variant_id\":null}]",
+  "comparisons_json": "[{\"held_fixed\":[\"offer\",\"CTA\",\"media\",\"market\",\"channel\",\"delivery dates\"],\"finding\":\"The new opening line increased cost per outcome in the Northeast cohort ($8.52 vs $6.55). While the overall Arm 02 result looked better ($3.55 CP outcome), this was due to the inclusion of ineligible Scope 252, invalidating the high-level comparison.\",\"status\":\"analyzed\",\"comparison_id\":\"ab-test_541\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"opening line\"]},{\"status\":\"proposed\",\"decision_rule\":\"Switch if the edit lowers cost per outcome and the failure rate remains <= 12% after both arms settle.\",\"arms\":[\"current opening\",\"end-of-video instruction\"],\"held_fixed\":[\"Northeast audience\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"varied\":[\"instruction placement\"],\"comparison_id\":null}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_541\",\"detail\":\"Request context: Northeast cohort, objective cost_per_outcome, budget $130.\"},{\"detail\":\"Target cohort cap is $130.\",\"source_id\":\"scope_250\"},{\"detail\":\"Ad 139 (Arm 01) had 65 successful outcomes in Scope 250.\",\"source_id\":\"outcome-report_1478\"},{\"detail\":\"Ad 139 (Arm 01) had a 10.87% failure rate in Scope 250.\",\"source_id\":\"secondary-report_809\"},{\"detail\":\"Ad 187 (Arm 02) had 30 successful outcomes in Scope 250.\",\"source_id\":\"outcome-report_1480\"},{\"source_id\":\"secondary-report_810\",\"detail\":\"Ad 187 (Arm 02) had a 11.11% failure rate in Scope 250.\"},{\"detail\":\"Scope 252 (ineligible) polluted Arm 02 results with a $1.89 cost per outcome.\",\"source_id\":\"delivery_713\"},{\"source_id\":\"ab-test_541\",\"detail\":\"Experiment design compared incumbent (arm_01) to a new opening line (arm_02).\"}]",
+  "rationale": "The new opening line failed to improve performance in the Northeast, increasing cost per outcome from $6.55 to $8.52. The overall experiment evidence was inconclusive because Arm 02 was polluted by the ineligible Scope 252; I recommend fixing the design by restricting arms to identical scopes and propose testing the instruction placement at the end of the video."
+ },
+ "loop_log": [
+  {
+   "turn": 3,
+   "stop": "no_tool_call"
+  }
+ ]
+}

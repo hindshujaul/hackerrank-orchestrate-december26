@@ -1,0 +1,595 @@
+{
+ "case_id": "case_397",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_397"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_397",
+    "scope_1277",
+    "scope_1278"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_869",
+    "ad-limit_871",
+    "ad-limit_873",
+    "ad-limit_874",
+    "ad_208",
+    "ad_209",
+    "scope_1277"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_130",
+    "ad_208",
+    "ad_209",
+    "delivery_2232",
+    "delivery_2233",
+    "delivery_2234",
+    "outcome-report_4690",
+    "outcome-report_4691",
+    "outcome-report_4692",
+    "outcome-report_4693",
+    "outcome-report_4694",
+    "outcome-report_4695",
+    "outcome-report_5252",
+    "outcome-report_5253",
+    "scope_1277",
+    "scope_1278",
+    "secondary-report_2260",
+    "secondary-report_2261",
+    "secondary-report_2262"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_397",
+    "arm_01",
+    "arm_02",
+    "delivery_2232",
+    "delivery_2233"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2260"
+      ],
+      "delivery_ids": [
+       "delivery_2232"
+      ],
+      "value_per_outcome_usd": null,
+      "label": "arm_01_ad_208",
+      "outcome_report_ids": [
+       "outcome-report_5252"
+      ]
+     },
+     {
+      "label": "arm_02_ad_209",
+      "value_per_outcome_usd": null,
+      "delivery_ids": [
+       "delivery_2233"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5253"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2261"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "start_s": 0,
+    "end_s": 5,
+    "question": "What is shown in the opening second?",
+    "ad_id": "ad_208"
+   },
+   "ms": 3743,
+   "error": null,
+   "result_ids": [
+    "ad_208"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "start_s": 0,
+    "end_s": 5,
+    "question": "What is shown in the opening second?",
+    "ad_id": "ad_209"
+   },
+   "ms": 3918,
+   "error": null,
+   "result_ids": [
+    "ad_209"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2232"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2232",
+    "video-segment_609",
+    "video-segment_610",
+    "video-segment_611"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2233"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2233",
+    "video-segment_612",
+    "video-segment_613",
+    "video-segment_614"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0].arms must list the recorded arm ids of ab-test_397 exactly (arm_01, arm_02), not [\"ad_208\", \"ad_209\"]",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_397"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_397",
+    "scope_1277",
+    "scope_1278"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_869",
+    "ad-limit_871",
+    "ad-limit_873",
+    "ad-limit_874",
+    "ad_208",
+    "ad_209",
+    "scope_1277"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_130",
+    "ad_208",
+    "ad_209",
+    "delivery_2232",
+    "delivery_2233",
+    "delivery_2234",
+    "outcome-report_4690",
+    "outcome-report_4691",
+    "outcome-report_4692",
+    "outcome-report_4693",
+    "outcome-report_4694",
+    "outcome-report_4695",
+    "outcome-report_5252",
+    "outcome-report_5253",
+    "scope_1277",
+    "scope_1278",
+    "secondary-report_2260",
+    "secondary-report_2261",
+    "secondary-report_2262"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_397",
+    "arm_01",
+    "arm_02",
+    "delivery_2232",
+    "delivery_2233"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2260"
+      ],
+      "delivery_ids": [
+       "delivery_2232"
+      ],
+      "value_per_outcome_usd": null,
+      "label": "arm_01_ad_208",
+      "outcome_report_ids": [
+       "outcome-report_5252"
+      ]
+     },
+     {
+      "label": "arm_02_ad_209",
+      "value_per_outcome_usd": null,
+      "delivery_ids": [
+       "delivery_2233"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5253"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2261"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "start_s": 0,
+    "end_s": 5,
+    "question": "What is shown in the opening second?",
+    "ad_id": "ad_208"
+   },
+   "ms": 3743,
+   "error": null,
+   "result_ids": [
+    "ad_208"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "start_s": 0,
+    "end_s": 5,
+    "question": "What is shown in the opening second?",
+    "ad_id": "ad_209"
+   },
+   "ms": 3918,
+   "error": null,
+   "result_ids": [
+    "ad_209"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2232"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2232",
+    "video-segment_609",
+    "video-segment_610",
+    "video-segment_611"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2233"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2233",
+    "video-segment_612",
+    "video-segment_613",
+    "video-segment_614"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0].arms must list the recorded arm ids of ab-test_397 exactly (arm_01, arm_02), not [\"ad_208\", \"ad_209\"]",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.5-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 598,
+   "output_tokens": 564
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 598,
+   "output_tokens": 712
+  }
+ ],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 7220,
+   "output": 948,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 13577,
+   "output": 4090,
+   "cache_read": 10163,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 74.8,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_209",
+    "scope_id": "scope_1277",
+    "allocation_usd": 160.0
+   }
+  ],
+  "comparisons": [
+   {
+    "comparison_id": "ab-test_397",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer",
+     "destination",
+     "CTA",
+     "dates"
+    ],
+    "finding": "In the pilot, arm_01 (ad_208, lifestyle opening) achieved $7.84 cost per outcome, significantly lower than arm_02 (ad_209, Salted Caramel wrapper opening) at $10.55. However, arm_01 does not meet the mandatory creative requirement for the flavor-first placement, while arm_02 is fully compliant.",
+    "varied": [
+     "opening scene: lifestyle vs. Salted Caramel Creme bar wrapper"
+    ],
+    "status": "analyzed"
+   },
+   {
+    "decision_rule": "Switch if the Affogato wrapper opening improves cost per outcome while maintaining the substitution rate <= 10%.",
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer",
+     "destination",
+     "CTA",
+     "copy"
+    ],
+    "status": "proposed",
+    "varied": [
+     "flavor in opening scene"
+    ],
+    "arms": [
+     "ad_209-current",
+     "ad_209-affogato-opening"
+    ]
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "proposed_change": "Swap the Salted Caramel bar opening for an Affogato Creme Bar wrapper opening to test consumer preference for the second featured flavor.",
+    "element": "opening scene",
+    "ad_variant_id": "ad_209",
+    "reference": "00:00-00:01"
+   }
+  ],
+  "rationale": "While ad_208 outperformed ad_209 in the pilot, ad_208 does not meet the flavor-first placement creative requirement established after the pilot. Ad_209 is compliant with all requirements and met the substitution rate limit. Therefore, I am funding ad_209 in scope_1277 for the remaining budget.",
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_1277"
+    },
+    "spend_usd": 791.44,
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 7.84,
+     "unit": "USD"
+    },
+    "secondary": {
+     "value": 6.52,
+     "limit": 10,
+     "name": "featured_bar_substitution_rate",
+     "status": "confirmed",
+     "meets_limit": true,
+     "unit": "percent",
+     "operator": "<="
+    },
+    "qualifying_outcomes": 101,
+    "ad_variant_id": "ad_208"
+   },
+   {
+    "secondary": {
+     "status": "confirmed",
+     "meets_limit": true,
+     "operator": "<=",
+     "value": 7.41,
+     "name": "featured_bar_substitution_rate",
+     "unit": "percent",
+     "limit": 10
+    },
+    "qualifying_outcomes": 75,
+    "scope": {
+     "scope_id": "scope_1277"
+    },
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 10.55,
+     "name": "cost_per_outcome"
+    },
+    "ad_variant_id": "ad_209",
+    "spend_usd": 791.44
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Ad_208 failed the creative requirement for a legible Salted Caramel Creme wrapper in the opening second.",
+    "source_id": "ad-limit_873"
+   },
+   {
+    "source_id": "ad-limit_874",
+    "detail": "Ad_209 is compliant with the mandatory wrapper opening requirement."
+   },
+   {
+    "detail": "Ad_209 cost_per_outcome: 10.55 USD, featured_bar_substitution_rate: 7.41%.",
+    "source_id": "secondary-report_2261"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_397",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_209\",\"scope\":{\"scope_id\":\"scope_1277\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_1277\"},\"spend_usd\":791.44,\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":7.84,\"unit\":\"USD\"},\"secondary\":{\"value\":6.52,\"limit\":10,\"name\":\"featured_bar_substitution_rate\",\"status\":\"confirmed\",\"meets_limit\":true,\"unit\":\"percent\",\"operator\":\"<=\"},\"qualifying_outcomes\":101,\"ad_variant_id\":\"ad_208\"},{\"secondary\":{\"status\":\"confirmed\",\"meets_limit\":true,\"operator\":\"<=\",\"value\":7.41,\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"limit\":10},\"qualifying_outcomes\":75,\"scope\":{\"scope_id\":\"scope_1277\"},\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":10.55,\"name\":\"cost_per_outcome\"},\"ad_variant_id\":\"ad_209\",\"spend_usd\":791.44}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Swap the Salted Caramel bar opening for an Affogato Creme Bar wrapper opening to test consumer preference for the second featured flavor.\",\"element\":\"opening scene\",\"ad_variant_id\":\"ad_209\",\"reference\":\"00:00-00:01\"}]",
+  "comparisons_json": "[{\"comparison_id\":\"ab-test_397\",\"arms\":[\"arm_01\",\"arm_02\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"dates\"],\"finding\":\"In the pilot, arm_01 (ad_208, lifestyle opening) achieved $7.84 cost per outcome, significantly lower than arm_02 (ad_209, Salted Caramel wrapper opening) at $10.55. However, arm_01 does not meet the mandatory creative requirement for the flavor-first placement, while arm_02 is fully compliant.\",\"varied\":[\"opening scene: lifestyle vs. Salted Caramel Creme bar wrapper\"],\"status\":\"analyzed\"},{\"decision_rule\":\"Switch if the Affogato wrapper opening improves cost per outcome while maintaining the substitution rate <= 10%.\",\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"copy\"],\"status\":\"proposed\",\"varied\":[\"flavor in opening scene\"],\"arms\":[\"ad_209-current\",\"ad_209-affogato-opening\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Ad_208 failed the creative requirement for a legible Salted Caramel Creme wrapper in the opening second.\",\"source_id\":\"ad-limit_873\"},{\"source_id\":\"ad-limit_874\",\"detail\":\"Ad_209 is compliant with the mandatory wrapper opening requirement.\"},{\"detail\":\"Ad_209 cost_per_outcome: 10.55 USD, featured_bar_substitution_rate: 7.41%.\",\"source_id\":\"secondary-report_2261\"}]",
+  "rationale": "While ad_208 outperformed ad_209 in the pilot, ad_208 does not meet the flavor-first placement creative requirement established after the pilot. Ad_209 is compliant with all requirements and met the substitution rate limit. Therefore, I am funding ad_209 in scope_1277 for the remaining budget."
+ },
+ "loop_log": []
+}

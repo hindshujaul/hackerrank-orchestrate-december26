@@ -1,0 +1,384 @@
+{
+ "case_id": "case_147",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "case_147"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "campaign_briefs/ramp.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_147",
+    "scope_391",
+    "scope_392"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "campaign_12"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_54",
+    "ad_55",
+    "delivery_909",
+    "delivery_910",
+    "delivery_911",
+    "outcome-report_1847",
+    "outcome-report_1848",
+    "outcome-report_1849",
+    "outcome-report_1850",
+    "outcome-report_1851",
+    "outcome-report_1852",
+    "scope_391",
+    "scope_392",
+    "secondary-report_978",
+    "secondary-report_979",
+    "secondary-report_980"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1848"
+      ],
+      "label": "ad_54 in scope_391",
+      "delivery_ids": [
+       "delivery_909"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_978"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1850"
+      ],
+      "delivery_ids": [
+       "delivery_910"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_979"
+      ],
+      "label": "ad_55 in scope_391"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "case_147"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "campaign_briefs/ramp.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_147",
+    "scope_391",
+    "scope_392"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "campaign_12"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_54",
+    "ad_55",
+    "delivery_909",
+    "delivery_910",
+    "delivery_911",
+    "outcome-report_1847",
+    "outcome-report_1848",
+    "outcome-report_1849",
+    "outcome-report_1850",
+    "outcome-report_1851",
+    "outcome-report_1852",
+    "scope_391",
+    "scope_392",
+    "secondary-report_978",
+    "secondary-report_979",
+    "secondary-report_980"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1848"
+      ],
+      "label": "ad_54 in scope_391",
+      "delivery_ids": [
+       "delivery_909"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_978"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1850"
+      ],
+      "delivery_ids": [
+       "delivery_910"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_979"
+      ],
+      "label": "ad_55 in scope_391"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 8007,
+   "output": 5392,
+   "cache_read": 4068,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 7130,
+   "output": 644,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 730.4,
+ "plan": {
+  "rationale": "In the eligible Northeast scope (scope_391), ad_55 is the only candidate that meets the qualified demo no-show rate limit of 20%, posting a confirmed rate of 18%. Although ad_54 achieved a lower cost per outcome, it was rejected for exceeding the no-show limit with a rate of 21%.",
+  "evidence_refs": [
+   {
+    "source_id": "case_147",
+    "detail": "Budget of $130 requested for optimization of attended qualified demos with no-show rate <= 20%."
+   },
+   {
+    "detail": "Eligible scope with $130 max spend cap.",
+    "source_id": "scope_391"
+   },
+   {
+    "source_id": "outcome-report_1850",
+    "detail": "ad_55 produced 56 attended qualified demos in scope_391."
+   },
+   {
+    "source_id": "secondary-report_979",
+    "detail": "ad_55 had an 18% no-show rate in scope_391, passing the 20% limit."
+   },
+   {
+    "detail": "ad_54 produced 76 attended qualified demos in scope_391.",
+    "source_id": "outcome-report_1848"
+   },
+   {
+    "source_id": "secondary-report_978",
+    "detail": "ad_54 had a 21% no-show rate in scope_391, failing the 20% limit."
+   }
+  ],
+  "creative_recommendations": [],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_55",
+    "spend_usd": 307.44,
+    "qualifying_outcomes": 56,
+    "secondary": {
+     "operator": "<=",
+     "unit": "percent",
+     "meets_limit": true,
+     "limit": 20,
+     "value": 18,
+     "status": "confirmed",
+     "name": "qualified_demo_no_show_rate"
+    },
+    "primary": {
+     "unit": "USD",
+     "value": 5.49,
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "scope": {
+     "scope_id": "scope_391"
+    }
+   },
+   {
+    "spend_usd": 307.44,
+    "ad_variant_id": "ad_54",
+    "scope": {
+     "scope_id": "scope_391"
+    },
+    "secondary": {
+     "name": "qualified_demo_no_show_rate",
+     "status": "confirmed",
+     "operator": "<=",
+     "meets_limit": false,
+     "unit": "percent",
+     "value": 21,
+     "limit": 20
+    },
+    "primary": {
+     "value": 4.05,
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "qualifying_outcomes": 76
+   }
+  ],
+  "comparisons": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_55",
+    "scope_id": "scope_391",
+    "allocation_usd": 130.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_147",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_391\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_55\",\"spend_usd\":307.44,\"qualifying_outcomes\":56,\"secondary\":{\"operator\":\"<=\",\"unit\":\"percent\",\"meets_limit\":true,\"limit\":20,\"value\":18,\"status\":\"confirmed\",\"name\":\"qualified_demo_no_show_rate\"},\"primary\":{\"unit\":\"USD\",\"value\":5.49,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"scope\":{\"scope_id\":\"scope_391\"}},{\"spend_usd\":307.44,\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_391\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"status\":\"confirmed\",\"operator\":\"<=\",\"meets_limit\":false,\"unit\":\"percent\",\"value\":21,\"limit\":20},\"primary\":{\"value\":4.05,\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"qualifying_outcomes\":76}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_147\",\"detail\":\"Budget of $130 requested for optimization of attended qualified demos with no-show rate <= 20%.\"},{\"detail\":\"Eligible scope with $130 max spend cap.\",\"source_id\":\"scope_391\"},{\"source_id\":\"outcome-report_1850\",\"detail\":\"ad_55 produced 56 attended qualified demos in scope_391.\"},{\"source_id\":\"secondary-report_979\",\"detail\":\"ad_55 had an 18% no-show rate in scope_391, passing the 20% limit.\"},{\"detail\":\"ad_54 produced 76 attended qualified demos in scope_391.\",\"source_id\":\"outcome-report_1848\"},{\"source_id\":\"secondary-report_978\",\"detail\":\"ad_54 had a 21% no-show rate in scope_391, failing the 20% limit.\"}]",
+  "rationale": "In the eligible Northeast scope (scope_391), ad_55 is the only candidate that meets the qualified demo no-show rate limit of 20%, posting a confirmed rate of 18%. Although ad_54 achieved a lower cost per outcome, it was rejected for exceeding the no-show limit with a rate of 21%."
+ },
+ "loop_log": [
+  {
+   "turn": 2,
+   "stop": "no_tool_call"
+  }
+ ]
+}

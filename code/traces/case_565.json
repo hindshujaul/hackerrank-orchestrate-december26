@@ -1,0 +1,437 @@
+{
+ "case_id": "case_565",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "case_565"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "campaign_briefs/linkedin.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_565",
+    "scope_239",
+    "scope_240"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "campaign_28"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "ad_184",
+    "delivery_693",
+    "delivery_694",
+    "delivery_695",
+    "delivery_696",
+    "outcome-report_1441",
+    "outcome-report_1442",
+    "outcome-report_1443",
+    "outcome-report_1444",
+    "outcome-report_1445",
+    "outcome-report_1446",
+    "outcome-report_1447",
+    "outcome-report_1448",
+    "scope_239",
+    "scope_240",
+    "secondary-report_791",
+    "secondary-report_792",
+    "secondary-report_793",
+    "secondary-report_794"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_565",
+    "arm_01",
+    "arm_02",
+    "delivery_693",
+    "delivery_694",
+    "delivery_695"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1442"
+      ],
+      "delivery_ids": [
+       "delivery_693"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_791"
+      ],
+      "label": "arm_01"
+     },
+     {
+      "delivery_ids": [
+       "delivery_694",
+       "delivery_695"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_792",
+       "secondary-report_793"
+      ],
+      "label": "arm_02",
+      "outcome_report_ids": [
+       "outcome-report_1444",
+       "outcome-report_1446"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "case_565"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "campaign_briefs/linkedin.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_565",
+    "scope_239",
+    "scope_240"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "campaign_28"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "ad_184",
+    "delivery_693",
+    "delivery_694",
+    "delivery_695",
+    "delivery_696",
+    "outcome-report_1441",
+    "outcome-report_1442",
+    "outcome-report_1443",
+    "outcome-report_1444",
+    "outcome-report_1445",
+    "outcome-report_1446",
+    "outcome-report_1447",
+    "outcome-report_1448",
+    "scope_239",
+    "scope_240",
+    "secondary-report_791",
+    "secondary-report_792",
+    "secondary-report_793",
+    "secondary-report_794"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_565",
+    "arm_01",
+    "arm_02",
+    "delivery_693",
+    "delivery_694",
+    "delivery_695"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1442"
+      ],
+      "delivery_ids": [
+       "delivery_693"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_791"
+      ],
+      "label": "arm_01"
+     },
+     {
+      "delivery_ids": [
+       "delivery_694",
+       "delivery_695"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_792",
+       "secondary-report_793"
+      ],
+      "label": "arm_02",
+      "outcome_report_ids": [
+       "outcome-report_1444",
+       "outcome-report_1446"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 11055,
+   "output": 3139,
+   "cache_read": 2035,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 655.1,
+ "plan": {
+  "evidence_refs": [
+   {
+    "source_id": "case_565",
+    "detail": "Budget 120.0 USD, objective cost_per_outcome, cutoff 2026-08-28."
+   },
+   {
+    "source_id": "scope_239",
+    "detail": "Texas scope eligible with max_spend_usd 120.0."
+   },
+   {
+    "source_id": "outcome-report_1442",
+    "detail": "Control arm (ad_131) results: 55 outcomes, $615.9 spend, 8.89% failure rate."
+   },
+   {
+    "detail": "Control arm failure rate: 28/315 = 8.89%.",
+    "source_id": "secondary-report_791"
+   },
+   {
+    "source_id": "outcome-report_1444",
+    "detail": "Treatment arm (ad_184) results: 110 outcomes, $615.9 spend, 8.77% failure rate."
+   },
+   {
+    "detail": "Treatment arm results continued.",
+    "source_id": "outcome-report_1446"
+   },
+   {
+    "source_id": "secondary-report_792",
+    "detail": "Treatment arm failure rate: (30+20)/(355+215) = 8.77%."
+   },
+   {
+    "source_id": "secondary-report_793",
+    "detail": "Treatment arm failure rate continued."
+   },
+   {
+    "source_id": "ab-test_565",
+    "detail": "A/B test confirmed the instructional caption addition isolated the performance gain."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_184",
+    "scope_id": "scope_239",
+    "allocation_usd": 120.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 11.2
+    },
+    "spend_usd": 615.9,
+    "ad_variant_id": "ad_131",
+    "secondary": {
+     "value": 8.89,
+     "limit": 10,
+     "meets_limit": true,
+     "operator": "<=",
+     "unit": "percent",
+     "name": "first_sandbox_publish_failure_rate",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_239"
+    },
+    "qualifying_outcomes": 55
+   },
+   {
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 5.6
+    },
+    "spend_usd": 615.9,
+    "qualifying_outcomes": 110,
+    "ad_variant_id": "ad_184",
+    "scope": {
+     "scope_id": "scope_239"
+    },
+    "secondary": {
+     "value": 8.77,
+     "name": "first_sandbox_publish_failure_rate",
+     "unit": "percent",
+     "operator": "<=",
+     "limit": 10,
+     "status": "confirmed",
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "proposed_change": "Retain the instructional lead-in “Create a draft in the sandbox, then publish your first test campaign.” as it significantly improved conversion efficiency.",
+    "element": "caption opening",
+    "ad_variant_id": "ad_184"
+   }
+  ],
+  "comparisons": [
+   {
+    "comparison_id": "ab-test_565",
+    "held_fixed": [
+     "offer and CTA",
+     "media and original body copy",
+     "market, channel and delivery dates",
+     "assignment roster and audit window"
+    ],
+    "finding": "Ad 184 (Arm 02) outperformed Ad 131 (Arm 01) with a cost per outcome of $5.60 versus $11.20. Both variants passed the 10% publish failure rate limit, with Ad 184 at 8.77% and Ad 131 at 8.89%.",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "addition of introductory sentence: “Create a draft in the sandbox, then publish your first test campaign.”"
+    ],
+    "status": "analyzed"
+   }
+  ],
+  "rationale": "Ad 184 is funded in Texas as it outperformed Ad 131 on cost per outcome ($5.60 vs $11.20) while passing the publish failure rate limit. The full scope budget is allocated to this winning variant."
+ },
+ "row": {
+  "case_id": "case_565",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_184\",\"scope\":{\"scope_id\":\"scope_239\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":11.2},\"spend_usd\":615.9,\"ad_variant_id\":\"ad_131\",\"secondary\":{\"value\":8.89,\"limit\":10,\"meets_limit\":true,\"operator\":\"<=\",\"unit\":\"percent\",\"name\":\"first_sandbox_publish_failure_rate\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_239\"},\"qualifying_outcomes\":55},{\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":5.6},\"spend_usd\":615.9,\"qualifying_outcomes\":110,\"ad_variant_id\":\"ad_184\",\"scope\":{\"scope_id\":\"scope_239\"},\"secondary\":{\"value\":8.77,\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\",\"operator\":\"<=\",\"limit\":10,\"status\":\"confirmed\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Retain the instructional lead-in “Create a draft in the sandbox, then publish your first test campaign.” as it significantly improved conversion efficiency.\",\"element\":\"caption opening\",\"ad_variant_id\":\"ad_184\"}]",
+  "comparisons_json": "[{\"comparison_id\":\"ab-test_565\",\"held_fixed\":[\"offer and CTA\",\"media and original body copy\",\"market, channel and delivery dates\",\"assignment roster and audit window\"],\"finding\":\"Ad 184 (Arm 02) outperformed Ad 131 (Arm 01) with a cost per outcome of $5.60 versus $11.20. Both variants passed the 10% publish failure rate limit, with Ad 184 at 8.77% and Ad 131 at 8.89%.\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"addition of introductory sentence: “Create a draft in the sandbox, then publish your first test campaign.”\"],\"status\":\"analyzed\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_565\",\"detail\":\"Budget 120.0 USD, objective cost_per_outcome, cutoff 2026-08-28.\"},{\"source_id\":\"scope_239\",\"detail\":\"Texas scope eligible with max_spend_usd 120.0.\"},{\"source_id\":\"outcome-report_1442\",\"detail\":\"Control arm (ad_131) results: 55 outcomes, $615.9 spend, 8.89% failure rate.\"},{\"detail\":\"Control arm failure rate: 28/315 = 8.89%.\",\"source_id\":\"secondary-report_791\"},{\"source_id\":\"outcome-report_1444\",\"detail\":\"Treatment arm (ad_184) results: 110 outcomes, $615.9 spend, 8.77% failure rate.\"},{\"detail\":\"Treatment arm results continued.\",\"source_id\":\"outcome-report_1446\"},{\"source_id\":\"secondary-report_792\",\"detail\":\"Treatment arm failure rate: (30+20)/(355+215) = 8.77%.\"},{\"source_id\":\"secondary-report_793\",\"detail\":\"Treatment arm failure rate continued.\"},{\"source_id\":\"ab-test_565\",\"detail\":\"A/B test confirmed the instructional caption addition isolated the performance gain.\"}]",
+  "rationale": "Ad 184 is funded in Texas as it outperformed Ad 131 on cost per outcome ($5.60 vs $11.20) while passing the publish failure rate limit. The full scope budget is allocated to this winning variant."
+ },
+ "loop_log": []
+}

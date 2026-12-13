@@ -1,0 +1,417 @@
+{
+ "case_id": "case_102",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "case_102"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "campaign_briefs/starbucks.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_102",
+    "scope_361"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_78",
+    "ad_12",
+    "scope_361"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "delivery_863",
+    "delivery_864",
+    "outcome-report_1740",
+    "outcome-report_1741",
+    "outcome-report_1742",
+    "outcome-report_1743",
+    "outcome-report_1744",
+    "scope_361",
+    "secondary-report_932",
+    "secondary-report_933"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1744"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_932"
+      ],
+      "value_per_outcome_usd": null,
+      "label": "ad_13",
+      "delivery_ids": [
+       "delivery_863"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1742"
+      ],
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_933"
+      ],
+      "label": "ad_12",
+      "delivery_ids": [
+       "delivery_864"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 130,
+      "ad_id": "ad_13",
+      "scope_id": "scope_361"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "case_102"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "campaign_briefs/starbucks.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_102",
+    "scope_361"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_78",
+    "ad_12",
+    "scope_361"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "delivery_863",
+    "delivery_864",
+    "outcome-report_1740",
+    "outcome-report_1741",
+    "outcome-report_1742",
+    "outcome-report_1743",
+    "outcome-report_1744",
+    "scope_361",
+    "secondary-report_932",
+    "secondary-report_933"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1744"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_932"
+      ],
+      "value_per_outcome_usd": null,
+      "label": "ad_13",
+      "delivery_ids": [
+       "delivery_863"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1742"
+      ],
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_933"
+      ],
+      "label": "ad_12",
+      "delivery_ids": [
+       "delivery_864"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 130,
+      "ad_id": "ad_13",
+      "scope_id": "scope_361"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 5613,
+   "output": 676,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 6546,
+   "output": 1149,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 62.1,
+ "plan": {
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "detail": "Case 102 budget of 130 USD in scope 361.",
+    "source_id": "case_102"
+   },
+   {
+    "detail": "Scope 361 has a max spend limit of 130 USD.",
+    "source_id": "case_102"
+   },
+   {
+    "detail": "Ad 12 has a spend limit of 65 USD per scope 361.",
+    "source_id": "ad-limit_78"
+   },
+   {
+    "detail": "Outcome report for ad 13 shows 22 confirmed outcomes.",
+    "source_id": "outcome-report_1744"
+   },
+   {
+    "source_id": "secondary-report_932",
+    "detail": "Secondary report for ad 13 shows 7.38% uninstall rate."
+   },
+   {
+    "source_id": "outcome-report_1742",
+    "detail": "Outcome report for ad 12 shows 13 confirmed outcomes."
+   },
+   {
+    "detail": "Secondary report for ad 12 shows 7.84% uninstall rate.",
+    "source_id": "secondary-report_933"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope": {
+     "scope_id": "scope_361"
+    },
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 3.36,
+     "name": "cost_per_outcome"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "limit": 10,
+     "unit": "percent",
+     "meets_limit": true,
+     "operator": "<=",
+     "name": "seven_day_uninstall_rate",
+     "value": 7.38
+    }
+   },
+   {
+    "secondary": {
+     "unit": "percent",
+     "value": 7.84,
+     "name": "seven_day_uninstall_rate",
+     "meets_limit": true,
+     "operator": "<=",
+     "limit": 10,
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_361"
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 5.69
+    },
+    "ad_variant_id": "ad_12"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope_id": "scope_361",
+    "allocation_usd": 130.0
+   }
+  ],
+  "rationale": "Ad 13 outperforms Ad 12 with a lower cost per outcome of 3.36 USD compared to 5.69 USD, while both pass the secondary limit of 10% uninstall rate. I have allocated the entire 130 USD budget to Ad 13 in scope 361 to maximize primary performance. Ad 12 is capped at 65 USD and is less cost-effective."
+ },
+ "row": {
+  "case_id": "case_102",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_361\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_361\"},\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":3.36,\"name\":\"cost_per_outcome\"},\"secondary\":{\"status\":\"confirmed\",\"limit\":10,\"unit\":\"percent\",\"meets_limit\":true,\"operator\":\"<=\",\"name\":\"seven_day_uninstall_rate\",\"value\":7.38}},{\"secondary\":{\"unit\":\"percent\",\"value\":7.84,\"name\":\"seven_day_uninstall_rate\",\"meets_limit\":true,\"operator\":\"<=\",\"limit\":10,\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_361\"},\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":5.69},\"ad_variant_id\":\"ad_12\"}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Case 102 budget of 130 USD in scope 361.\",\"source_id\":\"case_102\"},{\"detail\":\"Scope 361 has a max spend limit of 130 USD.\",\"source_id\":\"case_102\"},{\"detail\":\"Ad 12 has a spend limit of 65 USD per scope 361.\",\"source_id\":\"ad-limit_78\"},{\"detail\":\"Outcome report for ad 13 shows 22 confirmed outcomes.\",\"source_id\":\"outcome-report_1744\"},{\"source_id\":\"secondary-report_932\",\"detail\":\"Secondary report for ad 13 shows 7.38% uninstall rate.\"},{\"source_id\":\"outcome-report_1742\",\"detail\":\"Outcome report for ad 12 shows 13 confirmed outcomes.\"},{\"detail\":\"Secondary report for ad 12 shows 7.84% uninstall rate.\",\"source_id\":\"secondary-report_933\"}]",
+  "rationale": "Ad 13 outperforms Ad 12 with a lower cost per outcome of 3.36 USD compared to 5.69 USD, while both pass the secondary limit of 10% uninstall rate. I have allocated the entire 130 USD budget to Ad 13 in scope 361 to maximize primary performance. Ad 12 is capped at 65 USD and is less cost-effective."
+ },
+ "loop_log": []
+}

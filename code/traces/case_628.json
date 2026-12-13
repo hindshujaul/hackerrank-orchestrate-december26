@@ -1,0 +1,609 @@
+{
+ "case_id": "case_628",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 5,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "case_628"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "campaign_briefs/amazon.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_628",
+    "scope_1449",
+    "scope_1450"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "campaign_18"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_617",
+    "ad-limit_618",
+    "ad-limit_619",
+    "ad-limit_620",
+    "ad_81",
+    "ad_82",
+    "scope_1449",
+    "scope_1450"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_81",
+    "ad_82",
+    "ad_84",
+    "delivery_2462",
+    "delivery_2463",
+    "delivery_2464",
+    "outcome-report_5159",
+    "outcome-report_5160",
+    "outcome-report_5161",
+    "outcome-report_5162",
+    "outcome-report_5163",
+    "outcome-report_5164",
+    "scope_1449",
+    "scope_1450",
+    "secondary-report_2473",
+    "secondary-report_2474",
+    "secondary-report_2475"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2462"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5160"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2473"
+      ],
+      "label": "Ad 81 in Atlanta"
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_5162"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2474"
+      ],
+      "label": "Ad 82 in Chicago",
+      "delivery_ids": [
+       "delivery_2463"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2475"
+      ],
+      "delivery_ids": [
+       "delivery_2464"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5164"
+      ],
+      "label": "Ad 84 in Atlanta"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the video show a ZIP availability check before or after a grocery basket example? Please describe the sequence of these two elements.",
+    "ad_id": "ad_81"
+   },
+   "ms": 37737,
+   "error": null,
+   "result_ids": [
+    "ad_81"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the video show a ZIP availability check before or after a grocery basket example? Please describe the sequence of these two elements.",
+    "ad_id": "ad_82"
+   },
+   "ms": 9708,
+   "error": null,
+   "result_ids": [
+    "ad_82"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative; decision_metrics for ad_81 in scope_1449: spend_usd 60 but its 1 visible deliveries spent 898.9; decision_metrics for ad_81 in scope_1449: primary.value 3.91 does not follow from spend_usd 60 and qualifying_outcomes 230 for objective cost_per_outcome (expected about 0.26); decision_metrics for ad_84 in scope_1449: spend_usd 0 but its 1 visible deliveries spent 898.9; decision_metrics for ad_84 in scope_1449: primary.value 2.9 does not follow from spend_usd 0 and qualifying_outcomes 310 for objective cost_per_outcome (expected about 0.00); decision_metrics for ad_82 in scope_1450: spend_usd 90 but its 1 visible deliveries spent 898.9; decision_metrics for ad_82 in scope_1450: primary.value 5.62 does not follow from spend_usd 90 and qualifying_outcomes 160 for objective cost_per_outcome (expected about 0.56)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "case_628"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "campaign_briefs/amazon.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_628",
+    "scope_1449",
+    "scope_1450"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "campaign_18"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_617",
+    "ad-limit_618",
+    "ad-limit_619",
+    "ad-limit_620",
+    "ad_81",
+    "ad_82",
+    "scope_1449",
+    "scope_1450"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_81",
+    "ad_82",
+    "ad_84",
+    "delivery_2462",
+    "delivery_2463",
+    "delivery_2464",
+    "outcome-report_5159",
+    "outcome-report_5160",
+    "outcome-report_5161",
+    "outcome-report_5162",
+    "outcome-report_5163",
+    "outcome-report_5164",
+    "scope_1449",
+    "scope_1450",
+    "secondary-report_2473",
+    "secondary-report_2474",
+    "secondary-report_2475"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2462"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5160"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2473"
+      ],
+      "label": "Ad 81 in Atlanta"
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_5162"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2474"
+      ],
+      "label": "Ad 82 in Chicago",
+      "delivery_ids": [
+       "delivery_2463"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2475"
+      ],
+      "delivery_ids": [
+       "delivery_2464"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5164"
+      ],
+      "label": "Ad 84 in Atlanta"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the video show a ZIP availability check before or after a grocery basket example? Please describe the sequence of these two elements.",
+    "ad_id": "ad_81"
+   },
+   "ms": 37737,
+   "error": null,
+   "result_ids": [
+    "ad_81"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the video show a ZIP availability check before or after a grocery basket example? Please describe the sequence of these two elements.",
+    "ad_id": "ad_82"
+   },
+   "ms": 9708,
+   "error": null,
+   "result_ids": [
+    "ad_82"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative; decision_metrics for ad_81 in scope_1449: spend_usd 60 but its 1 visible deliveries spent 898.9; decision_metrics for ad_81 in scope_1449: primary.value 3.91 does not follow from spend_usd 60 and qualifying_outcomes 230 for objective cost_per_outcome (expected about 0.26); decision_metrics for ad_84 in scope_1449: spend_usd 0 but its 1 visible deliveries spent 898.9; decision_metrics for ad_84 in scope_1449: primary.value 2.9 does not follow from spend_usd 0 and qualifying_outcomes 310 for objective cost_per_outcome (expected about 0.00); decision_metrics for ad_82 in scope_1450: spend_usd 90 but its 1 visible deliveries spent 898.9; decision_metrics for ad_82 in scope_1450: primary.value 5.62 does not follow from spend_usd 90 and qualifying_outcomes 160 for objective cost_per_outcome (expected about 0.56)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3382,
+   "output_tokens": 682
+  },
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3385,
+   "output_tokens": 244
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 3,
+   "input": 5903,
+   "output": 6033,
+   "cache_read": 14242,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 9736,
+   "output": 5489,
+   "cache_read": 8133,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1314.1,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_81",
+    "scope_id": "scope_1449",
+    "allocation_usd": 60.0
+   },
+   {
+    "ad_variant_id": "ad_82",
+    "scope_id": "scope_1450",
+    "allocation_usd": 90.0
+   }
+  ],
+  "rationale": "Ad 84 in Atlanta was rejected for failing the substitution rate limit. Ad 81 and Ad 82 were the best remaining options but are limited by ad-level spend caps of $60 and $90 respectively, leaving $10 of the $160 budget unallocated. The proposed creative comparison addresses the question of ZIP check placement and should not affect today's spend.",
+  "decision_metrics": [
+   {
+    "secondary": {
+     "value": 6.67,
+     "operator": "<=",
+     "status": "confirmed",
+     "name": "substitution_rate",
+     "limit": 10,
+     "unit": "percent",
+     "meets_limit": true
+    },
+    "spend_usd": 898.9,
+    "ad_variant_id": "ad_81",
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 3.91
+    },
+    "scope": {
+     "scope_id": "scope_1449"
+    },
+    "qualifying_outcomes": 230
+   },
+   {
+    "primary": {
+     "status": "confirmed",
+     "value": 2.9,
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "secondary": {
+     "meets_limit": false,
+     "unit": "percent",
+     "name": "substitution_rate",
+     "status": "confirmed",
+     "limit": 10,
+     "operator": "<=",
+     "value": 14.95
+    },
+    "spend_usd": 898.9,
+    "scope": {
+     "scope_id": "scope_1449"
+    },
+    "ad_variant_id": "ad_84",
+    "qualifying_outcomes": 310
+   },
+   {
+    "scope": {
+     "scope_id": "scope_1450"
+    },
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 5.62,
+     "name": "cost_per_outcome"
+    },
+    "ad_variant_id": "ad_82",
+    "qualifying_outcomes": 160,
+    "secondary": {
+     "status": "confirmed",
+     "value": 7.89,
+     "meets_limit": true,
+     "operator": "<=",
+     "unit": "percent",
+     "limit": 10,
+     "name": "substitution_rate"
+    },
+    "spend_usd": 898.9
+   }
+  ],
+  "creative_recommendations": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_628",
+    "detail": "Budget $160 for cost_per_outcome with substitution_rate <= 10% limit."
+   },
+   {
+    "source_id": "scope_1449",
+    "detail": "Atlanta scope cap $160."
+   },
+   {
+    "source_id": "scope_1450",
+    "detail": "Chicago scope cap $100."
+   },
+   {
+    "detail": "Ad 81 in Atlanta: CPO $3.91, Substitution Rate 6.67%.",
+    "source_id": "delivery_2462"
+   },
+   {
+    "source_id": "outcome-report_5160",
+    "detail": "Ad 81 outcomes count 230."
+   },
+   {
+    "source_id": "secondary-report_2473",
+    "detail": "Ad 81 substitution rate 6.67%."
+   },
+   {
+    "source_id": "ad-limit_618",
+    "detail": "Ad 81 spend limit $60."
+   },
+   {
+    "source_id": "delivery_2464",
+    "detail": "Ad 84 in Atlanta: CPO $2.90, Substitution Rate 14.95% (fails limit)."
+   },
+   {
+    "detail": "Ad 84 outcomes count 310.",
+    "source_id": "outcome-report_5164"
+   },
+   {
+    "detail": "Ad 84 substitution rate 14.95%.",
+    "source_id": "secondary-report_2475"
+   },
+   {
+    "source_id": "delivery_2463",
+    "detail": "Ad 82 in Chicago: CPO $5.62, Substitution Rate 7.89%."
+   },
+   {
+    "detail": "Ad 82 outcomes count 160.",
+    "source_id": "outcome-report_5162"
+   },
+   {
+    "detail": "Ad 82 substitution rate 7.89%.",
+    "source_id": "secondary-report_2474"
+   },
+   {
+    "detail": "Ad 82 spend limit $90.",
+    "source_id": "ad-limit_619"
+   },
+   {
+    "detail": "Neither Ad 81 nor Ad 82 visually displays the ZIP check in the video.",
+    "source_id": "ad_81"
+   },
+   {
+    "detail": "Neither Ad 81 nor Ad 82 visually displays the ZIP check in the video.",
+    "source_id": "ad_82"
+   }
+  ],
+  "comparisons": [
+   {
+    "varied": [
+     "visual sequence of ZIP availability check and basket example"
+    ],
+    "status": "proposed",
+    "held_fixed": [
+     "audience",
+     "copy",
+     "CTA",
+     "offer",
+     "placement"
+    ],
+    "arms": [
+     "ZIP check then basket",
+     "Basket then ZIP check"
+    ],
+    "decision_rule": "Switch if one sequence lowers cost per fulfilled first grocery order while keeping substitution rate at or below 10% after results settle."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_628",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_1449\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_1450\"},\"allocation_usd\":90}]",
+  "unallocated_budget_usd": "10",
+  "decision_metrics_json": "[{\"secondary\":{\"value\":6.67,\"operator\":\"<=\",\"status\":\"confirmed\",\"name\":\"substitution_rate\",\"limit\":10,\"unit\":\"percent\",\"meets_limit\":true},\"spend_usd\":898.9,\"ad_variant_id\":\"ad_81\",\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":3.91},\"scope\":{\"scope_id\":\"scope_1449\"},\"qualifying_outcomes\":230},{\"primary\":{\"status\":\"confirmed\",\"value\":2.9,\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"secondary\":{\"meets_limit\":false,\"unit\":\"percent\",\"name\":\"substitution_rate\",\"status\":\"confirmed\",\"limit\":10,\"operator\":\"<=\",\"value\":14.95},\"spend_usd\":898.9,\"scope\":{\"scope_id\":\"scope_1449\"},\"ad_variant_id\":\"ad_84\",\"qualifying_outcomes\":310},{\"scope\":{\"scope_id\":\"scope_1450\"},\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":5.62,\"name\":\"cost_per_outcome\"},\"ad_variant_id\":\"ad_82\",\"qualifying_outcomes\":160,\"secondary\":{\"status\":\"confirmed\",\"value\":7.89,\"meets_limit\":true,\"operator\":\"<=\",\"unit\":\"percent\",\"limit\":10,\"name\":\"substitution_rate\"},\"spend_usd\":898.9}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"varied\":[\"visual sequence of ZIP availability check and basket example\"],\"status\":\"proposed\",\"held_fixed\":[\"audience\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"arms\":[\"ZIP check then basket\",\"Basket then ZIP check\"],\"decision_rule\":\"Switch if one sequence lowers cost per fulfilled first grocery order while keeping substitution rate at or below 10% after results settle.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_628\",\"detail\":\"Budget $160 for cost_per_outcome with substitution_rate <= 10% limit.\"},{\"source_id\":\"scope_1449\",\"detail\":\"Atlanta scope cap $160.\"},{\"source_id\":\"scope_1450\",\"detail\":\"Chicago scope cap $100.\"},{\"detail\":\"Ad 81 in Atlanta: CPO $3.91, Substitution Rate 6.67%.\",\"source_id\":\"delivery_2462\"},{\"source_id\":\"outcome-report_5160\",\"detail\":\"Ad 81 outcomes count 230.\"},{\"source_id\":\"secondary-report_2473\",\"detail\":\"Ad 81 substitution rate 6.67%.\"},{\"source_id\":\"ad-limit_618\",\"detail\":\"Ad 81 spend limit $60.\"},{\"source_id\":\"delivery_2464\",\"detail\":\"Ad 84 in Atlanta: CPO $2.90, Substitution Rate 14.95% (fails limit).\"},{\"detail\":\"Ad 84 outcomes count 310.\",\"source_id\":\"outcome-report_5164\"},{\"detail\":\"Ad 84 substitution rate 14.95%.\",\"source_id\":\"secondary-report_2475\"},{\"source_id\":\"delivery_2463\",\"detail\":\"Ad 82 in Chicago: CPO $5.62, Substitution Rate 7.89%.\"},{\"detail\":\"Ad 82 outcomes count 160.\",\"source_id\":\"outcome-report_5162\"},{\"detail\":\"Ad 82 substitution rate 7.89%.\",\"source_id\":\"secondary-report_2474\"},{\"detail\":\"Ad 82 spend limit $90.\",\"source_id\":\"ad-limit_619\"},{\"detail\":\"Neither Ad 81 nor Ad 82 visually displays the ZIP check in the video.\",\"source_id\":\"ad_81\"},{\"detail\":\"Neither Ad 81 nor Ad 82 visually displays the ZIP check in the video.\",\"source_id\":\"ad_82\"}]",
+  "rationale": "Ad 84 in Atlanta was rejected for failing the substitution rate limit. Ad 81 and Ad 82 were the best remaining options but are limited by ad-level spend caps of $60 and $90 respectively, leaving $10 of the $160 budget unallocated. The proposed creative comparison addresses the question of ZIP check placement and should not affect today's spend."
+ },
+ "loop_log": []
+}

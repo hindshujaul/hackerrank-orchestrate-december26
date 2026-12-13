@@ -1,0 +1,381 @@
+{
+ "case_id": "case_406",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "case_406"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 124,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "campaign_briefs/lovable.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_406",
+    "scope_534",
+    "scope_535"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 26,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "campaign_24"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 13,
+   "error": null,
+   "result_ids": [
+    "ad-limit_108",
+    "ad_114",
+    "scope_534"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 111,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "delivery_1127",
+    "delivery_1128",
+    "delivery_1129",
+    "outcome-report_2347",
+    "outcome-report_2348",
+    "outcome-report_2349",
+    "outcome-report_2350",
+    "outcome-report_2352",
+    "outcome-report_2353",
+    "outcome-report_2354",
+    "scope_534",
+    "scope_535",
+    "secondary-report_1196",
+    "secondary-report_1197",
+    "secondary-report_1198"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 34,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_2349"
+      ],
+      "delivery_ids": [
+       "delivery_1128"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1197"
+      ],
+      "label": "ad_114_scope_534"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_114",
+      "allocation_usd": 72,
+      "scope_id": "scope_534"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "case_406"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 124,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "campaign_briefs/lovable.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_406",
+    "scope_534",
+    "scope_535"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 26,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "campaign_24"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 13,
+   "error": null,
+   "result_ids": [
+    "ad-limit_108",
+    "ad_114",
+    "scope_534"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 111,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "delivery_1127",
+    "delivery_1128",
+    "delivery_1129",
+    "outcome-report_2347",
+    "outcome-report_2348",
+    "outcome-report_2349",
+    "outcome-report_2350",
+    "outcome-report_2352",
+    "outcome-report_2353",
+    "outcome-report_2354",
+    "scope_534",
+    "scope_535",
+    "secondary-report_1196",
+    "secondary-report_1197",
+    "secondary-report_1198"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 34,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_2349"
+      ],
+      "delivery_ids": [
+       "delivery_1128"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1197"
+      ],
+      "label": "ad_114_scope_534"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_114",
+      "allocation_usd": 72,
+      "scope_id": "scope_534"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 9262,
+   "output": 948,
+   "cache_read": 4056,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 7318,
+   "output": 2137,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 103.5,
+ "plan": {
+  "comparisons": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_114",
+    "scope_id": "scope_534",
+    "allocation_usd": 72.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_406",
+    "detail": "ad_114 outcome report: outcome-report_2349, secondary report: secondary-report_1197. ad_113 outcome report: outcome-report_2350 (pending), secondary report: secondary-report_1196. ad_114 limit: ad-limit_108 (72.0 USD)."
+   }
+  ],
+  "rationale": "Allocated 72 USD to ad_114 in scope_534, as it meets the secondary failure rate limit (7.48% <= 10%). ad_113 was rejected because its primary outcome evidence is pending, despite passing the secondary metric. Creative test for ad_113 was not recommended as its cohort has not settled to zero.",
+  "creative_recommendations": [],
+  "decision_metrics": [
+   {
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 8.37,
+     "name": "cost_per_outcome"
+    },
+    "spend_usd": 418.5,
+    "scope": {
+     "scope_id": "scope_534"
+    },
+    "secondary": {
+     "meets_limit": true,
+     "operator": "<=",
+     "unit": "percent",
+     "value": 7.48,
+     "status": "confirmed",
+     "name": "post_publish_verification_failure_rate",
+     "limit": 10
+    },
+    "qualifying_outcomes": 50,
+    "ad_variant_id": "ad_114"
+   },
+   {
+    "spend_usd": 352.45,
+    "primary": {
+     "value": null,
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "pending"
+    },
+    "ad_variant_id": "ad_113",
+    "secondary": {
+     "value": 7.41,
+     "name": "post_publish_verification_failure_rate",
+     "unit": "percent",
+     "meets_limit": true,
+     "operator": "<=",
+     "limit": 10,
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_534"
+    },
+    "qualifying_outcomes": null
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_406",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_534\"},\"allocation_usd\":72}]",
+  "unallocated_budget_usd": "73",
+  "decision_metrics_json": "[{\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":8.37,\"name\":\"cost_per_outcome\"},\"spend_usd\":418.5,\"scope\":{\"scope_id\":\"scope_534\"},\"secondary\":{\"meets_limit\":true,\"operator\":\"<=\",\"unit\":\"percent\",\"value\":7.48,\"status\":\"confirmed\",\"name\":\"post_publish_verification_failure_rate\",\"limit\":10},\"qualifying_outcomes\":50,\"ad_variant_id\":\"ad_114\"},{\"spend_usd\":352.45,\"primary\":{\"value\":null,\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"pending\"},\"ad_variant_id\":\"ad_113\",\"secondary\":{\"value\":7.41,\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"meets_limit\":true,\"operator\":\"<=\",\"limit\":10,\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_534\"},\"qualifying_outcomes\":null}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_406\",\"detail\":\"ad_114 outcome report: outcome-report_2349, secondary report: secondary-report_1197. ad_113 outcome report: outcome-report_2350 (pending), secondary report: secondary-report_1196. ad_114 limit: ad-limit_108 (72.0 USD).\"}]",
+  "rationale": "Allocated 72 USD to ad_114 in scope_534, as it meets the secondary failure rate limit (7.48% <= 10%). ad_113 was rejected because its primary outcome evidence is pending, despite passing the secondary metric. Creative test for ad_113 was not recommended as its cohort has not settled to zero."
+ },
+ "loop_log": []
+}

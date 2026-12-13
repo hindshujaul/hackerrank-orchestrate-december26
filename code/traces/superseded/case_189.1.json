@@ -1,0 +1,381 @@
+{
+ "case_id": "case_189",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "case_189"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "campaign_briefs/github.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_189",
+    "scope_415",
+    "scope_416"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "delivery_946",
+    "delivery_947",
+    "delivery_948",
+    "outcome-report_1930",
+    "outcome-report_1931",
+    "outcome-report_1932",
+    "outcome-report_1933",
+    "outcome-report_1934",
+    "outcome-report_1935",
+    "outcome-report_1936",
+    "scope_415",
+    "scope_416",
+    "secondary-report_1015",
+    "secondary-report_1016",
+    "secondary-report_1017",
+    "secondary-report_2516",
+    "secondary-report_2517",
+    "secondary-report_2518"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_946"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1934"
+      ],
+      "label": "ad_139",
+      "secondary_report_ids": [
+       "secondary-report_2516"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1933"
+      ],
+      "label": "ad_140",
+      "delivery_ids": [
+       "delivery_947"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2518"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "case_189"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "campaign_briefs/github.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_189",
+    "scope_415",
+    "scope_416"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "delivery_946",
+    "delivery_947",
+    "delivery_948",
+    "outcome-report_1930",
+    "outcome-report_1931",
+    "outcome-report_1932",
+    "outcome-report_1933",
+    "outcome-report_1934",
+    "outcome-report_1935",
+    "outcome-report_1936",
+    "scope_415",
+    "scope_416",
+    "secondary-report_1015",
+    "secondary-report_1016",
+    "secondary-report_1017",
+    "secondary-report_2516",
+    "secondary-report_2517",
+    "secondary-report_2518"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_946"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1934"
+      ],
+      "label": "ad_139",
+      "secondary_report_ids": [
+       "secondary-report_2516"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1933"
+      ],
+      "label": "ad_140",
+      "delivery_ids": [
+       "delivery_947"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2518"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 6001,
+   "output": 1384,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 7644,
+   "output": 2408,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 59.5,
+ "plan": {
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_415"
+    },
+    "ad_variant_id": "ad_139",
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 6.66
+    },
+    "secondary": {
+     "unit": "percent",
+     "limit": 82,
+     "name": "correct_practice_org_share_of_workflow_starts",
+     "status": "confirmed",
+     "operator": ">=",
+     "value": 83.33,
+     "meets_limit": true
+    }
+   },
+   {
+    "primary": {
+     "unit": "USD",
+     "value": 5.18,
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_140",
+    "scope": {
+     "scope_id": "scope_415"
+    },
+    "secondary": {
+     "value": null,
+     "operator": ">=",
+     "unit": "percent",
+     "status": "pending",
+     "name": "correct_practice_org_share_of_workflow_starts",
+     "meets_limit": null,
+     "limit": 82
+    }
+   }
+  ],
+  "comparisons": [],
+  "rationale": "I am funding ad_139 in scope_415 because it meets the 82% audit limit with a confirmed rate of 83.33%. Ad_140 is deferred because its latest audit snapshot (secondary-report_2517) is pending, even though it had a lower cost per outcome. I have allocated the full 130 USD budget to ad_139.",
+  "creative_recommendations": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_139",
+    "scope_id": "scope_415",
+    "allocation_usd": 130.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Case 189 with budget 130 USD and scope 415 cap 130 USD.",
+    "source_id": "case_189"
+   },
+   {
+    "source_id": "secondary-report_2516",
+    "detail": "Ad 139 meets audit limit (83.33% >= 82%) in secondary-report_2516."
+   },
+   {
+    "detail": "Ad 140 latest audit report secondary-report_2517 is pending as of 2026-11-13.",
+    "source_id": "secondary-report_2517"
+   },
+   {
+    "source_id": "outcome-report_1934",
+    "detail": "Outcome report 1934 for ad 139."
+   },
+   {
+    "detail": "Outcome report 1933 for ad 140.",
+    "source_id": "outcome-report_1933"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_189",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_415\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_415\"},\"ad_variant_id\":\"ad_139\",\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":6.66},\"secondary\":{\"unit\":\"percent\",\"limit\":82,\"name\":\"correct_practice_org_share_of_workflow_starts\",\"status\":\"confirmed\",\"operator\":\">=\",\"value\":83.33,\"meets_limit\":true}},{\"primary\":{\"unit\":\"USD\",\"value\":5.18,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_415\"},\"secondary\":{\"value\":null,\"operator\":\">=\",\"unit\":\"percent\",\"status\":\"pending\",\"name\":\"correct_practice_org_share_of_workflow_starts\",\"meets_limit\":null,\"limit\":82}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Case 189 with budget 130 USD and scope 415 cap 130 USD.\",\"source_id\":\"case_189\"},{\"source_id\":\"secondary-report_2516\",\"detail\":\"Ad 139 meets audit limit (83.33% >= 82%) in secondary-report_2516.\"},{\"detail\":\"Ad 140 latest audit report secondary-report_2517 is pending as of 2026-11-13.\",\"source_id\":\"secondary-report_2517\"},{\"source_id\":\"outcome-report_1934\",\"detail\":\"Outcome report 1934 for ad 139.\"},{\"detail\":\"Outcome report 1933 for ad 140.\",\"source_id\":\"outcome-report_1933\"}]",
+  "rationale": "I am funding ad_139 in scope_415 because it meets the 82% audit limit with a confirmed rate of 83.33%. Ad_140 is deferred because its latest audit snapshot (secondary-report_2517) is pending, even though it had a lower cost per outcome. I have allocated the full 130 USD budget to ad_139."
+ },
+ "loop_log": []
+}

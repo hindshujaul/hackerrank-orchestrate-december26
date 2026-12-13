@@ -1,0 +1,424 @@
+{
+ "case_id": "case_275",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_275"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_275",
+    "scope_257",
+    "scope_258"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_75",
+    "ad_76",
+    "delivery_719",
+    "delivery_720",
+    "delivery_721",
+    "outcome-report_1493",
+    "outcome-report_1494",
+    "outcome-report_1495",
+    "outcome-report_1496",
+    "outcome-report_1497",
+    "outcome-report_1498",
+    "scope_257",
+    "scope_258",
+    "secondary-report_816",
+    "secondary-report_817",
+    "secondary-report_818"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_75_scope_257",
+      "outcome_report_ids": [
+       "outcome-report_1494"
+      ],
+      "delivery_ids": [
+       "delivery_719"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_816"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_720"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_817"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1496"
+      ],
+      "label": "ad_76_scope_257"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the key incentive offered in this ad?",
+    "ad_id": "ad_77"
+   },
+   "ms": 3538,
+   "error": null,
+   "result_ids": [
+    "ad_77"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_275"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_275",
+    "scope_257",
+    "scope_258"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_75",
+    "ad_76",
+    "delivery_719",
+    "delivery_720",
+    "delivery_721",
+    "outcome-report_1493",
+    "outcome-report_1494",
+    "outcome-report_1495",
+    "outcome-report_1496",
+    "outcome-report_1497",
+    "outcome-report_1498",
+    "scope_257",
+    "scope_258",
+    "secondary-report_816",
+    "secondary-report_817",
+    "secondary-report_818"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_75_scope_257",
+      "outcome_report_ids": [
+       "outcome-report_1494"
+      ],
+      "delivery_ids": [
+       "delivery_719"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_816"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_720"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_817"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1496"
+      ],
+      "label": "ad_76_scope_257"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the key incentive offered in this ad?",
+    "ad_id": "ad_77"
+   },
+   "ms": 3538,
+   "error": null,
+   "result_ids": [
+    "ad_77"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 400,
+   "output_tokens": 66
+  }
+ ],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 10116,
+   "output": 1089,
+   "cache_read": 4052,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 14401,
+   "output": 1533,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 55.7,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "reference": "'DO MORE. BOOK A 72HR TEST DRIVE.' (copy)",
+    "element": "image content and ad copy",
+    "proposed_change": "Create a new image showing the Kangoo E-Tech in a typical urban delivery setting for a small-fleet owner. Update copy to focus on a 48-hour extended test drive to mirror the successful peer incentive strategy. Example: 'Run a small fleet? Experience the Kangoo E-Tech with a 48-hour test drive. Book with a participating Renault dealer to see how it fits your workday.'"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "secondary-report_817",
+    "detail": "ad_76 in scope_257 passed the dealer no-show rate limit (13.64% <= 18%)."
+   },
+   {
+    "detail": "ad_75 in scope_257 failed the dealer no-show rate limit (33.33% > 18%).",
+    "source_id": "secondary-report_816"
+   },
+   {
+    "source_id": "scope_257",
+    "detail": "Greater London scope cap is 130 USD."
+   },
+   {
+    "detail": "Ford Pro UK ad_77 featured copy 'DO MORE. BOOK A 72HR TEST DRIVE.'",
+    "source_id": "ad_77"
+   }
+  ],
+  "comparisons": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_76",
+    "scope_id": "scope_257",
+    "allocation_usd": 10.0
+   }
+  ],
+  "rationale": "I recommend funding ad_76 in Greater London (scope_257) as it is the only ad passing the dealer no-show rate limit. Ad_75 is rejected due to the high no-show rate. I propose a new creative for the Greater London market borrowing the extended test drive incentive strategy seen in Ford Pro UK ad_77 to improve conversion and show small-fleet owners the practical value. Remaining budget for the rollout to scope_257 is 10 USD (cap 130 - 120 spent).",
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_257"
+    },
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 6.32
+    },
+    "ad_variant_id": "ad_76",
+    "secondary": {
+     "limit": 18,
+     "unit": "percent",
+     "value": 13.64,
+     "status": "confirmed",
+     "name": "dealer_no_show_rate",
+     "meets_limit": true,
+     "operator": "<="
+    }
+   },
+   {
+    "primary": {
+     "unit": "USD",
+     "value": 10,
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "scope": {
+     "scope_id": "scope_257"
+    },
+    "secondary": {
+     "operator": "<=",
+     "unit": "percent",
+     "status": "confirmed",
+     "meets_limit": false,
+     "limit": 18,
+     "name": "dealer_no_show_rate",
+     "value": 33.33
+    },
+    "ad_variant_id": "ad_75"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_275",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_257\"},\"allocation_usd\":10}]",
+  "unallocated_budget_usd": "145",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_257\"},\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":6.32},\"ad_variant_id\":\"ad_76\",\"secondary\":{\"limit\":18,\"unit\":\"percent\",\"value\":13.64,\"status\":\"confirmed\",\"name\":\"dealer_no_show_rate\",\"meets_limit\":true,\"operator\":\"<=\"}},{\"primary\":{\"unit\":\"USD\",\"value\":10,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"scope\":{\"scope_id\":\"scope_257\"},\"secondary\":{\"operator\":\"<=\",\"unit\":\"percent\",\"status\":\"confirmed\",\"meets_limit\":false,\"limit\":18,\"name\":\"dealer_no_show_rate\",\"value\":33.33},\"ad_variant_id\":\"ad_75\"}]",
+  "creative_recommendations_json": "[{\"reference\":\"'DO MORE. BOOK A 72HR TEST DRIVE.' (copy)\",\"element\":\"image content and ad copy\",\"proposed_change\":\"Create a new image showing the Kangoo E-Tech in a typical urban delivery setting for a small-fleet owner. Update copy to focus on a 48-hour extended test drive to mirror the successful peer incentive strategy. Example: 'Run a small fleet? Experience the Kangoo E-Tech with a 48-hour test drive. Book with a participating Renault dealer to see how it fits your workday.'\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"secondary-report_817\",\"detail\":\"ad_76 in scope_257 passed the dealer no-show rate limit (13.64% <= 18%).\"},{\"detail\":\"ad_75 in scope_257 failed the dealer no-show rate limit (33.33% > 18%).\",\"source_id\":\"secondary-report_816\"},{\"source_id\":\"scope_257\",\"detail\":\"Greater London scope cap is 130 USD.\"},{\"detail\":\"Ford Pro UK ad_77 featured copy 'DO MORE. BOOK A 72HR TEST DRIVE.'\",\"source_id\":\"ad_77\"}]",
+  "rationale": "I recommend funding ad_76 in Greater London (scope_257) as it is the only ad passing the dealer no-show rate limit. Ad_75 is rejected due to the high no-show rate. I propose a new creative for the Greater London market borrowing the extended test drive incentive strategy seen in Ford Pro UK ad_77 to improve conversion and show small-fleet owners the practical value. Remaining budget for the rollout to scope_257 is 10 USD (cap 130 - 120 spent)."
+ },
+ "loop_log": []
+}

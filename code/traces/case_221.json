@@ -1,0 +1,439 @@
+{
+ "case_id": "case_221",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "case_221"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 104,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "campaign_briefs/github.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_221",
+    "scope_1396",
+    "scope_1397"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 19,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 15,
+   "error": null,
+   "result_ids": [
+    "ad-limit_517",
+    "ad-limit_518",
+    "ad-limit_519",
+    "ad-limit_520",
+    "ad_139",
+    "ad_140",
+    "scope_1396",
+    "scope_1397"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 85,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "delivery_2395",
+    "delivery_2396",
+    "outcome-report_5025",
+    "outcome-report_5026",
+    "outcome-report_5027",
+    "outcome-report_5028",
+    "scope_1396",
+    "scope_1397",
+    "secondary-report_2406",
+    "secondary-report_2407"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 49,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2406"
+      ],
+      "delivery_ids": [
+       "delivery_2395"
+      ],
+      "label": "ad_139_scope_1396",
+      "outcome_report_ids": [
+       "outcome-report_5026"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_140_scope_1397",
+      "secondary_report_ids": [
+       "secondary-report_2407"
+      ],
+      "delivery_ids": [
+       "delivery_2396"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5028"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "case_221"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 104,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "campaign_briefs/github.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_221",
+    "scope_1396",
+    "scope_1397"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 19,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 15,
+   "error": null,
+   "result_ids": [
+    "ad-limit_517",
+    "ad-limit_518",
+    "ad-limit_519",
+    "ad-limit_520",
+    "ad_139",
+    "ad_140",
+    "scope_1396",
+    "scope_1397"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 85,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "delivery_2395",
+    "delivery_2396",
+    "outcome-report_5025",
+    "outcome-report_5026",
+    "outcome-report_5027",
+    "outcome-report_5028",
+    "scope_1396",
+    "scope_1397",
+    "secondary-report_2406",
+    "secondary-report_2407"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 49,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2406"
+      ],
+      "delivery_ids": [
+       "delivery_2395"
+      ],
+      "label": "ad_139_scope_1396",
+      "outcome_report_ids": [
+       "outcome-report_5026"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_140_scope_1397",
+      "secondary_report_ids": [
+       "secondary-report_2407"
+      ],
+      "delivery_ids": [
+       "delivery_2396"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5028"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 10831,
+   "output": 6790,
+   "cache_read": 2032,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 633.9,
+ "plan": {
+  "evidence_refs": [
+   {
+    "source_id": "case_221",
+    "detail": "Budget $130, primary cost_per_outcome, secondary failure_rate <= 12% limit."
+   },
+   {
+    "detail": "Scope cap $90.",
+    "source_id": "scope_1396"
+   },
+   {
+    "source_id": "scope_1397",
+    "detail": "Scope cap $75."
+   },
+   {
+    "source_id": "case_221",
+    "detail": "Shared cap for ad_139 and ad_140 is $115 as of 2026-11-10."
+   },
+   {
+    "detail": "Ad limit $75 in scope_1396.",
+    "source_id": "ad-limit_518"
+   },
+   {
+    "detail": "Ad limit $55 in scope_1397.",
+    "source_id": "ad-limit_519"
+   },
+   {
+    "source_id": "secondary-report_2406",
+    "detail": "Ad 139 cost per outcome $5.97, failure rate 9.15%."
+   },
+   {
+    "source_id": "secondary-report_2407",
+    "detail": "Ad 140 cost per outcome $7.97, failure rate 8.93%."
+   },
+   {
+    "detail": "Ad 187 includes explicit cue: 'Verify the assigned workflow result before finishing the exercise.'",
+    "source_id": "ad_187"
+   }
+  ],
+  "creative_recommendations": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_139",
+    "scope_id": "scope_1396",
+    "allocation_usd": 75.0
+   },
+   {
+    "ad_variant_id": "ad_140",
+    "scope_id": "scope_1397",
+    "allocation_usd": 40.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 5.97,
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_1396"
+    },
+    "secondary": {
+     "operator": "<=",
+     "name": "workflow_verification_failure_rate",
+     "status": "confirmed",
+     "value": 9.15,
+     "unit": "percent",
+     "meets_limit": true,
+     "limit": 12
+    },
+    "qualifying_outcomes": 120,
+    "ad_variant_id": "ad_139",
+    "spend_usd": 717
+   },
+   {
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 7.97,
+     "name": "cost_per_outcome"
+    },
+    "ad_variant_id": "ad_140",
+    "qualifying_outcomes": 90,
+    "secondary": {
+     "unit": "percent",
+     "meets_limit": true,
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12,
+     "value": 8.93,
+     "name": "workflow_verification_failure_rate"
+    },
+    "spend_usd": 717,
+    "scope": {
+     "scope_id": "scope_1397"
+    }
+   }
+  ],
+  "rationale": "Both ads pass the secondary limit, with ad_139 performing better on cost per outcome. The allocation is constrained by the $115 shared cap and individual ad limits, prioritizing ad_139. A proposed test between ad_139 and ad_187 addresses whether an explicit verification cue improves completion rates.",
+  "comparisons": [
+   {
+    "arms": [
+     "ad_139",
+     "ad_187"
+    ],
+    "status": "proposed",
+    "held_fixed": [
+     "audience",
+     "platform",
+     "offer",
+     "placement"
+    ],
+    "varied": [
+     "explicit result verification cue in copy"
+    ],
+    "decision_rule": "Switch to ad_187 if it lowers the cost per first verified assigned workflow and the failure rate remains at or below 12% after results settle."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_221",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1396\"},\"allocation_usd\":75},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_1397\"},\"allocation_usd\":40}]",
+  "unallocated_budget_usd": "15",
+  "decision_metrics_json": "[{\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":5.97,\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_1396\"},\"secondary\":{\"operator\":\"<=\",\"name\":\"workflow_verification_failure_rate\",\"status\":\"confirmed\",\"value\":9.15,\"unit\":\"percent\",\"meets_limit\":true,\"limit\":12},\"qualifying_outcomes\":120,\"ad_variant_id\":\"ad_139\",\"spend_usd\":717},{\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":7.97,\"name\":\"cost_per_outcome\"},\"ad_variant_id\":\"ad_140\",\"qualifying_outcomes\":90,\"secondary\":{\"unit\":\"percent\",\"meets_limit\":true,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"value\":8.93,\"name\":\"workflow_verification_failure_rate\"},\"spend_usd\":717,\"scope\":{\"scope_id\":\"scope_1397\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"arms\":[\"ad_139\",\"ad_187\"],\"status\":\"proposed\",\"held_fixed\":[\"audience\",\"platform\",\"offer\",\"placement\"],\"varied\":[\"explicit result verification cue in copy\"],\"decision_rule\":\"Switch to ad_187 if it lowers the cost per first verified assigned workflow and the failure rate remains at or below 12% after results settle.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_221\",\"detail\":\"Budget $130, primary cost_per_outcome, secondary failure_rate <= 12% limit.\"},{\"detail\":\"Scope cap $90.\",\"source_id\":\"scope_1396\"},{\"source_id\":\"scope_1397\",\"detail\":\"Scope cap $75.\"},{\"source_id\":\"case_221\",\"detail\":\"Shared cap for ad_139 and ad_140 is $115 as of 2026-11-10.\"},{\"detail\":\"Ad limit $75 in scope_1396.\",\"source_id\":\"ad-limit_518\"},{\"detail\":\"Ad limit $55 in scope_1397.\",\"source_id\":\"ad-limit_519\"},{\"source_id\":\"secondary-report_2406\",\"detail\":\"Ad 139 cost per outcome $5.97, failure rate 9.15%.\"},{\"source_id\":\"secondary-report_2407\",\"detail\":\"Ad 140 cost per outcome $7.97, failure rate 8.93%.\"},{\"detail\":\"Ad 187 includes explicit cue: 'Verify the assigned workflow result before finishing the exercise.'\",\"source_id\":\"ad_187\"}]",
+  "rationale": "Both ads pass the secondary limit, with ad_139 performing better on cost per outcome. The allocation is constrained by the $115 shared cap and individual ad limits, prioritizing ad_139. A proposed test between ad_139 and ad_187 addresses whether an explicit verification cue improves completion rates."
+ },
+ "loop_log": []
+}

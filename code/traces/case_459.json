@@ -1,0 +1,436 @@
+{
+ "case_id": "case_459",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 4,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "case_459"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "campaign_briefs/postman.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_459",
+    "scope_1305",
+    "scope_1306",
+    "scope_1307"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_700",
+    "ad-limit_701",
+    "ad_24",
+    "scope_1306"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_24",
+    "ad_25",
+    "delivery_2271",
+    "delivery_2272",
+    "delivery_2273",
+    "delivery_2274",
+    "outcome-report_4770",
+    "outcome-report_4771",
+    "outcome-report_4772",
+    "outcome-report_4773",
+    "outcome-report_4774",
+    "outcome-report_4775",
+    "outcome-report_4776",
+    "outcome-report_4777",
+    "scope_1305",
+    "scope_1306",
+    "scope_1307",
+    "secondary-report_2296",
+    "secondary-report_2297",
+    "secondary-report_2298"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_24_scope_1306_rollout",
+      "delivery_ids": [
+       "delivery_2271"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4771"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2296"
+      ]
+     },
+     {
+      "label": "ad_25_scope_1306_finserv",
+      "secondary_report_ids": [
+       "secondary-report_2297"
+      ],
+      "delivery_ids": [
+       "delivery_2272"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4773"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_24",
+      "allocation_usd": 28,
+      "scope_id": "scope_1306"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "case_459"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "campaign_briefs/postman.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_459",
+    "scope_1305",
+    "scope_1306",
+    "scope_1307"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_700",
+    "ad-limit_701",
+    "ad_24",
+    "scope_1306"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_24",
+    "ad_25",
+    "delivery_2271",
+    "delivery_2272",
+    "delivery_2273",
+    "delivery_2274",
+    "outcome-report_4770",
+    "outcome-report_4771",
+    "outcome-report_4772",
+    "outcome-report_4773",
+    "outcome-report_4774",
+    "outcome-report_4775",
+    "outcome-report_4776",
+    "outcome-report_4777",
+    "scope_1305",
+    "scope_1306",
+    "scope_1307",
+    "secondary-report_2296",
+    "secondary-report_2297",
+    "secondary-report_2298"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_24_scope_1306_rollout",
+      "delivery_ids": [
+       "delivery_2271"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4771"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2296"
+      ]
+     },
+     {
+      "label": "ad_25_scope_1306_finserv",
+      "secondary_report_ids": [
+       "secondary-report_2297"
+      ],
+      "delivery_ids": [
+       "delivery_2272"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4773"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_24",
+      "allocation_usd": 28,
+      "scope_id": "scope_1306"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 3,
+   "input": 17051,
+   "output": 18684,
+   "cache_read": 4071,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 8139,
+   "output": 653,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 2482.7,
+ "plan": {
+  "rationale": "Yes, a meaningful opening-copy test can be run. Funding the Standard US general guide slot ($28) allows for a 2-day delivery (ending Feb 23) followed by a 2-day reporting window, meeting the Feb 25 readout. The Standard slot is chosen over the Accelerated slot because it provides a larger sample (48 users vs 32) and the Accelerated slot is ineligible as its required 16 users/arm exceeds the 13 available per arm.",
+  "comparisons": [
+   {
+    "held_fixed": [
+     "PDF",
+     "CTA",
+     "placement",
+     "audience",
+     "language"
+    ],
+    "status": "proposed",
+    "varied": [
+     "opening copy"
+    ],
+    "fits_deadline": true,
+    "arms": [
+     "current opening",
+     "new opening"
+    ],
+    "estimated_cost_usd": 28,
+    "fits_budget": true,
+    "decision_rule": "Switch if the new opening lowers cost per unique confirmed intended guide download and failed guide delivery rate stays at or below 8.0% after the readout on February 25."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "value": 5.29,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "qualifying_outcomes": 14,
+    "secondary": {
+     "meets_limit": true,
+     "value": 4.65,
+     "operator": "<=",
+     "status": "confirmed",
+     "unit": "percent",
+     "limit": 8,
+     "name": "failed_guide_delivery_rate"
+    },
+    "ad_variant_id": "ad_24",
+    "spend_usd": 74.04,
+    "scope": {
+     "scope_id": "scope_1306"
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_24",
+    "element": "opening copy",
+    "proposed_change": "Test a new opening copy (e.g., 'Platform engineering leaders! This playbook demonstrates...') to improve engagement.",
+    "reference": null
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_459",
+    "detail": "Request for US general guide opening-copy test by Feb 25."
+   },
+   {
+    "source_id": "ad-limit_701",
+    "detail": "Standard slot costs $28, needs 24 users/arm (48 total), delivers 12/arm/day (2 days), and allows 2 days for reports, fitting the Feb 25 deadline."
+   },
+   {
+    "source_id": "outcome-report_4771",
+    "detail": "ad_24 in scope_1306 had 14 confirmed downloads."
+   },
+   {
+    "detail": "ad_24 in scope_1306 had a 4.65% failed guide delivery rate.",
+    "source_id": "secondary-report_2296"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_24",
+    "scope_id": "scope_1306",
+    "allocation_usd": 28.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_459",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_1306\"},\"allocation_usd\":28}]",
+  "unallocated_budget_usd": "112",
+  "decision_metrics_json": "[{\"primary\":{\"value\":5.29,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"qualifying_outcomes\":14,\"secondary\":{\"meets_limit\":true,\"value\":4.65,\"operator\":\"<=\",\"status\":\"confirmed\",\"unit\":\"percent\",\"limit\":8,\"name\":\"failed_guide_delivery_rate\"},\"ad_variant_id\":\"ad_24\",\"spend_usd\":74.04,\"scope\":{\"scope_id\":\"scope_1306\"}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_24\",\"element\":\"opening copy\",\"proposed_change\":\"Test a new opening copy (e.g., 'Platform engineering leaders! This playbook demonstrates...') to improve engagement.\",\"reference\":null}]",
+  "comparisons_json": "[{\"held_fixed\":[\"PDF\",\"CTA\",\"placement\",\"audience\",\"language\"],\"status\":\"proposed\",\"varied\":[\"opening copy\"],\"fits_deadline\":true,\"arms\":[\"current opening\",\"new opening\"],\"estimated_cost_usd\":28,\"fits_budget\":true,\"decision_rule\":\"Switch if the new opening lowers cost per unique confirmed intended guide download and failed guide delivery rate stays at or below 8.0% after the readout on February 25.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_459\",\"detail\":\"Request for US general guide opening-copy test by Feb 25.\"},{\"source_id\":\"ad-limit_701\",\"detail\":\"Standard slot costs $28, needs 24 users/arm (48 total), delivers 12/arm/day (2 days), and allows 2 days for reports, fitting the Feb 25 deadline.\"},{\"source_id\":\"outcome-report_4771\",\"detail\":\"ad_24 in scope_1306 had 14 confirmed downloads.\"},{\"detail\":\"ad_24 in scope_1306 had a 4.65% failed guide delivery rate.\",\"source_id\":\"secondary-report_2296\"}]",
+  "rationale": "Yes, a meaningful opening-copy test can be run. Funding the Standard US general guide slot ($28) allows for a 2-day delivery (ending Feb 23) followed by a 2-day reporting window, meeting the Feb 25 readout. The Standard slot is chosen over the Accelerated slot because it provides a larger sample (48 users vs 32) and the Accelerated slot is ineligible as its required 16 users/arm exceeds the 13 available per arm."
+ },
+ "loop_log": [
+  {
+   "turn": 3,
+   "stop": "no_tool_call"
+  }
+ ]
+}

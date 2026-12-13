@@ -1,0 +1,424 @@
+{
+ "case_id": "case_103",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "case_103"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "campaign_briefs/ramp.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_103",
+    "scope_1115",
+    "scope_1116"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "campaign_12"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_643",
+    "ad-limit_644",
+    "ad-limit_646",
+    "ad-limit_647",
+    "ad_54",
+    "ad_55",
+    "scope_1115"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "delivery_2008",
+    "delivery_2009",
+    "delivery_2010",
+    "outcome-report_4218",
+    "outcome-report_4219",
+    "outcome-report_4220",
+    "outcome-report_4221",
+    "outcome-report_4222",
+    "outcome-report_4223",
+    "scope_1115",
+    "scope_1116",
+    "secondary-report_2071",
+    "secondary-report_2072",
+    "secondary-report_2073"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4219"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2071"
+      ],
+      "label": "ad_54_scope_1115",
+      "delivery_ids": [
+       "delivery_2008"
+      ],
+      "value_per_outcome_usd": 0
+     },
+     {
+      "value_per_outcome_usd": 0,
+      "outcome_report_ids": [
+       "outcome-report_4221"
+      ],
+      "delivery_ids": [
+       "delivery_2009"
+      ],
+      "label": "ad_55_scope_1115",
+      "secondary_report_ids": [
+       "secondary-report_2072"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the artwork in this ad explicitly mention 'provider' and 'model' as dimensions for tracing AI spend?",
+    "ad_id": "ad_55"
+   },
+   "ms": 2630,
+   "error": null,
+   "result_ids": [
+    "ad_55"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "case_103"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "campaign_briefs/ramp.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_103",
+    "scope_1115",
+    "scope_1116"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "campaign_12"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_643",
+    "ad-limit_644",
+    "ad-limit_646",
+    "ad-limit_647",
+    "ad_54",
+    "ad_55",
+    "scope_1115"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "delivery_2008",
+    "delivery_2009",
+    "delivery_2010",
+    "outcome-report_4218",
+    "outcome-report_4219",
+    "outcome-report_4220",
+    "outcome-report_4221",
+    "outcome-report_4222",
+    "outcome-report_4223",
+    "scope_1115",
+    "scope_1116",
+    "secondary-report_2071",
+    "secondary-report_2072",
+    "secondary-report_2073"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4219"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2071"
+      ],
+      "label": "ad_54_scope_1115",
+      "delivery_ids": [
+       "delivery_2008"
+      ],
+      "value_per_outcome_usd": 0
+     },
+     {
+      "value_per_outcome_usd": 0,
+      "outcome_report_ids": [
+       "outcome-report_4221"
+      ],
+      "delivery_ids": [
+       "delivery_2009"
+      ],
+      "label": "ad_55_scope_1115",
+      "secondary_report_ids": [
+       "secondary-report_2072"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the artwork in this ad explicitly mention 'provider' and 'model' as dimensions for tracing AI spend?",
+    "ad_id": "ad_55"
+   },
+   "ms": 2630,
+   "error": null,
+   "result_ids": [
+    "ad_55"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1229,
+   "output_tokens": 639
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 8699,
+   "output": 5844,
+   "cache_read": 4067,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 157.1,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "element": "artwork and CTA",
+    "proposed_change": "Keep the sub-headline \"Trace changes by provider and model\" and the \"Request a demo\" CTA.",
+    "ad_variant_id": "ad_55",
+    "reference": "Trace changes by provider and model."
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Requires artwork to mention provider and model, and CTA to be 'Request a demo' for the follow-up slot.",
+    "source_id": "ad-limit_644"
+   },
+   {
+    "detail": "Ad 55 meets artwork requirement ('Trace changes by provider and model') and CTA requirement ('Request a demo').",
+    "source_id": "ad_55"
+   },
+   {
+    "detail": "Ad 55 achieved 24 attended qualified demos.",
+    "source_id": "outcome-report_4221"
+   },
+   {
+    "detail": "Ad 55 no-show rate was 16.98%, passing the 20% limit.",
+    "source_id": "secondary-report_2072"
+   },
+   {
+    "detail": "Ad 54 is ineligible because its CTA is 'Learn More' instead of 'Request a demo'.",
+    "source_id": "ad-limit_647"
+   }
+  ],
+  "rationale": "Ad 55 is the only eligible ad for the Northeast follow-up slot as it meets both the artwork requirement (explicitly mentioning 'provider' and 'model') and the CTA requirement ('Request a demo'). Ad 54 and others were rejected because they used 'Learn More' as the CTA. Funding is capped at $108.0 due to the active ad limit for ad 55.",
+  "comparisons": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_55",
+    "scope_id": "scope_1115",
+    "allocation_usd": 108.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "value": 13.15,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_1115"
+    },
+    "ad_variant_id": "ad_55",
+    "secondary": {
+     "limit": 20,
+     "name": "qualified_demo_no_show_rate",
+     "value": 16.98,
+     "operator": "<=",
+     "status": "confirmed",
+     "meets_limit": true,
+     "unit": "percent"
+    }
+   },
+   {
+    "primary": {
+     "value": 13.15,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "meets_limit": true,
+     "unit": "percent",
+     "limit": 20,
+     "operator": "<=",
+     "value": 17.74,
+     "name": "qualified_demo_no_show_rate"
+    },
+    "scope": {
+     "scope_id": "scope_1115"
+    },
+    "ad_variant_id": "ad_54"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_103",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_1115\"},\"allocation_usd\":108}]",
+  "unallocated_budget_usd": "22",
+  "decision_metrics_json": "[{\"primary\":{\"value\":13.15,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_1115\"},\"ad_variant_id\":\"ad_55\",\"secondary\":{\"limit\":20,\"name\":\"qualified_demo_no_show_rate\",\"value\":16.98,\"operator\":\"<=\",\"status\":\"confirmed\",\"meets_limit\":true,\"unit\":\"percent\"}},{\"primary\":{\"value\":13.15,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"secondary\":{\"status\":\"confirmed\",\"meets_limit\":true,\"unit\":\"percent\",\"limit\":20,\"operator\":\"<=\",\"value\":17.74,\"name\":\"qualified_demo_no_show_rate\"},\"scope\":{\"scope_id\":\"scope_1115\"},\"ad_variant_id\":\"ad_54\"}]",
+  "creative_recommendations_json": "[{\"element\":\"artwork and CTA\",\"proposed_change\":\"Keep the sub-headline \\\"Trace changes by provider and model\\\" and the \\\"Request a demo\\\" CTA.\",\"ad_variant_id\":\"ad_55\",\"reference\":\"Trace changes by provider and model.\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Requires artwork to mention provider and model, and CTA to be 'Request a demo' for the follow-up slot.\",\"source_id\":\"ad-limit_644\"},{\"detail\":\"Ad 55 meets artwork requirement ('Trace changes by provider and model') and CTA requirement ('Request a demo').\",\"source_id\":\"ad_55\"},{\"detail\":\"Ad 55 achieved 24 attended qualified demos.\",\"source_id\":\"outcome-report_4221\"},{\"detail\":\"Ad 55 no-show rate was 16.98%, passing the 20% limit.\",\"source_id\":\"secondary-report_2072\"},{\"detail\":\"Ad 54 is ineligible because its CTA is 'Learn More' instead of 'Request a demo'.\",\"source_id\":\"ad-limit_647\"}]",
+  "rationale": "Ad 55 is the only eligible ad for the Northeast follow-up slot as it meets both the artwork requirement (explicitly mentioning 'provider' and 'model') and the CTA requirement ('Request a demo'). Ad 54 and others were rejected because they used 'Learn More' as the CTA. Funding is capped at $108.0 due to the active ad limit for ad 55."
+ },
+ "loop_log": []
+}

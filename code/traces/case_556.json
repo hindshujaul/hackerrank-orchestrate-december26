@@ -1,0 +1,462 @@
+{
+ "case_id": "case_556",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "case_556"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "campaign_briefs/att.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_556",
+    "scope_1015",
+    "scope_1016"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_426",
+    "ad-limit_427",
+    "ad_28",
+    "ad_29",
+    "scope_1015"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_28",
+    "ad_29",
+    "delivery_1861",
+    "delivery_1862",
+    "delivery_1863",
+    "outcome-report_3911",
+    "outcome-report_3912",
+    "outcome-report_3913",
+    "outcome-report_3914",
+    "outcome-report_3915",
+    "outcome-report_3916",
+    "outcome-report_3917",
+    "scope_1015",
+    "scope_1016",
+    "secondary-report_1930",
+    "secondary-report_1931",
+    "secondary-report_1932"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1861"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1930"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3912"
+      ],
+      "label": "ad_28_scope_1015"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1931"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3914"
+      ],
+      "label": "ad_29_scope_1015",
+      "delivery_ids": [
+       "delivery_1862"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1932"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3916"
+      ],
+      "label": "ad_29_scope_1016",
+      "delivery_ids": [
+       "delivery_1863"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "case_556"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "campaign_briefs/att.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_556",
+    "scope_1015",
+    "scope_1016"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_426",
+    "ad-limit_427",
+    "ad_28",
+    "ad_29",
+    "scope_1015"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_28",
+    "ad_29",
+    "delivery_1861",
+    "delivery_1862",
+    "delivery_1863",
+    "outcome-report_3911",
+    "outcome-report_3912",
+    "outcome-report_3913",
+    "outcome-report_3914",
+    "outcome-report_3915",
+    "outcome-report_3916",
+    "outcome-report_3917",
+    "scope_1015",
+    "scope_1016",
+    "secondary-report_1930",
+    "secondary-report_1931",
+    "secondary-report_1932"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1861"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1930"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3912"
+      ],
+      "label": "ad_28_scope_1015"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1931"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3914"
+      ],
+      "label": "ad_29_scope_1015",
+      "delivery_ids": [
+       "delivery_1862"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1932"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3916"
+      ],
+      "label": "ad_29_scope_1016",
+      "delivery_ids": [
+       "delivery_1863"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 11545,
+   "output": 13929,
+   "cache_read": 2035,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 597.1,
+ "plan": {
+  "evidence_refs": [
+   {
+    "source_id": "case_556",
+    "detail": "Objective: cost_per_outcome, Secondary: number_transfer_failure_rate <= 10%"
+   },
+   {
+    "detail": "Max spend cap: 72.0",
+    "source_id": "scope_1015"
+   },
+   {
+    "detail": "Max spend cap: 35.0",
+    "source_id": "scope_1016"
+   },
+   {
+    "detail": "ad_28 in scope_1015 had 88 outcomes",
+    "source_id": "outcome-report_3912"
+   },
+   {
+    "detail": "ad_28 in scope_1015 transfer failure rate 8.06%",
+    "source_id": "secondary-report_1930"
+   },
+   {
+    "source_id": "outcome-report_3914",
+    "detail": "ad_29 in scope_1015 had 64 outcomes"
+   },
+   {
+    "source_id": "secondary-report_1931",
+    "detail": "ad_29 in scope_1015 transfer failure rate 8.51%"
+   },
+   {
+    "detail": "ad_29 in scope_1016 had 52 outcomes",
+    "source_id": "outcome-report_3916"
+   },
+   {
+    "source_id": "secondary-report_1932",
+    "detail": "ad_29 in scope_1016 transfer failure rate 5.88%"
+   },
+   {
+    "detail": "ad_28 in scope_1015 limit: 72.0",
+    "source_id": "ad-limit_426"
+   },
+   {
+    "detail": "ad_29 in scope_1015 limit: 72.0",
+    "source_id": "ad-limit_427"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 4.2
+    },
+    "secondary": {
+     "limit": 10,
+     "unit": "percent",
+     "status": "confirmed",
+     "value": 8.06,
+     "meets_limit": true,
+     "name": "number_transfer_failure_rate",
+     "operator": "<="
+    },
+    "spend_usd": 369.32,
+    "ad_variant_id": "ad_28",
+    "scope": {
+     "scope_id": "scope_1015"
+    },
+    "qualifying_outcomes": 88
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_1015"
+    },
+    "spend_usd": 369.32,
+    "secondary": {
+     "limit": 10,
+     "meets_limit": true,
+     "unit": "percent",
+     "status": "confirmed",
+     "value": 8.51,
+     "operator": "<=",
+     "name": "number_transfer_failure_rate"
+    },
+    "primary": {
+     "status": "confirmed",
+     "value": 5.77,
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "qualifying_outcomes": 64
+   },
+   {
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 7.55,
+     "status": "confirmed"
+    },
+    "secondary": {
+     "value": 5.88,
+     "unit": "percent",
+     "status": "confirmed",
+     "meets_limit": true,
+     "operator": "<=",
+     "limit": 10,
+     "name": "number_transfer_failure_rate"
+    },
+    "qualifying_outcomes": 52,
+    "spend_usd": 392.44,
+    "ad_variant_id": "ad_29",
+    "scope": {
+     "scope_id": "scope_1016"
+    }
+   }
+  ],
+  "comparisons": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_28",
+    "scope_id": "scope_1015",
+    "allocation_usd": 72.0
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "scope_id": "scope_1016",
+    "allocation_usd": 35.0
+   }
+  ],
+  "creative_recommendations": [],
+  "rationale": "In Dallas–Fort Worth (scope_1015), the image version (ad_28) is the most efficient with a $4.20 cost per outcome, beating the video version (ad_29) at $5.77. In Houston (scope_1016), the video version (ad_29) is the best available and meets the transfer failure rate limit. Total allocation is $107.0, which is within the $145.0 budget."
+ },
+ "row": {
+  "case_id": "case_556",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_1015\"},\"allocation_usd\":72},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1016\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": "38",
+  "decision_metrics_json": "[{\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":4.2},\"secondary\":{\"limit\":10,\"unit\":\"percent\",\"status\":\"confirmed\",\"value\":8.06,\"meets_limit\":true,\"name\":\"number_transfer_failure_rate\",\"operator\":\"<=\"},\"spend_usd\":369.32,\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_1015\"},\"qualifying_outcomes\":88},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1015\"},\"spend_usd\":369.32,\"secondary\":{\"limit\":10,\"meets_limit\":true,\"unit\":\"percent\",\"status\":\"confirmed\",\"value\":8.51,\"operator\":\"<=\",\"name\":\"number_transfer_failure_rate\"},\"primary\":{\"status\":\"confirmed\",\"value\":5.77,\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"qualifying_outcomes\":64},{\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":7.55,\"status\":\"confirmed\"},\"secondary\":{\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"meets_limit\":true,\"operator\":\"<=\",\"limit\":10,\"name\":\"number_transfer_failure_rate\"},\"qualifying_outcomes\":52,\"spend_usd\":392.44,\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1016\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_556\",\"detail\":\"Objective: cost_per_outcome, Secondary: number_transfer_failure_rate <= 10%\"},{\"detail\":\"Max spend cap: 72.0\",\"source_id\":\"scope_1015\"},{\"detail\":\"Max spend cap: 35.0\",\"source_id\":\"scope_1016\"},{\"detail\":\"ad_28 in scope_1015 had 88 outcomes\",\"source_id\":\"outcome-report_3912\"},{\"detail\":\"ad_28 in scope_1015 transfer failure rate 8.06%\",\"source_id\":\"secondary-report_1930\"},{\"source_id\":\"outcome-report_3914\",\"detail\":\"ad_29 in scope_1015 had 64 outcomes\"},{\"source_id\":\"secondary-report_1931\",\"detail\":\"ad_29 in scope_1015 transfer failure rate 8.51%\"},{\"detail\":\"ad_29 in scope_1016 had 52 outcomes\",\"source_id\":\"outcome-report_3916\"},{\"source_id\":\"secondary-report_1932\",\"detail\":\"ad_29 in scope_1016 transfer failure rate 5.88%\"},{\"detail\":\"ad_28 in scope_1015 limit: 72.0\",\"source_id\":\"ad-limit_426\"},{\"detail\":\"ad_29 in scope_1015 limit: 72.0\",\"source_id\":\"ad-limit_427\"}]",
+  "rationale": "In Dallas–Fort Worth (scope_1015), the image version (ad_28) is the most efficient with a $4.20 cost per outcome, beating the video version (ad_29) at $5.77. In Houston (scope_1016), the video version (ad_29) is the best available and meets the transfer failure rate limit. Total allocation is $107.0, which is within the $145.0 budget."
+ },
+ "loop_log": []
+}

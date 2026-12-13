@@ -1,0 +1,416 @@
+{
+ "case_id": "case_297",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_297"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_297",
+    "scope_831",
+    "scope_832",
+    "scope_833"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "delivery_1592",
+    "delivery_1593",
+    "delivery_1594",
+    "delivery_1595",
+    "delivery_1596",
+    "delivery_1597",
+    "outcome-report_3348",
+    "outcome-report_3349",
+    "outcome-report_3350",
+    "outcome-report_3351",
+    "outcome-report_3352",
+    "outcome-report_3353",
+    "outcome-report_3354",
+    "outcome-report_3355",
+    "outcome-report_3356",
+    "outcome-report_3357",
+    "outcome-report_3358",
+    "outcome-report_3359",
+    "scope_831",
+    "scope_832",
+    "scope_833",
+    "secondary-report_1661",
+    "secondary-report_1662",
+    "secondary-report_1663",
+    "secondary-report_1664",
+    "secondary-report_1665",
+    "secondary-report_1666"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_127_scope_831",
+      "secondary_report_ids": [
+       "secondary-report_1661"
+      ],
+      "delivery_ids": [
+       "delivery_1592"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3349"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3351"
+      ],
+      "label": "ad_128_scope_831",
+      "delivery_ids": [
+       "delivery_1593"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1662"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_831",
+      "allocation_usd": 160,
+      "ad_id": "ad_127"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_297"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_297",
+    "scope_831",
+    "scope_832",
+    "scope_833"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "delivery_1592",
+    "delivery_1593",
+    "delivery_1594",
+    "delivery_1595",
+    "delivery_1596",
+    "delivery_1597",
+    "outcome-report_3348",
+    "outcome-report_3349",
+    "outcome-report_3350",
+    "outcome-report_3351",
+    "outcome-report_3352",
+    "outcome-report_3353",
+    "outcome-report_3354",
+    "outcome-report_3355",
+    "outcome-report_3356",
+    "outcome-report_3357",
+    "outcome-report_3358",
+    "outcome-report_3359",
+    "scope_831",
+    "scope_832",
+    "scope_833",
+    "secondary-report_1661",
+    "secondary-report_1662",
+    "secondary-report_1663",
+    "secondary-report_1664",
+    "secondary-report_1665",
+    "secondary-report_1666"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_127_scope_831",
+      "secondary_report_ids": [
+       "secondary-report_1661"
+      ],
+      "delivery_ids": [
+       "delivery_1592"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3349"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3351"
+      ],
+      "label": "ad_128_scope_831",
+      "delivery_ids": [
+       "delivery_1593"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1662"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_831",
+      "allocation_usd": 160,
+      "ad_id": "ad_127"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 10472,
+   "output": 3938,
+   "cache_read": 6102,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 25.3,
+ "plan": {
+  "evidence_refs": [
+   {
+    "source_id": "case_297",
+    "detail": "Campaign budget is 160 USD and scope_831 is capped at 160 USD."
+   },
+   {
+    "source_id": "outcome-report_3349",
+    "detail": "ad_127 delivery 1592 in scope_831 had 238 confirmed outcomes and 8.21 percent substitution rate."
+   },
+   {
+    "detail": "ad_128 delivery 1593 in scope_831 had 126 confirmed outcomes and 7.14 percent substitution rate.",
+    "source_id": "outcome-report_3351"
+   }
+  ],
+  "rationale": "ad_127 is the most cost-efficient candidate in scope_831 with a cost per outcome of $6.28, which is lower than ad_128's $11.86. Both ads met the featured_bar_substitution_rate limit of 10%. Therefore, the full remaining budget of $160 is allocated to ad_127 in scope_831, which is the scope's maximum spend cap.",
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_831"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "limit": 10,
+     "meets_limit": true,
+     "operator": "<=",
+     "value": 8.21,
+     "name": "featured_bar_substitution_rate",
+     "unit": "percent"
+    },
+    "primary": {
+     "value": 6.28,
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "cost_per_outcome"
+    }
+   },
+   {
+    "ad_variant_id": "ad_128",
+    "scope": {
+     "scope_id": "scope_831"
+    },
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 11.86
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "unit": "percent",
+     "meets_limit": true,
+     "limit": 10,
+     "status": "confirmed",
+     "operator": "<=",
+     "value": 7.14
+    }
+   }
+  ],
+  "comparisons": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope_id": "scope_831",
+    "allocation_usd": 160.0
+   }
+  ],
+  "creative_recommendations": []
+ },
+ "row": {
+  "case_id": "case_297",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_831\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_831\"},\"secondary\":{\"status\":\"confirmed\",\"limit\":10,\"meets_limit\":true,\"operator\":\"<=\",\"value\":8.21,\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\"},\"primary\":{\"value\":6.28,\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\"}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_831\"},\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":11.86},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"meets_limit\":true,\"limit\":10,\"status\":\"confirmed\",\"operator\":\"<=\",\"value\":7.14}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_297\",\"detail\":\"Campaign budget is 160 USD and scope_831 is capped at 160 USD.\"},{\"source_id\":\"outcome-report_3349\",\"detail\":\"ad_127 delivery 1592 in scope_831 had 238 confirmed outcomes and 8.21 percent substitution rate.\"},{\"detail\":\"ad_128 delivery 1593 in scope_831 had 126 confirmed outcomes and 7.14 percent substitution rate.\",\"source_id\":\"outcome-report_3351\"}]",
+  "rationale": "ad_127 is the most cost-efficient candidate in scope_831 with a cost per outcome of $6.28, which is lower than ad_128's $11.86. Both ads met the featured_bar_substitution_rate limit of 10%. Therefore, the full remaining budget of $160 is allocated to ad_127 in scope_831, which is the scope's maximum spend cap."
+ },
+ "loop_log": []
+}

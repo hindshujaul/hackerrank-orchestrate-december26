@@ -1,0 +1,497 @@
+{
+ "case_id": "case_236",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 4,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "case_236"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "campaign_briefs/starbucks.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_236",
+    "scope_1179",
+    "scope_1180"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_625",
+    "ad-limit_626",
+    "ad-limit_628",
+    "ad-limit_629",
+    "ad_12",
+    "ad_13",
+    "scope_1179"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_146",
+    "delivery_2097",
+    "delivery_2098",
+    "delivery_2099",
+    "outcome-report_4405",
+    "outcome-report_4406",
+    "outcome-report_4407",
+    "outcome-report_4408",
+    "outcome-report_4409",
+    "outcome-report_4410",
+    "scope_1179",
+    "scope_1180",
+    "secondary-report_2146",
+    "secondary-report_2147",
+    "secondary-report_2148"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4406"
+      ],
+      "delivery_ids": [
+       "delivery_2097"
+      ],
+      "label": "ad_13_seattle",
+      "secondary_report_ids": [
+       "secondary-report_2146"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2147"
+      ],
+      "delivery_ids": [
+       "delivery_2098"
+      ],
+      "label": "ad_12_seattle",
+      "outcome_report_ids": [
+       "outcome-report_4408"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_13",
+    "question": "Where does the user choose a pickup time in the video?"
+   },
+   "ms": 37012,
+   "error": null,
+   "result_ids": [
+    "ad_13"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2097"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2097",
+    "video-segment_449",
+    "video-segment_450",
+    "video-segment_451",
+    "video-segment_475"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 105,
+      "ad_id": "ad_13",
+      "scope_id": "scope_1179"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "case_236"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "campaign_briefs/starbucks.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_236",
+    "scope_1179",
+    "scope_1180"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_625",
+    "ad-limit_626",
+    "ad-limit_628",
+    "ad-limit_629",
+    "ad_12",
+    "ad_13",
+    "scope_1179"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_146",
+    "delivery_2097",
+    "delivery_2098",
+    "delivery_2099",
+    "outcome-report_4405",
+    "outcome-report_4406",
+    "outcome-report_4407",
+    "outcome-report_4408",
+    "outcome-report_4409",
+    "outcome-report_4410",
+    "scope_1179",
+    "scope_1180",
+    "secondary-report_2146",
+    "secondary-report_2147",
+    "secondary-report_2148"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4406"
+      ],
+      "delivery_ids": [
+       "delivery_2097"
+      ],
+      "label": "ad_13_seattle",
+      "secondary_report_ids": [
+       "secondary-report_2146"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2147"
+      ],
+      "delivery_ids": [
+       "delivery_2098"
+      ],
+      "label": "ad_12_seattle",
+      "outcome_report_ids": [
+       "outcome-report_4408"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_13",
+    "question": "Where does the user choose a pickup time in the video?"
+   },
+   "ms": 37012,
+   "error": null,
+   "result_ids": [
+    "ad_13"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2097"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2097",
+    "video-segment_449",
+    "video-segment_450",
+    "video-segment_451",
+    "video-segment_475"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 105,
+      "ad_id": "ad_13",
+      "scope_id": "scope_1179"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.5-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1075,
+   "output_tokens": 796
+  }
+ ],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 6325,
+   "output": 1528,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 3,
+   "input": 16308,
+   "output": 2514,
+   "cache_read": 12173,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 64.4,
+ "plan": {
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_13",
+    "primary": {
+     "value": 6.41,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_1179"
+    },
+    "secondary": {
+     "operator": "<=",
+     "limit": 10,
+     "unit": "percent",
+     "status": "confirmed",
+     "value": 7.84,
+     "meets_limit": true,
+     "name": "seven_day_uninstall_rate"
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_1179"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "limit": 10,
+     "unit": "percent",
+     "value": 6.52,
+     "name": "seven_day_uninstall_rate",
+     "operator": "<=",
+     "meets_limit": true
+    },
+    "ad_variant_id": "ad_12",
+    "primary": {
+     "status": "confirmed",
+     "value": 6.41,
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    }
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope_id": "scope_1179",
+    "allocation_usd": 105.0
+   }
+  ],
+  "rationale": "We fund ad_13 in Seattle (scope_1179) up to its ad limit of $105.0 under the Seattle mobile video clearance, achieving a confirmed cost per outcome of $6.41 and a 7.84% uninstall rate that meets the 10% limit. The remaining $25.0 of the $130 budget is left unallocated due to the ad-level spend cap. Based on video segment analysis showing strong retention (87.5%) and high engagement (244 CTA clicks) during the pickup-time selection, we recommend bringing this element into the opening of a later test.",
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_13",
+    "reference": "00:03–00:04 (87.5% retention) and 00:04–00:07.8 (244 CTA clicks)",
+    "proposed_change": "Bring the app pickup-time selection menu forward to the opening to capture interest earlier.",
+    "element": "video opening (00:00–00:04)"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Ad 13 cost per outcome is $6.41 in Seattle delivery 2097.",
+    "source_id": "delivery_2097"
+   },
+   {
+    "detail": "Ad 13 seven-day uninstall rate is 7.84%, meeting the 10% limit.",
+    "source_id": "secondary-report_2146"
+   },
+   {
+    "detail": "Ad 13 ad limit of $105.0 in Seattle.",
+    "source_id": "ad-limit_626"
+   },
+   {
+    "detail": "Video segment 00:03–00:04 shows 87.5% retention.",
+    "source_id": "video-segment_450"
+   },
+   {
+    "source_id": "video-segment_451",
+    "detail": "Video segment 00:04–00:07.8 generated 244 CTA clicks."
+   },
+   {
+    "detail": "Scope 1179 is eligible for Seattle.",
+    "source_id": "case_236"
+   }
+  ],
+  "comparisons": []
+ },
+ "row": {
+  "case_id": "case_236",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1179\"},\"allocation_usd\":105}]",
+  "unallocated_budget_usd": "25",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"primary\":{\"value\":6.41,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_1179\"},\"secondary\":{\"operator\":\"<=\",\"limit\":10,\"unit\":\"percent\",\"status\":\"confirmed\",\"value\":7.84,\"meets_limit\":true,\"name\":\"seven_day_uninstall_rate\"}},{\"scope\":{\"scope_id\":\"scope_1179\"},\"secondary\":{\"status\":\"confirmed\",\"limit\":10,\"unit\":\"percent\",\"value\":6.52,\"name\":\"seven_day_uninstall_rate\",\"operator\":\"<=\",\"meets_limit\":true},\"ad_variant_id\":\"ad_12\",\"primary\":{\"status\":\"confirmed\",\"value\":6.41,\"name\":\"cost_per_outcome\",\"unit\":\"USD\"}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_13\",\"reference\":\"00:03–00:04 (87.5% retention) and 00:04–00:07.8 (244 CTA clicks)\",\"proposed_change\":\"Bring the app pickup-time selection menu forward to the opening to capture interest earlier.\",\"element\":\"video opening (00:00–00:04)\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Ad 13 cost per outcome is $6.41 in Seattle delivery 2097.\",\"source_id\":\"delivery_2097\"},{\"detail\":\"Ad 13 seven-day uninstall rate is 7.84%, meeting the 10% limit.\",\"source_id\":\"secondary-report_2146\"},{\"detail\":\"Ad 13 ad limit of $105.0 in Seattle.\",\"source_id\":\"ad-limit_626\"},{\"detail\":\"Video segment 00:03–00:04 shows 87.5% retention.\",\"source_id\":\"video-segment_450\"},{\"source_id\":\"video-segment_451\",\"detail\":\"Video segment 00:04–00:07.8 generated 244 CTA clicks.\"},{\"detail\":\"Scope 1179 is eligible for Seattle.\",\"source_id\":\"case_236\"}]",
+  "rationale": "We fund ad_13 in Seattle (scope_1179) up to its ad limit of $105.0 under the Seattle mobile video clearance, achieving a confirmed cost per outcome of $6.41 and a 7.84% uninstall rate that meets the 10% limit. The remaining $25.0 of the $130 budget is left unallocated due to the ad-level spend cap. Based on video segment analysis showing strong retention (87.5%) and high engagement (244 CTA clicks) during the pickup-time selection, we recommend bringing this element into the opening of a later test."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,409 @@
+{
+ "case_id": "case_308",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "case_308"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "campaign_briefs/linkedin.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_308",
+    "scope_482",
+    "scope_483"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "campaign_28"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_734",
+    "ad-limit_735",
+    "ad-limit_736",
+    "ad_131",
+    "ad_132",
+    "scope_482"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "delivery_1048",
+    "delivery_1049",
+    "delivery_1050",
+    "outcome-report_2167",
+    "outcome-report_2168",
+    "outcome-report_2169",
+    "outcome-report_2170",
+    "outcome-report_2171",
+    "outcome-report_2172",
+    "outcome-report_2173",
+    "scope_482",
+    "scope_483",
+    "secondary-report_1117",
+    "secondary-report_1118",
+    "secondary-report_1119"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1117"
+      ],
+      "delivery_ids": [
+       "delivery_1048"
+      ],
+      "label": "ad_131_scope_482",
+      "outcome_report_ids": [
+       "outcome-report_2171"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_2170"
+      ],
+      "delivery_ids": [
+       "delivery_1049"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1118"
+      ],
+      "label": "ad_132_scope_482"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "case_308"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "campaign_briefs/linkedin.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_308",
+    "scope_482",
+    "scope_483"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "campaign_28"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_734",
+    "ad-limit_735",
+    "ad-limit_736",
+    "ad_131",
+    "ad_132",
+    "scope_482"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "delivery_1048",
+    "delivery_1049",
+    "delivery_1050",
+    "outcome-report_2167",
+    "outcome-report_2168",
+    "outcome-report_2169",
+    "outcome-report_2170",
+    "outcome-report_2171",
+    "outcome-report_2172",
+    "outcome-report_2173",
+    "scope_482",
+    "scope_483",
+    "secondary-report_1117",
+    "secondary-report_1118",
+    "secondary-report_1119"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1117"
+      ],
+      "delivery_ids": [
+       "delivery_1048"
+      ],
+      "label": "ad_131_scope_482",
+      "outcome_report_ids": [
+       "outcome-report_2171"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_2170"
+      ],
+      "delivery_ids": [
+       "delivery_1049"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1118"
+      ],
+      "label": "ad_132_scope_482"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 6320,
+   "output": 2683,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 6722,
+   "output": 2866,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 814.1,
+ "plan": {
+  "decision_metrics": [
+   {
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "unit": "count",
+     "value": 12,
+     "status": "projected"
+    },
+    "secondary": {
+     "meets_limit": true,
+     "name": "first_sandbox_publish_failure_rate",
+     "status": "confirmed",
+     "value": 7.92,
+     "limit": 10,
+     "unit": "percent",
+     "operator": "<="
+    },
+    "qualifying_outcomes": 70,
+    "scope": {
+     "scope_id": "scope_482"
+    },
+    "ad_variant_id": "ad_131",
+    "spend_usd": 617.33
+   },
+   {
+    "spend_usd": 617.33,
+    "ad_variant_id": "ad_132",
+    "primary": {
+     "value": 8,
+     "name": "max_confirmed_outcomes",
+     "status": "projected",
+     "unit": "count"
+    },
+    "qualifying_outcomes": 98,
+    "scope": {
+     "scope_id": "scope_482"
+    },
+    "secondary": {
+     "operator": "<=",
+     "name": "first_sandbox_publish_failure_rate",
+     "value": 7.04,
+     "limit": 10,
+     "unit": "percent",
+     "status": "confirmed",
+     "meets_limit": true
+    }
+   }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "detail": "Objective is max_confirmed_outcomes with budget $120.0 and cutoff 2026-08-27.",
+    "source_id": "case_308"
+   },
+   {
+    "source_id": "scope_482",
+    "detail": "Scope 482 (Texas) is eligible with a cap of $120.0."
+   },
+   {
+    "source_id": "ad-limit_734",
+    "detail": "Signed indivisible block price for ad_131 in scope_482 is $112.0."
+   },
+   {
+    "detail": "Signed indivisible block price for ad_132 in scope_482 is $55.0.",
+    "source_id": "ad-limit_736"
+   },
+   {
+    "source_id": "outcome-report_2171",
+    "detail": "Historical outcomes for ad_131 in delivery_1048: 70 (signed review)."
+   },
+   {
+    "source_id": "outcome-report_2170",
+    "detail": "Historical outcomes for ad_132 in delivery_1049: 98."
+   },
+   {
+    "source_id": "delivery_1048",
+    "detail": "Historical spend for ad_131 in delivery_1048: $617.33."
+   },
+   {
+    "detail": "Historical spend for ad_132 in delivery_1049: $617.33.",
+    "source_id": "delivery_1049"
+   },
+   {
+    "source_id": "secondary-report_1117",
+    "detail": "Failure rate for ad_131: 7.92% (passes <= 10% limit)."
+   },
+   {
+    "source_id": "secondary-report_1118",
+    "detail": "Failure rate for ad_132: 7.04% (passes <= 10% limit)."
+   }
+  ],
+  "rationale": "ad_131 is projected to deliver 12 verified publications (112/617.33 * 70), which is higher than ad_132's 8 (55/617.33 * 98). Both ads pass the 10% failure rate ceiling. The signed block for ad_131 ($112) fits within the scope cap and total budget.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope_id": "scope_482",
+    "allocation_usd": 112.0
+   }
+  ],
+  "creative_recommendations": []
+ },
+ "row": {
+  "case_id": "case_308",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_482\"},\"allocation_usd\":112}]",
+  "unallocated_budget_usd": "8",
+  "decision_metrics_json": "[{\"primary\":{\"name\":\"max_confirmed_outcomes\",\"unit\":\"count\",\"value\":12,\"status\":\"projected\"},\"secondary\":{\"meets_limit\":true,\"name\":\"first_sandbox_publish_failure_rate\",\"status\":\"confirmed\",\"value\":7.92,\"limit\":10,\"unit\":\"percent\",\"operator\":\"<=\"},\"qualifying_outcomes\":70,\"scope\":{\"scope_id\":\"scope_482\"},\"ad_variant_id\":\"ad_131\",\"spend_usd\":617.33},{\"spend_usd\":617.33,\"ad_variant_id\":\"ad_132\",\"primary\":{\"value\":8,\"name\":\"max_confirmed_outcomes\",\"status\":\"projected\",\"unit\":\"count\"},\"qualifying_outcomes\":98,\"scope\":{\"scope_id\":\"scope_482\"},\"secondary\":{\"operator\":\"<=\",\"name\":\"first_sandbox_publish_failure_rate\",\"value\":7.04,\"limit\":10,\"unit\":\"percent\",\"status\":\"confirmed\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Objective is max_confirmed_outcomes with budget $120.0 and cutoff 2026-08-27.\",\"source_id\":\"case_308\"},{\"source_id\":\"scope_482\",\"detail\":\"Scope 482 (Texas) is eligible with a cap of $120.0.\"},{\"source_id\":\"ad-limit_734\",\"detail\":\"Signed indivisible block price for ad_131 in scope_482 is $112.0.\"},{\"detail\":\"Signed indivisible block price for ad_132 in scope_482 is $55.0.\",\"source_id\":\"ad-limit_736\"},{\"source_id\":\"outcome-report_2171\",\"detail\":\"Historical outcomes for ad_131 in delivery_1048: 70 (signed review).\"},{\"source_id\":\"outcome-report_2170\",\"detail\":\"Historical outcomes for ad_132 in delivery_1049: 98.\"},{\"source_id\":\"delivery_1048\",\"detail\":\"Historical spend for ad_131 in delivery_1048: $617.33.\"},{\"detail\":\"Historical spend for ad_132 in delivery_1049: $617.33.\",\"source_id\":\"delivery_1049\"},{\"source_id\":\"secondary-report_1117\",\"detail\":\"Failure rate for ad_131: 7.92% (passes <= 10% limit).\"},{\"source_id\":\"secondary-report_1118\",\"detail\":\"Failure rate for ad_132: 7.04% (passes <= 10% limit).\"}]",
+  "rationale": "ad_131 is projected to deliver 12 verified publications (112/617.33 * 70), which is higher than ad_132's 8 (55/617.33 * 98). Both ads pass the 10% failure rate ceiling. The signed block for ad_131 ($112) fits within the scope cap and total budget."
+ },
+ "loop_log": []
+}

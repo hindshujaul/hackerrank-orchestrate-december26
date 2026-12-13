@@ -1,0 +1,504 @@
+{
+ "case_id": "case_384",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "case_384"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "campaign_briefs/nike.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_384",
+    "scope_1271",
+    "scope_1272"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_92",
+    "ad_93",
+    "delivery_2222",
+    "delivery_2223",
+    "delivery_2224",
+    "outcome-report_4669",
+    "outcome-report_4670",
+    "outcome-report_4671",
+    "outcome-report_4672",
+    "outcome-report_4673",
+    "outcome-report_4674",
+    "outcome-report_4675",
+    "scope_1271",
+    "scope_1272",
+    "secondary-report_2251",
+    "secondary-report_2252",
+    "secondary-report_2253"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4670"
+      ],
+      "label": "ad_92 in scope_1271",
+      "secondary_report_ids": [
+       "secondary-report_2251"
+      ],
+      "delivery_ids": [
+       "delivery_2222"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2252"
+      ],
+      "delivery_ids": [
+       "delivery_2223"
+      ],
+      "label": "ad_93 in scope_1271",
+      "outcome_report_ids": [
+       "outcome-report_4672"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_95",
+    "campaign_20",
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_738",
+    "delivery_739",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "scope_1091",
+    "scope_1270",
+    "scope_275",
+    "scope_276",
+    "secondary-report_600",
+    "secondary-report_601"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the main promotional offer and any specific text or visual detail that stands out?",
+    "ad_id": "ad_95"
+   },
+   "ms": 5688,
+   "error": null,
+   "result_ids": [
+    "ad_95"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "case_384"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "campaign_briefs/nike.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_384",
+    "scope_1271",
+    "scope_1272"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_92",
+    "ad_93",
+    "delivery_2222",
+    "delivery_2223",
+    "delivery_2224",
+    "outcome-report_4669",
+    "outcome-report_4670",
+    "outcome-report_4671",
+    "outcome-report_4672",
+    "outcome-report_4673",
+    "outcome-report_4674",
+    "outcome-report_4675",
+    "scope_1271",
+    "scope_1272",
+    "secondary-report_2251",
+    "secondary-report_2252",
+    "secondary-report_2253"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4670"
+      ],
+      "label": "ad_92 in scope_1271",
+      "secondary_report_ids": [
+       "secondary-report_2251"
+      ],
+      "delivery_ids": [
+       "delivery_2222"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2252"
+      ],
+      "delivery_ids": [
+       "delivery_2223"
+      ],
+      "label": "ad_93 in scope_1271",
+      "outcome_report_ids": [
+       "outcome-report_4672"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_95",
+    "campaign_20",
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_738",
+    "delivery_739",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "scope_1091",
+    "scope_1270",
+    "scope_275",
+    "scope_276",
+    "secondary-report_600",
+    "secondary-report_601"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the main promotional offer and any specific text or visual detail that stands out?",
+    "ad_id": "ad_95"
+   },
+   "ms": 5688,
+   "error": null,
+   "result_ids": [
+    "ad_95"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 412,
+   "output_tokens": 170
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 4105,
+   "output": 1950,
+   "cache_read": 2035,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 8684,
+   "output": 2792,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 922.1,
+ "plan": {
+  "evidence_refs": [
+   {
+    "source_id": "case_384",
+    "detail": "Total budget 125.0 USD."
+   },
+   {
+    "detail": "Eligible scope with 125.0 USD cap.",
+    "source_id": "scope_1271"
+   },
+   {
+    "source_id": "outcome-report_4670",
+    "detail": "ad_92: cost per retained order 4.72 USD, outcomes 225, spend 1061.7 USD."
+   },
+   {
+    "detail": "ad_92: return rate 6.25% (30/480).",
+    "source_id": "secondary-report_2251"
+   },
+   {
+    "source_id": "outcome-report_4672",
+    "detail": "ad_93: cost per retained order 6.43 USD, outcomes 165, spend 1061.7 USD."
+   },
+   {
+    "source_id": "secondary-report_2252",
+    "detail": "ad_93: return rate 7.35% (55/748)."
+   },
+   {
+    "detail": "New Balance outbound click rate of 3.0% (705/23,360).",
+    "source_id": "delivery_2225"
+   },
+   {
+    "source_id": "ad_95",
+    "detail": "Peer ad copy: 'Up to 40% off select styles'."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 225,
+    "scope": {
+     "scope_id": "scope_1271"
+    },
+    "spend_usd": 1061.7,
+    "secondary": {
+     "value": 6.25,
+     "name": "eligible_air_monarch_iv_return_rate",
+     "unit": "percent",
+     "status": "confirmed",
+     "meets_limit": true,
+     "limit": 10,
+     "operator": "<="
+    },
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 4.72,
+     "name": "cost_per_outcome"
+    },
+    "ad_variant_id": "ad_92"
+   },
+   {
+    "ad_variant_id": "ad_93",
+    "secondary": {
+     "meets_limit": true,
+     "operator": "<=",
+     "value": 7.35,
+     "name": "eligible_air_monarch_iv_return_rate",
+     "unit": "percent",
+     "status": "confirmed",
+     "limit": 10
+    },
+    "scope": {
+     "scope_id": "scope_1271"
+    },
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 6.43,
+     "name": "cost_per_outcome"
+    },
+    "spend_usd": 1061.7,
+    "qualifying_outcomes": 165
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_92",
+    "scope_id": "scope_1271",
+    "allocation_usd": 125.0
+   }
+  ],
+  "rationale": "Fund ad_92 in scope_1271 for the full budget as it achieved the lowest cost per retained order ($4.72) while meeting the return rate limit. New Balance's delivery_2225 (3.0% outbound click rate) can serve as an engagement target for future tests. We recommend testing a promotional discount inspired by the New Balance creative.",
+  "comparisons": [
+   {
+    "status": "proposed",
+    "varied": [
+     "promotional offer"
+    ],
+    "decision_rule": "Switch if the discount copy lowers cost per retained order and the return rate remains at or below 10% after results settle.",
+    "held_fixed": [
+     "scope_1271 audience",
+     "platform",
+     "channel"
+    ],
+    "arms": [
+     "current copy",
+     "discount copy"
+    ]
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "element": "ad copy",
+    "proposed_change": "Introduce a promotional discount offer (e.g., \"Up to 40% off\") to drive higher engagement.",
+    "ad_variant_id": null,
+    "reference": "Up to 40% off select styles"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_384",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_1271\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":225,\"scope\":{\"scope_id\":\"scope_1271\"},\"spend_usd\":1061.7,\"secondary\":{\"value\":6.25,\"name\":\"eligible_air_monarch_iv_return_rate\",\"unit\":\"percent\",\"status\":\"confirmed\",\"meets_limit\":true,\"limit\":10,\"operator\":\"<=\"},\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":4.72,\"name\":\"cost_per_outcome\"},\"ad_variant_id\":\"ad_92\"},{\"ad_variant_id\":\"ad_93\",\"secondary\":{\"meets_limit\":true,\"operator\":\"<=\",\"value\":7.35,\"name\":\"eligible_air_monarch_iv_return_rate\",\"unit\":\"percent\",\"status\":\"confirmed\",\"limit\":10},\"scope\":{\"scope_id\":\"scope_1271\"},\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":6.43,\"name\":\"cost_per_outcome\"},\"spend_usd\":1061.7,\"qualifying_outcomes\":165}]",
+  "creative_recommendations_json": "[{\"element\":\"ad copy\",\"proposed_change\":\"Introduce a promotional discount offer (e.g., \\\"Up to 40% off\\\") to drive higher engagement.\",\"ad_variant_id\":null,\"reference\":\"Up to 40% off select styles\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"varied\":[\"promotional offer\"],\"decision_rule\":\"Switch if the discount copy lowers cost per retained order and the return rate remains at or below 10% after results settle.\",\"held_fixed\":[\"scope_1271 audience\",\"platform\",\"channel\"],\"arms\":[\"current copy\",\"discount copy\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_384\",\"detail\":\"Total budget 125.0 USD.\"},{\"detail\":\"Eligible scope with 125.0 USD cap.\",\"source_id\":\"scope_1271\"},{\"source_id\":\"outcome-report_4670\",\"detail\":\"ad_92: cost per retained order 4.72 USD, outcomes 225, spend 1061.7 USD.\"},{\"detail\":\"ad_92: return rate 6.25% (30/480).\",\"source_id\":\"secondary-report_2251\"},{\"source_id\":\"outcome-report_4672\",\"detail\":\"ad_93: cost per retained order 6.43 USD, outcomes 165, spend 1061.7 USD.\"},{\"source_id\":\"secondary-report_2252\",\"detail\":\"ad_93: return rate 7.35% (55/748).\"},{\"detail\":\"New Balance outbound click rate of 3.0% (705/23,360).\",\"source_id\":\"delivery_2225\"},{\"source_id\":\"ad_95\",\"detail\":\"Peer ad copy: 'Up to 40% off select styles'.\"}]",
+  "rationale": "Fund ad_92 in scope_1271 for the full budget as it achieved the lowest cost per retained order ($4.72) while meeting the return rate limit. New Balance's delivery_2225 (3.0% outbound click rate) can serve as an engagement target for future tests. We recommend testing a promotional discount inspired by the New Balance creative."
+ },
+ "loop_log": []
+}

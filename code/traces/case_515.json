@@ -1,0 +1,421 @@
+{
+ "case_id": "case_515",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "case_515"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "campaign_briefs/amul.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_515",
+    "scope_1437",
+    "scope_1438"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_597",
+    "ad-limit_598",
+    "ad-limit_599",
+    "ad-limit_600",
+    "ad_71",
+    "ad_72",
+    "scope_1437",
+    "scope_1438"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_71",
+    "ad_72",
+    "delivery_2445",
+    "delivery_2446",
+    "outcome-report_5125",
+    "outcome-report_5126",
+    "outcome-report_5127",
+    "outcome-report_5128",
+    "scope_1437",
+    "scope_1438",
+    "secondary-report_2456",
+    "secondary-report_2457"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5126"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2456"
+      ],
+      "label": "ad_72_scope_1437",
+      "delivery_ids": [
+       "delivery_2445"
+      ]
+     },
+     {
+      "label": "ad_71_scope_1438",
+      "secondary_report_ids": [
+       "secondary-report_2457"
+      ],
+      "delivery_ids": [
+       "delivery_2446"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5128"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "case_515"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "campaign_briefs/amul.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_515",
+    "scope_1437",
+    "scope_1438"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_597",
+    "ad-limit_598",
+    "ad-limit_599",
+    "ad-limit_600",
+    "ad_71",
+    "ad_72",
+    "scope_1437",
+    "scope_1438"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_71",
+    "ad_72",
+    "delivery_2445",
+    "delivery_2446",
+    "outcome-report_5125",
+    "outcome-report_5126",
+    "outcome-report_5127",
+    "outcome-report_5128",
+    "scope_1437",
+    "scope_1438",
+    "secondary-report_2456",
+    "secondary-report_2457"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5126"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2456"
+      ],
+      "label": "ad_72_scope_1437",
+      "delivery_ids": [
+       "delivery_2445"
+      ]
+     },
+     {
+      "label": "ad_71_scope_1438",
+      "secondary_report_ids": [
+       "secondary-report_2457"
+      ],
+      "delivery_ids": [
+       "delivery_2446"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5128"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 12653,
+   "output": 6633,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 492.5,
+ "plan": {
+  "evidence_refs": [
+   {
+    "detail": "Budget $150, objective cost_per_outcome, secondary limit 10% invalid_campaign_code_rate.",
+    "source_id": "case_515"
+   },
+   {
+    "source_id": "scope_1437",
+    "detail": "Parbhani scope eligible."
+   },
+   {
+    "detail": "Nashik scope eligible with $150 cap.",
+    "source_id": "scope_1438"
+   },
+   {
+    "source_id": "outcome-report_5126",
+    "detail": "Ad 72 in Parbhani: 104 verified purchases, $5.11 CPA."
+   },
+   {
+    "source_id": "secondary-report_2456",
+    "detail": "Ad 72 in Parbhani: 8% invalid code rate (24/300)."
+   },
+   {
+    "detail": "Ad 71 in Nashik: 80 verified purchases, $6.65 CPA.",
+    "source_id": "outcome-report_5128"
+   },
+   {
+    "source_id": "secondary-report_2457",
+    "detail": "Ad 71 in Nashik: 9.09% invalid code rate (12/132)."
+   },
+   {
+    "source_id": "ad-limit_598",
+    "detail": "Ad 72 in scope_1437 capped at $85.0."
+   },
+   {
+    "detail": "Ad 71 in scope_1438 capped at $65.0.",
+    "source_id": "ad-limit_599"
+   },
+   {
+    "source_id": "case_515",
+    "detail": "Shared cap for ad_71 and ad_72 is $150 as of 2026-05-18."
+   }
+  ],
+  "creative_recommendations": [],
+  "decision_metrics": [
+   {
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 5.11,
+     "status": "confirmed"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "value": 8,
+     "unit": "percent",
+     "operator": "<=",
+     "name": "invalid_campaign_code_rate",
+     "limit": 10,
+     "meets_limit": true
+    },
+    "ad_variant_id": "ad_72",
+    "qualifying_outcomes": 104,
+    "scope": {
+     "scope_id": "scope_1437"
+    },
+    "spend_usd": 531.88
+   },
+   {
+    "secondary": {
+     "operator": "<=",
+     "unit": "percent",
+     "limit": 10,
+     "value": 9.09,
+     "status": "confirmed",
+     "name": "invalid_campaign_code_rate",
+     "meets_limit": true
+    },
+    "primary": {
+     "value": 6.65,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_1438"
+    },
+    "qualifying_outcomes": 80,
+    "ad_variant_id": "ad_71",
+    "spend_usd": 531.88
+   }
+  ],
+  "comparisons": [
+   {
+    "arms": [
+     "ad_71 (parlour name first)",
+     "ad_74 (parlour name later)"
+    ],
+    "varied": [
+     "placement of parlour name in ad copy"
+    ],
+    "status": "proposed",
+    "decision_rule": "Switch to the variant that significantly reduces the invalid_campaign_code_rate while maintaining a cost per outcome under $7.00.",
+    "held_fixed": [
+     "Nashik audience",
+     "Google Display",
+     "iOS/Android mobile",
+     "offer"
+    ]
+   }
+  ],
+  "rationale": "Ads 72 and 71 both passed the secondary limit for invalid campaign codes. Ad 72 has the lower cost per outcome. Allocations are limited by the shared cap of $150 and individual ad limits of $85 and $65.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_72",
+    "scope_id": "scope_1437",
+    "allocation_usd": 85.0
+   },
+   {
+    "ad_variant_id": "ad_71",
+    "scope_id": "scope_1438",
+    "allocation_usd": 65.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_515",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1437\"},\"allocation_usd\":85},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1438\"},\"allocation_usd\":65}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":5.11,\"status\":\"confirmed\"},\"secondary\":{\"status\":\"confirmed\",\"value\":8,\"unit\":\"percent\",\"operator\":\"<=\",\"name\":\"invalid_campaign_code_rate\",\"limit\":10,\"meets_limit\":true},\"ad_variant_id\":\"ad_72\",\"qualifying_outcomes\":104,\"scope\":{\"scope_id\":\"scope_1437\"},\"spend_usd\":531.88},{\"secondary\":{\"operator\":\"<=\",\"unit\":\"percent\",\"limit\":10,\"value\":9.09,\"status\":\"confirmed\",\"name\":\"invalid_campaign_code_rate\",\"meets_limit\":true},\"primary\":{\"value\":6.65,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_1438\"},\"qualifying_outcomes\":80,\"ad_variant_id\":\"ad_71\",\"spend_usd\":531.88}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"arms\":[\"ad_71 (parlour name first)\",\"ad_74 (parlour name later)\"],\"varied\":[\"placement of parlour name in ad copy\"],\"status\":\"proposed\",\"decision_rule\":\"Switch to the variant that significantly reduces the invalid_campaign_code_rate while maintaining a cost per outcome under $7.00.\",\"held_fixed\":[\"Nashik audience\",\"Google Display\",\"iOS/Android mobile\",\"offer\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Budget $150, objective cost_per_outcome, secondary limit 10% invalid_campaign_code_rate.\",\"source_id\":\"case_515\"},{\"source_id\":\"scope_1437\",\"detail\":\"Parbhani scope eligible.\"},{\"detail\":\"Nashik scope eligible with $150 cap.\",\"source_id\":\"scope_1438\"},{\"source_id\":\"outcome-report_5126\",\"detail\":\"Ad 72 in Parbhani: 104 verified purchases, $5.11 CPA.\"},{\"source_id\":\"secondary-report_2456\",\"detail\":\"Ad 72 in Parbhani: 8% invalid code rate (24/300).\"},{\"detail\":\"Ad 71 in Nashik: 80 verified purchases, $6.65 CPA.\",\"source_id\":\"outcome-report_5128\"},{\"source_id\":\"secondary-report_2457\",\"detail\":\"Ad 71 in Nashik: 9.09% invalid code rate (12/132).\"},{\"source_id\":\"ad-limit_598\",\"detail\":\"Ad 72 in scope_1437 capped at $85.0.\"},{\"detail\":\"Ad 71 in scope_1438 capped at $65.0.\",\"source_id\":\"ad-limit_599\"},{\"source_id\":\"case_515\",\"detail\":\"Shared cap for ad_71 and ad_72 is $150 as of 2026-05-18.\"}]",
+  "rationale": "Ads 72 and 71 both passed the secondary limit for invalid campaign codes. Ad 72 has the lower cost per outcome. Allocations are limited by the shared cap of $150 and individual ad limits of $85 and $65."
+ },
+ "loop_log": []
+}

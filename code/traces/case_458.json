@@ -1,0 +1,450 @@
+{
+ "case_id": "case_458",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "case_458"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "campaign_briefs/barnes-and-noble.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_458",
+    "scope_169",
+    "scope_170"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "campaign_11"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "delivery_587",
+    "delivery_588",
+    "delivery_589",
+    "outcome-report_1229",
+    "outcome-report_1230",
+    "outcome-report_1231",
+    "outcome-report_1232",
+    "outcome-report_1233",
+    "outcome-report_1234",
+    "scope_169",
+    "scope_170",
+    "secondary-report_678",
+    "secondary-report_679",
+    "secondary-report_680"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_458",
+    "arm_01",
+    "arm_02",
+    "delivery_587",
+    "delivery_588"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_587"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1230"
+      ],
+      "label": "Arm A (Control)",
+      "secondary_report_ids": [
+       "secondary-report_678"
+      ],
+      "value_per_outcome_usd": 26
+     },
+     {
+      "label": "Arm B (Treatment)",
+      "delivery_ids": [
+       "delivery_588"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1232"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_679"
+      ],
+      "value_per_outcome_usd": 26
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "case_458"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "campaign_briefs/barnes-and-noble.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_458",
+    "scope_169",
+    "scope_170"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "campaign_11"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "delivery_587",
+    "delivery_588",
+    "delivery_589",
+    "outcome-report_1229",
+    "outcome-report_1230",
+    "outcome-report_1231",
+    "outcome-report_1232",
+    "outcome-report_1233",
+    "outcome-report_1234",
+    "scope_169",
+    "scope_170",
+    "secondary-report_678",
+    "secondary-report_679",
+    "secondary-report_680"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_458",
+    "arm_01",
+    "arm_02",
+    "delivery_587",
+    "delivery_588"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_587"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1230"
+      ],
+      "label": "Arm A (Control)",
+      "secondary_report_ids": [
+       "secondary-report_678"
+      ],
+      "value_per_outcome_usd": 26
+     },
+     {
+      "label": "Arm B (Treatment)",
+      "delivery_ids": [
+       "delivery_588"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1232"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_679"
+      ],
+      "value_per_outcome_usd": 26
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 4858,
+   "output": 9155,
+   "cache_read": 8140,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 16843,
+   "output": 2640,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 3310.2,
+ "plan": {
+  "comparisons": [
+   {
+    "status": "analyzed",
+    "varied": [
+     "opening line of ad copy"
+    ],
+    "finding": "The treatment (Arm B / ad_159) with the new opening line achieved a higher net value of $3,457.72 ($4.52 cost per outcome) compared to the control (Arm A / ad_50) at $1,819.72 ($7.43 cost per outcome). Both arms passed the secondary limit with late gift delivery rates of 7.08% and 7.14% respectively, which are below the 8% threshold.",
+    "held_fixed": [
+     "audience eligibility",
+     "platform",
+     "placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label",
+     "total arm spend"
+    ],
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "comparison_id": "ab-test_458"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_169"
+    },
+    "spend_usd": 728.28,
+    "secondary": {
+     "operator": "<=",
+     "meets_limit": true,
+     "name": "late_gift_delivery_rate",
+     "value": 7.08,
+     "unit": "percent",
+     "status": "confirmed",
+     "limit": 8
+    },
+    "ad_variant_id": "ad_159",
+    "qualifying_outcomes": 161,
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "net_value",
+     "value": 3457.72
+    }
+   },
+   {
+    "primary": {
+     "unit": "USD",
+     "name": "net_value",
+     "status": "confirmed",
+     "value": 1819.72
+    },
+    "qualifying_outcomes": 98,
+    "secondary": {
+     "meets_limit": true,
+     "status": "confirmed",
+     "name": "late_gift_delivery_rate",
+     "limit": 8,
+     "operator": "<=",
+     "unit": "percent",
+     "value": 7.14
+    },
+    "scope": {
+     "scope_id": "scope_169"
+    },
+    "spend_usd": 728.28,
+    "ad_variant_id": "ad_50"
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "reference": null,
+    "proposed_change": "Include the opening line 'Check when the Cozy Cottage playset can arrive before ordering.' to improve net value.",
+    "element": "ad copy opening"
+   }
+  ],
+  "rationale": "The A/B test results are confirmed, showing that the proposed creative edit (ad_159) significantly increases net value while meeting the secondary late delivery limit. I am funding the winning ad in the eligible Northeast scope, capped by the scope limit and available budget.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_159",
+    "scope_id": "scope_169",
+    "allocation_usd": 125.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Request for net value optimization with an 8% late delivery limit.",
+    "source_id": "case_458"
+   },
+   {
+    "source_id": "scope_169",
+    "detail": "Eligible scope in Northeast with a $125.0 cap."
+   },
+   {
+    "detail": "Arm B (ad_159) delivered 161 retained eligible playset orders.",
+    "source_id": "outcome-report_1232"
+   },
+   {
+    "detail": "Arm B (ad_159) late gift delivery rate was 7.08%.",
+    "source_id": "secondary-report_679"
+   },
+   {
+    "detail": "Arm A (ad_50) delivered 98 retained eligible playset orders.",
+    "source_id": "outcome-report_1230"
+   },
+   {
+    "source_id": "secondary-report_678",
+    "detail": "Arm A (ad_50) late gift delivery rate was 7.14%."
+   },
+   {
+    "source_id": "ab-test_458",
+    "detail": "Confirmed A/B test comparing ad copy opening lines."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_458",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_159\",\"scope\":{\"scope_id\":\"scope_169\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_169\"},\"spend_usd\":728.28,\"secondary\":{\"operator\":\"<=\",\"meets_limit\":true,\"name\":\"late_gift_delivery_rate\",\"value\":7.08,\"unit\":\"percent\",\"status\":\"confirmed\",\"limit\":8},\"ad_variant_id\":\"ad_159\",\"qualifying_outcomes\":161,\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"net_value\",\"value\":3457.72}},{\"primary\":{\"unit\":\"USD\",\"name\":\"net_value\",\"status\":\"confirmed\",\"value\":1819.72},\"qualifying_outcomes\":98,\"secondary\":{\"meets_limit\":true,\"status\":\"confirmed\",\"name\":\"late_gift_delivery_rate\",\"limit\":8,\"operator\":\"<=\",\"unit\":\"percent\",\"value\":7.14},\"scope\":{\"scope_id\":\"scope_169\"},\"spend_usd\":728.28,\"ad_variant_id\":\"ad_50\"}]",
+  "creative_recommendations_json": "[{\"reference\":null,\"proposed_change\":\"Include the opening line 'Check when the Cozy Cottage playset can arrive before ordering.' to improve net value.\",\"element\":\"ad copy opening\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"varied\":[\"opening line of ad copy\"],\"finding\":\"The treatment (Arm B / ad_159) with the new opening line achieved a higher net value of $3,457.72 ($4.52 cost per outcome) compared to the control (Arm A / ad_50) at $1,819.72 ($7.43 cost per outcome). Both arms passed the secondary limit with late gift delivery rates of 7.08% and 7.14% respectively, which are below the 8% threshold.\",\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"arms\":[\"arm_01\",\"arm_02\"],\"comparison_id\":\"ab-test_458\"}]",
+  "evidence_refs_json": "[{\"detail\":\"Request for net value optimization with an 8% late delivery limit.\",\"source_id\":\"case_458\"},{\"source_id\":\"scope_169\",\"detail\":\"Eligible scope in Northeast with a $125.0 cap.\"},{\"detail\":\"Arm B (ad_159) delivered 161 retained eligible playset orders.\",\"source_id\":\"outcome-report_1232\"},{\"detail\":\"Arm B (ad_159) late gift delivery rate was 7.08%.\",\"source_id\":\"secondary-report_679\"},{\"detail\":\"Arm A (ad_50) delivered 98 retained eligible playset orders.\",\"source_id\":\"outcome-report_1230\"},{\"source_id\":\"secondary-report_678\",\"detail\":\"Arm A (ad_50) late gift delivery rate was 7.14%.\"},{\"source_id\":\"ab-test_458\",\"detail\":\"Confirmed A/B test comparing ad copy opening lines.\"}]",
+  "rationale": "The A/B test results are confirmed, showing that the proposed creative edit (ad_159) significantly increases net value while meeting the secondary late delivery limit. I am funding the winning ad in the eligible Northeast scope, capped by the scope limit and available budget."
+ },
+ "loop_log": [
+  {
+   "turn": 2,
+   "stop": "no_tool_call"
+  }
+ ]
+}

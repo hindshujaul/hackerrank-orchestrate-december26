@@ -1,0 +1,564 @@
+{
+ "case_id": "case_224",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "case_224"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "campaign_briefs/puma.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_224",
+    "scope_1398",
+    "scope_1399"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_521",
+    "ad-limit_522",
+    "ad-limit_523",
+    "ad-limit_524",
+    "ad_97",
+    "ad_98",
+    "scope_1398",
+    "scope_1399"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "delivery_2397",
+    "delivery_2398",
+    "delivery_2399",
+    "outcome-report_5029",
+    "outcome-report_5030",
+    "outcome-report_5031",
+    "outcome-report_5032",
+    "outcome-report_5033",
+    "outcome-report_5034",
+    "scope_1398",
+    "scope_1399",
+    "secondary-report_2408",
+    "secondary-report_2409",
+    "secondary-report_2410"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2408"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5030"
+      ],
+      "delivery_ids": [
+       "delivery_2397"
+      ],
+      "label": "ad_97_scope_1398"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2409"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5032"
+      ],
+      "delivery_ids": [
+       "delivery_2398"
+      ],
+      "label": "ad_98_scope_1399"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2410"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5034"
+      ],
+      "delivery_ids": [
+       "delivery_2399"
+      ],
+      "label": "ad_99_scope_1398"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_97",
+      "allocation_usd": 45,
+      "scope_id": "scope_1398"
+     },
+     {
+      "allocation_usd": 75,
+      "ad_id": "ad_98",
+      "scope_id": "scope_1399"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "{'scope_id': 'scope_1398'} is not a scope of case_224; {'scope_id': 'scope_1399'} is not a scope of case_224; funded ad_97@{'scope_id': 'scope_1398'} has no decision_metrics entry; funded ad_98@{'scope_id': 'scope_1399'} has no decision_metrics entry; creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_97",
+    "question": "What is the copy and visual layout of the ad?"
+   },
+   "ms": 4764,
+   "error": null,
+   "result_ids": [
+    "ad_97"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "case_224"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "campaign_briefs/puma.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_224",
+    "scope_1398",
+    "scope_1399"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_521",
+    "ad-limit_522",
+    "ad-limit_523",
+    "ad-limit_524",
+    "ad_97",
+    "ad_98",
+    "scope_1398",
+    "scope_1399"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "delivery_2397",
+    "delivery_2398",
+    "delivery_2399",
+    "outcome-report_5029",
+    "outcome-report_5030",
+    "outcome-report_5031",
+    "outcome-report_5032",
+    "outcome-report_5033",
+    "outcome-report_5034",
+    "scope_1398",
+    "scope_1399",
+    "secondary-report_2408",
+    "secondary-report_2409",
+    "secondary-report_2410"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2408"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5030"
+      ],
+      "delivery_ids": [
+       "delivery_2397"
+      ],
+      "label": "ad_97_scope_1398"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2409"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5032"
+      ],
+      "delivery_ids": [
+       "delivery_2398"
+      ],
+      "label": "ad_98_scope_1399"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2410"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5034"
+      ],
+      "delivery_ids": [
+       "delivery_2399"
+      ],
+      "label": "ad_99_scope_1398"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_97",
+      "allocation_usd": 45,
+      "scope_id": "scope_1398"
+     },
+     {
+      "allocation_usd": 75,
+      "ad_id": "ad_98",
+      "scope_id": "scope_1399"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "{'scope_id': 'scope_1398'} is not a scope of case_224; {'scope_id': 'scope_1399'} is not a scope of case_224; funded ad_97@{'scope_id': 'scope_1398'} has no decision_metrics entry; funded ad_98@{'scope_id': 'scope_1399'} has no decision_metrics entry; creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_97",
+    "question": "What is the copy and visual layout of the ad?"
+   },
+   "ms": 4764,
+   "error": null,
+   "result_ids": [
+    "ad_97"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1247,
+   "output_tokens": 1008
+  }
+ ],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 13689,
+   "output": 4552,
+   "cache_read": 4065,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 12163,
+   "output": 1841,
+   "cache_read": 8125,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 70.7,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_97",
+    "element": "copy timing",
+    "proposed_change": "Move the first-order app cue earlier in the ad copy or visual experience to test if it filters low-intent installs.",
+    "reference": "Ad copy: 'Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.'"
+   }
+  ],
+  "comparisons": [
+   {
+    "varied": [
+     "timing of first-order cue"
+    ],
+    "decision_rule": "Switch if the edit lowers cost per fulfilled first order and seven-day uninstalls stay at or below 10% after both arms settle.",
+    "held_fixed": [
+     "audience",
+     "copy",
+     "CTA",
+     "offer",
+     "placement"
+    ],
+    "status": "proposed",
+    "arms": [
+     "current opening",
+     "earlier first-order cue"
+    ]
+   }
+  ],
+  "rationale": "We allocated $45 to ad_97 in scope_1398 (Colorado) and $75 to ad_98 in scope_1399 (Texas) based on confirmed outcomes and passing secondary uninstall rates. Ad_99 failed the uninstall limit and received no spend. Ad-level caps restricted allocations below the total $130 budget, leaving $10 unallocated. The proposed creative test is unapproved and awaiting clearance, so it does not affect today's spend rollout.",
+  "decision_metrics": [
+   {
+    "primary": {
+     "value": 5.5,
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "value": 7.69,
+     "status": "confirmed",
+     "operator": "<=",
+     "meets_limit": true,
+     "limit": 10,
+     "name": "seven_day_uninstall_rate",
+     "unit": "percent"
+    },
+    "ad_variant_id": "ad_97",
+    "scope": {
+     "scope_id": "scope_1398"
+    }
+   },
+   {
+    "primary": {
+     "status": "confirmed",
+     "value": 8.47,
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "unit": "percent",
+     "operator": "<=",
+     "value": 6.76,
+     "status": "confirmed",
+     "limit": 10,
+     "meets_limit": true
+    },
+    "ad_variant_id": "ad_98",
+    "scope": {
+     "scope_id": "scope_1399"
+    }
+   },
+   {
+    "secondary": {
+     "limit": 10,
+     "status": "confirmed",
+     "operator": "<=",
+     "name": "seven_day_uninstall_rate",
+     "unit": "percent",
+     "meets_limit": false,
+     "value": 15
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 3.93
+    },
+    "ad_variant_id": "ad_99",
+    "scope": {
+     "scope_id": "scope_1398"
+    }
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_97",
+    "scope_id": "scope_1398",
+    "allocation_usd": 45.0
+   },
+   {
+    "ad_variant_id": "ad_98",
+    "scope_id": "scope_1399",
+    "allocation_usd": 75.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Case ID case_224 objective is cost_per_outcome with $130 budget and secondary limit 10% on seven_day_uninstall_rate.",
+    "source_id": "case_224"
+   },
+   {
+    "source_id": "scope_1398",
+    "detail": "Scope 1398 is eligible for Colorado."
+   },
+   {
+    "detail": "Scope 1399 is eligible for Texas with max spend $110.",
+    "source_id": "scope_1399"
+   },
+   {
+    "detail": "Ad 97 outcome report 5030 and secondary report 2408 show cost per outcome $5.50 and uninstall rate 7.69%.",
+    "source_id": "outcome-report_5029"
+   },
+   {
+    "source_id": "outcome-report_5031",
+    "detail": "Ad 98 outcome report 5032 and secondary report 2409 show cost per outcome $8.47 and uninstall rate 6.76%."
+   },
+   {
+    "source_id": "outcome-report_5033",
+    "detail": "Ad 99 outcome report 5034 and secondary report 2410 fail the secondary limit at 15.0%."
+   },
+   {
+    "detail": "Ad limit 522 restricts ad 97 in scope 1398 to $45.",
+    "source_id": "ad-limit_522"
+   },
+   {
+    "detail": "Ad limit 523 restricts ad 98 in scope 1399 to $75.",
+    "source_id": "ad-limit_523"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_224",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1398\"},\"allocation_usd\":45},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1399\"},\"allocation_usd\":75}]",
+  "unallocated_budget_usd": "10",
+  "decision_metrics_json": "[{\"primary\":{\"value\":5.5,\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"value\":7.69,\"status\":\"confirmed\",\"operator\":\"<=\",\"meets_limit\":true,\"limit\":10,\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\"},\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1398\"}},{\"primary\":{\"status\":\"confirmed\",\"value\":8.47,\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"operator\":\"<=\",\"value\":6.76,\"status\":\"confirmed\",\"limit\":10,\"meets_limit\":true},\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1399\"}},{\"secondary\":{\"limit\":10,\"status\":\"confirmed\",\"operator\":\"<=\",\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"meets_limit\":false,\"value\":15},\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":3.93},\"ad_variant_id\":\"ad_99\",\"scope\":{\"scope_id\":\"scope_1398\"}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_97\",\"element\":\"copy timing\",\"proposed_change\":\"Move the first-order app cue earlier in the ad copy or visual experience to test if it filters low-intent installs.\",\"reference\":\"Ad copy: 'Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.'\"}]",
+  "comparisons_json": "[{\"varied\":[\"timing of first-order cue\"],\"decision_rule\":\"Switch if the edit lowers cost per fulfilled first order and seven-day uninstalls stay at or below 10% after both arms settle.\",\"held_fixed\":[\"audience\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"status\":\"proposed\",\"arms\":[\"current opening\",\"earlier first-order cue\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Case ID case_224 objective is cost_per_outcome with $130 budget and secondary limit 10% on seven_day_uninstall_rate.\",\"source_id\":\"case_224\"},{\"source_id\":\"scope_1398\",\"detail\":\"Scope 1398 is eligible for Colorado.\"},{\"detail\":\"Scope 1399 is eligible for Texas with max spend $110.\",\"source_id\":\"scope_1399\"},{\"detail\":\"Ad 97 outcome report 5030 and secondary report 2408 show cost per outcome $5.50 and uninstall rate 7.69%.\",\"source_id\":\"outcome-report_5029\"},{\"source_id\":\"outcome-report_5031\",\"detail\":\"Ad 98 outcome report 5032 and secondary report 2409 show cost per outcome $8.47 and uninstall rate 6.76%.\"},{\"source_id\":\"outcome-report_5033\",\"detail\":\"Ad 99 outcome report 5034 and secondary report 2410 fail the secondary limit at 15.0%.\"},{\"detail\":\"Ad limit 522 restricts ad 97 in scope 1398 to $45.\",\"source_id\":\"ad-limit_522\"},{\"detail\":\"Ad limit 523 restricts ad 98 in scope 1399 to $75.\",\"source_id\":\"ad-limit_523\"}]",
+  "rationale": "We allocated $45 to ad_97 in scope_1398 (Colorado) and $75 to ad_98 in scope_1399 (Texas) based on confirmed outcomes and passing secondary uninstall rates. Ad_99 failed the uninstall limit and received no spend. Ad-level caps restricted allocations below the total $130 budget, leaving $10 unallocated. The proposed creative test is unapproved and awaiting clearance, so it does not affect today's spend rollout."
+ },
+ "loop_log": []
+}

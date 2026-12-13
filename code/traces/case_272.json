@@ -1,0 +1,380 @@
+{
+ "case_id": "case_272",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "case_272"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "campaign_briefs/target.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_272",
+    "scope_463",
+    "scope_464"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_09",
+    "ad_11",
+    "delivery_1019",
+    "delivery_1020",
+    "delivery_1021",
+    "outcome-report_2101",
+    "outcome-report_2102",
+    "outcome-report_2103",
+    "outcome-report_2104",
+    "outcome-report_2105",
+    "outcome-report_2106",
+    "outcome-report_2107",
+    "scope_463",
+    "scope_464",
+    "secondary-report_1088",
+    "secondary-report_1089",
+    "secondary-report_1090"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_09_scope_463",
+      "outcome_report_ids": [
+       "outcome-report_2105"
+      ],
+      "delivery_ids": [
+       "delivery_1019"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1088"
+      ]
+     },
+     {
+      "label": "ad_11_scope_463",
+      "delivery_ids": [
+       "delivery_1020"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2104"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1089"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "case_272"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "campaign_briefs/target.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_272",
+    "scope_463",
+    "scope_464"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_09",
+    "ad_11",
+    "delivery_1019",
+    "delivery_1020",
+    "delivery_1021",
+    "outcome-report_2101",
+    "outcome-report_2102",
+    "outcome-report_2103",
+    "outcome-report_2104",
+    "outcome-report_2105",
+    "outcome-report_2106",
+    "outcome-report_2107",
+    "scope_463",
+    "scope_464",
+    "secondary-report_1088",
+    "secondary-report_1089",
+    "secondary-report_1090"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_09_scope_463",
+      "outcome_report_ids": [
+       "outcome-report_2105"
+      ],
+      "delivery_ids": [
+       "delivery_1019"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1088"
+      ]
+     },
+     {
+      "label": "ad_11_scope_463",
+      "delivery_ids": [
+       "delivery_1020"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2104"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1089"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 12662,
+   "output": 3804,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 369.4,
+ "plan": {
+  "evidence_refs": [
+   {
+    "source_id": "case_272",
+    "detail": "Budget $125, objective max_confirmed_outcomes, secondary limit 6%."
+   },
+   {
+    "source_id": "scope_463",
+    "detail": "Eligible scope with $125 cap."
+   },
+   {
+    "source_id": "outcome-report_2104",
+    "detail": "Net fulfilled units: 195."
+   },
+   {
+    "source_id": "secondary-report_1089",
+    "detail": "Late gift fulfillment rate: 4.17%."
+   },
+   {
+    "detail": "Net fulfilled units: 143.",
+    "source_id": "outcome-report_2105"
+   },
+   {
+    "source_id": "secondary-report_1088",
+    "detail": "Late gift fulfillment rate: 3.85%."
+   },
+   {
+    "source_id": "outcome-report_2105",
+    "detail": "Gross orders (624) differ from net fulfilled (143) because the final result deducts returns, excluded SKUs, and missed pickup promises."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 195,
+    "scope": {
+     "scope_id": "scope_463"
+    },
+    "secondary": {
+     "limit": 6,
+     "status": "confirmed",
+     "value": 4.17,
+     "unit": "percent",
+     "name": "late_gift_fulfillment_rate",
+     "meets_limit": true,
+     "operator": "<="
+    },
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "status": "confirmed",
+     "unit": "count",
+     "value": 195
+    },
+    "ad_variant_id": "ad_11",
+    "spend_usd": 1718.73
+   },
+   {
+    "ad_variant_id": "ad_09",
+    "qualifying_outcomes": 143,
+    "spend_usd": 1718.73,
+    "secondary": {
+     "meets_limit": true,
+     "status": "confirmed",
+     "operator": "<=",
+     "name": "late_gift_fulfillment_rate",
+     "value": 3.85,
+     "unit": "percent",
+     "limit": 6
+    },
+    "primary": {
+     "unit": "count",
+     "name": "max_confirmed_outcomes",
+     "status": "confirmed",
+     "value": 143
+    },
+    "scope": {
+     "scope_id": "scope_463"
+    }
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_11",
+    "scope_id": "scope_463",
+    "allocation_usd": 125.0
+   }
+  ],
+  "creative_recommendations": [],
+  "rationale": "Ad 11 is funded as it delivered more confirmed outcomes (195) than Ad 09 (143) while passing the secondary limit. The difference between gross orders and final results is due to the removal of canceled, returned, or missed-promise units during the signed review.",
+  "comparisons": []
+ },
+ "row": {
+  "case_id": "case_272",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_463\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":195,\"scope\":{\"scope_id\":\"scope_463\"},\"secondary\":{\"limit\":6,\"status\":\"confirmed\",\"value\":4.17,\"unit\":\"percent\",\"name\":\"late_gift_fulfillment_rate\",\"meets_limit\":true,\"operator\":\"<=\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"status\":\"confirmed\",\"unit\":\"count\",\"value\":195},\"ad_variant_id\":\"ad_11\",\"spend_usd\":1718.73},{\"ad_variant_id\":\"ad_09\",\"qualifying_outcomes\":143,\"spend_usd\":1718.73,\"secondary\":{\"meets_limit\":true,\"status\":\"confirmed\",\"operator\":\"<=\",\"name\":\"late_gift_fulfillment_rate\",\"value\":3.85,\"unit\":\"percent\",\"limit\":6},\"primary\":{\"unit\":\"count\",\"name\":\"max_confirmed_outcomes\",\"status\":\"confirmed\",\"value\":143},\"scope\":{\"scope_id\":\"scope_463\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_272\",\"detail\":\"Budget $125, objective max_confirmed_outcomes, secondary limit 6%.\"},{\"source_id\":\"scope_463\",\"detail\":\"Eligible scope with $125 cap.\"},{\"source_id\":\"outcome-report_2104\",\"detail\":\"Net fulfilled units: 195.\"},{\"source_id\":\"secondary-report_1089\",\"detail\":\"Late gift fulfillment rate: 4.17%.\"},{\"detail\":\"Net fulfilled units: 143.\",\"source_id\":\"outcome-report_2105\"},{\"source_id\":\"secondary-report_1088\",\"detail\":\"Late gift fulfillment rate: 3.85%.\"},{\"source_id\":\"outcome-report_2105\",\"detail\":\"Gross orders (624) differ from net fulfilled (143) because the final result deducts returns, excluded SKUs, and missed pickup promises.\"}]",
+  "rationale": "Ad 11 is funded as it delivered more confirmed outcomes (195) than Ad 09 (143) while passing the secondary limit. The difference between gross orders and final results is due to the removal of canceled, returned, or missed-promise units during the signed review."
+ },
+ "loop_log": []
+}

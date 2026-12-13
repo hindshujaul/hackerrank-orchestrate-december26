@@ -1,0 +1,585 @@
+{
+ "case_id": "case_228",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "case_228"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "campaign_briefs/lovable.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_228",
+    "scope_1174",
+    "scope_1175"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "campaign_24"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_809",
+    "ad-limit_811",
+    "ad-limit_813",
+    "ad-limit_814",
+    "ad_198",
+    "ad_199",
+    "scope_1174"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_116",
+    "ad_198",
+    "ad_199",
+    "delivery_2090",
+    "delivery_2091",
+    "delivery_2092",
+    "outcome-report_4390",
+    "outcome-report_4391",
+    "outcome-report_4392",
+    "outcome-report_4393",
+    "outcome-report_4394",
+    "outcome-report_4395",
+    "outcome-report_5232",
+    "outcome-report_5233",
+    "scope_1174",
+    "scope_1175",
+    "secondary-report_2140",
+    "secondary-report_2141",
+    "secondary-report_2142"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_228",
+    "arm_01",
+    "arm_02",
+    "delivery_2090",
+    "delivery_2091"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_199_scope_1174",
+      "secondary_report_ids": [
+       "secondary-report_2140"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5232"
+      ],
+      "delivery_ids": [
+       "delivery_2090"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2091"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5233"
+      ],
+      "label": "ad_198_scope_1174",
+      "secondary_report_ids": [
+       "secondary-report_2141"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2090"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2090",
+    "video-segment_552",
+    "video-segment_553",
+    "video-segment_554"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2091"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2091",
+    "video-segment_549",
+    "video-segment_550",
+    "video-segment_551"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_199",
+    "question": "Does the video show a populated weekly shift schedule? If so, at what timestamp?"
+   },
+   "ms": 79827,
+   "error": null,
+   "result_ids": [
+    "ad_199"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative; comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_228): cite one, or make it a 'proposed' test; comparisons[1].available_for_test_usd 145 should be the budget left after the allocations (0.00); comparisons[2].available_for_test_usd 145 should be the budget left after the allocations (0.00)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "case_228"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "campaign_briefs/lovable.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_228",
+    "scope_1174",
+    "scope_1175"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "campaign_24"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_809",
+    "ad-limit_811",
+    "ad-limit_813",
+    "ad-limit_814",
+    "ad_198",
+    "ad_199",
+    "scope_1174"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_116",
+    "ad_198",
+    "ad_199",
+    "delivery_2090",
+    "delivery_2091",
+    "delivery_2092",
+    "outcome-report_4390",
+    "outcome-report_4391",
+    "outcome-report_4392",
+    "outcome-report_4393",
+    "outcome-report_4394",
+    "outcome-report_4395",
+    "outcome-report_5232",
+    "outcome-report_5233",
+    "scope_1174",
+    "scope_1175",
+    "secondary-report_2140",
+    "secondary-report_2141",
+    "secondary-report_2142"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_228",
+    "arm_01",
+    "arm_02",
+    "delivery_2090",
+    "delivery_2091"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_199_scope_1174",
+      "secondary_report_ids": [
+       "secondary-report_2140"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5232"
+      ],
+      "delivery_ids": [
+       "delivery_2090"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2091"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5233"
+      ],
+      "label": "ad_198_scope_1174",
+      "secondary_report_ids": [
+       "secondary-report_2141"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2090"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2090",
+    "video-segment_552",
+    "video-segment_553",
+    "video-segment_554"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2091"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2091",
+    "video-segment_549",
+    "video-segment_550",
+    "video-segment_551"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_199",
+    "question": "Does the video show a populated weekly shift schedule? If so, at what timestamp?"
+   },
+   "ms": 79827,
+   "error": null,
+   "result_ids": [
+    "ad_199"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative; comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_228): cite one, or make it a 'proposed' test; comparisons[1].available_for_test_usd 145 should be the budget left after the allocations (0.00); comparisons[2].available_for_test_usd 145 should be the budget left after the allocations (0.00)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3370,
+   "output_tokens": 710
+  }
+ ],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 15758,
+   "output": 7387,
+   "cache_read": 2033,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 7153,
+   "output": 7724,
+   "cache_read": 2033,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 2213.1,
+ "plan": {
+  "rationale": "The readout of ab-test_228 shows that ad_199 was more cost-effective, but it is rejected because its playback window (0-5.2s) did not show the required shift schedule (at 00:06.88), violating ad-limit_813. ad_198 is funded as it is the most efficient candidate that complies with the signed handoff (playing 6.3-11.5s). All budget is allocated to ad_198 in scope_1174.",
+  "evidence_refs": [
+   {
+    "detail": "Budget of $145.0 and objective of cost_per_outcome.",
+    "source_id": "case_228"
+   },
+   {
+    "detail": "Northeast scope cap of $145.0.",
+    "source_id": "scope_1174"
+   },
+   {
+    "detail": "ad_198 reported 39 qualifying outcomes.",
+    "source_id": "outcome-report_5233"
+   },
+   {
+    "detail": "ad_198 failure rate of 7.35% met the 10% limit.",
+    "source_id": "secondary-report_2141"
+   },
+   {
+    "detail": "ad_199 reported 53 qualifying outcomes.",
+    "source_id": "outcome-report_5232"
+   },
+   {
+    "source_id": "secondary-report_2140",
+    "detail": "ad_199 failure rate of 6.45% met the 10% limit."
+   },
+   {
+    "source_id": "ad-limit_814",
+    "detail": "Handoff requires populated weekly shift schedule to be visible."
+   },
+   {
+    "detail": "ad_198 playback window (06.30-11.50) includes the schedule at 06.88.",
+    "source_id": "video-segment_549"
+   },
+   {
+    "source_id": "video-segment_552",
+    "detail": "ad_199 playback window (00.00-05.20) excludes the schedule at 06.88."
+   },
+   {
+    "source_id": "ab-test_228",
+    "detail": "Comparison of ad_198 and ad_199."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_198",
+    "scope_id": "scope_1174",
+    "allocation_usd": 145.0
+   }
+  ],
+  "comparisons": [
+   {
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "finding": "Arm 02 (ad_199) was more efficient at $15.13 per project vs $20.56 for Arm 01 (ad_198), but Arm 02 failed to show the required shift schedule in its playback window (0-5.2s). Arm 01 passed the secondary limit (7.35% vs 10%) and complied with the handoff by showing the schedule (played 6.3-11.5s).",
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer",
+     "destination",
+     "CTA"
+    ],
+    "varied": [
+     "playback window of the master video (footage that actually ran)"
+    ],
+    "status": "analyzed",
+    "comparison_id": "ab-test_228"
+   },
+   {
+    "estimated_cost_usd": 100,
+    "status": "proposed",
+    "fits_budget": false,
+    "comparison_id": null,
+    "varied": [
+     "content of the populated shift schedule"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer",
+     "destination",
+     "CTA",
+     "presence of schedule"
+    ],
+    "decision_rule": "Switch if the new schedule lowers cost per verified project and failure rate stays <= 10% after both arms settle.",
+    "arms": [
+     "current schedule",
+     "new industry schedule"
+    ]
+   }
+  ],
+  "decision_metrics": [
+   {
+    "spend_usd": 801.9,
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 20.56
+    },
+    "secondary": {
+     "limit": 10,
+     "operator": "<=",
+     "name": "post_publish_verification_failure_rate",
+     "status": "confirmed",
+     "unit": "percent",
+     "value": 7.35,
+     "meets_limit": true
+    },
+    "qualifying_outcomes": 39,
+    "scope": {
+     "scope_id": "scope_1174"
+    },
+    "ad_variant_id": "ad_198"
+   },
+   {
+    "spend_usd": 801.9,
+    "scope": {
+     "scope_id": "scope_1174"
+    },
+    "qualifying_outcomes": 53,
+    "ad_variant_id": "ad_199",
+    "secondary": {
+     "limit": 10,
+     "meets_limit": true,
+     "unit": "percent",
+     "status": "confirmed",
+     "value": 6.45,
+     "name": "post_publish_verification_failure_rate",
+     "operator": "<="
+    },
+    "primary": {
+     "value": 15.13,
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_198",
+    "proposed_change": "Keep the populated weekly shift schedule as it is required by the trafficking handoff and proved effective in the pilot.",
+    "element": "workflow-results slot",
+    "reference": "00:06.88"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_228",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_198\",\"scope\":{\"scope_id\":\"scope_1174\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"spend_usd\":801.9,\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":20.56},\"secondary\":{\"limit\":10,\"operator\":\"<=\",\"name\":\"post_publish_verification_failure_rate\",\"status\":\"confirmed\",\"unit\":\"percent\",\"value\":7.35,\"meets_limit\":true},\"qualifying_outcomes\":39,\"scope\":{\"scope_id\":\"scope_1174\"},\"ad_variant_id\":\"ad_198\"},{\"spend_usd\":801.9,\"scope\":{\"scope_id\":\"scope_1174\"},\"qualifying_outcomes\":53,\"ad_variant_id\":\"ad_199\",\"secondary\":{\"limit\":10,\"meets_limit\":true,\"unit\":\"percent\",\"status\":\"confirmed\",\"value\":6.45,\"name\":\"post_publish_verification_failure_rate\",\"operator\":\"<=\"},\"primary\":{\"value\":15.13,\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_198\",\"proposed_change\":\"Keep the populated weekly shift schedule as it is required by the trafficking handoff and proved effective in the pilot.\",\"element\":\"workflow-results slot\",\"reference\":\"00:06.88\"}]",
+  "comparisons_json": "[{\"arms\":[\"arm_01\",\"arm_02\"],\"finding\":\"Arm 02 (ad_199) was more efficient at $15.13 per project vs $20.56 for Arm 01 (ad_198), but Arm 02 failed to show the required shift schedule in its playback window (0-5.2s). Arm 01 passed the secondary limit (7.35% vs 10%) and complied with the handoff by showing the schedule (played 6.3-11.5s).\",\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\"],\"varied\":[\"playback window of the master video (footage that actually ran)\"],\"status\":\"analyzed\",\"comparison_id\":\"ab-test_228\"},{\"estimated_cost_usd\":100,\"status\":\"proposed\",\"fits_budget\":false,\"comparison_id\":null,\"varied\":[\"content of the populated shift schedule\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"presence of schedule\"],\"decision_rule\":\"Switch if the new schedule lowers cost per verified project and failure rate stays <= 10% after both arms settle.\",\"arms\":[\"current schedule\",\"new industry schedule\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Budget of $145.0 and objective of cost_per_outcome.\",\"source_id\":\"case_228\"},{\"detail\":\"Northeast scope cap of $145.0.\",\"source_id\":\"scope_1174\"},{\"detail\":\"ad_198 reported 39 qualifying outcomes.\",\"source_id\":\"outcome-report_5233\"},{\"detail\":\"ad_198 failure rate of 7.35% met the 10% limit.\",\"source_id\":\"secondary-report_2141\"},{\"detail\":\"ad_199 reported 53 qualifying outcomes.\",\"source_id\":\"outcome-report_5232\"},{\"source_id\":\"secondary-report_2140\",\"detail\":\"ad_199 failure rate of 6.45% met the 10% limit.\"},{\"source_id\":\"ad-limit_814\",\"detail\":\"Handoff requires populated weekly shift schedule to be visible.\"},{\"detail\":\"ad_198 playback window (06.30-11.50) includes the schedule at 06.88.\",\"source_id\":\"video-segment_549\"},{\"source_id\":\"video-segment_552\",\"detail\":\"ad_199 playback window (00.00-05.20) excludes the schedule at 06.88.\"},{\"source_id\":\"ab-test_228\",\"detail\":\"Comparison of ad_198 and ad_199.\"}]",
+  "rationale": "The readout of ab-test_228 shows that ad_199 was more cost-effective, but it is rejected because its playback window (0-5.2s) did not show the required shift schedule (at 00:06.88), violating ad-limit_813. ad_198 is funded as it is the most efficient candidate that complies with the signed handoff (playing 6.3-11.5s). All budget is allocated to ad_198 in scope_1174."
+ },
+ "loop_log": []
+}

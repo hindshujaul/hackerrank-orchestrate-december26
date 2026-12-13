@@ -1,0 +1,390 @@
+{
+ "case_id": "case_210",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_29",
+    "case_210"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_29",
+    "campaign_briefs/cursor.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_210",
+    "scope_427",
+    "scope_428"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_135",
+    "ad_136",
+    "ad_137",
+    "ad_138",
+    "ad_185",
+    "ad_186",
+    "ad_206",
+    "ad_207",
+    "campaign_29"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_90",
+    "ad_136",
+    "scope_427"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_135",
+    "ad_136",
+    "delivery_964",
+    "delivery_965",
+    "delivery_966",
+    "outcome-report_1972",
+    "outcome-report_1973",
+    "outcome-report_1974",
+    "outcome-report_1975",
+    "outcome-report_1977",
+    "outcome-report_1978",
+    "outcome-report_1979",
+    "scope_427",
+    "scope_428",
+    "secondary-report_1033",
+    "secondary-report_1034",
+    "secondary-report_1035"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_136 in scope_427",
+      "delivery_ids": [
+       "delivery_965"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1974"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1034"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_964"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1975"
+      ],
+      "label": "ad_135 in scope_427",
+      "secondary_report_ids": [
+       "secondary-report_1033"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_29",
+    "case_210"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_29",
+    "campaign_briefs/cursor.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_210",
+    "scope_427",
+    "scope_428"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_135",
+    "ad_136",
+    "ad_137",
+    "ad_138",
+    "ad_185",
+    "ad_186",
+    "ad_206",
+    "ad_207",
+    "campaign_29"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_90",
+    "ad_136",
+    "scope_427"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_135",
+    "ad_136",
+    "delivery_964",
+    "delivery_965",
+    "delivery_966",
+    "outcome-report_1972",
+    "outcome-report_1973",
+    "outcome-report_1974",
+    "outcome-report_1975",
+    "outcome-report_1977",
+    "outcome-report_1978",
+    "outcome-report_1979",
+    "scope_427",
+    "scope_428",
+    "secondary-report_1033",
+    "secondary-report_1034",
+    "secondary-report_1035"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_136 in scope_427",
+      "delivery_ids": [
+       "delivery_965"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1974"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1034"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_964"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1975"
+      ],
+      "label": "ad_135 in scope_427",
+      "secondary_report_ids": [
+       "secondary-report_1033"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 10988,
+   "output": 9316,
+   "cache_read": 2034,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 540.3,
+ "plan": {
+  "evidence_refs": [
+   {
+    "detail": "Request for commitment and test recommendation for ad_135.",
+    "source_id": "case_210"
+   },
+   {
+    "source_id": "scope_427",
+    "detail": "Eligible scope with no max_spend_usd cap."
+   },
+   {
+    "detail": "Ad limit of $62.0 for ad_136 in scope_427.",
+    "source_id": "ad-limit_90"
+   },
+   {
+    "source_id": "outcome-report_1974",
+    "detail": "Confirmed 55 reviews for ad_136 in scope_427."
+   },
+   {
+    "detail": "Confirmed 10.47% failure rate for ad_136 in scope_427.",
+    "source_id": "secondary-report_1034"
+   },
+   {
+    "source_id": "outcome-report_1975",
+    "detail": "Pending reviews for ad_135 in scope_427 (settles 2026-10-10)."
+   },
+   {
+    "source_id": "secondary-report_1033",
+    "detail": "Confirmed 10.16% failure rate for ad_135 in scope_427."
+   }
+  ],
+  "creative_recommendations": [],
+  "decision_metrics": [
+   {
+    "spend_usd": 698.05,
+    "qualifying_outcomes": 55,
+    "scope": {
+     "scope_id": "scope_427"
+    },
+    "ad_variant_id": "ad_136",
+    "secondary": {
+     "meets_limit": true,
+     "status": "confirmed",
+     "limit": 12,
+     "value": 10.47,
+     "name": "first_exercise_test_failure_rate",
+     "unit": "percent",
+     "operator": "<="
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 12.69,
+     "status": "confirmed",
+     "unit": "USD"
+    }
+   },
+   {
+    "primary": {
+     "status": "pending",
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": null
+    },
+    "ad_variant_id": "ad_135",
+    "scope": {
+     "scope_id": "scope_427"
+    },
+    "spend_usd": 587.85,
+    "qualifying_outcomes": 0,
+    "secondary": {
+     "meets_limit": true,
+     "operator": "<=",
+     "status": "confirmed",
+     "unit": "percent",
+     "value": 10.16,
+     "limit": 12,
+     "name": "first_exercise_test_failure_rate"
+    }
+   }
+  ],
+  "rationale": "We can commit $62.0 to ad_136 in scope_427, as it is the only ad with confirmed performance passing the secondary limit. A follow-up creative test for ad_135 is deferred until its current cohort's outcomes settle; if they settle at zero, a test should then be recommended.",
+  "comparisons": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_136",
+    "scope_id": "scope_427",
+    "allocation_usd": 62.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_210",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_427\"},\"allocation_usd\":62}]",
+  "unallocated_budget_usd": "63",
+  "decision_metrics_json": "[{\"spend_usd\":698.05,\"qualifying_outcomes\":55,\"scope\":{\"scope_id\":\"scope_427\"},\"ad_variant_id\":\"ad_136\",\"secondary\":{\"meets_limit\":true,\"status\":\"confirmed\",\"limit\":12,\"value\":10.47,\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"operator\":\"<=\"},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":12.69,\"status\":\"confirmed\",\"unit\":\"USD\"}},{\"primary\":{\"status\":\"pending\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":null},\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_427\"},\"spend_usd\":587.85,\"qualifying_outcomes\":0,\"secondary\":{\"meets_limit\":true,\"operator\":\"<=\",\"status\":\"confirmed\",\"unit\":\"percent\",\"value\":10.16,\"limit\":12,\"name\":\"first_exercise_test_failure_rate\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Request for commitment and test recommendation for ad_135.\",\"source_id\":\"case_210\"},{\"source_id\":\"scope_427\",\"detail\":\"Eligible scope with no max_spend_usd cap.\"},{\"detail\":\"Ad limit of $62.0 for ad_136 in scope_427.\",\"source_id\":\"ad-limit_90\"},{\"source_id\":\"outcome-report_1974\",\"detail\":\"Confirmed 55 reviews for ad_136 in scope_427.\"},{\"detail\":\"Confirmed 10.47% failure rate for ad_136 in scope_427.\",\"source_id\":\"secondary-report_1034\"},{\"source_id\":\"outcome-report_1975\",\"detail\":\"Pending reviews for ad_135 in scope_427 (settles 2026-10-10).\"},{\"source_id\":\"secondary-report_1033\",\"detail\":\"Confirmed 10.16% failure rate for ad_135 in scope_427.\"}]",
+  "rationale": "We can commit $62.0 to ad_136 in scope_427, as it is the only ad with confirmed performance passing the secondary limit. A follow-up creative test for ad_135 is deferred until its current cohort's outcomes settle; if they settle at zero, a test should then be recommended."
+ },
+ "loop_log": []
+}

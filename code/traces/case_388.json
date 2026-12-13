@@ -1,0 +1,513 @@
+{
+ "case_id": "case_388",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 4,
+ "repairs": 2,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_388"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 159,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_388",
+    "scope_1273",
+    "scope_1274"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 55,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 24,
+   "error": null,
+   "result_ids": [
+    "ad-limit_911",
+    "ad-limit_913",
+    "ad-limit_915",
+    "ad-limit_916",
+    "ad_216",
+    "ad_217",
+    "scope_1273"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 106,
+   "error": null,
+   "result_ids": [
+    "ad_216",
+    "ad_217",
+    "ad_90",
+    "delivery_2226",
+    "delivery_2227",
+    "delivery_2228",
+    "outcome-report_4678",
+    "outcome-report_4679",
+    "outcome-report_4680",
+    "outcome-report_4681",
+    "outcome-report_4682",
+    "outcome-report_4683",
+    "outcome-report_5266",
+    "outcome-report_5267",
+    "scope_1273",
+    "scope_1274",
+    "secondary-report_2254",
+    "secondary-report_2255",
+    "secondary-report_2256"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 16,
+   "error": null,
+   "result_ids": [
+    "ab-test_388",
+    "arm_01",
+    "arm_02",
+    "delivery_2226",
+    "delivery_2227"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2254"
+      ],
+      "label": "ad_216_scope_1273",
+      "delivery_ids": [
+       "delivery_2226"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5266"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_5267"
+      ],
+      "delivery_ids": [
+       "delivery_2227"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2255"
+      ],
+      "label": "ad_217_scope_1273"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_388): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0].arms must list the recorded arm ids of ab-test_388 exactly (arm_01, arm_02), not [\"arm_01 (Telugu)\", \"arm_02 (English)\"]",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_388"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 159,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_388",
+    "scope_1273",
+    "scope_1274"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 55,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 24,
+   "error": null,
+   "result_ids": [
+    "ad-limit_911",
+    "ad-limit_913",
+    "ad-limit_915",
+    "ad-limit_916",
+    "ad_216",
+    "ad_217",
+    "scope_1273"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 106,
+   "error": null,
+   "result_ids": [
+    "ad_216",
+    "ad_217",
+    "ad_90",
+    "delivery_2226",
+    "delivery_2227",
+    "delivery_2228",
+    "outcome-report_4678",
+    "outcome-report_4679",
+    "outcome-report_4680",
+    "outcome-report_4681",
+    "outcome-report_4682",
+    "outcome-report_4683",
+    "outcome-report_5266",
+    "outcome-report_5267",
+    "scope_1273",
+    "scope_1274",
+    "secondary-report_2254",
+    "secondary-report_2255",
+    "secondary-report_2256"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 16,
+   "error": null,
+   "result_ids": [
+    "ab-test_388",
+    "arm_01",
+    "arm_02",
+    "delivery_2226",
+    "delivery_2227"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2254"
+      ],
+      "label": "ad_216_scope_1273",
+      "delivery_ids": [
+       "delivery_2226"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5266"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_5267"
+      ],
+      "delivery_ids": [
+       "delivery_2227"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2255"
+      ],
+      "label": "ad_217_scope_1273"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_388): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0].arms must list the recorded arm ids of ab-test_388 exactly (arm_01, arm_02), not [\"arm_01 (Telugu)\", \"arm_02 (English)\"]",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 17320,
+   "output": 4421,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 16814,
+   "output": 14123,
+   "cache_read": 2037,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1729.3,
+ "plan": {
+  "comparisons": [
+   {
+    "finding": "The English caption (ad_216, arm_02) was more efficient with a cost per outcome of $5.47, compared to the Telugu caption (ad_217, arm_01) at $7.38. Both variants passed the delivery failure rate limit of 10% (7.46% for English, 7.81% for Telugu).",
+    "held_fixed": [
+     "audience",
+     "placement",
+     "delivery dates",
+     "offer",
+     "destination"
+    ],
+    "varied": [
+     "caption language"
+    ],
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "status": "analyzed",
+    "comparison_id": "ab-test_388"
+   },
+   {
+    "estimated_cost_usd": 50,
+    "arms": [
+     "Shop Now",
+     "See first-order offer"
+    ],
+    "decision_rule": "Switch to 'See first-order offer' if it lowers cost per outcome and the first order delivery failure rate stays at or below 10% after results settle.",
+    "status": "proposed",
+    "held_fixed": [
+     "Hyderabad audience (scope_1273)",
+     "English body copy",
+     "placement",
+     "offer",
+     "destination"
+    ],
+    "fits_budget": true,
+    "varied": [
+     "CTA text"
+    ]
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_216",
+    "scope_id": "scope_1273",
+    "allocation_usd": 120.0
+   }
+  ],
+  "rationale": "The English asset (ad_216) is the most efficient variant ($5.47 cost per outcome) and is the only one that complies with the signed trafficking handoff requiring English body copy. It passes the secondary delivery failure rate limit (7.46% <= 10%) and is funded up to the scope cap of $120.",
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome, Budget: $120, Cutoff: 2026-11-19.",
+    "source_id": "case_388"
+   },
+   {
+    "detail": "Hyderabad scope (scope_1273) has a max spend of $120.0.",
+    "source_id": "scope_1273"
+   },
+   {
+    "source_id": "outcome-report_5266",
+    "detail": "ad_216: 93 qualifying outcomes, $509.04 spend."
+   },
+   {
+    "detail": "ad_216: 7.46% delivery failure rate.",
+    "source_id": "secondary-report_2254"
+   },
+   {
+    "detail": "ad_217: 69 qualifying outcomes, $509.04 spend.",
+    "source_id": "outcome-report_5267"
+   },
+   {
+    "source_id": "secondary-report_2255",
+    "detail": "ad_217: 7.81% delivery failure rate."
+   },
+   {
+    "source_id": "ab-test_388",
+    "detail": "Comparison ab-test_388 isolated caption language (English vs Telugu)."
+   },
+   {
+    "source_id": "ad-limit_915",
+    "detail": "Signed trafficking handoff (ad-limit_915) restricts body copy to English."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 93,
+    "ad_variant_id": "ad_216",
+    "spend_usd": 509.04,
+    "secondary": {
+     "status": "confirmed",
+     "limit": 10,
+     "value": 7.46,
+     "unit": "percent",
+     "meets_limit": true,
+     "operator": "<=",
+     "name": "first_order_delivery_failure_rate"
+    },
+    "scope": {
+     "scope_id": "scope_1273"
+    },
+    "primary": {
+     "value": 5.47,
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed"
+    }
+   },
+   {
+    "secondary": {
+     "value": 7.81,
+     "unit": "percent",
+     "limit": 10,
+     "meets_limit": true,
+     "name": "first_order_delivery_failure_rate",
+     "operator": "<=",
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_217",
+    "qualifying_outcomes": 69,
+    "scope": {
+     "scope_id": "scope_1273"
+    },
+    "primary": {
+     "status": "confirmed",
+     "value": 7.38,
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "spend_usd": 509.04
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "proposed_change": "Test the CTA 'See first-order offer' against the current 'Shop Now' to improve conversion.",
+    "element": "CTA",
+    "ad_id": "ad_216"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_388",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_216\",\"scope\":{\"scope_id\":\"scope_1273\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":93,\"ad_variant_id\":\"ad_216\",\"spend_usd\":509.04,\"secondary\":{\"status\":\"confirmed\",\"limit\":10,\"value\":7.46,\"unit\":\"percent\",\"meets_limit\":true,\"operator\":\"<=\",\"name\":\"first_order_delivery_failure_rate\"},\"scope\":{\"scope_id\":\"scope_1273\"},\"primary\":{\"value\":5.47,\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\"}},{\"secondary\":{\"value\":7.81,\"unit\":\"percent\",\"limit\":10,\"meets_limit\":true,\"name\":\"first_order_delivery_failure_rate\",\"operator\":\"<=\",\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_217\",\"qualifying_outcomes\":69,\"scope\":{\"scope_id\":\"scope_1273\"},\"primary\":{\"status\":\"confirmed\",\"value\":7.38,\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"spend_usd\":509.04}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Test the CTA 'See first-order offer' against the current 'Shop Now' to improve conversion.\",\"element\":\"CTA\",\"ad_id\":\"ad_216\"}]",
+  "comparisons_json": "[{\"finding\":\"The English caption (ad_216, arm_02) was more efficient with a cost per outcome of $5.47, compared to the Telugu caption (ad_217, arm_01) at $7.38. Both variants passed the delivery failure rate limit of 10% (7.46% for English, 7.81% for Telugu).\",\"held_fixed\":[\"audience\",\"placement\",\"delivery dates\",\"offer\",\"destination\"],\"varied\":[\"caption language\"],\"arms\":[\"arm_01\",\"arm_02\"],\"status\":\"analyzed\",\"comparison_id\":\"ab-test_388\"},{\"estimated_cost_usd\":50,\"arms\":[\"Shop Now\",\"See first-order offer\"],\"decision_rule\":\"Switch to 'See first-order offer' if it lowers cost per outcome and the first order delivery failure rate stays at or below 10% after results settle.\",\"status\":\"proposed\",\"held_fixed\":[\"Hyderabad audience (scope_1273)\",\"English body copy\",\"placement\",\"offer\",\"destination\"],\"fits_budget\":true,\"varied\":[\"CTA text\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome, Budget: $120, Cutoff: 2026-11-19.\",\"source_id\":\"case_388\"},{\"detail\":\"Hyderabad scope (scope_1273) has a max spend of $120.0.\",\"source_id\":\"scope_1273\"},{\"source_id\":\"outcome-report_5266\",\"detail\":\"ad_216: 93 qualifying outcomes, $509.04 spend.\"},{\"detail\":\"ad_216: 7.46% delivery failure rate.\",\"source_id\":\"secondary-report_2254\"},{\"detail\":\"ad_217: 69 qualifying outcomes, $509.04 spend.\",\"source_id\":\"outcome-report_5267\"},{\"source_id\":\"secondary-report_2255\",\"detail\":\"ad_217: 7.81% delivery failure rate.\"},{\"source_id\":\"ab-test_388\",\"detail\":\"Comparison ab-test_388 isolated caption language (English vs Telugu).\"},{\"source_id\":\"ad-limit_915\",\"detail\":\"Signed trafficking handoff (ad-limit_915) restricts body copy to English.\"}]",
+  "rationale": "The English asset (ad_216) is the most efficient variant ($5.47 cost per outcome) and is the only one that complies with the signed trafficking handoff requiring English body copy. It passes the secondary delivery failure rate limit (7.46% <= 10%) and is funded up to the scope cap of $120."
+ },
+ "loop_log": []
+}

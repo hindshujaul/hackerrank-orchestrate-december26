@@ -1,0 +1,505 @@
+{
+ "case_id": "case_50",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 4,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "case_50"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "campaign_briefs/ikea.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_50",
+    "scope_287",
+    "scope_288"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_09",
+    "ad-limit_10",
+    "ad_01",
+    "scope_287"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_05",
+    "delivery_750",
+    "delivery_751",
+    "delivery_752",
+    "outcome-report_1499",
+    "outcome-report_1500",
+    "outcome-report_1501",
+    "outcome-report_1502",
+    "outcome-report_1503",
+    "outcome-report_1504",
+    "scope_287",
+    "scope_288",
+    "secondary-report_819",
+    "secondary-report_820",
+    "secondary-report_821"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1499"
+      ],
+      "label": "NYC Rollout",
+      "secondary_report_ids": [
+       "secondary-report_819"
+      ],
+      "delivery_ids": [
+       "delivery_750"
+      ]
+     },
+     {
+      "label": "Chicago Rollout",
+      "secondary_report_ids": [
+       "secondary-report_820"
+      ],
+      "delivery_ids": [
+       "delivery_751"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1501"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 22,
+      "ad_id": "ad_01",
+      "scope_id": "scope_287"
+     },
+     {
+      "allocation_usd": 22,
+      "scope_id": "scope_287",
+      "ad_id": "ad_213"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 0
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "case_50"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "campaign_briefs/ikea.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_50",
+    "scope_287",
+    "scope_288"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_09",
+    "ad-limit_10",
+    "ad_01",
+    "scope_287"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_05",
+    "delivery_750",
+    "delivery_751",
+    "delivery_752",
+    "outcome-report_1499",
+    "outcome-report_1500",
+    "outcome-report_1501",
+    "outcome-report_1502",
+    "outcome-report_1503",
+    "outcome-report_1504",
+    "scope_287",
+    "scope_288",
+    "secondary-report_819",
+    "secondary-report_820",
+    "secondary-report_821"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1499"
+      ],
+      "label": "NYC Rollout",
+      "secondary_report_ids": [
+       "secondary-report_819"
+      ],
+      "delivery_ids": [
+       "delivery_750"
+      ]
+     },
+     {
+      "label": "Chicago Rollout",
+      "secondary_report_ids": [
+       "secondary-report_820"
+      ],
+      "delivery_ids": [
+       "delivery_751"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1501"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 22,
+      "ad_id": "ad_01",
+      "scope_id": "scope_287"
+     },
+     {
+      "allocation_usd": 22,
+      "scope_id": "scope_287",
+      "ad_id": "ad_213"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 0
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 4,
+   "input": 14421,
+   "output": 35244,
+   "cache_read": 14240,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 2983.8,
+ "plan": {
+  "comparisons": [
+   {
+    "held_fixed": [
+     "audience",
+     "placement",
+     "image",
+     "offer"
+    ],
+    "status": "proposed",
+    "estimated_cost_usd": 50,
+    "varied": [
+     "copy"
+    ],
+    "arms": [
+     "Current (ad_01)",
+     "With check (ad_213)"
+    ],
+    "comparison_id": null,
+    "fits_deadline": true,
+    "available_for_test_usd": 166,
+    "fits_budget": true,
+    "decision_rule": "Switch if the edit lowers cost per kit request and kit eligibility rejection rate stays at or below 12% after both arms settle."
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Requesting cost per kit request and kit eligibility rejection rate (<=12%)",
+    "source_id": "case_50"
+   },
+   {
+    "source_id": "scope_287",
+    "detail": "NYC scope cap is 99.0"
+   },
+   {
+    "source_id": "scope_288",
+    "detail": "Chicago scope cap is 68.0"
+   },
+   {
+    "source_id": "ad-limit_10",
+    "detail": "NYC ad limit for ad_01 is 47.0"
+   },
+   {
+    "source_id": "delivery_750",
+    "detail": "ad_01 in NYC: cost per outcome $4.33, rejection rate 8.33%"
+   },
+   {
+    "detail": "NYC outcomes: 21",
+    "source_id": "outcome-report_1499"
+   },
+   {
+    "detail": "NYC rejection rate: 8.33%",
+    "source_id": "secondary-report_819"
+   },
+   {
+    "detail": "ad_05 in Chicago: cost per outcome $6.07, rejection rate 8.89%",
+    "source_id": "delivery_751"
+   },
+   {
+    "detail": "Chicago outcomes: 15",
+    "source_id": "outcome-report_1501"
+   },
+   {
+    "detail": "Chicago rejection rate: 8.89%",
+    "source_id": "secondary-report_820"
+   },
+   {
+    "source_id": "delivery_752",
+    "detail": "ad_05 in NYC: rejection rate 14.29% (fails limit)"
+   },
+   {
+    "detail": "NYC ad_05 outcomes: 28",
+    "source_id": "outcome-report_1503"
+   },
+   {
+    "source_id": "secondary-report_821",
+    "detail": "NYC ad_05 rejection rate: 14.29%"
+   },
+   {
+    "source_id": "ad-limit_10",
+    "detail": "Test pricing: $22/arm floor plus $6 setup"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_287"
+    },
+    "spend_usd": 91,
+    "qualifying_outcomes": 21,
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 4.33
+    },
+    "ad_variant_id": "ad_01",
+    "secondary": {
+     "status": "confirmed",
+     "unit": "percent",
+     "meets_limit": true,
+     "operator": "<=",
+     "value": 8.33,
+     "name": "kit_eligibility_rejection_rate",
+     "limit": 12
+    }
+   },
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 6.07,
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_05",
+    "scope": {
+     "scope_id": "scope_288"
+    },
+    "spend_usd": 91,
+    "qualifying_outcomes": 15,
+    "secondary": {
+     "unit": "percent",
+     "operator": "<=",
+     "name": "kit_eligibility_rejection_rate",
+     "status": "confirmed",
+     "limit": 12,
+     "value": 8.89,
+     "meets_limit": true
+    }
+   },
+   {
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 3.25
+    },
+    "spend_usd": 91,
+    "qualifying_outcomes": 28,
+    "scope": {
+     "scope_id": "scope_287"
+    },
+    "ad_variant_id": "ad_05",
+    "secondary": {
+     "limit": 12,
+     "unit": "percent",
+     "operator": "<=",
+     "value": 14.29,
+     "meets_limit": false,
+     "name": "kit_eligibility_rejection_rate",
+     "status": "confirmed"
+    }
+   }
+  ],
+  "rationale": "The current rollout in NYC and Chicago cannot be funded as the ads have already exceeded their respective ad limits and scope caps. A New York test is proposed to evaluate if adding a model check instruction improves performance, which can report by Jan 31 if started on Jan 28.",
+  "allocations": [],
+  "creative_recommendations": []
+ },
+ "row": {
+  "case_id": "case_50",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "166",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_287\"},\"spend_usd\":91,\"qualifying_outcomes\":21,\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":4.33},\"ad_variant_id\":\"ad_01\",\"secondary\":{\"status\":\"confirmed\",\"unit\":\"percent\",\"meets_limit\":true,\"operator\":\"<=\",\"value\":8.33,\"name\":\"kit_eligibility_rejection_rate\",\"limit\":12}},{\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.07,\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_288\"},\"spend_usd\":91,\"qualifying_outcomes\":15,\"secondary\":{\"unit\":\"percent\",\"operator\":\"<=\",\"name\":\"kit_eligibility_rejection_rate\",\"status\":\"confirmed\",\"limit\":12,\"value\":8.89,\"meets_limit\":true}},{\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.25},\"spend_usd\":91,\"qualifying_outcomes\":28,\"scope\":{\"scope_id\":\"scope_287\"},\"ad_variant_id\":\"ad_05\",\"secondary\":{\"limit\":12,\"unit\":\"percent\",\"operator\":\"<=\",\"value\":14.29,\"meets_limit\":false,\"name\":\"kit_eligibility_rejection_rate\",\"status\":\"confirmed\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"held_fixed\":[\"audience\",\"placement\",\"image\",\"offer\"],\"status\":\"proposed\",\"estimated_cost_usd\":50,\"varied\":[\"copy\"],\"arms\":[\"Current (ad_01)\",\"With check (ad_213)\"],\"comparison_id\":null,\"fits_deadline\":true,\"available_for_test_usd\":166,\"fits_budget\":true,\"decision_rule\":\"Switch if the edit lowers cost per kit request and kit eligibility rejection rate stays at or below 12% after both arms settle.\"}]",
+  "evidence_refs_json": "[{\"detail\":\"Requesting cost per kit request and kit eligibility rejection rate (<=12%)\",\"source_id\":\"case_50\"},{\"source_id\":\"scope_287\",\"detail\":\"NYC scope cap is 99.0\"},{\"source_id\":\"scope_288\",\"detail\":\"Chicago scope cap is 68.0\"},{\"source_id\":\"ad-limit_10\",\"detail\":\"NYC ad limit for ad_01 is 47.0\"},{\"source_id\":\"delivery_750\",\"detail\":\"ad_01 in NYC: cost per outcome $4.33, rejection rate 8.33%\"},{\"detail\":\"NYC outcomes: 21\",\"source_id\":\"outcome-report_1499\"},{\"detail\":\"NYC rejection rate: 8.33%\",\"source_id\":\"secondary-report_819\"},{\"detail\":\"ad_05 in Chicago: cost per outcome $6.07, rejection rate 8.89%\",\"source_id\":\"delivery_751\"},{\"detail\":\"Chicago outcomes: 15\",\"source_id\":\"outcome-report_1501\"},{\"detail\":\"Chicago rejection rate: 8.89%\",\"source_id\":\"secondary-report_820\"},{\"source_id\":\"delivery_752\",\"detail\":\"ad_05 in NYC: rejection rate 14.29% (fails limit)\"},{\"detail\":\"NYC ad_05 outcomes: 28\",\"source_id\":\"outcome-report_1503\"},{\"source_id\":\"secondary-report_821\",\"detail\":\"NYC ad_05 rejection rate: 14.29%\"},{\"source_id\":\"ad-limit_10\",\"detail\":\"Test pricing: $22/arm floor plus $6 setup\"}]",
+  "rationale": "The current rollout in NYC and Chicago cannot be funded as the ads have already exceeded their respective ad limits and scope caps. A New York test is proposed to evaluate if adding a model check instruction improves performance, which can report by Jan 31 if started on Jan 28."
+ },
+ "loop_log": [
+  {
+   "turn": 3,
+   "stop": "no_tool_call"
+  }
+ ]
+}

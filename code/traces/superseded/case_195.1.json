@@ -1,0 +1,494 @@
+{
+ "case_id": "case_195",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_195"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_195",
+    "scope_1390",
+    "scope_1391"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_505",
+    "ad-limit_506",
+    "ad-limit_507",
+    "ad-limit_508",
+    "ad_127",
+    "ad_128",
+    "scope_1390",
+    "scope_1391"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "delivery_2387",
+    "delivery_2388",
+    "delivery_2389",
+    "outcome-report_5009",
+    "outcome-report_5010",
+    "outcome-report_5011",
+    "outcome-report_5012",
+    "outcome-report_5013",
+    "outcome-report_5014",
+    "scope_1390",
+    "scope_1391",
+    "secondary-report_2398",
+    "secondary-report_2399",
+    "secondary-report_2400"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_127_scope_1390",
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_2398"
+      ],
+      "delivery_ids": [
+       "delivery_2387"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5010"
+      ]
+     },
+     {
+      "label": "ad_129_scope_1390",
+      "outcome_report_ids": [
+       "outcome-report_5014"
+      ],
+      "delivery_ids": [
+       "delivery_2389"
+      ],
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_2400"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_5012"
+      ],
+      "label": "ad_128_scope_1391",
+      "delivery_ids": [
+       "delivery_2388"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2399"
+      ],
+      "value_per_outcome_usd": null
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_195"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_195",
+    "scope_1390",
+    "scope_1391"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_505",
+    "ad-limit_506",
+    "ad-limit_507",
+    "ad-limit_508",
+    "ad_127",
+    "ad_128",
+    "scope_1390",
+    "scope_1391"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "delivery_2387",
+    "delivery_2388",
+    "delivery_2389",
+    "outcome-report_5009",
+    "outcome-report_5010",
+    "outcome-report_5011",
+    "outcome-report_5012",
+    "outcome-report_5013",
+    "outcome-report_5014",
+    "scope_1390",
+    "scope_1391",
+    "secondary-report_2398",
+    "secondary-report_2399",
+    "secondary-report_2400"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_127_scope_1390",
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_2398"
+      ],
+      "delivery_ids": [
+       "delivery_2387"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5010"
+      ]
+     },
+     {
+      "label": "ad_129_scope_1390",
+      "outcome_report_ids": [
+       "outcome-report_5014"
+      ],
+      "delivery_ids": [
+       "delivery_2389"
+      ],
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_2400"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_5012"
+      ],
+      "label": "ad_128_scope_1391",
+      "delivery_ids": [
+       "delivery_2388"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2399"
+      ],
+      "value_per_outcome_usd": null
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 10030,
+   "output": 4281,
+   "cache_read": 4065,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 10888,
+   "output": 993,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 63.8,
+ "plan": {
+  "comparisons": [
+   {
+    "arms": [
+     "current_flavor_shot",
+     "isolated_flavor_shot"
+    ],
+    "varied": [
+     "creative opening scene"
+    ],
+    "finding": "Proposed test to assess if an isolated flavor shot improves performance.",
+    "decision_rule": "Switch if the isolated flavor shot lowers the cost per retained order with a featured Creme Bar while keeping the substitution rate at or below 10%.",
+    "held_fixed": [
+     "audience",
+     "copy",
+     "placement",
+     "offer"
+    ],
+    "status": "proposed"
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "proposed_change": "Test an isolated first-flavor shot to potentially improve qualified orders.",
+    "reference": null,
+    "element": "video opening"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_1390"
+    },
+    "secondary": {
+     "unit": "percent",
+     "meets_limit": true,
+     "operator": "<=",
+     "limit": 10,
+     "name": "featured_bar_substitution_rate",
+     "status": "confirmed",
+     "value": 7.98
+    },
+    "ad_variant_id": "ad_127",
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 4.98
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_1390"
+    },
+    "ad_variant_id": "ad_129",
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 3.56
+    },
+    "secondary": {
+     "unit": "percent",
+     "value": 15.38,
+     "operator": "<=",
+     "status": "confirmed",
+     "name": "featured_bar_substitution_rate",
+     "meets_limit": false,
+     "limit": 10
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_1391"
+    },
+    "ad_variant_id": "ad_128",
+    "secondary": {
+     "unit": "percent",
+     "limit": 10,
+     "status": "confirmed",
+     "name": "featured_bar_substitution_rate",
+     "operator": "<=",
+     "value": 7.62,
+     "meets_limit": true
+    },
+    "primary": {
+     "value": 7.66,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    }
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Case 195 defines success as a retained order with a featured Creme Bar.",
+    "source_id": "case_195"
+   },
+   {
+    "source_id": "ad-limit_506",
+    "detail": "Scope cap of 60 USD for ad 127 in scope 1390."
+   },
+   {
+    "source_id": "ad-limit_507",
+    "detail": "Scope cap of 90 USD for ad 128 in scope 1391."
+   },
+   {
+    "detail": "Ad 127 outcomes and substitution rate confirmed in scope 1390.",
+    "source_id": "outcome-report_5010"
+   },
+   {
+    "source_id": "outcome-report_5014",
+    "detail": "Ad 129 outcomes and substitution rate confirmed in scope 1390."
+   },
+   {
+    "source_id": "outcome-report_5012",
+    "detail": "Ad 128 outcomes and substitution rate confirmed in scope 1391."
+   }
+  ],
+  "rationale": "Ad 127 is the most efficient ad in scope 1390 that meets the 10% substitution rate limit, with a $60 spend cap. Ad 128 is the only funded ad in scope 1391 meeting the limit, with a $90 cap. Ad 129 in scope 1390 is rejected for failing the secondary metric. $10 remains unallocated. The proposed creative test does not affect today's spend.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope_id": "scope_1390",
+    "allocation_usd": 60.0
+   },
+   {
+    "ad_variant_id": "ad_128",
+    "scope_id": "scope_1391",
+    "allocation_usd": 90.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_195",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1390\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_1391\"},\"allocation_usd\":90}]",
+  "unallocated_budget_usd": "10",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_1390\"},\"secondary\":{\"unit\":\"percent\",\"meets_limit\":true,\"operator\":\"<=\",\"limit\":10,\"name\":\"featured_bar_substitution_rate\",\"status\":\"confirmed\",\"value\":7.98},\"ad_variant_id\":\"ad_127\",\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":4.98}},{\"scope\":{\"scope_id\":\"scope_1390\"},\"ad_variant_id\":\"ad_129\",\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.56},\"secondary\":{\"unit\":\"percent\",\"value\":15.38,\"operator\":\"<=\",\"status\":\"confirmed\",\"name\":\"featured_bar_substitution_rate\",\"meets_limit\":false,\"limit\":10}},{\"scope\":{\"scope_id\":\"scope_1391\"},\"ad_variant_id\":\"ad_128\",\"secondary\":{\"unit\":\"percent\",\"limit\":10,\"status\":\"confirmed\",\"name\":\"featured_bar_substitution_rate\",\"operator\":\"<=\",\"value\":7.62,\"meets_limit\":true},\"primary\":{\"value\":7.66,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"}}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Test an isolated first-flavor shot to potentially improve qualified orders.\",\"reference\":null,\"element\":\"video opening\"}]",
+  "comparisons_json": "[{\"arms\":[\"current_flavor_shot\",\"isolated_flavor_shot\"],\"varied\":[\"creative opening scene\"],\"finding\":\"Proposed test to assess if an isolated flavor shot improves performance.\",\"decision_rule\":\"Switch if the isolated flavor shot lowers the cost per retained order with a featured Creme Bar while keeping the substitution rate at or below 10%.\",\"held_fixed\":[\"audience\",\"copy\",\"placement\",\"offer\"],\"status\":\"proposed\"}]",
+  "evidence_refs_json": "[{\"detail\":\"Case 195 defines success as a retained order with a featured Creme Bar.\",\"source_id\":\"case_195\"},{\"source_id\":\"ad-limit_506\",\"detail\":\"Scope cap of 60 USD for ad 127 in scope 1390.\"},{\"source_id\":\"ad-limit_507\",\"detail\":\"Scope cap of 90 USD for ad 128 in scope 1391.\"},{\"detail\":\"Ad 127 outcomes and substitution rate confirmed in scope 1390.\",\"source_id\":\"outcome-report_5010\"},{\"source_id\":\"outcome-report_5014\",\"detail\":\"Ad 129 outcomes and substitution rate confirmed in scope 1390.\"},{\"source_id\":\"outcome-report_5012\",\"detail\":\"Ad 128 outcomes and substitution rate confirmed in scope 1391.\"}]",
+  "rationale": "Ad 127 is the most efficient ad in scope 1390 that meets the 10% substitution rate limit, with a $60 spend cap. Ad 128 is the only funded ad in scope 1391 meeting the limit, with a $90 cap. Ad 129 in scope 1390 is rejected for failing the secondary metric. $10 remains unallocated. The proposed creative test does not affect today's spend."
+ },
+ "loop_log": []
+}

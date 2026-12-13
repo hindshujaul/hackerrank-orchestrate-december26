@@ -1,0 +1,428 @@
+{
+ "case_id": "case_415",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "case_415"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "campaign_briefs/red-bull.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_415",
+    "scope_185",
+    "scope_186"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "delivery_611",
+    "delivery_612",
+    "delivery_613",
+    "outcome-report_1277",
+    "outcome-report_1278",
+    "outcome-report_1279",
+    "outcome-report_1280",
+    "outcome-report_1281",
+    "outcome-report_1282",
+    "scope_185",
+    "scope_186",
+    "secondary-report_703",
+    "secondary-report_704",
+    "secondary-report_705"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_415",
+    "arm_01",
+    "arm_02",
+    "delivery_611",
+    "delivery_612"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_611"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_703"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1278"
+      ],
+      "label": "Arm A (Control)"
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1280"
+      ],
+      "delivery_ids": [
+       "delivery_612"
+      ],
+      "label": "Arm B (Treatment)",
+      "secondary_report_ids": [
+       "secondary-report_704"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_415): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "case_415"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "campaign_briefs/red-bull.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_415",
+    "scope_185",
+    "scope_186"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "delivery_611",
+    "delivery_612",
+    "delivery_613",
+    "outcome-report_1277",
+    "outcome-report_1278",
+    "outcome-report_1279",
+    "outcome-report_1280",
+    "outcome-report_1281",
+    "outcome-report_1282",
+    "scope_185",
+    "scope_186",
+    "secondary-report_703",
+    "secondary-report_704",
+    "secondary-report_705"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_415",
+    "arm_01",
+    "arm_02",
+    "delivery_611",
+    "delivery_612"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_611"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_703"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1278"
+      ],
+      "label": "Arm A (Control)"
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1280"
+      ],
+      "delivery_ids": [
+       "delivery_612"
+      ],
+      "label": "Arm B (Treatment)",
+      "secondary_report_ids": [
+       "secondary-report_704"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_415): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 3,
+   "input": 14034,
+   "output": 8940,
+   "cache_read": 6103,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 748.3,
+ "plan": {
+  "comparisons": [
+   {
+    "status": "analyzed",
+    "finding": "The treatment arm (Arm B, ad_166) significantly outperformed the control (Arm A, ad_67) with a cost per outcome of $4.24 versus $6.96. Both arms passed the stock-related cancellation rate limit of 8% (6.6% and 7.29% respectively).",
+    "comparison_id": "ab-test_415",
+    "held_fixed": [
+     "audience eligibility",
+     "platform",
+     "placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label",
+     "total arm spend"
+    ],
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "opening line"
+    ]
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_166",
+    "scope_id": "scope_185",
+    "allocation_usd": 145.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "name": "stock_related_cancellation_rate",
+     "operator": "<=",
+     "meets_limit": true,
+     "value": 6.6,
+     "limit": 8,
+     "unit": "percent",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_185"
+    },
+    "spend_usd": 584.94,
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 4.24
+    },
+    "ad_variant_id": "ad_166",
+    "qualifying_outcomes": 138
+   },
+   {
+    "primary": {
+     "value": 6.96,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "ad_variant_id": "ad_67",
+    "secondary": {
+     "unit": "percent",
+     "status": "confirmed",
+     "name": "stock_related_cancellation_rate",
+     "value": 7.29,
+     "operator": "<=",
+     "limit": 8,
+     "meets_limit": true
+    },
+    "spend_usd": 584.94,
+    "scope": {
+     "scope_id": "scope_185"
+    },
+    "qualifying_outcomes": 84
+   }
+  ],
+  "rationale": "The A/B test (ab-test_415) demonstrates that adding the opening line (Arm B, ad_166) reduced the cost per outcome from $6.96 (Arm A, ad_67) to $4.24, while both arms remained below the 8% stock-related cancellation rate limit. Therefore, the team should apply this creative edit in Greater London (scope_185). I have allocated the full $145 budget to the winning ad variant.",
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome; secondary limit: 8.0% stock_related_cancellation_rate; budget: $145.0.",
+    "source_id": "case_415"
+   },
+   {
+    "source_id": "scope_185",
+    "detail": "Max spend cap: $145.0."
+   },
+   {
+    "detail": "Comparison shows Arm B (ad_166) is better than Arm A (ad_67) on cost per outcome.",
+    "source_id": "ab-test_415"
+   },
+   {
+    "source_id": "outcome-report_1280",
+    "detail": "Arm B had 138 fulfilled orders."
+   },
+   {
+    "detail": "Arm B stock cancellation rate: 6.6%.",
+    "source_id": "secondary-report_704"
+   },
+   {
+    "source_id": "outcome-report_1278",
+    "detail": "Arm A had 84 fulfilled orders."
+   },
+   {
+    "detail": "Arm A stock cancellation rate: 7.29%.",
+    "source_id": "secondary-report_703"
+   }
+  ],
+  "creative_recommendations": []
+ },
+ "row": {
+  "case_id": "case_415",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_166\",\"scope\":{\"scope_id\":\"scope_185\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"operator\":\"<=\",\"meets_limit\":true,\"value\":6.6,\"limit\":8,\"unit\":\"percent\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_185\"},\"spend_usd\":584.94,\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":4.24},\"ad_variant_id\":\"ad_166\",\"qualifying_outcomes\":138},{\"primary\":{\"value\":6.96,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"ad_variant_id\":\"ad_67\",\"secondary\":{\"unit\":\"percent\",\"status\":\"confirmed\",\"name\":\"stock_related_cancellation_rate\",\"value\":7.29,\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true},\"spend_usd\":584.94,\"scope\":{\"scope_id\":\"scope_185\"},\"qualifying_outcomes\":84}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"finding\":\"The treatment arm (Arm B, ad_166) significantly outperformed the control (Arm A, ad_67) with a cost per outcome of $4.24 versus $6.96. Both arms passed the stock-related cancellation rate limit of 8% (6.6% and 7.29% respectively).\",\"comparison_id\":\"ab-test_415\",\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"opening line\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome; secondary limit: 8.0% stock_related_cancellation_rate; budget: $145.0.\",\"source_id\":\"case_415\"},{\"source_id\":\"scope_185\",\"detail\":\"Max spend cap: $145.0.\"},{\"detail\":\"Comparison shows Arm B (ad_166) is better than Arm A (ad_67) on cost per outcome.\",\"source_id\":\"ab-test_415\"},{\"source_id\":\"outcome-report_1280\",\"detail\":\"Arm B had 138 fulfilled orders.\"},{\"detail\":\"Arm B stock cancellation rate: 6.6%.\",\"source_id\":\"secondary-report_704\"},{\"source_id\":\"outcome-report_1278\",\"detail\":\"Arm A had 84 fulfilled orders.\"},{\"detail\":\"Arm A stock cancellation rate: 7.29%.\",\"source_id\":\"secondary-report_703\"}]",
+  "rationale": "The A/B test (ab-test_415) demonstrates that adding the opening line (Arm B, ad_166) reduced the cost per outcome from $6.96 (Arm A, ad_67) to $4.24, while both arms remained below the 8% stock-related cancellation rate limit. Therefore, the team should apply this creative edit in Greater London (scope_185). I have allocated the full $145 budget to the winning ad variant."
+ },
+ "loop_log": []
+}

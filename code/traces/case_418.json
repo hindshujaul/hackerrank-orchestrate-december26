@@ -1,0 +1,442 @@
+{
+ "case_id": "case_418",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "case_418"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "campaign_briefs/amul.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_418",
+    "scope_542",
+    "scope_543"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_109",
+    "ad_71",
+    "scope_543"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_71",
+    "ad_72",
+    "delivery_1139",
+    "delivery_1140",
+    "outcome-report_2373",
+    "outcome-report_2374",
+    "outcome-report_2375",
+    "outcome-report_2376",
+    "outcome-report_2377",
+    "scope_542",
+    "scope_543",
+    "secondary-report_1208",
+    "secondary-report_1209"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1139"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2377"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1208"
+      ],
+      "label": "scope_542_ad_72"
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_2375"
+      ],
+      "label": "scope_543_ad_71",
+      "secondary_report_ids": [
+       "secondary-report_1209"
+      ],
+      "delivery_ids": [
+       "delivery_1140"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_72",
+      "allocation_usd": 78.16,
+      "scope_id": "scope_542"
+     },
+     {
+      "ad_id": "ad_71",
+      "scope_id": "scope_543",
+      "allocation_usd": 3.16
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "case_418"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "campaign_briefs/amul.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_418",
+    "scope_542",
+    "scope_543"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_109",
+    "ad_71",
+    "scope_543"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_71",
+    "ad_72",
+    "delivery_1139",
+    "delivery_1140",
+    "outcome-report_2373",
+    "outcome-report_2374",
+    "outcome-report_2375",
+    "outcome-report_2376",
+    "outcome-report_2377",
+    "scope_542",
+    "scope_543",
+    "secondary-report_1208",
+    "secondary-report_1209"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1139"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2377"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1208"
+      ],
+      "label": "scope_542_ad_72"
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_2375"
+      ],
+      "label": "scope_543_ad_71",
+      "secondary_report_ids": [
+       "secondary-report_1209"
+      ],
+      "delivery_ids": [
+       "delivery_1140"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_72",
+      "allocation_usd": 78.16,
+      "scope_id": "scope_542"
+     },
+     {
+      "ad_id": "ad_71",
+      "scope_id": "scope_543",
+      "allocation_usd": 3.16
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 5800,
+   "output": 1130,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 9525,
+   "output": 2400,
+   "cache_read": 6093,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 38.8,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_72",
+    "scope_id": "scope_542",
+    "allocation_usd": 78.16
+   },
+   {
+    "ad_variant_id": "ad_71",
+    "scope_id": "scope_543",
+    "allocation_usd": 3.16
+   }
+  ],
+  "rationale": "We are allocating $81.32, the maximum possible under current spend caps and ad limits. Both ad_72 and ad_71 meet the secondary metric limit. We cannot allocate the full $150 because of the scope cap for scope_542 and the ad limit on ad_71 in scope_543. Other ads have no performance history and therefore cannot be funded.",
+  "decision_metrics": [
+   {
+    "spend_usd": 71.84,
+    "qualifying_outcomes": 19,
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 3.78
+    },
+    "scope": {
+     "scope_id": "scope_542"
+    },
+    "secondary": {
+     "unit": "percent",
+     "meets_limit": true,
+     "operator": "<=",
+     "value": 7.56,
+     "status": "confirmed",
+     "name": "invalid_campaign_code_rate",
+     "limit": 10
+    },
+    "ad_variant_id": "ad_72"
+   },
+   {
+    "qualifying_outcomes": 10,
+    "ad_variant_id": "ad_71",
+    "spend_usd": 71.84,
+    "secondary": {
+     "operator": "<=",
+     "unit": "percent",
+     "value": 7.96,
+     "meets_limit": true,
+     "limit": 10,
+     "name": "invalid_campaign_code_rate",
+     "status": "confirmed"
+    },
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 7.18
+    },
+    "scope": {
+     "scope_id": "scope_543"
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "detail": "Objective cost_per_outcome, budget 150, as_of 2026-05-19.",
+    "source_id": "case_418"
+   },
+   {
+    "detail": "Scope 542 max_spend_usd 150.0.",
+    "source_id": "scope_542"
+   },
+   {
+    "source_id": "scope_543",
+    "detail": "Scope 543 max_spend_usd 150.0."
+   },
+   {
+    "detail": "ad_71 in scope_543 limited to 75.0 USD.",
+    "source_id": "ad-limit_109"
+   },
+   {
+    "detail": "delivery_1139 confirmed 19 outcomes at 3.78 USD/outcome with 7.56% invalid rate.",
+    "source_id": "delivery_1139"
+   },
+   {
+    "detail": "outcome-report_2377: 19 outcomes confirmed.",
+    "source_id": "outcome-report_2377"
+   },
+   {
+    "source_id": "secondary-report_1208",
+    "detail": "secondary-report_1208: 7.56% invalid rate."
+   },
+   {
+    "source_id": "delivery_1140",
+    "detail": "delivery_1140 confirmed 10 outcomes at 7.18 USD/outcome with 7.96% invalid rate."
+   },
+   {
+    "detail": "outcome-report_2375: 10 outcomes confirmed.",
+    "source_id": "outcome-report_2375"
+   },
+   {
+    "source_id": "secondary-report_1209",
+    "detail": "secondary-report_1209: 7.96% invalid rate."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_418",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_542\"},\"allocation_usd\":78.16},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_543\"},\"allocation_usd\":3.16}]",
+  "unallocated_budget_usd": "68.68",
+  "decision_metrics_json": "[{\"spend_usd\":71.84,\"qualifying_outcomes\":19,\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":3.78},\"scope\":{\"scope_id\":\"scope_542\"},\"secondary\":{\"unit\":\"percent\",\"meets_limit\":true,\"operator\":\"<=\",\"value\":7.56,\"status\":\"confirmed\",\"name\":\"invalid_campaign_code_rate\",\"limit\":10},\"ad_variant_id\":\"ad_72\"},{\"qualifying_outcomes\":10,\"ad_variant_id\":\"ad_71\",\"spend_usd\":71.84,\"secondary\":{\"operator\":\"<=\",\"unit\":\"percent\",\"value\":7.96,\"meets_limit\":true,\"limit\":10,\"name\":\"invalid_campaign_code_rate\",\"status\":\"confirmed\"},\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":7.18},\"scope\":{\"scope_id\":\"scope_543\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Objective cost_per_outcome, budget 150, as_of 2026-05-19.\",\"source_id\":\"case_418\"},{\"detail\":\"Scope 542 max_spend_usd 150.0.\",\"source_id\":\"scope_542\"},{\"source_id\":\"scope_543\",\"detail\":\"Scope 543 max_spend_usd 150.0.\"},{\"detail\":\"ad_71 in scope_543 limited to 75.0 USD.\",\"source_id\":\"ad-limit_109\"},{\"detail\":\"delivery_1139 confirmed 19 outcomes at 3.78 USD/outcome with 7.56% invalid rate.\",\"source_id\":\"delivery_1139\"},{\"detail\":\"outcome-report_2377: 19 outcomes confirmed.\",\"source_id\":\"outcome-report_2377\"},{\"source_id\":\"secondary-report_1208\",\"detail\":\"secondary-report_1208: 7.56% invalid rate.\"},{\"source_id\":\"delivery_1140\",\"detail\":\"delivery_1140 confirmed 10 outcomes at 7.18 USD/outcome with 7.96% invalid rate.\"},{\"detail\":\"outcome-report_2375: 10 outcomes confirmed.\",\"source_id\":\"outcome-report_2375\"},{\"source_id\":\"secondary-report_1209\",\"detail\":\"secondary-report_1209: 7.96% invalid rate.\"}]",
+  "rationale": "We are allocating $81.32, the maximum possible under current spend caps and ad limits. Both ad_72 and ad_71 meet the secondary metric limit. We cannot allocate the full $150 because of the scope cap for scope_542 and the ad limit on ad_71 in scope_543. Other ads have no performance history and therefore cannot be funded."
+ },
+ "loop_log": []
+}

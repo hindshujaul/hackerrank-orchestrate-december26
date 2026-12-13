@@ -1,0 +1,428 @@
+{
+ "case_id": "case_123",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "case_123"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 114,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "campaign_briefs/chagee.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_123",
+    "scope_217",
+    "scope_218"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 33,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 2,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 58,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_176",
+    "delivery_660",
+    "delivery_661",
+    "delivery_662",
+    "outcome-report_1375",
+    "outcome-report_1376",
+    "outcome-report_1377",
+    "outcome-report_1378",
+    "outcome-report_1379",
+    "outcome-report_1380",
+    "scope_217",
+    "scope_218",
+    "secondary-report_755",
+    "secondary-report_756",
+    "secondary-report_757"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 90,
+   "error": null,
+   "result_ids": [
+    "ab-test_123",
+    "arm_01",
+    "arm_02",
+    "delivery_660",
+    "delivery_661"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1376"
+      ],
+      "label": "ad_102_scope_217",
+      "secondary_report_ids": [
+       "secondary-report_755"
+      ],
+      "delivery_ids": [
+       "delivery_660"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1378"
+      ],
+      "delivery_ids": [
+       "delivery_661"
+      ],
+      "label": "ad_176_scope_217",
+      "secondary_report_ids": [
+       "secondary-report_756"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "case_123"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 114,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "campaign_briefs/chagee.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_123",
+    "scope_217",
+    "scope_218"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 33,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 2,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 58,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_176",
+    "delivery_660",
+    "delivery_661",
+    "delivery_662",
+    "outcome-report_1375",
+    "outcome-report_1376",
+    "outcome-report_1377",
+    "outcome-report_1378",
+    "outcome-report_1379",
+    "outcome-report_1380",
+    "scope_217",
+    "scope_218",
+    "secondary-report_755",
+    "secondary-report_756",
+    "secondary-report_757"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 90,
+   "error": null,
+   "result_ids": [
+    "ab-test_123",
+    "arm_01",
+    "arm_02",
+    "delivery_660",
+    "delivery_661"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1376"
+      ],
+      "label": "ad_102_scope_217",
+      "secondary_report_ids": [
+       "secondary-report_755"
+      ],
+      "delivery_ids": [
+       "delivery_660"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1378"
+      ],
+      "delivery_ids": [
+       "delivery_661"
+      ],
+      "label": "ad_176_scope_217",
+      "secondary_report_ids": [
+       "secondary-report_756"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 12056,
+   "output": 6044,
+   "cache_read": 2036,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1073.6,
+ "plan": {
+  "rationale": "Funded ad_176 in scope_217 as it provided the lowest cost per outcome ($3.74) while meeting the secondary cancellation rate limit (7.5% <= 8.0%). We can claim the combination of the opening line and 'Learn More' CTA improved performance, but since both were changed simultaneously in the test, a single edit cannot be isolated without further testing.",
+  "comparisons": [
+   {
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "comparison_id": "ab-test_123",
+    "finding": "The treatment (ad_176) significantly lowered the cost per outcome to $3.74 compared to $7.77 for the control (ad_102). Both variants passed the secondary cancellation rate limit of 8.0%, with the treatment at 7.5% and the control at 6.6%.",
+    "varied": [
+     "opening line of caption",
+     "CTA label (none vs 'Learn More')"
+    ],
+    "status": "analyzed",
+    "held_fixed": [
+     "audience eligibility",
+     "platform",
+     "placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "total arm spend"
+    ]
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_176",
+    "scope_id": "scope_217",
+    "allocation_usd": 135.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_217"
+    },
+    "spend_usd": 606.06,
+    "secondary": {
+     "limit": 8,
+     "value": 7.5,
+     "name": "paid_pickup_cancellation_rate",
+     "status": "confirmed",
+     "operator": "<=",
+     "unit": "percent",
+     "meets_limit": true
+    },
+    "ad_variant_id": "ad_176",
+    "qualifying_outcomes": 162,
+    "primary": {
+     "value": 3.74,
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_217"
+    },
+    "ad_variant_id": "ad_102",
+    "qualifying_outcomes": 78,
+    "secondary": {
+     "operator": "<=",
+     "value": 6.6,
+     "limit": 8,
+     "name": "paid_pickup_cancellation_rate",
+     "unit": "percent",
+     "status": "confirmed",
+     "meets_limit": true
+    },
+    "spend_usd": 606.06,
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 7.77,
+     "status": "confirmed"
+    }
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Budget for this request is USD 135.0.",
+    "source_id": "case_123"
+   },
+   {
+    "source_id": "scope_217",
+    "detail": "Scope 217 (Los Angeles) is eligible with a cap of USD 135.0."
+   },
+   {
+    "source_id": "scope_218",
+    "detail": "Scope 218 (Orange County) is ineligible."
+   },
+   {
+    "detail": "ad_176 achieved 162 fulfilled paid featured tiramisu drink orders at a cost per outcome of $3.74.",
+    "source_id": "outcome-report_1378"
+   },
+   {
+    "detail": "ad_176 had a paid pickup cancellation rate of 7.5% (36/480).",
+    "source_id": "secondary-report_756"
+   },
+   {
+    "detail": "ad_102 achieved 78 fulfilled paid featured tiramisu drink orders at a cost per outcome of $7.77.",
+    "source_id": "outcome-report_1376"
+   },
+   {
+    "source_id": "secondary-report_755",
+    "detail": "ad_102 had a paid pickup cancellation rate of 6.6% (28/424)."
+   },
+   {
+    "source_id": "ab-test_123",
+    "detail": "A/B test varied both the opening line ('Picking up one tiramisu tea? Check which drinks your shop has available.') and the CTA ('Learn More')."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "element": "opening line and CTA",
+    "proposed_change": "To isolate the 'single creative edit' credited by the account team, run a follow-up test comparing the opening line without the CTA change (e.g., using ad_175) against the current control.",
+    "ad_variant_id": "ad_176"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_123",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_176\",\"scope\":{\"scope_id\":\"scope_217\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_217\"},\"spend_usd\":606.06,\"secondary\":{\"limit\":8,\"value\":7.5,\"name\":\"paid_pickup_cancellation_rate\",\"status\":\"confirmed\",\"operator\":\"<=\",\"unit\":\"percent\",\"meets_limit\":true},\"ad_variant_id\":\"ad_176\",\"qualifying_outcomes\":162,\"primary\":{\"value\":3.74,\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"}},{\"scope\":{\"scope_id\":\"scope_217\"},\"ad_variant_id\":\"ad_102\",\"qualifying_outcomes\":78,\"secondary\":{\"operator\":\"<=\",\"value\":6.6,\"limit\":8,\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"status\":\"confirmed\",\"meets_limit\":true},\"spend_usd\":606.06,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.77,\"status\":\"confirmed\"}}]",
+  "creative_recommendations_json": "[{\"element\":\"opening line and CTA\",\"proposed_change\":\"To isolate the 'single creative edit' credited by the account team, run a follow-up test comparing the opening line without the CTA change (e.g., using ad_175) against the current control.\",\"ad_variant_id\":\"ad_176\"}]",
+  "comparisons_json": "[{\"arms\":[\"arm_01\",\"arm_02\"],\"comparison_id\":\"ab-test_123\",\"finding\":\"The treatment (ad_176) significantly lowered the cost per outcome to $3.74 compared to $7.77 for the control (ad_102). Both variants passed the secondary cancellation rate limit of 8.0%, with the treatment at 7.5% and the control at 6.6%.\",\"varied\":[\"opening line of caption\",\"CTA label (none vs 'Learn More')\"],\"status\":\"analyzed\",\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"total arm spend\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Budget for this request is USD 135.0.\",\"source_id\":\"case_123\"},{\"source_id\":\"scope_217\",\"detail\":\"Scope 217 (Los Angeles) is eligible with a cap of USD 135.0.\"},{\"source_id\":\"scope_218\",\"detail\":\"Scope 218 (Orange County) is ineligible.\"},{\"detail\":\"ad_176 achieved 162 fulfilled paid featured tiramisu drink orders at a cost per outcome of $3.74.\",\"source_id\":\"outcome-report_1378\"},{\"detail\":\"ad_176 had a paid pickup cancellation rate of 7.5% (36/480).\",\"source_id\":\"secondary-report_756\"},{\"detail\":\"ad_102 achieved 78 fulfilled paid featured tiramisu drink orders at a cost per outcome of $7.77.\",\"source_id\":\"outcome-report_1376\"},{\"source_id\":\"secondary-report_755\",\"detail\":\"ad_102 had a paid pickup cancellation rate of 6.6% (28/424).\"},{\"source_id\":\"ab-test_123\",\"detail\":\"A/B test varied both the opening line ('Picking up one tiramisu tea? Check which drinks your shop has available.') and the CTA ('Learn More').\"}]",
+  "rationale": "Funded ad_176 in scope_217 as it provided the lowest cost per outcome ($3.74) while meeting the secondary cancellation rate limit (7.5% <= 8.0%). We can claim the combination of the opening line and 'Learn More' CTA improved performance, but since both were changed simultaneously in the test, a single edit cannot be isolated without further testing."
+ },
+ "loop_log": []
+}

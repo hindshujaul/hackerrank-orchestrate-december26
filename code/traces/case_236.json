@@ -1,0 +1,552 @@
+{
+ "case_id": "case_236",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 5,
+ "repairs": 2,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "case_236"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "campaign_briefs/starbucks.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_236",
+    "scope_1179",
+    "scope_1180"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_625",
+    "ad-limit_626",
+    "ad-limit_628",
+    "ad-limit_629",
+    "ad_12",
+    "ad_13",
+    "scope_1179"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_146",
+    "delivery_2097",
+    "delivery_2098",
+    "delivery_2099",
+    "outcome-report_4405",
+    "outcome-report_4406",
+    "outcome-report_4407",
+    "outcome-report_4408",
+    "outcome-report_4409",
+    "outcome-report_4410",
+    "scope_1179",
+    "scope_1180",
+    "secondary-report_2146",
+    "secondary-report_2147",
+    "secondary-report_2148"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2146"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4406"
+      ],
+      "label": "ad_13_scope_1179",
+      "delivery_ids": [
+       "delivery_2097"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2098"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2147"
+      ],
+      "label": "ad_12_scope_1179",
+      "outcome_report_ids": [
+       "outcome-report_4408"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2097"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2097",
+    "video-segment_449",
+    "video-segment_450",
+    "video-segment_451",
+    "video-segment_475"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_13",
+    "question": "What is shown in the video? Specifically, when is the 'working pickup-time choice' shown, and what other visually engaging elements are present that could be moved to the opening?"
+   },
+   "ms": 84171,
+   "error": null,
+   "result_ids": [
+    "ad_13"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: get_video_segments, inspect_creative, outcome-report-4406, outcome-report-4408, secondary-report-2146, secondary-report-2147",
+   "result_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2098"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2098"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: outcome-report-4406, outcome-report-4408, secondary-report-2146, secondary-report-2147",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "case_236"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "campaign_briefs/starbucks.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_236",
+    "scope_1179",
+    "scope_1180"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_625",
+    "ad-limit_626",
+    "ad-limit_628",
+    "ad-limit_629",
+    "ad_12",
+    "ad_13",
+    "scope_1179"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_146",
+    "delivery_2097",
+    "delivery_2098",
+    "delivery_2099",
+    "outcome-report_4405",
+    "outcome-report_4406",
+    "outcome-report_4407",
+    "outcome-report_4408",
+    "outcome-report_4409",
+    "outcome-report_4410",
+    "scope_1179",
+    "scope_1180",
+    "secondary-report_2146",
+    "secondary-report_2147",
+    "secondary-report_2148"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2146"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4406"
+      ],
+      "label": "ad_13_scope_1179",
+      "delivery_ids": [
+       "delivery_2097"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2098"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2147"
+      ],
+      "label": "ad_12_scope_1179",
+      "outcome_report_ids": [
+       "outcome-report_4408"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2097"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2097",
+    "video-segment_449",
+    "video-segment_450",
+    "video-segment_451",
+    "video-segment_475"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_13",
+    "question": "What is shown in the video? Specifically, when is the 'working pickup-time choice' shown, and what other visually engaging elements are present that could be moved to the opening?"
+   },
+   "ms": 84171,
+   "error": null,
+   "result_ids": [
+    "ad_13"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: get_video_segments, inspect_creative, outcome-report-4406, outcome-report-4408, secondary-report-2146, secondary-report-2147",
+   "result_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2098"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2098"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: outcome-report-4406, outcome-report-4408, secondary-report-2146, secondary-report-2147",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3394,
+   "output_tokens": 1056
+  }
+ ],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 15022,
+   "output": 5077,
+   "cache_read": 2036,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 3,
+   "input": 11004,
+   "output": 17542,
+   "cache_read": 16265,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1804.0,
+ "plan": {
+  "evidence_refs": [
+   {
+    "detail": "ad_13 had 104 first fulfilled app orders.",
+    "source_id": "outcome-report_4406"
+   },
+   {
+    "source_id": "secondary-report_2146",
+    "detail": "ad_13 had a 7.84% seven-day uninstall rate."
+   },
+   {
+    "source_id": "outcome-report_4408",
+    "detail": "ad_12 had 104 first fulfilled app orders."
+   },
+   {
+    "source_id": "secondary-report_2147",
+    "detail": "ad_12 had a 6.52% seven-day uninstall rate."
+   },
+   {
+    "detail": "ad_13 in Seattle is capped at $105.00 per the latest mobile video clearance.",
+    "source_id": "ad-limit_626"
+   },
+   {
+    "detail": "The pickup-time selection overlay appears from 00:04.59 to 00:07.92.",
+    "source_id": "ad_13"
+   },
+   {
+    "detail": "Budget of $130 for Seattle.",
+    "source_id": "case_236"
+   },
+   {
+    "source_id": "scope_1179",
+    "detail": "Scope 1179 is eligible with a $130 cap."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope_id": "scope_1179",
+    "allocation_usd": 105.0
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "element": "opening",
+    "reference": "00:04.59–00:07.92",
+    "proposed_change": "Bring the 'working pickup-time choice' app overlay (currently at 00:04.59–00:07.92) into the opening.",
+    "ad_variant_id": "ad_13"
+   }
+  ],
+  "rationale": "ad_13 is the only candidate that satisfies the latest placement approval (ad-limit_626) requiring a video that shows a working pickup-time choice. While ad_12 has a lower uninstall rate, it is a text ad and ineligible for this placement. ad_13 is funded up to its $105 ad limit.",
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_13",
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "meets_limit": true,
+     "status": "confirmed",
+     "value": 7.84,
+     "limit": 10,
+     "unit": "percent",
+     "operator": "<="
+    },
+    "spend_usd": 666.32,
+    "scope": {
+     "scope_id": "scope_1179"
+    },
+    "primary": {
+     "value": 6.41,
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "qualifying_outcomes": 104
+   },
+   {
+    "qualifying_outcomes": 104,
+    "ad_variant_id": "ad_12",
+    "spend_usd": 666.32,
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 6.41
+    },
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "meets_limit": true,
+     "limit": 10,
+     "value": 6.52,
+     "status": "confirmed",
+     "operator": "<=",
+     "unit": "percent"
+    },
+    "scope": {
+     "scope_id": "scope_1179"
+    }
+   }
+  ],
+  "comparisons": [
+   {
+    "varied": [
+     "opening scene"
+    ],
+    "held_fixed": [
+     "Seattle audience",
+     "copy",
+     "CTA",
+     "offer",
+     "placement"
+    ],
+    "decision_rule": "Switch if the edit lowers cost per first fulfilled app order and seven-day uninstalls stay at or below 10% after both arms settle.",
+    "status": "proposed",
+    "arms": [
+     "current opening",
+     "pickup-time overlay in opening"
+    ]
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_236",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1179\"},\"allocation_usd\":105}]",
+  "unallocated_budget_usd": "25",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"meets_limit\":true,\"status\":\"confirmed\",\"value\":7.84,\"limit\":10,\"unit\":\"percent\",\"operator\":\"<=\"},\"spend_usd\":666.32,\"scope\":{\"scope_id\":\"scope_1179\"},\"primary\":{\"value\":6.41,\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"qualifying_outcomes\":104},{\"qualifying_outcomes\":104,\"ad_variant_id\":\"ad_12\",\"spend_usd\":666.32,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":6.41},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"meets_limit\":true,\"limit\":10,\"value\":6.52,\"status\":\"confirmed\",\"operator\":\"<=\",\"unit\":\"percent\"},\"scope\":{\"scope_id\":\"scope_1179\"}}]",
+  "creative_recommendations_json": "[{\"element\":\"opening\",\"reference\":\"00:04.59–00:07.92\",\"proposed_change\":\"Bring the 'working pickup-time choice' app overlay (currently at 00:04.59–00:07.92) into the opening.\",\"ad_variant_id\":\"ad_13\"}]",
+  "comparisons_json": "[{\"varied\":[\"opening scene\"],\"held_fixed\":[\"Seattle audience\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"decision_rule\":\"Switch if the edit lowers cost per first fulfilled app order and seven-day uninstalls stay at or below 10% after both arms settle.\",\"status\":\"proposed\",\"arms\":[\"current opening\",\"pickup-time overlay in opening\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"ad_13 had 104 first fulfilled app orders.\",\"source_id\":\"outcome-report_4406\"},{\"source_id\":\"secondary-report_2146\",\"detail\":\"ad_13 had a 7.84% seven-day uninstall rate.\"},{\"source_id\":\"outcome-report_4408\",\"detail\":\"ad_12 had 104 first fulfilled app orders.\"},{\"source_id\":\"secondary-report_2147\",\"detail\":\"ad_12 had a 6.52% seven-day uninstall rate.\"},{\"detail\":\"ad_13 in Seattle is capped at $105.00 per the latest mobile video clearance.\",\"source_id\":\"ad-limit_626\"},{\"detail\":\"The pickup-time selection overlay appears from 00:04.59 to 00:07.92.\",\"source_id\":\"ad_13\"},{\"detail\":\"Budget of $130 for Seattle.\",\"source_id\":\"case_236\"},{\"source_id\":\"scope_1179\",\"detail\":\"Scope 1179 is eligible with a $130 cap.\"}]",
+  "rationale": "ad_13 is the only candidate that satisfies the latest placement approval (ad-limit_626) requiring a video that shows a working pickup-time choice. While ad_12 has a lower uninstall rate, it is a text ad and ineligible for this placement. ad_13 is funded up to its $105 ad limit."
+ },
+ "loop_log": []
+}

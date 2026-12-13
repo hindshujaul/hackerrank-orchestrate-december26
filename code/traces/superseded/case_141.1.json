@@ -1,0 +1,360 @@
+{
+ "case_id": "case_141",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "case_141"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "campaign_briefs/chagee.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_141",
+    "scope_387",
+    "scope_388"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "delivery_903",
+    "delivery_904",
+    "delivery_905",
+    "outcome-report_1834",
+    "outcome-report_1835",
+    "outcome-report_1836",
+    "outcome-report_1837",
+    "outcome-report_1838",
+    "outcome-report_1839",
+    "scope_387",
+    "scope_388",
+    "secondary-report_972",
+    "secondary-report_973",
+    "secondary-report_974"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_102_in_scope_387",
+      "outcome_report_ids": [
+       "outcome-report_1835"
+      ],
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_972"
+      ],
+      "delivery_ids": [
+       "delivery_903"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1837"
+      ],
+      "label": "ad_101_in_scope_387",
+      "secondary_report_ids": [
+       "secondary-report_973"
+      ],
+      "value_per_outcome_usd": null,
+      "delivery_ids": [
+       "delivery_904"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "case_141"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "campaign_briefs/chagee.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_141",
+    "scope_387",
+    "scope_388"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "delivery_903",
+    "delivery_904",
+    "delivery_905",
+    "outcome-report_1834",
+    "outcome-report_1835",
+    "outcome-report_1836",
+    "outcome-report_1837",
+    "outcome-report_1838",
+    "outcome-report_1839",
+    "scope_387",
+    "scope_388",
+    "secondary-report_972",
+    "secondary-report_973",
+    "secondary-report_974"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_102_in_scope_387",
+      "outcome_report_ids": [
+       "outcome-report_1835"
+      ],
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_972"
+      ],
+      "delivery_ids": [
+       "delivery_903"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1837"
+      ],
+      "label": "ad_101_in_scope_387",
+      "secondary_report_ids": [
+       "secondary-report_973"
+      ],
+      "value_per_outcome_usd": null,
+      "delivery_ids": [
+       "delivery_904"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 13185,
+   "output": 1649,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 39.8,
+ "plan": {
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "detail": "ad_101 in scope_387 had a paid pickup cancellation rate of 6% (denominator 750), passing the 8% limit.",
+    "source_id": "secondary-report_973"
+   },
+   {
+    "detail": "ad_102 in scope_387 had a paid pickup cancellation rate of 9% (denominator 500), failing the 8% limit.",
+    "source_id": "secondary-report_972"
+   }
+  ],
+  "creative_recommendations": [],
+  "rationale": "I am funding ad_101 in scope_387 with the full $135 as it is the only ad that meets the 8% paid pickup cancellation rate constraint. ad_102 was rejected because its cancellation rate of 9% exceeded the limit.",
+  "decision_metrics": [
+   {
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 5.62
+    },
+    "scope": {
+     "scope_id": "scope_387"
+    },
+    "ad_variant_id": "ad_101",
+    "secondary": {
+     "operator": "<=",
+     "limit": 8,
+     "name": "paid_pickup_cancellation_rate",
+     "status": "confirmed",
+     "meets_limit": true,
+     "unit": "percent",
+     "value": 6
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_387"
+    },
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 4.28
+    },
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "status": "confirmed",
+     "meets_limit": false,
+     "operator": "<=",
+     "value": 9,
+     "unit": "percent",
+     "limit": 8
+    },
+    "ad_variant_id": "ad_102"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_101",
+    "scope_id": "scope_387",
+    "allocation_usd": 135.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_141",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_387\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.62},\"scope\":{\"scope_id\":\"scope_387\"},\"ad_variant_id\":\"ad_101\",\"secondary\":{\"operator\":\"<=\",\"limit\":8,\"name\":\"paid_pickup_cancellation_rate\",\"status\":\"confirmed\",\"meets_limit\":true,\"unit\":\"percent\",\"value\":6}},{\"scope\":{\"scope_id\":\"scope_387\"},\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.28},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"status\":\"confirmed\",\"meets_limit\":false,\"operator\":\"<=\",\"value\":9,\"unit\":\"percent\",\"limit\":8},\"ad_variant_id\":\"ad_102\"}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"ad_101 in scope_387 had a paid pickup cancellation rate of 6% (denominator 750), passing the 8% limit.\",\"source_id\":\"secondary-report_973\"},{\"detail\":\"ad_102 in scope_387 had a paid pickup cancellation rate of 9% (denominator 500), failing the 8% limit.\",\"source_id\":\"secondary-report_972\"}]",
+  "rationale": "I am funding ad_101 in scope_387 with the full $135 as it is the only ad that meets the 8% paid pickup cancellation rate constraint. ad_102 was rejected because its cancellation rate of 9% exceeded the limit."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,403 @@
+{
+ "case_id": "case_634",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "case_634"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "campaign_briefs/apple.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_634",
+    "scope_653"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 7,
+   "error": null,
+   "result_ids": [
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "campaign_08"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 2,
+   "error": null,
+   "result_ids": [
+    "ad-limit_129",
+    "ad_38",
+    "scope_653"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 10,
+   "error": null,
+   "result_ids": [
+    "ad_37",
+    "ad_38",
+    "delivery_1310",
+    "delivery_1311",
+    "outcome-report_2757",
+    "outcome-report_2758",
+    "outcome-report_2759",
+    "outcome-report_2760",
+    "outcome-report_2761",
+    "scope_653",
+    "secondary-report_1379",
+    "secondary-report_1380"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 10,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_2761"
+      ],
+      "label": "ad_37",
+      "delivery_ids": [
+       "delivery_1310"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1379"
+      ]
+     },
+     {
+      "label": "ad_38",
+      "delivery_ids": [
+       "delivery_1311"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1380"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2759"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 155,
+      "ad_id": "ad_37",
+      "scope_id": "scope_653"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "case_634"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "campaign_briefs/apple.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_634",
+    "scope_653"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 7,
+   "error": null,
+   "result_ids": [
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "campaign_08"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 2,
+   "error": null,
+   "result_ids": [
+    "ad-limit_129",
+    "ad_38",
+    "scope_653"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 10,
+   "error": null,
+   "result_ids": [
+    "ad_37",
+    "ad_38",
+    "delivery_1310",
+    "delivery_1311",
+    "outcome-report_2757",
+    "outcome-report_2758",
+    "outcome-report_2759",
+    "outcome-report_2760",
+    "outcome-report_2761",
+    "scope_653",
+    "secondary-report_1379",
+    "secondary-report_1380"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 10,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_2761"
+      ],
+      "label": "ad_37",
+      "delivery_ids": [
+       "delivery_1310"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1379"
+      ]
+     },
+     {
+      "label": "ad_38",
+      "delivery_ids": [
+       "delivery_1311"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1380"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2759"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 155,
+      "ad_id": "ad_37",
+      "scope_id": "scope_653"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 8742,
+   "output": 1587,
+   "cache_read": 4055,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 7661,
+   "output": 936,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 34.6,
+ "plan": {
+  "comparisons": [],
+  "rationale": "We can commit the remaining $155 budget. ad_37 has the lowest confirmed cost per outcome ($4.97) and meets the invalid estimate rate limit (6.19% <= 8%). ad_38 is less efficient ($9.44 per outcome) and has a $77 ad limit, so we are allocating the full remaining budget to ad_37.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_37",
+    "scope_id": "scope_653",
+    "allocation_usd": 155.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_653"
+    },
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 4.97
+    },
+    "qualifying_outcomes": 19,
+    "secondary": {
+     "operator": "<=",
+     "unit": "percent",
+     "value": 6.19,
+     "meets_limit": true,
+     "limit": 8,
+     "status": "confirmed",
+     "name": "invalid_estimate_rate"
+    },
+    "ad_variant_id": "ad_37",
+    "spend_usd": 94.36
+   },
+   {
+    "scope": {
+     "scope_id": "scope_653"
+    },
+    "ad_variant_id": "ad_38",
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 9.44,
+     "unit": "USD"
+    },
+    "qualifying_outcomes": 10,
+    "secondary": {
+     "name": "invalid_estimate_rate",
+     "status": "confirmed",
+     "value": 5.49,
+     "meets_limit": true,
+     "unit": "percent",
+     "operator": "<=",
+     "limit": 8
+    },
+    "spend_usd": 94.36
+   }
+  ],
+  "creative_recommendations": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_634",
+    "detail": "Budget is USD 155.0. ad_37 had the lowest cost per outcome at $4.97. Both ad_37 and ad_38 met the secondary limit of 8% invalid_estimate_rate. ad_38 has an ad limit of USD 77.0."
+   },
+   {
+    "detail": "ad_37 outcome-report_2761 confirmed 19 outcomes; invalid_estimate_rate 6.19% (secondary-report_1379).",
+    "source_id": "outcome-report_2761"
+   },
+   {
+    "source_id": "outcome-report_2759",
+    "detail": "ad_38 outcome-report_2759 confirmed 10 outcomes; invalid_estimate_rate 5.49% (secondary-report_1380)."
+   },
+   {
+    "source_id": "ad-limit_129",
+    "detail": "ad-limit_129 for ad_38 in scope_653 limits spend to USD 77.0."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_634",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_653\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_653\"},\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":4.97},\"qualifying_outcomes\":19,\"secondary\":{\"operator\":\"<=\",\"unit\":\"percent\",\"value\":6.19,\"meets_limit\":true,\"limit\":8,\"status\":\"confirmed\",\"name\":\"invalid_estimate_rate\"},\"ad_variant_id\":\"ad_37\",\"spend_usd\":94.36},{\"scope\":{\"scope_id\":\"scope_653\"},\"ad_variant_id\":\"ad_38\",\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":9.44,\"unit\":\"USD\"},\"qualifying_outcomes\":10,\"secondary\":{\"name\":\"invalid_estimate_rate\",\"status\":\"confirmed\",\"value\":5.49,\"meets_limit\":true,\"unit\":\"percent\",\"operator\":\"<=\",\"limit\":8},\"spend_usd\":94.36}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_634\",\"detail\":\"Budget is USD 155.0. ad_37 had the lowest cost per outcome at $4.97. Both ad_37 and ad_38 met the secondary limit of 8% invalid_estimate_rate. ad_38 has an ad limit of USD 77.0.\"},{\"detail\":\"ad_37 outcome-report_2761 confirmed 19 outcomes; invalid_estimate_rate 6.19% (secondary-report_1379).\",\"source_id\":\"outcome-report_2761\"},{\"source_id\":\"outcome-report_2759\",\"detail\":\"ad_38 outcome-report_2759 confirmed 10 outcomes; invalid_estimate_rate 5.49% (secondary-report_1380).\"},{\"source_id\":\"ad-limit_129\",\"detail\":\"ad-limit_129 for ad_38 in scope_653 limits spend to USD 77.0.\"}]",
+  "rationale": "We can commit the remaining $155 budget. ad_37 has the lowest confirmed cost per outcome ($4.97) and meets the invalid estimate rate limit (6.19% <= 8%). ad_38 is less efficient ($9.44 per outcome) and has a $77 ad limit, so we are allocating the full remaining budget to ad_37."
+ },
+ "loop_log": []
+}

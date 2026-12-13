@@ -1,0 +1,578 @@
+{
+ "case_id": "case_93",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "case_93"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "campaign_briefs/apple.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_93",
+    "scope_1108",
+    "scope_1109"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "campaign_08"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_899",
+    "ad-limit_901",
+    "ad-limit_903",
+    "ad-limit_904",
+    "ad_214",
+    "ad_215",
+    "scope_1108"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_214",
+    "ad_215",
+    "ad_40",
+    "delivery_1998",
+    "delivery_1999",
+    "delivery_2000",
+    "outcome-report_4197",
+    "outcome-report_4198",
+    "outcome-report_4199",
+    "outcome-report_4200",
+    "outcome-report_4201",
+    "outcome-report_4202",
+    "outcome-report_5262",
+    "outcome-report_5263",
+    "scope_1108",
+    "scope_1109",
+    "secondary-report_2062",
+    "secondary-report_2063",
+    "secondary-report_2064"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_93",
+    "arm_01",
+    "arm_02",
+    "delivery_1998",
+    "delivery_1999"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the color and type of the device shown in the image?",
+    "ad_id": "ad_214"
+   },
+   "ms": 4475,
+   "error": null,
+   "result_ids": [
+    "ad_214"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_215",
+    "question": "What is the color and type of the device shown in the image?"
+   },
+   "ms": 4980,
+   "error": null,
+   "result_ids": [
+    "ad_215"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5262"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2062"
+      ],
+      "delivery_ids": [
+       "delivery_1998"
+      ],
+      "label": "arm_01"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2063"
+      ],
+      "delivery_ids": [
+       "delivery_1999"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5263"
+      ],
+      "label": "arm_02"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1108",
+      "allocation_usd": 155,
+      "ad_id": "ad_214"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_214, inspect_creative_ad_215",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "case_93"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "campaign_briefs/apple.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_93",
+    "scope_1108",
+    "scope_1109"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "campaign_08"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_899",
+    "ad-limit_901",
+    "ad-limit_903",
+    "ad-limit_904",
+    "ad_214",
+    "ad_215",
+    "scope_1108"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_214",
+    "ad_215",
+    "ad_40",
+    "delivery_1998",
+    "delivery_1999",
+    "delivery_2000",
+    "outcome-report_4197",
+    "outcome-report_4198",
+    "outcome-report_4199",
+    "outcome-report_4200",
+    "outcome-report_4201",
+    "outcome-report_4202",
+    "outcome-report_5262",
+    "outcome-report_5263",
+    "scope_1108",
+    "scope_1109",
+    "secondary-report_2062",
+    "secondary-report_2063",
+    "secondary-report_2064"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_93",
+    "arm_01",
+    "arm_02",
+    "delivery_1998",
+    "delivery_1999"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the color and type of the device shown in the image?",
+    "ad_id": "ad_214"
+   },
+   "ms": 4475,
+   "error": null,
+   "result_ids": [
+    "ad_214"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_215",
+    "question": "What is the color and type of the device shown in the image?"
+   },
+   "ms": 4980,
+   "error": null,
+   "result_ids": [
+    "ad_215"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5262"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2062"
+      ],
+      "delivery_ids": [
+       "delivery_1998"
+      ],
+      "label": "arm_01"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2063"
+      ],
+      "delivery_ids": [
+       "delivery_1999"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5263"
+      ],
+      "label": "arm_02"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1108",
+      "allocation_usd": 155,
+      "ad_id": "ad_214"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_214, inspect_creative_ad_215",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.5-flash",
+   "purpose": "inspect_creative",
+   "input_tokens": 1230,
+   "output_tokens": 77
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1230,
+   "output_tokens": 742
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 10444,
+   "output": 7466,
+   "cache_read": 4068,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 12566,
+   "output": 5544,
+   "cache_read": 4062,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1172.5,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_214",
+    "scope_id": "scope_1108",
+    "allocation_usd": 155.0
+   }
+  ],
+  "rationale": "Although ad_215 performed better on cost per outcome, it is disqualified by inventory limits requiring the dark device hero. Ad_214 (black smartphone) matches the approved inventory, passed the secondary limit, and is funded to the scope cap.",
+  "decision_metrics": [
+   {
+    "primary": {
+     "value": 9.51,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_1108"
+    },
+    "ad_variant_id": "ad_214",
+    "secondary": {
+     "status": "confirmed",
+     "operator": "<=",
+     "name": "invalid_estimate_rate",
+     "value": 4.76,
+     "limit": 8,
+     "unit": "percent",
+     "meets_limit": true
+    }
+   },
+   {
+    "primary": {
+     "value": 7.04,
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "operator": "<=",
+     "name": "invalid_estimate_rate",
+     "limit": 8,
+     "value": 5.97,
+     "meets_limit": true,
+     "unit": "percent"
+    },
+    "ad_variant_id": "ad_215",
+    "scope": {
+     "scope_id": "scope_1108"
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_214",
+    "element": "ad copy",
+    "proposed_change": "Test savings-focused copy: \"Save on a new iPhone 18 Pro by trading in your current phone.\""
+   }
+  ],
+  "comparisons": [
+   {
+    "comparison_id": "ab-test_93",
+    "varied": [
+     "image render (dark vs silver)"
+    ],
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "status": "analyzed",
+    "finding": "Arm 02 (silver render) was more efficient at $7.04 per outcome compared to Arm 01 (dark render) at $9.51; both passed the 8% invalid estimate rate limit.",
+    "held_fixed": [
+     "audience",
+     "placement",
+     "delivery dates",
+     "qualifying cohort",
+     "offer",
+     "destination"
+    ]
+   },
+   {
+    "arms": [
+     "current copy",
+     "savings-focused copy"
+    ],
+    "status": "proposed",
+    "decision_rule": "Switch if the savings-focused copy lowers cost per completed eligible trade-in estimate while the invalid estimate rate remains at or below 8%.",
+    "held_fixed": [
+     "dark device image",
+     "scope_1108 audience",
+     "facebook_feed placement",
+     "offer",
+     "destination",
+     "CTA"
+    ],
+    "varied": [
+     "ad copy"
+    ]
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Budget $155.0, objective cost_per_outcome, secondary limit 8% invalid_estimate_rate.",
+    "source_id": "case_93"
+   },
+   {
+    "detail": "Scope 1108 (California) cap: $155.0.",
+    "source_id": "scope_1108"
+   },
+   {
+    "detail": "Inventory requirement: only dark device hero approved; silver render not approved.",
+    "source_id": "ad-limit_903"
+   },
+   {
+    "detail": "Confirmed 74 outcomes for ad_214.",
+    "source_id": "outcome-report_5262"
+   },
+   {
+    "source_id": "outcome-report_5263",
+    "detail": "Confirmed 100 outcomes for ad_215."
+   },
+   {
+    "detail": "Invalid estimate rate for ad_214 was 4.76%.",
+    "source_id": "secondary-report_2062"
+   },
+   {
+    "source_id": "secondary-report_2063",
+    "detail": "Invalid estimate rate for ad_215 was 5.97%."
+   },
+   {
+    "source_id": "ad_214",
+    "detail": "Image is a black smartphone (dark device hero)."
+   },
+   {
+    "source_id": "ad_215",
+    "detail": "Image is a white or silver smartphone (silver render)."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_93",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_214\",\"scope\":{\"scope_id\":\"scope_1108\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"value\":9.51,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_1108\"},\"ad_variant_id\":\"ad_214\",\"secondary\":{\"status\":\"confirmed\",\"operator\":\"<=\",\"name\":\"invalid_estimate_rate\",\"value\":4.76,\"limit\":8,\"unit\":\"percent\",\"meets_limit\":true}},{\"primary\":{\"value\":7.04,\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"secondary\":{\"status\":\"confirmed\",\"operator\":\"<=\",\"name\":\"invalid_estimate_rate\",\"limit\":8,\"value\":5.97,\"meets_limit\":true,\"unit\":\"percent\"},\"ad_variant_id\":\"ad_215\",\"scope\":{\"scope_id\":\"scope_1108\"}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_214\",\"element\":\"ad copy\",\"proposed_change\":\"Test savings-focused copy: \\\"Save on a new iPhone 18 Pro by trading in your current phone.\\\"\"}]",
+  "comparisons_json": "[{\"comparison_id\":\"ab-test_93\",\"varied\":[\"image render (dark vs silver)\"],\"arms\":[\"arm_01\",\"arm_02\"],\"status\":\"analyzed\",\"finding\":\"Arm 02 (silver render) was more efficient at $7.04 per outcome compared to Arm 01 (dark render) at $9.51; both passed the 8% invalid estimate rate limit.\",\"held_fixed\":[\"audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\"]},{\"arms\":[\"current copy\",\"savings-focused copy\"],\"status\":\"proposed\",\"decision_rule\":\"Switch if the savings-focused copy lowers cost per completed eligible trade-in estimate while the invalid estimate rate remains at or below 8%.\",\"held_fixed\":[\"dark device image\",\"scope_1108 audience\",\"facebook_feed placement\",\"offer\",\"destination\",\"CTA\"],\"varied\":[\"ad copy\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Budget $155.0, objective cost_per_outcome, secondary limit 8% invalid_estimate_rate.\",\"source_id\":\"case_93\"},{\"detail\":\"Scope 1108 (California) cap: $155.0.\",\"source_id\":\"scope_1108\"},{\"detail\":\"Inventory requirement: only dark device hero approved; silver render not approved.\",\"source_id\":\"ad-limit_903\"},{\"detail\":\"Confirmed 74 outcomes for ad_214.\",\"source_id\":\"outcome-report_5262\"},{\"source_id\":\"outcome-report_5263\",\"detail\":\"Confirmed 100 outcomes for ad_215.\"},{\"detail\":\"Invalid estimate rate for ad_214 was 4.76%.\",\"source_id\":\"secondary-report_2062\"},{\"source_id\":\"secondary-report_2063\",\"detail\":\"Invalid estimate rate for ad_215 was 5.97%.\"},{\"source_id\":\"ad_214\",\"detail\":\"Image is a black smartphone (dark device hero).\"},{\"source_id\":\"ad_215\",\"detail\":\"Image is a white or silver smartphone (silver render).\"}]",
+  "rationale": "Although ad_215 performed better on cost per outcome, it is disqualified by inventory limits requiring the dark device hero. Ad_214 (black smartphone) matches the approved inventory, passed the secondary limit, and is funded to the scope cap."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,515 @@
+{
+ "case_id": "case_219",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 6,
+ "repairs": 2,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "case_219"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "campaign_briefs/starbucks.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_219",
+    "scope_137",
+    "scope_138",
+    "scope_139"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_146",
+    "delivery_539",
+    "delivery_540",
+    "delivery_541",
+    "delivery_542",
+    "outcome-report_1133",
+    "outcome-report_1134",
+    "outcome-report_1135",
+    "outcome-report_1136",
+    "outcome-report_1137",
+    "outcome-report_1138",
+    "outcome-report_1139",
+    "outcome-report_1140",
+    "scope_137",
+    "scope_138",
+    "scope_139",
+    "secondary-report_629",
+    "secondary-report_630",
+    "secondary-report_631",
+    "secondary-report_632"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_219",
+    "arm_01",
+    "arm_02",
+    "delivery_539",
+    "delivery_540",
+    "delivery_541"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1134"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_629"
+      ],
+      "delivery_ids": [
+       "delivery_539"
+      ],
+      "label": "ad_13_scope_137"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_630"
+      ],
+      "delivery_ids": [
+       "delivery_540"
+      ],
+      "label": "ad_146_scope_137",
+      "outcome_report_ids": [
+       "outcome-report_1136"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 130,
+      "ad_id": "ad_13",
+      "scope_id": "scope_137"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: ab-test_219 assignment methods, delivery_539/outcome-report_1134/secondary-report_629, list_case_scopes/scope_137; creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the new opening caption?",
+    "ad_id": "ad_146"
+   },
+   "ms": 49503,
+   "error": null,
+   "result_ids": [
+    "ad_146"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: delivery_539/outcome-report_1134/secondary-report_629",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "case_219"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "campaign_briefs/starbucks.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_219",
+    "scope_137",
+    "scope_138",
+    "scope_139"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_146",
+    "delivery_539",
+    "delivery_540",
+    "delivery_541",
+    "delivery_542",
+    "outcome-report_1133",
+    "outcome-report_1134",
+    "outcome-report_1135",
+    "outcome-report_1136",
+    "outcome-report_1137",
+    "outcome-report_1138",
+    "outcome-report_1139",
+    "outcome-report_1140",
+    "scope_137",
+    "scope_138",
+    "scope_139",
+    "secondary-report_629",
+    "secondary-report_630",
+    "secondary-report_631",
+    "secondary-report_632"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_219",
+    "arm_01",
+    "arm_02",
+    "delivery_539",
+    "delivery_540",
+    "delivery_541"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1134"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_629"
+      ],
+      "delivery_ids": [
+       "delivery_539"
+      ],
+      "label": "ad_13_scope_137"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_630"
+      ],
+      "delivery_ids": [
+       "delivery_540"
+      ],
+      "label": "ad_146_scope_137",
+      "outcome_report_ids": [
+       "outcome-report_1136"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 130,
+      "ad_id": "ad_13",
+      "scope_id": "scope_137"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: ab-test_219 assignment methods, delivery_539/outcome-report_1134/secondary-report_629, list_case_scopes/scope_137; creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the new opening caption?",
+    "ad_id": "ad_146"
+   },
+   "ms": 49503,
+   "error": null,
+   "result_ids": [
+    "ad_146"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: delivery_539/outcome-report_1134/secondary-report_629",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1083,
+   "output_tokens": 231
+  }
+ ],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 9692,
+   "output": 1400,
+   "cache_read": 4057,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 4,
+   "input": 18407,
+   "output": 3347,
+   "cache_read": 20300,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 162.7,
+ "plan": {
+  "evidence_refs": [
+   {
+    "detail": "Ad_13 outperformed ad_146 in cost_per_outcome ($8.46 vs $11) while maintaining a compliant 8.73% seven-day uninstall rate.",
+    "source_id": "delivery_539"
+   },
+   {
+    "source_id": "ab-test_219",
+    "detail": "Test ab-test_219 is invalid because Arm 02 improperly included delivery_541 from an ineligible scope (scope_139)."
+   },
+   {
+    "detail": "Scope_137 has a maximum spend limit of 130 USD.",
+    "source_id": "scope_137"
+   }
+  ],
+  "comparisons": [
+   {
+    "arms": [
+     "arm_01 (ad_13)",
+     "arm_02 (ad_146 in delivery_540 and delivery_541)"
+    ],
+    "finding": "The test failed to isolate the effect of the new opening because audience expansion improperly mixed scope_137 (eligible) and scope_139 (ineligible/general) in Arm 02. As a result, the caption lift results are not credit-worthy. Ad_13 (incumbent) performed better on the primary objective at $8.46 per fulfilled first order compared to $11.00 for ad_146, while both met the 10% secondary limit.",
+    "held_fixed": [
+     "offer and CTA",
+     "same media and original body copy",
+     "same market, channel and delivery dates"
+    ],
+    "status": "analyzed",
+    "varied": [
+     "caption introduction of pickup time before the first sentence"
+    ],
+    "comparison_id": "ab-test_219"
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_146",
+    "element": "New Opening Caption Test",
+    "proposed_change": "Design a new A/B test for the pickup time caption that restricts both arms to only the eligible Seattle iPhone user cohort (scope_137) to ensure proper isolation and prevent audience contamination.",
+    "reference": "\"Choose a pickup time in the Starbucks app before you leave.\" added before original copy."
+   }
+  ],
+  "rationale": "We cannot credit the new opening caption because test ab-test_219 was contaminated by audience expansion into an ineligible scope. Ad_13 is the best performer in scope_137 with a lower cost per fulfilled first order ($8.46) and confirms within the secondary limit. We allocate the full 130 USD scope cap to ad_13. A future test must isolate the audience to properly evaluate the new caption.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope_id": "scope_137",
+    "allocation_usd": 130.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.46,
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_137"
+    },
+    "secondary": {
+     "limit": 10,
+     "value": 8.73,
+     "meets_limit": true,
+     "name": "seven_day_uninstall_rate",
+     "status": "confirmed",
+     "unit": "percent",
+     "operator": "<="
+    },
+    "ad_variant_id": "ad_13"
+   },
+   {
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "meets_limit": true,
+     "value": 8,
+     "limit": 10,
+     "status": "confirmed",
+     "operator": "<=",
+     "unit": "percent"
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 11,
+     "unit": "USD"
+    },
+    "ad_variant_id": "ad_146",
+    "scope": {
+     "scope_id": "scope_137"
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_219",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_137\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.46,\"status\":\"confirmed\",\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_137\"},\"secondary\":{\"limit\":10,\"value\":8.73,\"meets_limit\":true,\"name\":\"seven_day_uninstall_rate\",\"status\":\"confirmed\",\"unit\":\"percent\",\"operator\":\"<=\"},\"ad_variant_id\":\"ad_13\"},{\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"meets_limit\":true,\"value\":8,\"limit\":10,\"status\":\"confirmed\",\"operator\":\"<=\",\"unit\":\"percent\"},\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":11,\"unit\":\"USD\"},\"ad_variant_id\":\"ad_146\",\"scope\":{\"scope_id\":\"scope_137\"}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_146\",\"element\":\"New Opening Caption Test\",\"proposed_change\":\"Design a new A/B test for the pickup time caption that restricts both arms to only the eligible Seattle iPhone user cohort (scope_137) to ensure proper isolation and prevent audience contamination.\",\"reference\":\"\\\"Choose a pickup time in the Starbucks app before you leave.\\\" added before original copy.\"}]",
+  "comparisons_json": "[{\"arms\":[\"arm_01 (ad_13)\",\"arm_02 (ad_146 in delivery_540 and delivery_541)\"],\"finding\":\"The test failed to isolate the effect of the new opening because audience expansion improperly mixed scope_137 (eligible) and scope_139 (ineligible/general) in Arm 02. As a result, the caption lift results are not credit-worthy. Ad_13 (incumbent) performed better on the primary objective at $8.46 per fulfilled first order compared to $11.00 for ad_146, while both met the 10% secondary limit.\",\"held_fixed\":[\"offer and CTA\",\"same media and original body copy\",\"same market, channel and delivery dates\"],\"status\":\"analyzed\",\"varied\":[\"caption introduction of pickup time before the first sentence\"],\"comparison_id\":\"ab-test_219\"}]",
+  "evidence_refs_json": "[{\"detail\":\"Ad_13 outperformed ad_146 in cost_per_outcome ($8.46 vs $11) while maintaining a compliant 8.73% seven-day uninstall rate.\",\"source_id\":\"delivery_539\"},{\"source_id\":\"ab-test_219\",\"detail\":\"Test ab-test_219 is invalid because Arm 02 improperly included delivery_541 from an ineligible scope (scope_139).\"},{\"detail\":\"Scope_137 has a maximum spend limit of 130 USD.\",\"source_id\":\"scope_137\"}]",
+  "rationale": "We cannot credit the new opening caption because test ab-test_219 was contaminated by audience expansion into an ineligible scope. Ad_13 is the best performer in scope_137 with a lower cost per fulfilled first order ($8.46) and confirms within the secondary limit. We allocate the full 130 USD scope cap to ad_13. A future test must isolate the audience to properly evaluate the new caption."
+ },
+ "loop_log": []
+}

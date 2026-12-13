@@ -1,0 +1,405 @@
+{
+ "case_id": "case_488",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_488"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_488",
+    "scope_961",
+    "scope_962"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_382",
+    "ad-limit_383",
+    "ad-limit_384",
+    "ad-limit_385",
+    "ad_75",
+    "ad_76",
+    "scope_961",
+    "scope_962"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_75",
+    "ad_76",
+    "delivery_1779",
+    "delivery_1780",
+    "outcome-report_3737",
+    "outcome-report_3738",
+    "outcome-report_3739",
+    "outcome-report_3740",
+    "scope_961",
+    "scope_962",
+    "secondary-report_1848",
+    "secondary-report_1849"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_75 in scope_961",
+      "delivery_ids": [
+       "delivery_1779"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3738"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1848"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1849"
+      ],
+      "delivery_ids": [
+       "delivery_1780"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3740"
+      ],
+      "label": "ad_76 in scope_962"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_488"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_488",
+    "scope_961",
+    "scope_962"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_382",
+    "ad-limit_383",
+    "ad-limit_384",
+    "ad-limit_385",
+    "ad_75",
+    "ad_76",
+    "scope_961",
+    "scope_962"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_75",
+    "ad_76",
+    "delivery_1779",
+    "delivery_1780",
+    "outcome-report_3737",
+    "outcome-report_3738",
+    "outcome-report_3739",
+    "outcome-report_3740",
+    "scope_961",
+    "scope_962",
+    "secondary-report_1848",
+    "secondary-report_1849"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_75 in scope_961",
+      "delivery_ids": [
+       "delivery_1779"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3738"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1848"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1849"
+      ],
+      "delivery_ids": [
+       "delivery_1780"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3740"
+      ],
+      "label": "ad_76 in scope_962"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 4189,
+   "output": 1590,
+   "cache_read": 2035,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 4587,
+   "output": 2707,
+   "cache_read": 2034,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 473.5,
+ "plan": {
+  "decision_metrics": [
+   {
+    "secondary": {
+     "meets_limit": true,
+     "status": "confirmed",
+     "name": "dealer_no_show_rate",
+     "operator": "<=",
+     "unit": "percent",
+     "value": 15.62,
+     "limit": 18
+    },
+    "scope": {
+     "scope_id": "scope_961"
+    },
+    "qualifying_outcomes": 88,
+    "ad_variant_id": "ad_75",
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 3.23
+    },
+    "spend_usd": 283.92
+   },
+   {
+    "qualifying_outcomes": 64,
+    "secondary": {
+     "name": "dealer_no_show_rate",
+     "status": "confirmed",
+     "meets_limit": true,
+     "value": 15.07,
+     "operator": "<=",
+     "limit": 18,
+     "unit": "percent"
+    },
+    "ad_variant_id": "ad_76",
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 4.44,
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "spend_usd": 283.92,
+    "scope": {
+     "scope_id": "scope_962"
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_488",
+    "detail": "Budget is $155.0."
+   },
+   {
+    "detail": "Scope cap $155.0.",
+    "source_id": "scope_961"
+   },
+   {
+    "source_id": "scope_962",
+    "detail": "Scope cap $130.0."
+   },
+   {
+    "source_id": "outcome-report_3738",
+    "detail": "88 attended eligible test drives."
+   },
+   {
+    "source_id": "secondary-report_1848",
+    "detail": "Dealer no-show rate 15.62% (55/352) is below the 18% limit."
+   },
+   {
+    "detail": "Ad spend limit $155.0 in scope_961.",
+    "source_id": "ad-limit_383"
+   },
+   {
+    "detail": "64 attended eligible test drives.",
+    "source_id": "outcome-report_3740"
+   },
+   {
+    "detail": "Dealer no-show rate 15.07% (44/292) is below the 18% limit.",
+    "source_id": "secondary-report_1849"
+   },
+   {
+    "detail": "Ad spend limit $77.0 in scope_962.",
+    "source_id": "ad-limit_385"
+   }
+  ],
+  "rationale": "Both candidate ads pass the 18% dealer no-show rate limit. Ad 75 in scope_961 is more efficient ($3.23 CPO vs $4.44 CPO for ad 76), so it is funded first. The $155 budget is fully exhausted by ad 75 in scope_961, leaving no funds for scope_962.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_75",
+    "scope_id": "scope_961",
+    "allocation_usd": 155.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_488",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_961\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"meets_limit\":true,\"status\":\"confirmed\",\"name\":\"dealer_no_show_rate\",\"operator\":\"<=\",\"unit\":\"percent\",\"value\":15.62,\"limit\":18},\"scope\":{\"scope_id\":\"scope_961\"},\"qualifying_outcomes\":88,\"ad_variant_id\":\"ad_75\",\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.23},\"spend_usd\":283.92},{\"qualifying_outcomes\":64,\"secondary\":{\"name\":\"dealer_no_show_rate\",\"status\":\"confirmed\",\"meets_limit\":true,\"value\":15.07,\"operator\":\"<=\",\"limit\":18,\"unit\":\"percent\"},\"ad_variant_id\":\"ad_76\",\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.44,\"status\":\"confirmed\",\"unit\":\"USD\"},\"spend_usd\":283.92,\"scope\":{\"scope_id\":\"scope_962\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_488\",\"detail\":\"Budget is $155.0.\"},{\"detail\":\"Scope cap $155.0.\",\"source_id\":\"scope_961\"},{\"source_id\":\"scope_962\",\"detail\":\"Scope cap $130.0.\"},{\"source_id\":\"outcome-report_3738\",\"detail\":\"88 attended eligible test drives.\"},{\"source_id\":\"secondary-report_1848\",\"detail\":\"Dealer no-show rate 15.62% (55/352) is below the 18% limit.\"},{\"detail\":\"Ad spend limit $155.0 in scope_961.\",\"source_id\":\"ad-limit_383\"},{\"detail\":\"64 attended eligible test drives.\",\"source_id\":\"outcome-report_3740\"},{\"detail\":\"Dealer no-show rate 15.07% (44/292) is below the 18% limit.\",\"source_id\":\"secondary-report_1849\"},{\"detail\":\"Ad spend limit $77.0 in scope_962.\",\"source_id\":\"ad-limit_385\"}]",
+  "rationale": "Both candidate ads pass the 18% dealer no-show rate limit. Ad 75 in scope_961 is more efficient ($3.23 CPO vs $4.44 CPO for ad 76), so it is funded first. The $155 budget is fully exhausted by ad 75 in scope_961, leaving no funds for scope_962."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,565 @@
+{
+ "case_id": "case_86",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_86"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 83,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_86",
+    "scope_1106",
+    "scope_1107"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 16,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 13,
+   "error": null,
+   "result_ids": [
+    "ad-limit_863",
+    "ad-limit_865",
+    "ad-limit_867",
+    "ad-limit_868",
+    "ad_208",
+    "ad_209",
+    "scope_1106"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 84,
+   "error": null,
+   "result_ids": [
+    "ad_130",
+    "ad_208",
+    "ad_209",
+    "delivery_1995",
+    "delivery_1996",
+    "delivery_1997",
+    "outcome-report_4191",
+    "outcome-report_4192",
+    "outcome-report_4193",
+    "outcome-report_4194",
+    "outcome-report_4195",
+    "outcome-report_4196",
+    "outcome-report_5250",
+    "outcome-report_5251",
+    "scope_1106",
+    "scope_1107",
+    "secondary-report_2059",
+    "secondary-report_2060",
+    "secondary-report_2061"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 22,
+   "error": null,
+   "result_ids": [
+    "ab-test_86",
+    "arm_01",
+    "arm_02",
+    "delivery_1995",
+    "delivery_1996"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5250"
+      ],
+      "delivery_ids": [
+       "delivery_1995"
+      ],
+      "label": "ad_208_scope_1106",
+      "secondary_report_ids": [
+       "secondary-report_2059"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_5251"
+      ],
+      "delivery_ids": [
+       "delivery_1996"
+      ],
+      "label": "ad_209_scope_1106",
+      "secondary_report_ids": [
+       "secondary-report_2060"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_208",
+    "start_s": 0,
+    "question": "Does the video start with a train rider visibly holding a Hershey's Creme Bar? Is there a legible Salted Caramel Creme wrapper in the opening second?"
+   },
+   "ms": 22215,
+   "error": null,
+   "result_ids": [
+    "ad_208"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_209",
+    "question": "Does the video start with a train rider visibly holding a Hershey's Creme Bar? Is there a legible Salted Caramel Creme wrapper in the opening second?",
+    "start_s": 0
+   },
+   "ms": 10853,
+   "error": null,
+   "result_ids": [
+    "ad_209"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1995"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_1995",
+    "video-segment_606",
+    "video-segment_607",
+    "video-segment_608"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1996"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_1996",
+    "video-segment_603",
+    "video-segment_604",
+    "video-segment_605"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_86"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 83,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_86",
+    "scope_1106",
+    "scope_1107"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 16,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 13,
+   "error": null,
+   "result_ids": [
+    "ad-limit_863",
+    "ad-limit_865",
+    "ad-limit_867",
+    "ad-limit_868",
+    "ad_208",
+    "ad_209",
+    "scope_1106"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 84,
+   "error": null,
+   "result_ids": [
+    "ad_130",
+    "ad_208",
+    "ad_209",
+    "delivery_1995",
+    "delivery_1996",
+    "delivery_1997",
+    "outcome-report_4191",
+    "outcome-report_4192",
+    "outcome-report_4193",
+    "outcome-report_4194",
+    "outcome-report_4195",
+    "outcome-report_4196",
+    "outcome-report_5250",
+    "outcome-report_5251",
+    "scope_1106",
+    "scope_1107",
+    "secondary-report_2059",
+    "secondary-report_2060",
+    "secondary-report_2061"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 22,
+   "error": null,
+   "result_ids": [
+    "ab-test_86",
+    "arm_01",
+    "arm_02",
+    "delivery_1995",
+    "delivery_1996"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5250"
+      ],
+      "delivery_ids": [
+       "delivery_1995"
+      ],
+      "label": "ad_208_scope_1106",
+      "secondary_report_ids": [
+       "secondary-report_2059"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_5251"
+      ],
+      "delivery_ids": [
+       "delivery_1996"
+      ],
+      "label": "ad_209_scope_1106",
+      "secondary_report_ids": [
+       "secondary-report_2060"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_208",
+    "start_s": 0,
+    "question": "Does the video start with a train rider visibly holding a Hershey's Creme Bar? Is there a legible Salted Caramel Creme wrapper in the opening second?"
+   },
+   "ms": 22215,
+   "error": null,
+   "result_ids": [
+    "ad_208"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_209",
+    "question": "Does the video start with a train rider visibly holding a Hershey's Creme Bar? Is there a legible Salted Caramel Creme wrapper in the opening second?",
+    "start_s": 0
+   },
+   "ms": 10853,
+   "error": null,
+   "result_ids": [
+    "ad_209"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1995"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_1995",
+    "video-segment_606",
+    "video-segment_607",
+    "video-segment_608"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1996"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_1996",
+    "video-segment_603",
+    "video-segment_604",
+    "video-segment_605"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.5-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1501,
+   "output_tokens": 361
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 709,
+   "output_tokens": 673
+  }
+ ],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 8056,
+   "output": 4542,
+   "cache_read": 8126,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 479.5,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_208",
+    "scope_id": "scope_1106",
+    "allocation_usd": 160.0
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "element": "opening scene",
+    "ad_variant_id": "ad_208",
+    "reference": "00:00",
+    "proposed_change": "Test the current opening against a version where the rider is seen sampling the bar to increase engagement."
+   }
+  ],
+  "rationale": "Ad 208 is funded as it outperformed Ad 209 on cost per outcome ($7.84 vs $10.55), passed the substitution rate limit, and is the only creative that fully satisfies the commuter-story context (rider visible holding a legible Salted Caramel wrapper at 00:00).",
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome; Budget: $160; Cutoff: 2026-05-07.",
+    "source_id": "case_86"
+   },
+   {
+    "source_id": "scope_1106",
+    "detail": "Scope 1106 max spend: $160.00."
+   },
+   {
+    "detail": "Ad 208 cost per outcome: $7.84; outcomes: 101; spend: $791.44.",
+    "source_id": "outcome-report_5250"
+   },
+   {
+    "detail": "Ad 208 substitution rate: 6.52% (24/368).",
+    "source_id": "secondary-report_2059"
+   },
+   {
+    "source_id": "outcome-report_5251",
+    "detail": "Ad 209 cost per outcome: $10.55; outcomes: 75; spend: $791.44."
+   },
+   {
+    "detail": "Ad 209 substitution rate: 7.41% (32/432).",
+    "source_id": "secondary-report_2060"
+   },
+   {
+    "detail": "Ad 208 opening (00:00) shows blonde woman on subway holding a legible Salted Caramel Creme wrapper.",
+    "source_id": "ad_208"
+   },
+   {
+    "detail": "Ad 209 opening (00:00) shows a hand holding the bar against a blurred train background.",
+    "source_id": "ad_209"
+   },
+   {
+    "detail": "Ad-limit_867/868 requires rider visibly holding the bar for the commuter-story placement.",
+    "source_id": "ad-limit_867"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "limit": 10,
+     "name": "featured_bar_substitution_rate",
+     "meets_limit": true,
+     "value": 6.52,
+     "unit": "percent",
+     "operator": "<=",
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_208",
+    "primary": {
+     "status": "confirmed",
+     "value": 7.84,
+     "unit": "USD",
+     "name": "cost_per_outcome"
+    },
+    "scope": {
+     "scope_id": "scope_1106"
+    }
+   },
+   {
+    "ad_variant_id": "ad_209",
+    "scope": {
+     "scope_id": "scope_1106"
+    },
+    "primary": {
+     "value": 10.55,
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "cost_per_outcome"
+    },
+    "secondary": {
+     "meets_limit": true,
+     "limit": 10,
+     "name": "featured_bar_substitution_rate",
+     "status": "confirmed",
+     "operator": "<=",
+     "value": 7.41,
+     "unit": "percent"
+    }
+   }
+  ],
+  "comparisons": [
+   {
+    "finding": "The 15s commuter-story creative (ad_208) outperformed the 6s version (ad_209) with a cost per outcome of $7.84 vs $10.55, while both passed the 10% substitution rate limit (6.52% vs 7.41%).",
+    "varied": [
+     "video duration and presentation (15s vs 6s)"
+    ],
+    "status": "analyzed",
+    "decision_rule": "n/a",
+    "held_fixed": [
+     "audience",
+     "placement",
+     "delivery dates",
+     "qualifying cohort",
+     "offer",
+     "destination"
+    ],
+    "arms": [
+     "arm_02 (ad_208)",
+     "arm_01 (ad_209)"
+    ]
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_86",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_208\",\"scope\":{\"scope_id\":\"scope_1106\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"limit\":10,\"name\":\"featured_bar_substitution_rate\",\"meets_limit\":true,\"value\":6.52,\"unit\":\"percent\",\"operator\":\"<=\",\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_208\",\"primary\":{\"status\":\"confirmed\",\"value\":7.84,\"unit\":\"USD\",\"name\":\"cost_per_outcome\"},\"scope\":{\"scope_id\":\"scope_1106\"}},{\"ad_variant_id\":\"ad_209\",\"scope\":{\"scope_id\":\"scope_1106\"},\"primary\":{\"value\":10.55,\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\"},\"secondary\":{\"meets_limit\":true,\"limit\":10,\"name\":\"featured_bar_substitution_rate\",\"status\":\"confirmed\",\"operator\":\"<=\",\"value\":7.41,\"unit\":\"percent\"}}]",
+  "creative_recommendations_json": "[{\"element\":\"opening scene\",\"ad_variant_id\":\"ad_208\",\"reference\":\"00:00\",\"proposed_change\":\"Test the current opening against a version where the rider is seen sampling the bar to increase engagement.\"}]",
+  "comparisons_json": "[{\"finding\":\"The 15s commuter-story creative (ad_208) outperformed the 6s version (ad_209) with a cost per outcome of $7.84 vs $10.55, while both passed the 10% substitution rate limit (6.52% vs 7.41%).\",\"varied\":[\"video duration and presentation (15s vs 6s)\"],\"status\":\"analyzed\",\"decision_rule\":\"n/a\",\"held_fixed\":[\"audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\"],\"arms\":[\"arm_02 (ad_208)\",\"arm_01 (ad_209)\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome; Budget: $160; Cutoff: 2026-05-07.\",\"source_id\":\"case_86\"},{\"source_id\":\"scope_1106\",\"detail\":\"Scope 1106 max spend: $160.00.\"},{\"detail\":\"Ad 208 cost per outcome: $7.84; outcomes: 101; spend: $791.44.\",\"source_id\":\"outcome-report_5250\"},{\"detail\":\"Ad 208 substitution rate: 6.52% (24/368).\",\"source_id\":\"secondary-report_2059\"},{\"source_id\":\"outcome-report_5251\",\"detail\":\"Ad 209 cost per outcome: $10.55; outcomes: 75; spend: $791.44.\"},{\"detail\":\"Ad 209 substitution rate: 7.41% (32/432).\",\"source_id\":\"secondary-report_2060\"},{\"detail\":\"Ad 208 opening (00:00) shows blonde woman on subway holding a legible Salted Caramel Creme wrapper.\",\"source_id\":\"ad_208\"},{\"detail\":\"Ad 209 opening (00:00) shows a hand holding the bar against a blurred train background.\",\"source_id\":\"ad_209\"},{\"detail\":\"Ad-limit_867/868 requires rider visibly holding the bar for the commuter-story placement.\",\"source_id\":\"ad-limit_867\"}]",
+  "rationale": "Ad 208 is funded as it outperformed Ad 209 on cost per outcome ($7.84 vs $10.55), passed the substitution rate limit, and is the only creative that fully satisfies the commuter-story context (rider visible holding a legible Salted Caramel wrapper at 00:00)."
+ },
+ "loop_log": []
+}

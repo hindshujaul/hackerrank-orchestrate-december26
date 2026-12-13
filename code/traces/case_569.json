@@ -1,0 +1,362 @@
+{
+ "case_id": "case_569",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "case_569"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "campaign_briefs/barnes-and-noble.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_569",
+    "scope_1444"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "campaign_11"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_50",
+    "ad_51",
+    "delivery_2454",
+    "delivery_2455",
+    "outcome-report_5143",
+    "outcome-report_5144",
+    "outcome-report_5145",
+    "outcome-report_5146",
+    "scope_1444",
+    "secondary-report_2465",
+    "secondary-report_2466"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "value_per_outcome_usd": 18,
+      "secondary_report_ids": [
+       "secondary-report_2465"
+      ],
+      "delivery_ids": [
+       "delivery_2454"
+      ],
+      "label": "ad_50",
+      "outcome_report_ids": [
+       "outcome-report_5144"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2455"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5146"
+      ],
+      "value_per_outcome_usd": 25,
+      "secondary_report_ids": [
+       "secondary-report_2466"
+      ],
+      "label": "ad_51"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "case_569"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "campaign_briefs/barnes-and-noble.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_569",
+    "scope_1444"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "campaign_11"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_50",
+    "ad_51",
+    "delivery_2454",
+    "delivery_2455",
+    "outcome-report_5143",
+    "outcome-report_5144",
+    "outcome-report_5145",
+    "outcome-report_5146",
+    "scope_1444",
+    "secondary-report_2465",
+    "secondary-report_2466"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "value_per_outcome_usd": 18,
+      "secondary_report_ids": [
+       "secondary-report_2465"
+      ],
+      "delivery_ids": [
+       "delivery_2454"
+      ],
+      "label": "ad_50",
+      "outcome_report_ids": [
+       "outcome-report_5144"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2455"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5146"
+      ],
+      "value_per_outcome_usd": 25,
+      "secondary_report_ids": [
+       "secondary-report_2466"
+      ],
+      "label": "ad_51"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 5485,
+   "output": 6149,
+   "cache_read": 6100,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 319.2,
+ "plan": {
+  "rationale": "To maximize net contribution, ad_51 (Country Home) should lead as it provides a higher net value ($4,278.95) and higher efficiency per unit ($20.57 vs $14.46) compared to ad_50 (Cozy Cottage), while both remain well within the 8% late gift delivery rate limit. The full $125 budget is allocated to ad_51 in scope_1444, which is the tightest cap.",
+  "creative_recommendations": [],
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 208,
+    "secondary": {
+     "operator": "<=",
+     "meets_limit": true,
+     "name": "late_gift_delivery_rate",
+     "limit": 8,
+     "value": 4.84,
+     "status": "confirmed",
+     "unit": "percent"
+    },
+    "spend_usd": 921.05,
+    "ad_variant_id": "ad_51",
+    "primary": {
+     "value": 4278.95,
+     "unit": "USD",
+     "name": "net_value",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_1444"
+    }
+   },
+   {
+    "spend_usd": 921.05,
+    "secondary": {
+     "status": "confirmed",
+     "unit": "percent",
+     "operator": "<=",
+     "meets_limit": true,
+     "name": "late_gift_delivery_rate",
+     "limit": 8,
+     "value": 4.29
+    },
+    "ad_variant_id": "ad_50",
+    "primary": {
+     "value": 3758.95,
+     "unit": "USD",
+     "name": "net_value",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_1444"
+    },
+    "qualifying_outcomes": 260
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_569",
+    "detail": "Request to maximize net value with $125 budget and 8% late delivery limit."
+   },
+   {
+    "source_id": "scope_1444",
+    "detail": "Scope cap is $125.0."
+   },
+   {
+    "source_id": "outcome-report_5146",
+    "detail": "ad_51 had 208 retained eligible playset orders."
+   },
+   {
+    "detail": "ad_51 late gift delivery rate was 4.84%.",
+    "source_id": "secondary-report_2466"
+   },
+   {
+    "source_id": "outcome-report_5144",
+    "detail": "ad_50 had 260 retained eligible playset orders."
+   },
+   {
+    "source_id": "secondary-report_2465",
+    "detail": "ad_50 late gift delivery rate was 4.29%."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_51",
+    "scope_id": "scope_1444",
+    "allocation_usd": 125.0
+   }
+  ],
+  "comparisons": []
+ },
+ "row": {
+  "case_id": "case_569",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1444\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":208,\"secondary\":{\"operator\":\"<=\",\"meets_limit\":true,\"name\":\"late_gift_delivery_rate\",\"limit\":8,\"value\":4.84,\"status\":\"confirmed\",\"unit\":\"percent\"},\"spend_usd\":921.05,\"ad_variant_id\":\"ad_51\",\"primary\":{\"value\":4278.95,\"unit\":\"USD\",\"name\":\"net_value\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_1444\"}},{\"spend_usd\":921.05,\"secondary\":{\"status\":\"confirmed\",\"unit\":\"percent\",\"operator\":\"<=\",\"meets_limit\":true,\"name\":\"late_gift_delivery_rate\",\"limit\":8,\"value\":4.29},\"ad_variant_id\":\"ad_50\",\"primary\":{\"value\":3758.95,\"unit\":\"USD\",\"name\":\"net_value\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_1444\"},\"qualifying_outcomes\":260}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_569\",\"detail\":\"Request to maximize net value with $125 budget and 8% late delivery limit.\"},{\"source_id\":\"scope_1444\",\"detail\":\"Scope cap is $125.0.\"},{\"source_id\":\"outcome-report_5146\",\"detail\":\"ad_51 had 208 retained eligible playset orders.\"},{\"detail\":\"ad_51 late gift delivery rate was 4.84%.\",\"source_id\":\"secondary-report_2466\"},{\"source_id\":\"outcome-report_5144\",\"detail\":\"ad_50 had 260 retained eligible playset orders.\"},{\"source_id\":\"secondary-report_2465\",\"detail\":\"ad_50 late gift delivery rate was 4.29%.\"}]",
+  "rationale": "To maximize net contribution, ad_51 (Country Home) should lead as it provides a higher net value ($4,278.95) and higher efficiency per unit ($20.57 vs $14.46) compared to ad_50 (Cozy Cottage), while both remain well within the 8% late gift delivery rate limit. The full $125 budget is allocated to ad_51 in scope_1444, which is the tightest cap."
+ },
+ "loop_log": []
+}

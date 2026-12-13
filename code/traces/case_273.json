@@ -1,0 +1,625 @@
+{
+ "case_id": "case_273",
+ "provider": "gemini",
+ "model": "gemini-3.7-flash",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "case_273"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "campaign_briefs/barnes-and-noble.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_273",
+    "scope_1198",
+    "scope_1199",
+    "scope_1200"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 4,
+   "error": null,
+   "result_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "campaign_11"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 22,
+   "error": null,
+   "result_ids": [
+    "ad_50",
+    "ad_51",
+    "delivery_2125",
+    "delivery_2126",
+    "delivery_2127",
+    "delivery_2128",
+    "outcome-report_4462",
+    "outcome-report_4463",
+    "outcome-report_4464",
+    "outcome-report_4465",
+    "outcome-report_4466",
+    "outcome-report_4467",
+    "outcome-report_4468",
+    "outcome-report_4469",
+    "outcome-report_4470",
+    "scope_1198",
+    "scope_1199",
+    "scope_1200",
+    "secondary-report_2173",
+    "secondary-report_2174",
+    "secondary-report_2175"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 19,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4463"
+      ],
+      "value_per_outcome_usd": 26,
+      "delivery_ids": [
+       "delivery_2125"
+      ],
+      "label": "ad_50_scope_1199",
+      "secondary_report_ids": [
+       "secondary-report_2173"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_4465"
+      ],
+      "label": "ad_51_scope_1199",
+      "secondary_report_ids": [
+       "secondary-report_2174"
+      ],
+      "delivery_ids": [
+       "delivery_2126"
+      ],
+      "value_per_outcome_usd": 26
+     },
+     {
+      "value_per_outcome_usd": 26,
+      "secondary_report_ids": [
+       "secondary-report_2175"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4467"
+      ],
+      "label": "ad_51_scope_1200",
+      "delivery_ids": [
+       "delivery_2127"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2125"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2125"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2128"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2128"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_50",
+    "question": "What is shown in the video and ad copy?"
+   },
+   "ms": 5922,
+   "error": null,
+   "result_ids": [
+    "ad_50"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is shown in the ad copy or opening compared to ad_50?",
+    "ad_id": "ad_159"
+   },
+   "ms": 2654,
+   "error": null,
+   "result_ids": [
+    "ad_159"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 125,
+      "ad_id": "ad_50",
+      "scope_id": "scope_1199"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "{'scope_id': 'scope_1199'} is not a scope of case_273; funded ad_50@{'scope_id': 'scope_1199'} has no decision_metrics entry",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "case_273"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "campaign_briefs/barnes-and-noble.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_273",
+    "scope_1198",
+    "scope_1199",
+    "scope_1200"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 4,
+   "error": null,
+   "result_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "campaign_11"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 22,
+   "error": null,
+   "result_ids": [
+    "ad_50",
+    "ad_51",
+    "delivery_2125",
+    "delivery_2126",
+    "delivery_2127",
+    "delivery_2128",
+    "outcome-report_4462",
+    "outcome-report_4463",
+    "outcome-report_4464",
+    "outcome-report_4465",
+    "outcome-report_4466",
+    "outcome-report_4467",
+    "outcome-report_4468",
+    "outcome-report_4469",
+    "outcome-report_4470",
+    "scope_1198",
+    "scope_1199",
+    "scope_1200",
+    "secondary-report_2173",
+    "secondary-report_2174",
+    "secondary-report_2175"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 19,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4463"
+      ],
+      "value_per_outcome_usd": 26,
+      "delivery_ids": [
+       "delivery_2125"
+      ],
+      "label": "ad_50_scope_1199",
+      "secondary_report_ids": [
+       "secondary-report_2173"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_4465"
+      ],
+      "label": "ad_51_scope_1199",
+      "secondary_report_ids": [
+       "secondary-report_2174"
+      ],
+      "delivery_ids": [
+       "delivery_2126"
+      ],
+      "value_per_outcome_usd": 26
+     },
+     {
+      "value_per_outcome_usd": 26,
+      "secondary_report_ids": [
+       "secondary-report_2175"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4467"
+      ],
+      "label": "ad_51_scope_1200",
+      "delivery_ids": [
+       "delivery_2127"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2125"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2125"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2128"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2128"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_50",
+    "question": "What is shown in the video and ad copy?"
+   },
+   "ms": 5922,
+   "error": null,
+   "result_ids": [
+    "ad_50"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is shown in the ad copy or opening compared to ad_50?",
+    "ad_id": "ad_159"
+   },
+   "ms": 2654,
+   "error": null,
+   "result_ids": [
+    "ad_159"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 125,
+      "ad_id": "ad_50",
+      "scope_id": "scope_1199"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "{'scope_id': 'scope_1199'} is not a scope of case_273; funded ad_50@{'scope_id': 'scope_1199'} has no decision_metrics entry",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.6-flash",
+   "purpose": "inspect_creative",
+   "input_tokens": 1534,
+   "output_tokens": 289
+  },
+  {
+   "model": "gemini-3.6-flash",
+   "purpose": "inspect_creative",
+   "input_tokens": 1553,
+   "output_tokens": 199
+  }
+ ],
+ "usage": {
+  "gemini-3.6-flash": {
+   "calls": 1,
+   "input": 6366,
+   "output": 1941,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash": {
+   "calls": 1,
+   "input": 10147,
+   "output": 1267,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 8669,
+   "output": 1779,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.7-flash": {
+   "calls": 1,
+   "input": 13299,
+   "output": 2131,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 104.0,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope_id": "scope_1199",
+    "allocation_usd": 125.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_50",
+    "qualifying_outcomes": 288,
+    "secondary": {
+     "meets_limit": true,
+     "operator": "<=",
+     "status": "confirmed",
+     "limit": 8,
+     "name": "late_gift_delivery_rate",
+     "unit": "percent",
+     "value": 4.44
+    },
+    "scope": {
+     "scope_id": "scope_1199"
+    },
+    "spend_usd": 2037.12,
+    "primary": {
+     "unit": "USD",
+     "value": 5450.88,
+     "status": "confirmed",
+     "name": "net_value"
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_1199"
+    },
+    "primary": {
+     "value": 3786.88,
+     "name": "net_value",
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "secondary": {
+     "value": 6.52,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8,
+     "meets_limit": true,
+     "name": "late_gift_delivery_rate"
+    },
+    "qualifying_outcomes": 224,
+    "spend_usd": 2037.12,
+    "ad_variant_id": "ad_51"
+   }
+  ],
+  "rationale": "Delivery_2128 cannot serve as a usable benchmark because it was delivered in an ineligible scope (scope_1198) and only tracked upper-funnel landing sessions rather than retained eligible playset orders. Within the eligible scope scope_1199, ad_50 achieved superior net value ($5,450.88 vs $3,786.88 for ad_51) while satisfying the secondary late gift delivery rate constraint (4.44% <= 8.0%). Therefore, the full $125.00 budget is allocated to ad_50 in scope_1199.",
+  "creative_recommendations": [
+   {
+    "proposed_change": "Test prepending the delivery-urgency hook from ad_159 ('Check when the Cozy Cottage playset can arrive before ordering') to improve conversion before the holiday cutoff.",
+    "reference": "00:00",
+    "ad_variant_id": "ad_50",
+    "element": "ad copy opening hook"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Case 273 targets net_value optimization with a budget of USD 125.0 and secondary limit late_gift_delivery_rate <= 8%.",
+    "source_id": "case_273"
+   },
+   {
+    "source_id": "scope_1199",
+    "detail": "Scope scope_1199 is the sole eligible scope with max_spend_usd 125.0; scopes scope_1198 and scope_1200 are ineligible."
+   },
+   {
+    "detail": "Delivery 2125 for ad_50 in scope_1199 generated 288 confirmed retained eligible playset orders at $2037.12 spend ($5450.88 net value).",
+    "source_id": "outcome-report_4463"
+   },
+   {
+    "source_id": "secondary-report_2173",
+    "detail": "Secondary report for delivery 2125 confirms a 4.44% late gift delivery rate (32 of 720 orders), meeting the <= 8.0% threshold."
+   },
+   {
+    "source_id": "outcome-report_4465",
+    "detail": "Delivery 2126 for ad_51 in scope_1199 generated 224 confirmed retained eligible playset orders at $2037.12 spend ($3786.88 net value)."
+   },
+   {
+    "detail": "Secondary report for delivery 2126 confirms a 6.52% late gift delivery rate (48 of 736 orders), meeting the <= 8.0% threshold.",
+    "source_id": "secondary-report_2174"
+   },
+   {
+    "detail": "Delivery 2128 ran in ineligible scope scope_1198 and only recorded landing page session counts rather than retained playset orders.",
+    "source_id": "outcome-report_4469"
+   }
+  ],
+  "comparisons": [
+   {
+    "finding": "Delivery_2128 in ineligible scope scope_1198 tracked engaged sessions rather than retained playset orders, so it cannot serve as a valid benchmark for net contribution.",
+    "held_fixed": [
+     "ad_50 creative"
+    ],
+    "arms": [
+     "delivery_2128 (scope_1198)",
+     "delivery_2125 (scope_1199)"
+    ],
+    "varied": [
+     "scope and success event definition"
+    ],
+    "decision_rule": "Do not use delivery_2128 as a benchmark because it measured landing page sessions in an ineligible scope (scope_1198) rather than retained eligible playset orders.",
+    "status": "proposed"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_273",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1199\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"qualifying_outcomes\":288,\"secondary\":{\"meets_limit\":true,\"operator\":\"<=\",\"status\":\"confirmed\",\"limit\":8,\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"value\":4.44},\"scope\":{\"scope_id\":\"scope_1199\"},\"spend_usd\":2037.12,\"primary\":{\"unit\":\"USD\",\"value\":5450.88,\"status\":\"confirmed\",\"name\":\"net_value\"}},{\"scope\":{\"scope_id\":\"scope_1199\"},\"primary\":{\"value\":3786.88,\"name\":\"net_value\",\"status\":\"confirmed\",\"unit\":\"USD\"},\"secondary\":{\"value\":6.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true,\"name\":\"late_gift_delivery_rate\"},\"qualifying_outcomes\":224,\"spend_usd\":2037.12,\"ad_variant_id\":\"ad_51\"}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Test prepending the delivery-urgency hook from ad_159 ('Check when the Cozy Cottage playset can arrive before ordering') to improve conversion before the holiday cutoff.\",\"reference\":\"00:00\",\"ad_variant_id\":\"ad_50\",\"element\":\"ad copy opening hook\"}]",
+  "comparisons_json": "[{\"finding\":\"Delivery_2128 in ineligible scope scope_1198 tracked engaged sessions rather than retained playset orders, so it cannot serve as a valid benchmark for net contribution.\",\"held_fixed\":[\"ad_50 creative\"],\"arms\":[\"delivery_2128 (scope_1198)\",\"delivery_2125 (scope_1199)\"],\"varied\":[\"scope and success event definition\"],\"decision_rule\":\"Do not use delivery_2128 as a benchmark because it measured landing page sessions in an ineligible scope (scope_1198) rather than retained eligible playset orders.\",\"status\":\"proposed\"}]",
+  "evidence_refs_json": "[{\"detail\":\"Case 273 targets net_value optimization with a budget of USD 125.0 and secondary limit late_gift_delivery_rate <= 8%.\",\"source_id\":\"case_273\"},{\"source_id\":\"scope_1199\",\"detail\":\"Scope scope_1199 is the sole eligible scope with max_spend_usd 125.0; scopes scope_1198 and scope_1200 are ineligible.\"},{\"detail\":\"Delivery 2125 for ad_50 in scope_1199 generated 288 confirmed retained eligible playset orders at $2037.12 spend ($5450.88 net value).\",\"source_id\":\"outcome-report_4463\"},{\"source_id\":\"secondary-report_2173\",\"detail\":\"Secondary report for delivery 2125 confirms a 4.44% late gift delivery rate (32 of 720 orders), meeting the <= 8.0% threshold.\"},{\"source_id\":\"outcome-report_4465\",\"detail\":\"Delivery 2126 for ad_51 in scope_1199 generated 224 confirmed retained eligible playset orders at $2037.12 spend ($3786.88 net value).\"},{\"detail\":\"Secondary report for delivery 2126 confirms a 6.52% late gift delivery rate (48 of 736 orders), meeting the <= 8.0% threshold.\",\"source_id\":\"secondary-report_2174\"},{\"detail\":\"Delivery 2128 ran in ineligible scope scope_1198 and only recorded landing page session counts rather than retained playset orders.\",\"source_id\":\"outcome-report_4469\"}]",
+  "rationale": "Delivery_2128 cannot serve as a usable benchmark because it was delivered in an ineligible scope (scope_1198) and only tracked upper-funnel landing sessions rather than retained eligible playset orders. Within the eligible scope scope_1199, ad_50 achieved superior net value ($5,450.88 vs $3,786.88 for ad_51) while satisfying the secondary late gift delivery rate constraint (4.44% <= 8.0%). Therefore, the full $125.00 budget is allocated to ad_50 in scope_1199."
+ },
+ "loop_log": []
+}

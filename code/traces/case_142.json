@@ -1,0 +1,388 @@
+{
+ "case_id": "case_142",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_142"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_142",
+    "scope_1135",
+    "scope_1136",
+    "scope_1137"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "delivery_2036",
+    "delivery_2037",
+    "delivery_2038",
+    "delivery_2039",
+    "outcome-report_4278",
+    "outcome-report_4279",
+    "outcome-report_4280",
+    "outcome-report_4281",
+    "outcome-report_4282",
+    "outcome-report_4283",
+    "outcome-report_4284",
+    "outcome-report_4285",
+    "scope_1135",
+    "scope_1136",
+    "scope_1137",
+    "secondary-report_2095",
+    "secondary-report_2096",
+    "secondary-report_2097"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2036"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2095"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4279"
+      ],
+      "label": "ad_127_scope_1136"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2096"
+      ],
+      "delivery_ids": [
+       "delivery_2037"
+      ],
+      "label": "ad_128_scope_1136",
+      "outcome_report_ids": [
+       "outcome-report_4281"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_142"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_142",
+    "scope_1135",
+    "scope_1136",
+    "scope_1137"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "delivery_2036",
+    "delivery_2037",
+    "delivery_2038",
+    "delivery_2039",
+    "outcome-report_4278",
+    "outcome-report_4279",
+    "outcome-report_4280",
+    "outcome-report_4281",
+    "outcome-report_4282",
+    "outcome-report_4283",
+    "outcome-report_4284",
+    "outcome-report_4285",
+    "scope_1135",
+    "scope_1136",
+    "scope_1137",
+    "secondary-report_2095",
+    "secondary-report_2096",
+    "secondary-report_2097"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2036"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2095"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4279"
+      ],
+      "label": "ad_127_scope_1136"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2096"
+      ],
+      "delivery_ids": [
+       "delivery_2037"
+      ],
+      "label": "ad_128_scope_1136",
+      "outcome_report_ids": [
+       "outcome-report_4281"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 11261,
+   "output": 3626,
+   "cache_read": 2036,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 187.3,
+ "plan": {
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_1136"
+    },
+    "secondary": {
+     "limit": 10,
+     "unit": "percent",
+     "operator": "<=",
+     "status": "confirmed",
+     "meets_limit": true,
+     "value": 8.11,
+     "name": "featured_bar_substitution_rate"
+    },
+    "ad_variant_id": "ad_127",
+    "qualifying_outcomes": 330,
+    "spend_usd": 1563.3,
+    "primary": {
+     "value": 4.74,
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    }
+   },
+   {
+    "ad_variant_id": "ad_128",
+    "secondary": {
+     "status": "confirmed",
+     "limit": 10,
+     "name": "featured_bar_substitution_rate",
+     "operator": "<=",
+     "unit": "percent",
+     "meets_limit": true,
+     "value": 7.81
+    },
+    "scope": {
+     "scope_id": "scope_1136"
+    },
+    "primary": {
+     "unit": "USD",
+     "value": 5.79,
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "spend_usd": 1563.3,
+    "qualifying_outcomes": 270
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Objective is cost_per_outcome for retained_order_with_featured_creme_bar with a budget of $160.00.",
+    "source_id": "case_142"
+   },
+   {
+    "detail": "Scope is eligible with a spend cap of $160.00.",
+    "source_id": "scope_1136"
+   },
+   {
+    "source_id": "delivery_2039",
+    "detail": "Delivery 2039 only contains reports for outbound clicks, making it an unusable benchmark for retained orders."
+   },
+   {
+    "detail": "Ad 127 cost $4.74 per retained order with a 8.11% substitution rate.",
+    "source_id": "outcome-report_4279"
+   },
+   {
+    "detail": "Ad 127 substitution rate 8.11% <= 10% limit.",
+    "source_id": "secondary-report_2095"
+   },
+   {
+    "source_id": "outcome-report_4281",
+    "detail": "Ad 128 cost $5.79 per retained order with a 7.81% substitution rate."
+   },
+   {
+    "source_id": "secondary-report_2096",
+    "detail": "Ad 128 substitution rate 7.81% <= 10% limit."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_127",
+    "scope_id": "scope_1136",
+    "allocation_usd": 160.0
+   }
+  ],
+  "comparisons": [],
+  "creative_recommendations": [],
+  "rationale": "Delivery 2039 provides no usable benchmark as it lacks performance data for retained orders. In the eligible scope 1136, ad 127 is funded because it achieved the lowest cost per outcome ($4.74) while passing the secondary substitution rate limit."
+ },
+ "row": {
+  "case_id": "case_142",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1136\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_1136\"},\"secondary\":{\"limit\":10,\"unit\":\"percent\",\"operator\":\"<=\",\"status\":\"confirmed\",\"meets_limit\":true,\"value\":8.11,\"name\":\"featured_bar_substitution_rate\"},\"ad_variant_id\":\"ad_127\",\"qualifying_outcomes\":330,\"spend_usd\":1563.3,\"primary\":{\"value\":4.74,\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"}},{\"ad_variant_id\":\"ad_128\",\"secondary\":{\"status\":\"confirmed\",\"limit\":10,\"name\":\"featured_bar_substitution_rate\",\"operator\":\"<=\",\"unit\":\"percent\",\"meets_limit\":true,\"value\":7.81},\"scope\":{\"scope_id\":\"scope_1136\"},\"primary\":{\"unit\":\"USD\",\"value\":5.79,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"spend_usd\":1563.3,\"qualifying_outcomes\":270}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Objective is cost_per_outcome for retained_order_with_featured_creme_bar with a budget of $160.00.\",\"source_id\":\"case_142\"},{\"detail\":\"Scope is eligible with a spend cap of $160.00.\",\"source_id\":\"scope_1136\"},{\"source_id\":\"delivery_2039\",\"detail\":\"Delivery 2039 only contains reports for outbound clicks, making it an unusable benchmark for retained orders.\"},{\"detail\":\"Ad 127 cost $4.74 per retained order with a 8.11% substitution rate.\",\"source_id\":\"outcome-report_4279\"},{\"detail\":\"Ad 127 substitution rate 8.11% <= 10% limit.\",\"source_id\":\"secondary-report_2095\"},{\"source_id\":\"outcome-report_4281\",\"detail\":\"Ad 128 cost $5.79 per retained order with a 7.81% substitution rate.\"},{\"source_id\":\"secondary-report_2096\",\"detail\":\"Ad 128 substitution rate 7.81% <= 10% limit.\"}]",
+  "rationale": "Delivery 2039 provides no usable benchmark as it lacks performance data for retained orders. In the eligible scope 1136, ad 127 is funded because it achieved the lowest cost per outcome ($4.74) while passing the secondary substitution rate limit."
+ },
+ "loop_log": []
+}

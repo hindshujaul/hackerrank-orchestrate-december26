@@ -1,0 +1,461 @@
+{
+ "case_id": "case_276",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "case_276"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 76,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "campaign_briefs/nvidia.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_276",
+    "scope_1204",
+    "scope_1205"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 12,
+   "error": null,
+   "result_ids": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 3,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 46,
+   "error": null,
+   "result_ids": [
+    "ad_46",
+    "ad_47",
+    "ad_49",
+    "delivery_2133",
+    "delivery_2134",
+    "delivery_2135",
+    "outcome-report_4479",
+    "outcome-report_4480",
+    "outcome-report_4481",
+    "outcome-report_4482",
+    "outcome-report_4483",
+    "outcome-report_4484",
+    "scope_1204",
+    "scope_1205",
+    "secondary-report_2179",
+    "secondary-report_2180",
+    "secondary-report_2181"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 74,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4480"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2179"
+      ],
+      "delivery_ids": [
+       "delivery_2133"
+      ],
+      "label": "ad_46_scope_1204",
+      "value_per_outcome_usd": null
+     },
+     {
+      "delivery_ids": [
+       "delivery_2134"
+      ],
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_4482"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2180"
+      ],
+      "label": "ad_47_scope_1204"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_46",
+      "allocation_usd": 120,
+      "scope_id": "scope_1204"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the main message and visual element in the creative?",
+    "ad_id": "ad_46"
+   },
+   "ms": 3371,
+   "error": null,
+   "result_ids": [
+    "ad_46"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "case_276"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 76,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "campaign_briefs/nvidia.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_276",
+    "scope_1204",
+    "scope_1205"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 12,
+   "error": null,
+   "result_ids": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 3,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 46,
+   "error": null,
+   "result_ids": [
+    "ad_46",
+    "ad_47",
+    "ad_49",
+    "delivery_2133",
+    "delivery_2134",
+    "delivery_2135",
+    "outcome-report_4479",
+    "outcome-report_4480",
+    "outcome-report_4481",
+    "outcome-report_4482",
+    "outcome-report_4483",
+    "outcome-report_4484",
+    "scope_1204",
+    "scope_1205",
+    "secondary-report_2179",
+    "secondary-report_2180",
+    "secondary-report_2181"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 74,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4480"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2179"
+      ],
+      "delivery_ids": [
+       "delivery_2133"
+      ],
+      "label": "ad_46_scope_1204",
+      "value_per_outcome_usd": null
+     },
+     {
+      "delivery_ids": [
+       "delivery_2134"
+      ],
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_4482"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2180"
+      ],
+      "label": "ad_47_scope_1204"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_46",
+      "allocation_usd": 120,
+      "scope_id": "scope_1204"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the main message and visual element in the creative?",
+    "ad_id": "ad_46"
+   },
+   "ms": 3371,
+   "error": null,
+   "result_ids": [
+    "ad_46"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1221,
+   "output_tokens": 1064
+  }
+ ],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 3,
+   "input": 13679,
+   "output": 4503,
+   "cache_read": 10140,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 9934,
+   "output": 188,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 117.7,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "proposed_change": "Keep the AI factory build image and infrastructure guide message visible to meet placement approval requirements.",
+    "ad_variant_id": "ad_46",
+    "element": "creative image and message",
+    "reference": "Person adjusting a server rack containing hardware with a vertical NVIDIA logo and copy line Planning an AI factory?"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_1204"
+    },
+    "ad_variant_id": "ad_46",
+    "secondary": {
+     "value": 5,
+     "meets_limit": true,
+     "operator": "<=",
+     "unit": "percent",
+     "name": "failed_guide_delivery_rate",
+     "limit": 8,
+     "status": "confirmed"
+    },
+    "spend_usd": 400.56,
+    "qualifying_outcomes": 90,
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 4.45,
+     "unit": "USD"
+    }
+   },
+   {
+    "secondary": {
+     "value": 6.12,
+     "name": "failed_guide_delivery_rate",
+     "meets_limit": true,
+     "limit": 8,
+     "status": "confirmed",
+     "operator": "<=",
+     "unit": "percent"
+    },
+    "qualifying_outcomes": 90,
+    "scope": {
+     "scope_id": "scope_1204"
+    },
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 4.45
+    },
+    "ad_variant_id": "ad_47",
+    "spend_usd": 400.56
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Scope 1204 is eligible with max spend 120.0 USD.",
+    "source_id": "case_276"
+   },
+   {
+    "source_id": "delivery_2133",
+    "detail": "Delivery 2133 for ad 46 in scope 1204 achieved 90 outcomes at $4.45 per outcome with a 5.0% failed delivery rate."
+   },
+   {
+    "detail": "Delivery 2134 for ad 47 in scope 1204 achieved 90 outcomes at $4.45 per outcome with a 6.12% failed delivery rate.",
+    "source_id": "delivery_2134"
+   },
+   {
+    "source_id": "ad_46",
+    "detail": "Inspect creative for ad_46 showed server rack adjustment visual and Planning an AI factory? copy."
+   }
+  ],
+  "rationale": "We fund ad_46 in scope_1204 for the full budget of $120.0 because it meets placement approval requirements by utilizing the AI factory build and infrastructure guide message, whereas ad_47 features the sizing guide instead. Both ads share a cost per outcome of $4.45 and pass the secondary failed guide delivery rate limit of 8.0%.",
+  "comparisons": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_46",
+    "scope_id": "scope_1204",
+    "allocation_usd": 120.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_276",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1204\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_1204\"},\"ad_variant_id\":\"ad_46\",\"secondary\":{\"value\":5,\"meets_limit\":true,\"operator\":\"<=\",\"unit\":\"percent\",\"name\":\"failed_guide_delivery_rate\",\"limit\":8,\"status\":\"confirmed\"},\"spend_usd\":400.56,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":4.45,\"unit\":\"USD\"}},{\"secondary\":{\"value\":6.12,\"name\":\"failed_guide_delivery_rate\",\"meets_limit\":true,\"limit\":8,\"status\":\"confirmed\",\"operator\":\"<=\",\"unit\":\"percent\"},\"qualifying_outcomes\":90,\"scope\":{\"scope_id\":\"scope_1204\"},\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":4.45},\"ad_variant_id\":\"ad_47\",\"spend_usd\":400.56}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Keep the AI factory build image and infrastructure guide message visible to meet placement approval requirements.\",\"ad_variant_id\":\"ad_46\",\"element\":\"creative image and message\",\"reference\":\"Person adjusting a server rack containing hardware with a vertical NVIDIA logo and copy line Planning an AI factory?\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Scope 1204 is eligible with max spend 120.0 USD.\",\"source_id\":\"case_276\"},{\"source_id\":\"delivery_2133\",\"detail\":\"Delivery 2133 for ad 46 in scope 1204 achieved 90 outcomes at $4.45 per outcome with a 5.0% failed delivery rate.\"},{\"detail\":\"Delivery 2134 for ad 47 in scope 1204 achieved 90 outcomes at $4.45 per outcome with a 6.12% failed delivery rate.\",\"source_id\":\"delivery_2134\"},{\"source_id\":\"ad_46\",\"detail\":\"Inspect creative for ad_46 showed server rack adjustment visual and Planning an AI factory? copy.\"}]",
+  "rationale": "We fund ad_46 in scope_1204 for the full budget of $120.0 because it meets placement approval requirements by utilizing the AI factory build and infrastructure guide message, whereas ad_47 features the sizing guide instead. Both ads share a cost per outcome of $4.45 and pass the secondary failed guide delivery rate limit of 8.0%."
+ },
+ "loop_log": []
+}

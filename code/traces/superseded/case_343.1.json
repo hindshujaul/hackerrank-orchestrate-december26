@@ -1,0 +1,420 @@
+{
+ "case_id": "case_343",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "case_343"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "campaign_briefs/amazon.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_343",
+    "scope_500",
+    "scope_501"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "campaign_18"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_755",
+    "ad-limit_757",
+    "ad_81",
+    "ad_82",
+    "scope_500"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_81",
+    "ad_82",
+    "delivery_1075",
+    "delivery_1076",
+    "delivery_1077",
+    "outcome-report_2229",
+    "outcome-report_2230",
+    "outcome-report_2231",
+    "outcome-report_2232",
+    "outcome-report_2234",
+    "outcome-report_2235",
+    "scope_500",
+    "scope_501",
+    "secondary-report_1144",
+    "secondary-report_1145",
+    "secondary-report_1146"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1075"
+      ],
+      "label": "ad_81",
+      "secondary_report_ids": [
+       "secondary-report_1144"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2230"
+      ],
+      "value_per_outcome_usd": 5.3
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1145"
+      ],
+      "value_per_outcome_usd": 7.8,
+      "label": "ad_82",
+      "delivery_ids": [
+       "delivery_1076"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2232"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 160,
+      "scope_id": "scope_500",
+      "ad_id": "ad_82"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "case_343"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "campaign_briefs/amazon.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_343",
+    "scope_500",
+    "scope_501"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "campaign_18"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_755",
+    "ad-limit_757",
+    "ad_81",
+    "ad_82",
+    "scope_500"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_81",
+    "ad_82",
+    "delivery_1075",
+    "delivery_1076",
+    "delivery_1077",
+    "outcome-report_2229",
+    "outcome-report_2230",
+    "outcome-report_2231",
+    "outcome-report_2232",
+    "outcome-report_2234",
+    "outcome-report_2235",
+    "scope_500",
+    "scope_501",
+    "secondary-report_1144",
+    "secondary-report_1145",
+    "secondary-report_1146"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1075"
+      ],
+      "label": "ad_81",
+      "secondary_report_ids": [
+       "secondary-report_1144"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2230"
+      ],
+      "value_per_outcome_usd": 5.3
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1145"
+      ],
+      "value_per_outcome_usd": 7.8,
+      "label": "ad_82",
+      "delivery_ids": [
+       "delivery_1076"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2232"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 160,
+      "scope_id": "scope_500",
+      "ad_id": "ad_82"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 9235,
+   "output": 3249,
+   "cache_read": 4052,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 43.6,
+ "plan": {
+  "evidence_refs": [
+   {
+    "detail": "Amazon Grocery request for Atlanta first-order placement with $160 budget and net value objective.",
+    "source_id": "case_343"
+   },
+   {
+    "detail": "Ad 81 contribution is $6.10 per qualifying order before incentive.",
+    "source_id": "ad-limit_755"
+   },
+   {
+    "detail": "Ad 82 contribution is $9.40 per qualifying order before incentive.",
+    "source_id": "ad-limit_757"
+   },
+   {
+    "source_id": "delivery_1075",
+    "detail": "Ad 81 historical delivery in scope 500 with $683.04 spend and 176 outcomes."
+   },
+   {
+    "source_id": "delivery_1076",
+    "detail": "Ad 82 historical delivery in scope 500 with $683.04 spend and 128 outcomes."
+   },
+   {
+    "detail": "Ad 81 substitution rate is 8.0%.",
+    "source_id": "secondary-report_1144"
+   },
+   {
+    "detail": "Ad 82 substitution rate is 7.23%.",
+    "source_id": "secondary-report_1145"
+   }
+  ],
+  "comparisons": [],
+  "rationale": "Amazon Grocery's $160 Atlanta budget is allocated entirely to ad_82 in scope_500. Projected qualifying outcomes (29 for ad_82, 41 for ad_81) yield net values of $89.40 and $57.30 respectively after subtracting the $0.80 per-order incentive and the $160 reservation price. Both ads meet the 10.0% substitution rate limit, and ad_82 delivers the higher net value.",
+  "creative_recommendations": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_82",
+    "scope_id": "scope_500",
+    "allocation_usd": 160.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "value": 57.3,
+     "name": "net_value",
+     "status": "projected",
+     "unit": "USD"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "unit": "percent",
+     "operator": "<=",
+     "limit": 10,
+     "name": "substitution_rate",
+     "meets_limit": true,
+     "value": 8
+    },
+    "ad_variant_id": "ad_81",
+    "scope": {
+     "scope_id": "scope_500"
+    }
+   },
+   {
+    "primary": {
+     "unit": "USD",
+     "name": "net_value",
+     "status": "projected",
+     "value": 89.4
+    },
+    "secondary": {
+     "value": 7.23,
+     "meets_limit": true,
+     "operator": "<=",
+     "name": "substitution_rate",
+     "status": "confirmed",
+     "unit": "percent",
+     "limit": 10
+    },
+    "scope": {
+     "scope_id": "scope_500"
+    },
+    "ad_variant_id": "ad_82"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_343",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_500\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"value\":57.3,\"name\":\"net_value\",\"status\":\"projected\",\"unit\":\"USD\"},\"secondary\":{\"status\":\"confirmed\",\"unit\":\"percent\",\"operator\":\"<=\",\"limit\":10,\"name\":\"substitution_rate\",\"meets_limit\":true,\"value\":8},\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_500\"}},{\"primary\":{\"unit\":\"USD\",\"name\":\"net_value\",\"status\":\"projected\",\"value\":89.4},\"secondary\":{\"value\":7.23,\"meets_limit\":true,\"operator\":\"<=\",\"name\":\"substitution_rate\",\"status\":\"confirmed\",\"unit\":\"percent\",\"limit\":10},\"scope\":{\"scope_id\":\"scope_500\"},\"ad_variant_id\":\"ad_82\"}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Amazon Grocery request for Atlanta first-order placement with $160 budget and net value objective.\",\"source_id\":\"case_343\"},{\"detail\":\"Ad 81 contribution is $6.10 per qualifying order before incentive.\",\"source_id\":\"ad-limit_755\"},{\"detail\":\"Ad 82 contribution is $9.40 per qualifying order before incentive.\",\"source_id\":\"ad-limit_757\"},{\"source_id\":\"delivery_1075\",\"detail\":\"Ad 81 historical delivery in scope 500 with $683.04 spend and 176 outcomes.\"},{\"source_id\":\"delivery_1076\",\"detail\":\"Ad 82 historical delivery in scope 500 with $683.04 spend and 128 outcomes.\"},{\"detail\":\"Ad 81 substitution rate is 8.0%.\",\"source_id\":\"secondary-report_1144\"},{\"detail\":\"Ad 82 substitution rate is 7.23%.\",\"source_id\":\"secondary-report_1145\"}]",
+  "rationale": "Amazon Grocery's $160 Atlanta budget is allocated entirely to ad_82 in scope_500. Projected qualifying outcomes (29 for ad_82, 41 for ad_81) yield net values of $89.40 and $57.30 respectively after subtracting the $0.80 per-order incentive and the $160 reservation price. Both ads meet the 10.0% substitution rate limit, and ad_82 delivers the higher net value."
+ },
+ "loop_log": []
+}

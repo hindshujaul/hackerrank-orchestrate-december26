@@ -1,0 +1,467 @@
+{
+ "case_id": "case_331",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_331"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_331",
+    "scope_1243",
+    "scope_1244"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_85",
+    "ad_86",
+    "delivery_2184",
+    "delivery_2185",
+    "delivery_2186",
+    "outcome-report_4587",
+    "outcome-report_4588",
+    "outcome-report_4589",
+    "outcome-report_4590",
+    "outcome-report_4591",
+    "outcome-report_4592",
+    "outcome-report_4593",
+    "scope_1243",
+    "scope_1244",
+    "secondary-report_2221",
+    "secondary-report_2222",
+    "secondary-report_2223"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4588"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2221"
+      ],
+      "label": "ad_85_in_1243",
+      "delivery_ids": [
+       "delivery_2184"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2185"
+      ],
+      "label": "ad_86_in_1243",
+      "secondary_report_ids": [
+       "secondary-report_2222"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4590"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What does the text say about COD and easy returns?",
+    "ad_id": "ad_88"
+   },
+   "ms": 13859,
+   "error": null,
+   "result_ids": [
+    "ad_88"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_85",
+    "question": "What does the ad copy say about first-order offers?"
+   },
+   "ms": 13682,
+   "error": null,
+   "result_ids": [
+    "ad_85"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_331"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_331",
+    "scope_1243",
+    "scope_1244"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_85",
+    "ad_86",
+    "delivery_2184",
+    "delivery_2185",
+    "delivery_2186",
+    "outcome-report_4587",
+    "outcome-report_4588",
+    "outcome-report_4589",
+    "outcome-report_4590",
+    "outcome-report_4591",
+    "outcome-report_4592",
+    "outcome-report_4593",
+    "scope_1243",
+    "scope_1244",
+    "secondary-report_2221",
+    "secondary-report_2222",
+    "secondary-report_2223"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4588"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2221"
+      ],
+      "label": "ad_85_in_1243",
+      "delivery_ids": [
+       "delivery_2184"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2185"
+      ],
+      "label": "ad_86_in_1243",
+      "secondary_report_ids": [
+       "secondary-report_2222"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4590"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What does the text say about COD and easy returns?",
+    "ad_id": "ad_88"
+   },
+   "ms": 13859,
+   "error": null,
+   "result_ids": [
+    "ad_88"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_85",
+    "question": "What does the ad copy say about first-order offers?"
+   },
+   "ms": 13682,
+   "error": null,
+   "result_ids": [
+    "ad_85"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.5-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1233,
+   "output_tokens": 398
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1235,
+   "output_tokens": 413
+  }
+ ],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 3,
+   "input": 12542,
+   "output": 4428,
+   "cache_read": 14231,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 10453,
+   "output": 131,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 84.3,
+ "plan": {
+  "decision_metrics": [
+   {
+    "secondary": {
+     "operator": "<=",
+     "name": "first_order_delivery_failure_rate",
+     "limit": 10,
+     "status": "confirmed",
+     "meets_limit": true,
+     "value": 6.25,
+     "unit": "percent"
+    },
+    "scope": {
+     "scope_id": "scope_1243"
+    },
+    "ad_variant_id": "ad_85",
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 5.3
+    }
+   },
+   {
+    "ad_variant_id": "ad_86",
+    "secondary": {
+     "value": 6.9,
+     "name": "first_order_delivery_failure_rate",
+     "meets_limit": true,
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10,
+     "unit": "percent"
+    },
+    "scope": {
+     "scope_id": "scope_1243"
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 6.54
+    }
+   }
+  ],
+  "comparisons": [],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_85",
+    "element": "ad_copy",
+    "reference": "'✅COD ✅ Easy returns' (ad_88)",
+    "proposed_change": "Incorporate '✅COD ✅ Easy returns' into the ad copy, inspired by the messaging used in successful peer advertisements."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope_id": "scope_1243",
+    "allocation_usd": 120.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "ad_85 had a cost per outcome of 5.30 USD and a delivery failure rate of 6.25 percent, both confirmed as of 2026-11-21.",
+    "source_id": "delivery_2184"
+   },
+   {
+    "source_id": "delivery_2185",
+    "detail": "ad_86 had a cost per outcome of 6.54 USD and a delivery failure rate of 6.9 percent, both confirmed as of 2026-11-21."
+   },
+   {
+    "source_id": "ad_88",
+    "detail": "Meesho peer ad 88 successfully promotes COD and Easy returns as a feature."
+   },
+   {
+    "detail": "Only scope 1243 (Hyderabad) is eligible for funding as of 2026-11-21.",
+    "source_id": "case_331"
+   }
+  ],
+  "rationale": "ad_85 achieved the lowest cost per outcome ($5.30) among campaign ads in eligible scope 1243 and passed the delivery failure rate limit (6.25% vs. 10% limit). ad_86 also passed but was more expensive ($6.54). Peer ads for Meesho (ad_88) highlight 'COD' and 'Easy returns,' which are recommended additions to improve Flipkart creative appeal."
+ },
+ "row": {
+  "case_id": "case_331",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1243\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"operator\":\"<=\",\"name\":\"first_order_delivery_failure_rate\",\"limit\":10,\"status\":\"confirmed\",\"meets_limit\":true,\"value\":6.25,\"unit\":\"percent\"},\"scope\":{\"scope_id\":\"scope_1243\"},\"ad_variant_id\":\"ad_85\",\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.3}},{\"ad_variant_id\":\"ad_86\",\"secondary\":{\"value\":6.9,\"name\":\"first_order_delivery_failure_rate\",\"meets_limit\":true,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"unit\":\"percent\"},\"scope\":{\"scope_id\":\"scope_1243\"},\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":6.54}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_85\",\"element\":\"ad_copy\",\"reference\":\"'✅COD ✅ Easy returns' (ad_88)\",\"proposed_change\":\"Incorporate '✅COD ✅ Easy returns' into the ad copy, inspired by the messaging used in successful peer advertisements.\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"ad_85 had a cost per outcome of 5.30 USD and a delivery failure rate of 6.25 percent, both confirmed as of 2026-11-21.\",\"source_id\":\"delivery_2184\"},{\"source_id\":\"delivery_2185\",\"detail\":\"ad_86 had a cost per outcome of 6.54 USD and a delivery failure rate of 6.9 percent, both confirmed as of 2026-11-21.\"},{\"source_id\":\"ad_88\",\"detail\":\"Meesho peer ad 88 successfully promotes COD and Easy returns as a feature.\"},{\"detail\":\"Only scope 1243 (Hyderabad) is eligible for funding as of 2026-11-21.\",\"source_id\":\"case_331\"}]",
+  "rationale": "ad_85 achieved the lowest cost per outcome ($5.30) among campaign ads in eligible scope 1243 and passed the delivery failure rate limit (6.25% vs. 10% limit). ad_86 also passed but was more expensive ($6.54). Peer ads for Meesho (ad_88) highlight 'COD' and 'Easy returns,' which are recommended additions to improve Flipkart creative appeal."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,452 @@
+{
+ "case_id": "case_317",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "case_317"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "campaign_briefs/att.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_317",
+    "scope_148",
+    "scope_149"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_151",
+    "ad_28",
+    "ad_29",
+    "delivery_555",
+    "delivery_556",
+    "delivery_557",
+    "outcome-report_1165",
+    "outcome-report_1166",
+    "outcome-report_1167",
+    "outcome-report_1168",
+    "outcome-report_1169",
+    "outcome-report_1170",
+    "scope_148",
+    "scope_149",
+    "secondary-report_645",
+    "secondary-report_646",
+    "secondary-report_647"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_317",
+    "arm_01",
+    "arm_02",
+    "delivery_555",
+    "delivery_556"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1166"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_645"
+      ],
+      "delivery_ids": [
+       "delivery_555"
+      ],
+      "label": "arm_01 (Control)"
+     },
+     {
+      "delivery_ids": [
+       "delivery_556"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_646"
+      ],
+      "label": "arm_02 (Treatment)",
+      "outcome_report_ids": [
+       "outcome-report_1168"
+      ]
+     }
+    ]
+   },
+   "ms": 3,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "case_317"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "campaign_briefs/att.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_317",
+    "scope_148",
+    "scope_149"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_151",
+    "ad_28",
+    "ad_29",
+    "delivery_555",
+    "delivery_556",
+    "delivery_557",
+    "outcome-report_1165",
+    "outcome-report_1166",
+    "outcome-report_1167",
+    "outcome-report_1168",
+    "outcome-report_1169",
+    "outcome-report_1170",
+    "scope_148",
+    "scope_149",
+    "secondary-report_645",
+    "secondary-report_646",
+    "secondary-report_647"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_317",
+    "arm_01",
+    "arm_02",
+    "delivery_555",
+    "delivery_556"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1166"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_645"
+      ],
+      "delivery_ids": [
+       "delivery_555"
+      ],
+      "label": "arm_01 (Control)"
+     },
+     {
+      "delivery_ids": [
+       "delivery_556"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_646"
+      ],
+      "label": "arm_02 (Treatment)",
+      "outcome_report_ids": [
+       "outcome-report_1168"
+      ]
+     }
+    ]
+   },
+   "ms": 3,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 11592,
+   "output": 7201,
+   "cache_read": 2035,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 15237,
+   "output": 2709,
+   "cache_read": 2035,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 3432.3,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_151",
+    "scope_id": "scope_148",
+    "allocation_usd": 145.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 4.4,
+     "status": "confirmed"
+    },
+    "secondary": {
+     "unit": "percent",
+     "name": "number_transfer_failure_rate",
+     "value": 8.73,
+     "limit": 10,
+     "meets_limit": true,
+     "operator": "<=",
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_151",
+    "qualifying_outcomes": 108,
+    "spend_usd": 475.56,
+    "scope": {
+     "scope_id": "scope_148"
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_148"
+    },
+    "spend_usd": 475.56,
+    "ad_variant_id": "ad_28",
+    "secondary": {
+     "status": "confirmed",
+     "meets_limit": true,
+     "unit": "percent",
+     "value": 8.57,
+     "limit": 10,
+     "name": "number_transfer_failure_rate",
+     "operator": "<="
+    },
+    "qualifying_outcomes": 52,
+    "primary": {
+     "unit": "USD",
+     "value": 9.15,
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    }
+   }
+  ],
+  "comparisons": [
+   {
+    "comparison_id": "ab-test_317",
+    "finding": "Adding the opening line 'Check all four devices before you start switching your household.' reduced the cost per outcome from $9.15 (arm_01) to $4.40 (arm_02), while the number transfer failure rate remained below the 10% limit in both arms (8.57% vs 8.73%).",
+    "held_fixed": [
+     "audience",
+     "platform",
+     "placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label",
+     "total arm spend"
+    ],
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "ad copy opening line"
+    ],
+    "status": "analyzed"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Request details, budget, and objective.",
+    "source_id": "case_317"
+   },
+   {
+    "source_id": "scope_148",
+    "detail": "Eligible scope for Dallas–Fort Worth."
+   },
+   {
+    "source_id": "outcome-report_1168",
+    "detail": "Treatment arm (ad_151) outcome count (108)."
+   },
+   {
+    "source_id": "secondary-report_646",
+    "detail": "Treatment arm (ad_151) transfer failure rate (8.73%)."
+   },
+   {
+    "detail": "Control arm (ad_28) outcome count (52).",
+    "source_id": "outcome-report_1166"
+   },
+   {
+    "detail": "Control arm (ad_28) transfer failure rate (8.57%).",
+    "source_id": "secondary-report_645"
+   },
+   {
+    "source_id": "ab-test_317",
+    "detail": "Comparison isolating the effectiveness of the new copy opening."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "element": "ad copy opening",
+    "reference": null,
+    "proposed_change": "Add the opening line 'Check all four devices before you start switching your household.' to the beginning of the copy."
+   }
+  ],
+  "rationale": "Adding the opening line 'Check all four devices before you start switching your household.' improved the cost per outcome from $9.15 to $4.40 while maintaining a transfer failure rate below the 10% limit. This winning creative should be used in the Dallas–Fort Worth scope (scope_148)."
+ },
+ "row": {
+  "case_id": "case_317",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_151\",\"scope\":{\"scope_id\":\"scope_148\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.4,\"status\":\"confirmed\"},\"secondary\":{\"unit\":\"percent\",\"name\":\"number_transfer_failure_rate\",\"value\":8.73,\"limit\":10,\"meets_limit\":true,\"operator\":\"<=\",\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_151\",\"qualifying_outcomes\":108,\"spend_usd\":475.56,\"scope\":{\"scope_id\":\"scope_148\"}},{\"scope\":{\"scope_id\":\"scope_148\"},\"spend_usd\":475.56,\"ad_variant_id\":\"ad_28\",\"secondary\":{\"status\":\"confirmed\",\"meets_limit\":true,\"unit\":\"percent\",\"value\":8.57,\"limit\":10,\"name\":\"number_transfer_failure_rate\",\"operator\":\"<=\"},\"qualifying_outcomes\":52,\"primary\":{\"unit\":\"USD\",\"value\":9.15,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"}}]",
+  "creative_recommendations_json": "[{\"element\":\"ad copy opening\",\"reference\":null,\"proposed_change\":\"Add the opening line 'Check all four devices before you start switching your household.' to the beginning of the copy.\"}]",
+  "comparisons_json": "[{\"comparison_id\":\"ab-test_317\",\"finding\":\"Adding the opening line 'Check all four devices before you start switching your household.' reduced the cost per outcome from $9.15 (arm_01) to $4.40 (arm_02), while the number transfer failure rate remained below the 10% limit in both arms (8.57% vs 8.73%).\",\"held_fixed\":[\"audience\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad copy opening line\"],\"status\":\"analyzed\"}]",
+  "evidence_refs_json": "[{\"detail\":\"Request details, budget, and objective.\",\"source_id\":\"case_317\"},{\"source_id\":\"scope_148\",\"detail\":\"Eligible scope for Dallas–Fort Worth.\"},{\"source_id\":\"outcome-report_1168\",\"detail\":\"Treatment arm (ad_151) outcome count (108).\"},{\"source_id\":\"secondary-report_646\",\"detail\":\"Treatment arm (ad_151) transfer failure rate (8.73%).\"},{\"detail\":\"Control arm (ad_28) outcome count (52).\",\"source_id\":\"outcome-report_1166\"},{\"detail\":\"Control arm (ad_28) transfer failure rate (8.57%).\",\"source_id\":\"secondary-report_645\"},{\"source_id\":\"ab-test_317\",\"detail\":\"Comparison isolating the effectiveness of the new copy opening.\"}]",
+  "rationale": "Adding the opening line 'Check all four devices before you start switching your household.' improved the cost per outcome from $9.15 to $4.40 while maintaining a transfer failure rate below the 10% limit. This winning creative should be used in the Dallas–Fort Worth scope (scope_148)."
+ },
+ "loop_log": [
+  {
+   "turn": 2,
+   "stop": "no_tool_call"
+  }
+ ]
+}

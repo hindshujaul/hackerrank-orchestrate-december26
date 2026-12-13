@@ -1,0 +1,483 @@
+{
+ "case_id": "case_150",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "case_150"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "campaign_briefs/barnes-and-noble.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_150",
+    "scope_723",
+    "scope_724"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "campaign_11"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_184",
+    "ad-limit_185",
+    "ad_50",
+    "ad_51",
+    "scope_723"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_50",
+    "ad_51",
+    "delivery_1414",
+    "delivery_1415",
+    "delivery_1416",
+    "outcome-report_2976",
+    "outcome-report_2977",
+    "outcome-report_2978",
+    "outcome-report_2979",
+    "outcome-report_2980",
+    "outcome-report_2981",
+    "outcome-report_2982",
+    "scope_723",
+    "scope_724",
+    "secondary-report_1483",
+    "secondary-report_1484",
+    "secondary-report_1485"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1414"
+      ],
+      "label": "ad_50_scope_723",
+      "value_per_outcome_usd": 26,
+      "outcome_report_ids": [
+       "outcome-report_2977"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1483"
+      ]
+     },
+     {
+      "label": "ad_51_scope_723",
+      "value_per_outcome_usd": 26,
+      "delivery_ids": [
+       "delivery_1415"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2979"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1484"
+      ]
+     },
+     {
+      "value_per_outcome_usd": 26,
+      "label": "ad_51_scope_724",
+      "outcome_report_ids": [
+       "outcome-report_2981"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1485"
+      ],
+      "delivery_ids": [
+       "delivery_1416"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 62,
+      "scope_id": "scope_723",
+      "ad_id": "ad_50"
+     },
+     {
+      "scope_id": "scope_724",
+      "ad_id": "ad_51",
+      "allocation_usd": 35
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "case_150"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "campaign_briefs/barnes-and-noble.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_150",
+    "scope_723",
+    "scope_724"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "campaign_11"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_184",
+    "ad-limit_185",
+    "ad_50",
+    "ad_51",
+    "scope_723"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_50",
+    "ad_51",
+    "delivery_1414",
+    "delivery_1415",
+    "delivery_1416",
+    "outcome-report_2976",
+    "outcome-report_2977",
+    "outcome-report_2978",
+    "outcome-report_2979",
+    "outcome-report_2980",
+    "outcome-report_2981",
+    "outcome-report_2982",
+    "scope_723",
+    "scope_724",
+    "secondary-report_1483",
+    "secondary-report_1484",
+    "secondary-report_1485"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1414"
+      ],
+      "label": "ad_50_scope_723",
+      "value_per_outcome_usd": 26,
+      "outcome_report_ids": [
+       "outcome-report_2977"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1483"
+      ]
+     },
+     {
+      "label": "ad_51_scope_723",
+      "value_per_outcome_usd": 26,
+      "delivery_ids": [
+       "delivery_1415"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2979"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1484"
+      ]
+     },
+     {
+      "value_per_outcome_usd": 26,
+      "label": "ad_51_scope_724",
+      "outcome_report_ids": [
+       "outcome-report_2981"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1485"
+      ],
+      "delivery_ids": [
+       "delivery_1416"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 62,
+      "scope_id": "scope_723",
+      "ad_id": "ad_50"
+     },
+     {
+      "scope_id": "scope_724",
+      "ad_id": "ad_51",
+      "allocation_usd": 35
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 10351,
+   "output": 4483,
+   "cache_read": 4067,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 10823,
+   "output": 782,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 56.1,
+ "plan": {
+  "rationale": "Ad 50 performed best on net value in the Northeast scope (scope_723) while staying well within the late gift delivery limit. In the Midwest scope (scope_724), Ad 51 was the only candidate with delivery data and successfully passed the secondary limit. Both ads are funded to their full scope caps within the available budget.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope_id": "scope_723",
+    "allocation_usd": 62.0
+   },
+   {
+    "ad_variant_id": "ad_51",
+    "scope_id": "scope_724",
+    "allocation_usd": 35.0
+   }
+  ],
+  "comparisons": [],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_723"
+    },
+    "ad_variant_id": "ad_50",
+    "primary": {
+     "value": 4194.8,
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "net_value"
+    },
+    "secondary": {
+     "unit": "percent",
+     "operator": "<=",
+     "name": "late_gift_delivery_rate",
+     "value": 5.88,
+     "status": "confirmed",
+     "meets_limit": true,
+     "limit": 8
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_723"
+    },
+    "ad_variant_id": "ad_51",
+    "secondary": {
+     "status": "confirmed",
+     "operator": "<=",
+     "meets_limit": true,
+     "unit": "percent",
+     "name": "late_gift_delivery_rate",
+     "value": 5.45,
+     "limit": 8
+    },
+    "primary": {
+     "unit": "USD",
+     "value": 2946.8,
+     "status": "confirmed",
+     "name": "net_value"
+    }
+   },
+   {
+    "secondary": {
+     "status": "confirmed",
+     "value": 5.43,
+     "meets_limit": true,
+     "limit": 8,
+     "unit": "percent",
+     "operator": "<=",
+     "name": "late_gift_delivery_rate"
+    },
+    "ad_variant_id": "ad_51",
+    "scope": {
+     "scope_id": "scope_724"
+    },
+    "primary": {
+     "name": "net_value",
+     "value": 2286,
+     "status": "confirmed",
+     "unit": "USD"
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_150",
+    "detail": "Campaign objective net_value, secondary metric late_gift_delivery_rate <= 8.0%."
+   },
+   {
+    "source_id": "scope_723",
+    "detail": "Scope cap $62.0 for scope_723."
+   },
+   {
+    "detail": "Scope cap $35.0 for scope_724.",
+    "source_id": "scope_724"
+   },
+   {
+    "source_id": "delivery_1414",
+    "detail": "ad_50 in scope_723 historical net_value $4194.8, late_gift_delivery_rate 5.88%."
+   },
+   {
+    "source_id": "delivery_1415",
+    "detail": "ad_51 in scope_723 historical net_value $2946.8, late_gift_delivery_rate 5.45%."
+   },
+   {
+    "detail": "ad_51 in scope_724 historical net_value $2286.0, late_gift_delivery_rate 5.43%.",
+    "source_id": "delivery_1416"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_150",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_723\"},\"allocation_usd\":62},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_724\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": "28",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_723\"},\"ad_variant_id\":\"ad_50\",\"primary\":{\"value\":4194.8,\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"net_value\"},\"secondary\":{\"unit\":\"percent\",\"operator\":\"<=\",\"name\":\"late_gift_delivery_rate\",\"value\":5.88,\"status\":\"confirmed\",\"meets_limit\":true,\"limit\":8}},{\"scope\":{\"scope_id\":\"scope_723\"},\"ad_variant_id\":\"ad_51\",\"secondary\":{\"status\":\"confirmed\",\"operator\":\"<=\",\"meets_limit\":true,\"unit\":\"percent\",\"name\":\"late_gift_delivery_rate\",\"value\":5.45,\"limit\":8},\"primary\":{\"unit\":\"USD\",\"value\":2946.8,\"status\":\"confirmed\",\"name\":\"net_value\"}},{\"secondary\":{\"status\":\"confirmed\",\"value\":5.43,\"meets_limit\":true,\"limit\":8,\"unit\":\"percent\",\"operator\":\"<=\",\"name\":\"late_gift_delivery_rate\"},\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_724\"},\"primary\":{\"name\":\"net_value\",\"value\":2286,\"status\":\"confirmed\",\"unit\":\"USD\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_150\",\"detail\":\"Campaign objective net_value, secondary metric late_gift_delivery_rate <= 8.0%.\"},{\"source_id\":\"scope_723\",\"detail\":\"Scope cap $62.0 for scope_723.\"},{\"detail\":\"Scope cap $35.0 for scope_724.\",\"source_id\":\"scope_724\"},{\"source_id\":\"delivery_1414\",\"detail\":\"ad_50 in scope_723 historical net_value $4194.8, late_gift_delivery_rate 5.88%.\"},{\"source_id\":\"delivery_1415\",\"detail\":\"ad_51 in scope_723 historical net_value $2946.8, late_gift_delivery_rate 5.45%.\"},{\"detail\":\"ad_51 in scope_724 historical net_value $2286.0, late_gift_delivery_rate 5.43%.\",\"source_id\":\"delivery_1416\"}]",
+  "rationale": "Ad 50 performed best on net value in the Northeast scope (scope_723) while staying well within the late gift delivery limit. In the Midwest scope (scope_724), Ad 51 was the only candidate with delivery data and successfully passed the secondary limit. Both ads are funded to their full scope caps within the available budget."
+ },
+ "loop_log": []
+}

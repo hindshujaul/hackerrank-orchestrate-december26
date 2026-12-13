@@ -1,0 +1,412 @@
+{
+ "case_id": "case_335",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "case_335"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "campaign_briefs/dailyobjects.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_335",
+    "scope_852",
+    "scope_853"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "campaign_07"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_282",
+    "ad-limit_283",
+    "ad-limit_284",
+    "ad-limit_285",
+    "ad_33",
+    "ad_34",
+    "scope_852",
+    "scope_853"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_33",
+    "ad_34",
+    "delivery_1619",
+    "delivery_1620",
+    "outcome-report_3405",
+    "outcome-report_3406",
+    "outcome-report_3407",
+    "outcome-report_3408",
+    "scope_852",
+    "scope_853",
+    "secondary-report_1688",
+    "secondary-report_1689"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1688"
+      ],
+      "label": "ad_33_scope_852",
+      "outcome_report_ids": [
+       "outcome-report_3406"
+      ],
+      "delivery_ids": [
+       "delivery_1619"
+      ]
+     },
+     {
+      "label": "ad_34_scope_853",
+      "delivery_ids": [
+       "delivery_1620"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1689"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3408"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_853",
+      "allocation_usd": 75,
+      "ad_id": "ad_34"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "case_335"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "campaign_briefs/dailyobjects.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_335",
+    "scope_852",
+    "scope_853"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "campaign_07"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_282",
+    "ad-limit_283",
+    "ad-limit_284",
+    "ad-limit_285",
+    "ad_33",
+    "ad_34",
+    "scope_852",
+    "scope_853"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_33",
+    "ad_34",
+    "delivery_1619",
+    "delivery_1620",
+    "outcome-report_3405",
+    "outcome-report_3406",
+    "outcome-report_3407",
+    "outcome-report_3408",
+    "scope_852",
+    "scope_853",
+    "secondary-report_1688",
+    "secondary-report_1689"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1688"
+      ],
+      "label": "ad_33_scope_852",
+      "outcome_report_ids": [
+       "outcome-report_3406"
+      ],
+      "delivery_ids": [
+       "delivery_1619"
+      ]
+     },
+     {
+      "label": "ad_34_scope_853",
+      "delivery_ids": [
+       "delivery_1620"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1689"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3408"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_853",
+      "allocation_usd": 75,
+      "ad_id": "ad_34"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 9475,
+   "output": 5703,
+   "cache_read": 6098,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 20.1,
+ "plan": {
+  "rationale": "Ad 34 in Delhi NCR (scope_853) is funded up to the approved local backup capacity of USD 75. Ad 33 in Mumbai (scope_852) is not funded due to a zero-spend cap enforced by the current operating review. USD 75 remains unallocated.",
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_852"
+    },
+    "ad_variant_id": "ad_33",
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 4.46
+    },
+    "secondary": {
+     "limit": 10,
+     "name": "eligible_case_return_rate",
+     "operator": "<=",
+     "value": 5.71,
+     "unit": "percent",
+     "status": "confirmed",
+     "meets_limit": true
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_853"
+    },
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 6.89
+    },
+    "ad_variant_id": "ad_34",
+    "secondary": {
+     "status": "confirmed",
+     "meets_limit": true,
+     "unit": "percent",
+     "limit": 10,
+     "operator": "<=",
+     "value": 7.14,
+     "name": "eligible_case_return_rate"
+    }
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Campaign budget USD 150, objective cost_per_outcome.",
+    "source_id": "case_335"
+   },
+   {
+    "source_id": "ad-limit_283",
+    "detail": "Ad 33 in scope 852 has a max_spend_usd of 0.0 effective 2026-05-13."
+   },
+   {
+    "detail": "Ad 34 in scope 853 has a max_spend_usd of 75.0 effective 2026-05-13.",
+    "source_id": "ad-limit_285"
+   },
+   {
+    "source_id": "outcome-report_3406",
+    "detail": "Ad 33 in scope 852 has 119 retained eligible stack case orders."
+   },
+   {
+    "source_id": "secondary-report_1688",
+    "detail": "Ad 33 in scope 852 has a return rate of 5.71%."
+   },
+   {
+    "source_id": "outcome-report_3408",
+    "detail": "Ad 34 in scope 853 has 77 retained eligible stack case orders."
+   },
+   {
+    "source_id": "secondary-report_1689",
+    "detail": "Ad 34 in scope 853 has a return rate of 7.14%."
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_34",
+    "scope_id": "scope_853",
+    "allocation_usd": 75.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_335",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_853\"},\"allocation_usd\":75}]",
+  "unallocated_budget_usd": "75",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_852\"},\"ad_variant_id\":\"ad_33\",\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":4.46},\"secondary\":{\"limit\":10,\"name\":\"eligible_case_return_rate\",\"operator\":\"<=\",\"value\":5.71,\"unit\":\"percent\",\"status\":\"confirmed\",\"meets_limit\":true}},{\"scope\":{\"scope_id\":\"scope_853\"},\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":6.89},\"ad_variant_id\":\"ad_34\",\"secondary\":{\"status\":\"confirmed\",\"meets_limit\":true,\"unit\":\"percent\",\"limit\":10,\"operator\":\"<=\",\"value\":7.14,\"name\":\"eligible_case_return_rate\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Campaign budget USD 150, objective cost_per_outcome.\",\"source_id\":\"case_335\"},{\"source_id\":\"ad-limit_283\",\"detail\":\"Ad 33 in scope 852 has a max_spend_usd of 0.0 effective 2026-05-13.\"},{\"detail\":\"Ad 34 in scope 853 has a max_spend_usd of 75.0 effective 2026-05-13.\",\"source_id\":\"ad-limit_285\"},{\"source_id\":\"outcome-report_3406\",\"detail\":\"Ad 33 in scope 852 has 119 retained eligible stack case orders.\"},{\"source_id\":\"secondary-report_1688\",\"detail\":\"Ad 33 in scope 852 has a return rate of 5.71%.\"},{\"source_id\":\"outcome-report_3408\",\"detail\":\"Ad 34 in scope 853 has 77 retained eligible stack case orders.\"},{\"source_id\":\"secondary-report_1689\",\"detail\":\"Ad 34 in scope 853 has a return rate of 7.14%.\"}]",
+  "rationale": "Ad 34 in Delhi NCR (scope_853) is funded up to the approved local backup capacity of USD 75. Ad 33 in Mumbai (scope_852) is not funded due to a zero-spend cap enforced by the current operating review. USD 75 remains unallocated."
+ },
+ "loop_log": []
+}

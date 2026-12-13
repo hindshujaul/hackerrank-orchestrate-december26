@@ -1,0 +1,450 @@
+{
+ "case_id": "case_354",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "case_354"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "campaign_briefs/ramp.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_354",
+    "scope_1251",
+    "scope_1252",
+    "scope_1253"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "campaign_12"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_54",
+    "ad_55",
+    "delivery_2196",
+    "delivery_2197",
+    "delivery_2198",
+    "delivery_2199",
+    "outcome-report_4613",
+    "outcome-report_4614",
+    "outcome-report_4615",
+    "outcome-report_4616",
+    "outcome-report_4617",
+    "outcome-report_4618",
+    "outcome-report_4619",
+    "outcome-report_4620",
+    "scope_1251",
+    "scope_1252",
+    "scope_1253",
+    "secondary-report_2230",
+    "secondary-report_2231",
+    "secondary-report_2232"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2196"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4614"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2230"
+      ],
+      "label": "ad_54_scope_1252",
+      "value_per_outcome_usd": null
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_4616"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2231"
+      ],
+      "label": "ad_55_scope_1252",
+      "delivery_ids": [
+       "delivery_2197"
+      ],
+      "value_per_outcome_usd": null
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1252",
+      "ad_id": "ad_54",
+      "allocation_usd": 130
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: compute_metrics, list_case_scopes, query_performance; comparisons[0] is 'analyzed' but 'none_proposed' is not a completed A/B test from get_ab_tests (none for this case): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "case_354"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "campaign_briefs/ramp.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_354",
+    "scope_1251",
+    "scope_1252",
+    "scope_1253"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "campaign_12"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_54",
+    "ad_55",
+    "delivery_2196",
+    "delivery_2197",
+    "delivery_2198",
+    "delivery_2199",
+    "outcome-report_4613",
+    "outcome-report_4614",
+    "outcome-report_4615",
+    "outcome-report_4616",
+    "outcome-report_4617",
+    "outcome-report_4618",
+    "outcome-report_4619",
+    "outcome-report_4620",
+    "scope_1251",
+    "scope_1252",
+    "scope_1253",
+    "secondary-report_2230",
+    "secondary-report_2231",
+    "secondary-report_2232"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2196"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4614"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2230"
+      ],
+      "label": "ad_54_scope_1252",
+      "value_per_outcome_usd": null
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_4616"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2231"
+      ],
+      "label": "ad_55_scope_1252",
+      "delivery_ids": [
+       "delivery_2197"
+      ],
+      "value_per_outcome_usd": null
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1252",
+      "ad_id": "ad_54",
+      "allocation_usd": 130
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: compute_metrics, list_case_scopes, query_performance; comparisons[0] is 'analyzed' but 'none_proposed' is not a completed A/B test from get_ab_tests (none for this case): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 8817,
+   "output": 1756,
+   "cache_read": 6081,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 11187,
+   "output": 1249,
+   "cache_read": 4060,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 58.2,
+ "plan": {
+  "comparisons": [
+   {
+    "status": "proposed",
+    "finding": null,
+    "varied": [
+     "copy"
+    ],
+    "arms": [
+     "ad_54",
+     "ad_55"
+    ],
+    "decision_rule": "Choose ad_54 for lower cost per outcome.",
+    "held_fixed": [
+     "audience",
+     "placement",
+     "scope"
+    ],
+    "comparison_id": null
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_54",
+    "scope_id": "scope_1252",
+    "allocation_usd": 130.0
+   }
+  ],
+  "rationale": "Ad 54 is the most cost-effective option ($4.93 per outcome) that meets the secondary requirement. Ad 55 also meets the secondary limit but has a higher cost. Delivery 2199 does not provide a valid benchmark for this campaign's success criteria. We allocated the full $130 budget to ad 54 in scope 1252.",
+  "evidence_refs": [
+   {
+    "detail": "Scope 1252 is the only eligible scope, with a $130 cap.",
+    "source_id": "case_354"
+   },
+   {
+    "source_id": "delivery_2196",
+    "detail": "Ad 54 outperformed Ad 55 on cost per outcome in scope 1252."
+   },
+   {
+    "detail": "Ad 54 and Ad 55 both met the 20% no-show rate limit.",
+    "source_id": "delivery_2197"
+   },
+   {
+    "detail": "delivery_2199 lacked the success event (attended_qualified_token_spend_demo) and is not a valid benchmark.",
+    "source_id": "delivery_2199"
+   }
+  ],
+  "creative_recommendations": [],
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 80,
+    "ad_variant_id": "ad_54",
+    "secondary": {
+     "name": "qualified_demo_no_show_rate",
+     "operator": "<=",
+     "limit": 20,
+     "status": "confirmed",
+     "value": 18.42,
+     "meets_limit": true,
+     "unit": "percent"
+    },
+    "scope": {
+     "scope_id": "scope_1252"
+    },
+    "spend_usd": 394.4,
+    "primary": {
+     "value": 4.93,
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    }
+   },
+   {
+    "secondary": {
+     "name": "qualified_demo_no_show_rate",
+     "value": 15.69,
+     "status": "confirmed",
+     "meets_limit": true,
+     "limit": 20,
+     "unit": "percent",
+     "operator": "<="
+    },
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 6.16,
+     "name": "cost_per_outcome"
+    },
+    "spend_usd": 394.4,
+    "qualifying_outcomes": 64,
+    "ad_variant_id": "ad_55",
+    "scope": {
+     "scope_id": "scope_1252"
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_354",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_1252\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":80,\"ad_variant_id\":\"ad_54\",\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"operator\":\"<=\",\"limit\":20,\"status\":\"confirmed\",\"value\":18.42,\"meets_limit\":true,\"unit\":\"percent\"},\"scope\":{\"scope_id\":\"scope_1252\"},\"spend_usd\":394.4,\"primary\":{\"value\":4.93,\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"}},{\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":15.69,\"status\":\"confirmed\",\"meets_limit\":true,\"limit\":20,\"unit\":\"percent\",\"operator\":\"<=\"},\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":6.16,\"name\":\"cost_per_outcome\"},\"spend_usd\":394.4,\"qualifying_outcomes\":64,\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_1252\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"finding\":null,\"varied\":[\"copy\"],\"arms\":[\"ad_54\",\"ad_55\"],\"decision_rule\":\"Choose ad_54 for lower cost per outcome.\",\"held_fixed\":[\"audience\",\"placement\",\"scope\"],\"comparison_id\":null}]",
+  "evidence_refs_json": "[{\"detail\":\"Scope 1252 is the only eligible scope, with a $130 cap.\",\"source_id\":\"case_354\"},{\"source_id\":\"delivery_2196\",\"detail\":\"Ad 54 outperformed Ad 55 on cost per outcome in scope 1252.\"},{\"detail\":\"Ad 54 and Ad 55 both met the 20% no-show rate limit.\",\"source_id\":\"delivery_2197\"},{\"detail\":\"delivery_2199 lacked the success event (attended_qualified_token_spend_demo) and is not a valid benchmark.\",\"source_id\":\"delivery_2199\"}]",
+  "rationale": "Ad 54 is the most cost-effective option ($4.93 per outcome) that meets the secondary requirement. Ad 55 also meets the secondary limit but has a higher cost. Delivery 2199 does not provide a valid benchmark for this campaign's success criteria. We allocated the full $130 budget to ad 54 in scope 1252."
+ },
+ "loop_log": []
+}

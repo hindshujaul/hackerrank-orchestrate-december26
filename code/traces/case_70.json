@@ -1,0 +1,420 @@
+{
+ "case_id": "case_70",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 4,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "case_70"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 150,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "campaign_briefs/nike.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_70",
+    "scope_351"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 43,
+   "error": null,
+   "result_ids": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 5,
+   "error": null,
+   "result_ids": [
+    "ad-limit_73",
+    "ad_93",
+    "scope_351"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 47,
+   "error": null,
+   "result_ids": [
+    "ad_92",
+    "ad_93",
+    "delivery_846",
+    "delivery_847",
+    "outcome-report_1699",
+    "outcome-report_1700",
+    "outcome-report_1701",
+    "outcome-report_1702",
+    "outcome-report_1703",
+    "scope_351",
+    "secondary-report_915",
+    "secondary-report_916"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 64,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_92_scope_351",
+      "outcome_report_ids": [
+       "outcome-report_1703"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_915"
+      ],
+      "delivery_ids": [
+       "delivery_846"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_847"
+      ],
+      "label": "ad_93_scope_351",
+      "secondary_report_ids": [
+       "secondary-report_916"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1701"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_351",
+      "ad_id": "ad_92",
+      "allocation_usd": 125
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "case_70"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 150,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "campaign_briefs/nike.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_70",
+    "scope_351"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 43,
+   "error": null,
+   "result_ids": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 5,
+   "error": null,
+   "result_ids": [
+    "ad-limit_73",
+    "ad_93",
+    "scope_351"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 47,
+   "error": null,
+   "result_ids": [
+    "ad_92",
+    "ad_93",
+    "delivery_846",
+    "delivery_847",
+    "outcome-report_1699",
+    "outcome-report_1700",
+    "outcome-report_1701",
+    "outcome-report_1702",
+    "outcome-report_1703",
+    "scope_351",
+    "secondary-report_915",
+    "secondary-report_916"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 64,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_92_scope_351",
+      "outcome_report_ids": [
+       "outcome-report_1703"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_915"
+      ],
+      "delivery_ids": [
+       "delivery_846"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_847"
+      ],
+      "label": "ad_93_scope_351",
+      "secondary_report_ids": [
+       "secondary-report_916"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1701"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_351",
+      "ad_id": "ad_92",
+      "allocation_usd": 125
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 3,
+   "input": 17291,
+   "output": 3548,
+   "cache_read": 2035,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 4290,
+   "output": 6295,
+   "cache_read": 2032,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 769.9,
+ "plan": {
+  "decision_metrics": [
+   {
+    "secondary": {
+     "name": "eligible_air_monarch_iv_return_rate",
+     "operator": "<=",
+     "value": 7.89,
+     "meets_limit": true,
+     "limit": 10,
+     "unit": "percent",
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_92",
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 4.18,
+     "status": "confirmed"
+    },
+    "qualifying_outcomes": 19,
+    "scope": {
+     "scope_id": "scope_351"
+    },
+    "spend_usd": 79.45
+   },
+   {
+    "secondary": {
+     "limit": 10,
+     "meets_limit": true,
+     "unit": "percent",
+     "status": "confirmed",
+     "value": 7.69,
+     "operator": "<=",
+     "name": "eligible_air_monarch_iv_return_rate"
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 7.95
+    },
+    "qualifying_outcomes": 10,
+    "spend_usd": 79.45,
+    "scope": {
+     "scope_id": "scope_351"
+    },
+    "ad_variant_id": "ad_93"
+   }
+  ],
+  "rationale": "Fund ad_92 in scope_351 with the remaining $125 because it has a lower cost per outcome ($4.18) than ad_93 ($7.95). Both ads pass the secondary return rate limit of 10% and meet the requirement of at least 8 confirmed outcomes.",
+  "comparisons": [],
+  "creative_recommendations": [],
+  "evidence_refs": [
+   {
+    "detail": "Budget is $125 and the objective is cost per retained eligible Air Monarch IV order.",
+    "source_id": "case_70"
+   },
+   {
+    "detail": "Eligible scope for California, Facebook Feed, mobile, iOS, age 55+.",
+    "source_id": "scope_351"
+   },
+   {
+    "detail": "ad_92 had 19 confirmed outcomes in scope_351.",
+    "source_id": "outcome-report_1703"
+   },
+   {
+    "source_id": "secondary-report_915",
+    "detail": "ad_92 return rate was 7.89% in scope_351."
+   },
+   {
+    "detail": "ad_93 had 10 confirmed outcomes in scope_351.",
+    "source_id": "outcome-report_1701"
+   },
+   {
+    "detail": "ad_93 return rate was 7.69% in scope_351.",
+    "source_id": "secondary-report_916"
+   },
+   {
+    "detail": "ad_93 had a max spend limit of $62.00 in scope_351.",
+    "source_id": "ad-limit_73"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_92",
+    "scope_id": "scope_351",
+    "allocation_usd": 125.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_70",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_351\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"operator\":\"<=\",\"value\":7.89,\"meets_limit\":true,\"limit\":10,\"unit\":\"percent\",\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_92\",\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.18,\"status\":\"confirmed\"},\"qualifying_outcomes\":19,\"scope\":{\"scope_id\":\"scope_351\"},\"spend_usd\":79.45},{\"secondary\":{\"limit\":10,\"meets_limit\":true,\"unit\":\"percent\",\"status\":\"confirmed\",\"value\":7.69,\"operator\":\"<=\",\"name\":\"eligible_air_monarch_iv_return_rate\"},\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":7.95},\"qualifying_outcomes\":10,\"spend_usd\":79.45,\"scope\":{\"scope_id\":\"scope_351\"},\"ad_variant_id\":\"ad_93\"}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Budget is $125 and the objective is cost per retained eligible Air Monarch IV order.\",\"source_id\":\"case_70\"},{\"detail\":\"Eligible scope for California, Facebook Feed, mobile, iOS, age 55+.\",\"source_id\":\"scope_351\"},{\"detail\":\"ad_92 had 19 confirmed outcomes in scope_351.\",\"source_id\":\"outcome-report_1703\"},{\"source_id\":\"secondary-report_915\",\"detail\":\"ad_92 return rate was 7.89% in scope_351.\"},{\"detail\":\"ad_93 had 10 confirmed outcomes in scope_351.\",\"source_id\":\"outcome-report_1701\"},{\"detail\":\"ad_93 return rate was 7.69% in scope_351.\",\"source_id\":\"secondary-report_916\"},{\"detail\":\"ad_93 had a max spend limit of $62.00 in scope_351.\",\"source_id\":\"ad-limit_73\"}]",
+  "rationale": "Fund ad_92 in scope_351 with the remaining $125 because it has a lower cost per outcome ($4.18) than ad_93 ($7.95). Both ads pass the secondary return rate limit of 10% and meet the requirement of at least 8 confirmed outcomes."
+ },
+ "loop_log": [
+  {
+   "turn": 3,
+   "stop": "no_tool_call"
+  }
+ ]
+}

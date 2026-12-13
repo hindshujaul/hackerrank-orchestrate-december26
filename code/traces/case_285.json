@@ -1,0 +1,408 @@
+{
+ "case_id": "case_285",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "case_285"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "campaign_briefs/bose.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_285",
+    "scope_1212",
+    "scope_1213",
+    "scope_1214"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "delivery_2144",
+    "delivery_2145",
+    "delivery_2146",
+    "delivery_2147",
+    "outcome-report_4502",
+    "outcome-report_4503",
+    "outcome-report_4504",
+    "outcome-report_4505",
+    "outcome-report_4506",
+    "outcome-report_4507",
+    "outcome-report_4508",
+    "outcome-report_4509",
+    "scope_1212",
+    "scope_1213",
+    "scope_1214",
+    "secondary-report_2188",
+    "secondary-report_2189",
+    "secondary-report_2190"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2144"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4503"
+      ],
+      "value_per_outcome_usd": 42,
+      "label": "ad_123_scope_1213",
+      "secondary_report_ids": [
+       "secondary-report_2188"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2189"
+      ],
+      "label": "ad_124_scope_1213",
+      "delivery_ids": [
+       "delivery_2145"
+      ],
+      "value_per_outcome_usd": 42,
+      "outcome_report_ids": [
+       "outcome-report_4505"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "case_285"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "campaign_briefs/bose.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_285",
+    "scope_1212",
+    "scope_1213",
+    "scope_1214"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "delivery_2144",
+    "delivery_2145",
+    "delivery_2146",
+    "delivery_2147",
+    "outcome-report_4502",
+    "outcome-report_4503",
+    "outcome-report_4504",
+    "outcome-report_4505",
+    "outcome-report_4506",
+    "outcome-report_4507",
+    "outcome-report_4508",
+    "outcome-report_4509",
+    "scope_1212",
+    "scope_1213",
+    "scope_1214",
+    "secondary-report_2188",
+    "secondary-report_2189",
+    "secondary-report_2190"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2144"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4503"
+      ],
+      "value_per_outcome_usd": 42,
+      "label": "ad_123_scope_1213",
+      "secondary_report_ids": [
+       "secondary-report_2188"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2189"
+      ],
+      "label": "ad_124_scope_1213",
+      "delivery_ids": [
+       "delivery_2145"
+      ],
+      "value_per_outcome_usd": 42,
+      "outcome_report_ids": [
+       "outcome-report_4505"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 10812,
+   "output": 3719,
+   "cache_read": 2035,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 247.9,
+ "plan": {
+  "rationale": "Delivery_2147 is not a usable benchmark as it lacks success event data. In the eligible scope scope_1213, ad_123 is funded as it achieved a higher net value than ad_124 while remaining under the 8% return rate limit.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope_id": "scope_1213",
+    "allocation_usd": 155.0
+   }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_285",
+    "detail": "Objective: net_value, Budget: 155 USD, Limit: 8% return rate."
+   },
+   {
+    "source_id": "scope_1213",
+    "detail": "Scope max spend: 155 USD."
+   },
+   {
+    "source_id": "delivery_2147",
+    "detail": "Not a usable benchmark; contains only outbound click data (outcome-report_4509), no success event data."
+   },
+   {
+    "source_id": "outcome-report_4503",
+    "detail": "190 retained orders and 4.55% return rate."
+   },
+   {
+    "source_id": "secondary-report_2188",
+    "detail": "Return rate 4.55% confirmed."
+   },
+   {
+    "detail": "150 retained orders and 6.35% return rate.",
+    "source_id": "outcome-report_4505"
+   },
+   {
+    "source_id": "secondary-report_2189",
+    "detail": "Return rate 6.35% confirmed."
+   }
+  ],
+  "creative_recommendations": [],
+  "decision_metrics": [
+   {
+    "primary": {
+     "name": "net_value",
+     "unit": "USD",
+     "value": 7162.2,
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_1213"
+    },
+    "qualifying_outcomes": 190,
+    "spend_usd": 817.8,
+    "secondary": {
+     "unit": "percent",
+     "value": 4.55,
+     "limit": 8,
+     "name": "coastal_collection_return_rate",
+     "operator": "<=",
+     "status": "confirmed",
+     "meets_limit": true
+    },
+    "ad_variant_id": "ad_123"
+   },
+   {
+    "ad_variant_id": "ad_124",
+    "primary": {
+     "status": "confirmed",
+     "value": 5482.2,
+     "name": "net_value",
+     "unit": "USD"
+    },
+    "spend_usd": 817.8,
+    "qualifying_outcomes": 150,
+    "secondary": {
+     "limit": 8,
+     "status": "confirmed",
+     "operator": "<=",
+     "meets_limit": true,
+     "unit": "percent",
+     "value": 6.35,
+     "name": "coastal_collection_return_rate"
+    },
+    "scope": {
+     "scope_id": "scope_1213"
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_285",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1213\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":7162.2,\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_1213\"},\"qualifying_outcomes\":190,\"spend_usd\":817.8,\"secondary\":{\"unit\":\"percent\",\"value\":4.55,\"limit\":8,\"name\":\"coastal_collection_return_rate\",\"operator\":\"<=\",\"status\":\"confirmed\",\"meets_limit\":true},\"ad_variant_id\":\"ad_123\"},{\"ad_variant_id\":\"ad_124\",\"primary\":{\"status\":\"confirmed\",\"value\":5482.2,\"name\":\"net_value\",\"unit\":\"USD\"},\"spend_usd\":817.8,\"qualifying_outcomes\":150,\"secondary\":{\"limit\":8,\"status\":\"confirmed\",\"operator\":\"<=\",\"meets_limit\":true,\"unit\":\"percent\",\"value\":6.35,\"name\":\"coastal_collection_return_rate\"},\"scope\":{\"scope_id\":\"scope_1213\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_285\",\"detail\":\"Objective: net_value, Budget: 155 USD, Limit: 8% return rate.\"},{\"source_id\":\"scope_1213\",\"detail\":\"Scope max spend: 155 USD.\"},{\"source_id\":\"delivery_2147\",\"detail\":\"Not a usable benchmark; contains only outbound click data (outcome-report_4509), no success event data.\"},{\"source_id\":\"outcome-report_4503\",\"detail\":\"190 retained orders and 4.55% return rate.\"},{\"source_id\":\"secondary-report_2188\",\"detail\":\"Return rate 4.55% confirmed.\"},{\"detail\":\"150 retained orders and 6.35% return rate.\",\"source_id\":\"outcome-report_4505\"},{\"source_id\":\"secondary-report_2189\",\"detail\":\"Return rate 6.35% confirmed.\"}]",
+  "rationale": "Delivery_2147 is not a usable benchmark as it lacks success event data. In the eligible scope scope_1213, ad_123 is funded as it achieved a higher net value than ad_124 while remaining under the 8% return rate limit."
+ },
+ "loop_log": []
+}

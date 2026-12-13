@@ -1,0 +1,499 @@
+{
+ "case_id": "case_37",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "case_37"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 126,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "campaign_briefs/puma.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_37",
+    "scope_655",
+    "scope_656"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 23,
+   "error": null,
+   "result_ids": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 10,
+   "error": null,
+   "result_ids": [
+    "ad-limit_131",
+    "ad-limit_132",
+    "ad_97",
+    "ad_98",
+    "scope_655"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 100,
+   "error": null,
+   "result_ids": [
+    "ad_97",
+    "ad_98",
+    "delivery_1314",
+    "delivery_1315",
+    "delivery_1316",
+    "outcome-report_2767",
+    "outcome-report_2768",
+    "outcome-report_2769",
+    "outcome-report_2770",
+    "outcome-report_2771",
+    "outcome-report_2772",
+    "outcome-report_2773",
+    "scope_655",
+    "scope_656",
+    "secondary-report_1383",
+    "secondary-report_1384",
+    "secondary-report_1385"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 23,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_98_scope_655",
+      "outcome_report_ids": [
+       "outcome-report_2768"
+      ],
+      "delivery_ids": [
+       "delivery_1314"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1383"
+      ]
+     },
+     {
+      "label": "ad_97_scope_655",
+      "outcome_report_ids": [
+       "outcome-report_2770"
+      ],
+      "delivery_ids": [
+       "delivery_1315"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1384"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1385"
+      ],
+      "label": "ad_98_scope_656",
+      "outcome_report_ids": [
+       "outcome-report_2772"
+      ],
+      "delivery_ids": [
+       "delivery_1316"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_655",
+      "ad_id": "ad_98",
+      "allocation_usd": 65
+     },
+     {
+      "allocation_usd": 35,
+      "ad_id": "ad_98",
+      "scope_id": "scope_656"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "case_37"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 126,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "campaign_briefs/puma.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_37",
+    "scope_655",
+    "scope_656"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 23,
+   "error": null,
+   "result_ids": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 10,
+   "error": null,
+   "result_ids": [
+    "ad-limit_131",
+    "ad-limit_132",
+    "ad_97",
+    "ad_98",
+    "scope_655"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 100,
+   "error": null,
+   "result_ids": [
+    "ad_97",
+    "ad_98",
+    "delivery_1314",
+    "delivery_1315",
+    "delivery_1316",
+    "outcome-report_2767",
+    "outcome-report_2768",
+    "outcome-report_2769",
+    "outcome-report_2770",
+    "outcome-report_2771",
+    "outcome-report_2772",
+    "outcome-report_2773",
+    "scope_655",
+    "scope_656",
+    "secondary-report_1383",
+    "secondary-report_1384",
+    "secondary-report_1385"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 23,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_98_scope_655",
+      "outcome_report_ids": [
+       "outcome-report_2768"
+      ],
+      "delivery_ids": [
+       "delivery_1314"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1383"
+      ]
+     },
+     {
+      "label": "ad_97_scope_655",
+      "outcome_report_ids": [
+       "outcome-report_2770"
+      ],
+      "delivery_ids": [
+       "delivery_1315"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1384"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1385"
+      ],
+      "label": "ad_98_scope_656",
+      "outcome_report_ids": [
+       "outcome-report_2772"
+      ],
+      "delivery_ids": [
+       "delivery_1316"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_655",
+      "ad_id": "ad_98",
+      "allocation_usd": 65
+     },
+     {
+      "allocation_usd": 35,
+      "ad_id": "ad_98",
+      "scope_id": "scope_656"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 6076,
+   "output": 1653,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 9346,
+   "output": 10490,
+   "cache_read": 4067,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 479.0,
+ "plan": {
+  "comparisons": [],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_655"
+    },
+    "secondary": {
+     "value": 7.91,
+     "name": "seven_day_uninstall_rate",
+     "meets_limit": true,
+     "limit": 10,
+     "operator": "<=",
+     "status": "confirmed",
+     "unit": "percent"
+    },
+    "ad_variant_id": "ad_98",
+    "spend_usd": 1045,
+    "primary": {
+     "value": 6.79,
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "qualifying_outcomes": 154
+   },
+   {
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 11.88
+    },
+    "scope": {
+     "scope_id": "scope_655"
+    },
+    "qualifying_outcomes": 88,
+    "ad_variant_id": "ad_97",
+    "secondary": {
+     "status": "confirmed",
+     "name": "seven_day_uninstall_rate",
+     "meets_limit": true,
+     "value": 5.88,
+     "operator": "<=",
+     "limit": 10,
+     "unit": "percent"
+    },
+    "spend_usd": 1045
+   },
+   {
+    "qualifying_outcomes": 55,
+    "spend_usd": 1110.34,
+    "ad_variant_id": "ad_98",
+    "secondary": {
+     "meets_limit": true,
+     "value": 6.25,
+     "operator": "<=",
+     "limit": 10,
+     "name": "seven_day_uninstall_rate",
+     "unit": "percent",
+     "status": "confirmed"
+    },
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 20.19
+    },
+    "scope": {
+     "scope_id": "scope_656"
+    }
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_98",
+    "scope_id": "scope_655",
+    "allocation_usd": 65.0
+   },
+   {
+    "ad_variant_id": "ad_98",
+    "scope_id": "scope_656",
+    "allocation_usd": 35.0
+   }
+  ],
+  "creative_recommendations": [],
+  "evidence_refs": [
+   {
+    "detail": "Budget $130, objective cost_per_outcome, secondary uninstall rate <= 10%",
+    "source_id": "case_37"
+   },
+   {
+    "detail": "Max spend cap $65.0",
+    "source_id": "scope_655"
+   },
+   {
+    "source_id": "scope_656",
+    "detail": "Max spend cap $35.0"
+   },
+   {
+    "detail": "ad_98 in scope_655 has a $65.0 limit",
+    "source_id": "ad-limit_131"
+   },
+   {
+    "detail": "ad_98 in scope_655: 154 fulfilled orders",
+    "source_id": "outcome-report_2768"
+   },
+   {
+    "source_id": "secondary-report_1383",
+    "detail": "ad_98 in scope_655: 7.91% uninstall rate"
+   },
+   {
+    "source_id": "outcome-report_2770",
+    "detail": "ad_97 in scope_655: 88 fulfilled orders"
+   },
+   {
+    "detail": "ad_97 in scope_655: 5.88% uninstall rate",
+    "source_id": "secondary-report_1384"
+   },
+   {
+    "source_id": "outcome-report_2772",
+    "detail": "ad_98 in scope_656: 55 fulfilled orders"
+   },
+   {
+    "detail": "ad_98 in scope_656: 6.25% uninstall rate",
+    "source_id": "secondary-report_1385"
+   }
+  ],
+  "rationale": "In Colorado (scope_655), ad_98 is the most efficient version with a $6.79 cost per order, well below ad_97's $11.88, while both pass the 10% uninstall limit. In Texas (scope_656), ad_98 is funded up to the scope cap. Total spend is limited to $100 by the respective scope caps."
+ },
+ "row": {
+  "case_id": "case_37",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_655\"},\"allocation_usd\":65},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_656\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": "30",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_655\"},\"secondary\":{\"value\":7.91,\"name\":\"seven_day_uninstall_rate\",\"meets_limit\":true,\"limit\":10,\"operator\":\"<=\",\"status\":\"confirmed\",\"unit\":\"percent\"},\"ad_variant_id\":\"ad_98\",\"spend_usd\":1045,\"primary\":{\"value\":6.79,\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"qualifying_outcomes\":154},{\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":11.88},\"scope\":{\"scope_id\":\"scope_655\"},\"qualifying_outcomes\":88,\"ad_variant_id\":\"ad_97\",\"secondary\":{\"status\":\"confirmed\",\"name\":\"seven_day_uninstall_rate\",\"meets_limit\":true,\"value\":5.88,\"operator\":\"<=\",\"limit\":10,\"unit\":\"percent\"},\"spend_usd\":1045},{\"qualifying_outcomes\":55,\"spend_usd\":1110.34,\"ad_variant_id\":\"ad_98\",\"secondary\":{\"meets_limit\":true,\"value\":6.25,\"operator\":\"<=\",\"limit\":10,\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"status\":\"confirmed\"},\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":20.19},\"scope\":{\"scope_id\":\"scope_656\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Budget $130, objective cost_per_outcome, secondary uninstall rate <= 10%\",\"source_id\":\"case_37\"},{\"detail\":\"Max spend cap $65.0\",\"source_id\":\"scope_655\"},{\"source_id\":\"scope_656\",\"detail\":\"Max spend cap $35.0\"},{\"detail\":\"ad_98 in scope_655 has a $65.0 limit\",\"source_id\":\"ad-limit_131\"},{\"detail\":\"ad_98 in scope_655: 154 fulfilled orders\",\"source_id\":\"outcome-report_2768\"},{\"source_id\":\"secondary-report_1383\",\"detail\":\"ad_98 in scope_655: 7.91% uninstall rate\"},{\"source_id\":\"outcome-report_2770\",\"detail\":\"ad_97 in scope_655: 88 fulfilled orders\"},{\"detail\":\"ad_97 in scope_655: 5.88% uninstall rate\",\"source_id\":\"secondary-report_1384\"},{\"source_id\":\"outcome-report_2772\",\"detail\":\"ad_98 in scope_656: 55 fulfilled orders\"},{\"detail\":\"ad_98 in scope_656: 6.25% uninstall rate\",\"source_id\":\"secondary-report_1385\"}]",
+  "rationale": "In Colorado (scope_655), ad_98 is the most efficient version with a $6.79 cost per order, well below ad_97's $11.88, while both pass the 10% uninstall limit. In Texas (scope_656), ad_98 is funded up to the scope cap. Total spend is limited to $100 by the respective scope caps."
+ },
+ "loop_log": []
+}

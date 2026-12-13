@@ -1,0 +1,430 @@
+{
+ "case_id": "case_460",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "case_460"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "campaign_briefs/bose.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_460",
+    "scope_935",
+    "scope_936",
+    "scope_937"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "delivery_1745",
+    "delivery_1746",
+    "delivery_1747",
+    "delivery_1748",
+    "delivery_1749",
+    "delivery_1750",
+    "outcome-report_3667",
+    "outcome-report_3668",
+    "outcome-report_3669",
+    "outcome-report_3670",
+    "outcome-report_3671",
+    "outcome-report_3672",
+    "outcome-report_3673",
+    "outcome-report_3674",
+    "outcome-report_3675",
+    "outcome-report_3676",
+    "outcome-report_3677",
+    "outcome-report_3678",
+    "scope_935",
+    "scope_936",
+    "scope_937",
+    "secondary-report_1814",
+    "secondary-report_1815",
+    "secondary-report_1816",
+    "secondary-report_1817",
+    "secondary-report_1818",
+    "secondary-report_1819"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1814"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3668"
+      ],
+      "label": "ad_123_scope_935",
+      "delivery_ids": [
+       "delivery_1745"
+      ],
+      "value_per_outcome_usd": 42
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1815"
+      ],
+      "label": "ad_124_scope_935",
+      "delivery_ids": [
+       "delivery_1746"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3670"
+      ],
+      "value_per_outcome_usd": 42
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "case_460"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "campaign_briefs/bose.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_460",
+    "scope_935",
+    "scope_936",
+    "scope_937"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "delivery_1745",
+    "delivery_1746",
+    "delivery_1747",
+    "delivery_1748",
+    "delivery_1749",
+    "delivery_1750",
+    "outcome-report_3667",
+    "outcome-report_3668",
+    "outcome-report_3669",
+    "outcome-report_3670",
+    "outcome-report_3671",
+    "outcome-report_3672",
+    "outcome-report_3673",
+    "outcome-report_3674",
+    "outcome-report_3675",
+    "outcome-report_3676",
+    "outcome-report_3677",
+    "outcome-report_3678",
+    "scope_935",
+    "scope_936",
+    "scope_937",
+    "secondary-report_1814",
+    "secondary-report_1815",
+    "secondary-report_1816",
+    "secondary-report_1817",
+    "secondary-report_1818",
+    "secondary-report_1819"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1814"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3668"
+      ],
+      "label": "ad_123_scope_935",
+      "delivery_ids": [
+       "delivery_1745"
+      ],
+      "value_per_outcome_usd": 42
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1815"
+      ],
+      "label": "ad_124_scope_935",
+      "delivery_ids": [
+       "delivery_1746"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3670"
+      ],
+      "value_per_outcome_usd": 42
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 3,
+   "input": 20571,
+   "output": 4611,
+   "cache_read": 6103,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 57.3,
+ "plan": {
+  "decision_metrics": [
+   {
+    "spend_usd": 1253.98,
+    "qualifying_outcomes": 286,
+    "secondary": {
+     "unit": "percent",
+     "status": "confirmed",
+     "limit": 8,
+     "meets_limit": true,
+     "name": "coastal_collection_return_rate",
+     "value": 5.77,
+     "operator": "<="
+    },
+    "scope": {
+     "scope_id": "scope_935"
+    },
+    "primary": {
+     "status": "confirmed",
+     "value": 10758.02,
+     "name": "net_value",
+     "unit": "USD"
+    },
+    "ad_variant_id": "ad_123"
+   },
+   {
+    "spend_usd": 1253.98,
+    "ad_variant_id": "ad_124",
+    "secondary": {
+     "limit": 8,
+     "unit": "percent",
+     "operator": "<=",
+     "value": 4.41,
+     "meets_limit": true,
+     "name": "coastal_collection_return_rate",
+     "status": "confirmed"
+    },
+    "primary": {
+     "status": "confirmed",
+     "value": 6390.02,
+     "unit": "USD",
+     "name": "net_value"
+    },
+    "qualifying_outcomes": 182,
+    "scope": {
+     "scope_id": "scope_935"
+    }
+   }
+  ],
+  "comparisons": [
+   {
+    "arms": [
+     "ad_123",
+     "ad_182"
+    ],
+    "varied": [
+     "ad copy"
+    ],
+    "held_fixed": [
+     "scope_935 audience",
+     "placement",
+     "offer"
+    ],
+    "status": "proposed",
+    "decision_rule": "Test ad_182 vs ad_123 to see if the 'check availability first' copy improves conversion efficiency in scope_935."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope_id": "scope_935",
+    "allocation_usd": 155.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Ad 123 in scope 935 achieved the highest net value.",
+    "source_id": "outcome-report_3668"
+   },
+   {
+    "source_id": "secondary-report_1814",
+    "detail": "Ad 123 return rate (5.77%) is within the 8% limit."
+   },
+   {
+    "detail": "Ad 124 return rate (4.41%) is within the 8% limit.",
+    "source_id": "secondary-report_1815"
+   }
+  ],
+  "rationale": "Ad 123 in scope 935 (iOS mobile) demonstrates the highest net value with a return rate passing the limit, making it the most efficient allocation for the remaining budget. Other scopes are either closed, ineligible, or show lower efficiency. Ad copy variations could be tested to further optimize performance.",
+  "creative_recommendations": [
+   {
+    "element": "ad copy",
+    "proposed_change": "Test updated copy with call to action 'Check availability first' to increase conversion.",
+    "ad_variant_id": "ad_182",
+    "reference": null
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_460",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_935\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"spend_usd\":1253.98,\"qualifying_outcomes\":286,\"secondary\":{\"unit\":\"percent\",\"status\":\"confirmed\",\"limit\":8,\"meets_limit\":true,\"name\":\"coastal_collection_return_rate\",\"value\":5.77,\"operator\":\"<=\"},\"scope\":{\"scope_id\":\"scope_935\"},\"primary\":{\"status\":\"confirmed\",\"value\":10758.02,\"name\":\"net_value\",\"unit\":\"USD\"},\"ad_variant_id\":\"ad_123\"},{\"spend_usd\":1253.98,\"ad_variant_id\":\"ad_124\",\"secondary\":{\"limit\":8,\"unit\":\"percent\",\"operator\":\"<=\",\"value\":4.41,\"meets_limit\":true,\"name\":\"coastal_collection_return_rate\",\"status\":\"confirmed\"},\"primary\":{\"status\":\"confirmed\",\"value\":6390.02,\"unit\":\"USD\",\"name\":\"net_value\"},\"qualifying_outcomes\":182,\"scope\":{\"scope_id\":\"scope_935\"}}]",
+  "creative_recommendations_json": "[{\"element\":\"ad copy\",\"proposed_change\":\"Test updated copy with call to action 'Check availability first' to increase conversion.\",\"ad_variant_id\":\"ad_182\",\"reference\":null}]",
+  "comparisons_json": "[{\"arms\":[\"ad_123\",\"ad_182\"],\"varied\":[\"ad copy\"],\"held_fixed\":[\"scope_935 audience\",\"placement\",\"offer\"],\"status\":\"proposed\",\"decision_rule\":\"Test ad_182 vs ad_123 to see if the 'check availability first' copy improves conversion efficiency in scope_935.\"}]",
+  "evidence_refs_json": "[{\"detail\":\"Ad 123 in scope 935 achieved the highest net value.\",\"source_id\":\"outcome-report_3668\"},{\"source_id\":\"secondary-report_1814\",\"detail\":\"Ad 123 return rate (5.77%) is within the 8% limit.\"},{\"detail\":\"Ad 124 return rate (4.41%) is within the 8% limit.\",\"source_id\":\"secondary-report_1815\"}]",
+  "rationale": "Ad 123 in scope 935 (iOS mobile) demonstrates the highest net value with a return rate passing the limit, making it the most efficient allocation for the remaining budget. Other scopes are either closed, ineligible, or show lower efficiency. Ad copy variations could be tested to further optimize performance."
+ },
+ "loop_log": []
+}

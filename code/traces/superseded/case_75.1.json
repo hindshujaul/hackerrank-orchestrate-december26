@@ -1,0 +1,422 @@
+{
+ "case_id": "case_75",
+ "provider": "gemini",
+ "model": "gemini-3.6-flash",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "case_75"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "campaign_briefs/ramp.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_75",
+    "scope_1102",
+    "scope_1103"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "campaign_12"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_637",
+    "ad-limit_638",
+    "ad-limit_640",
+    "ad-limit_641",
+    "ad_54",
+    "ad_55",
+    "scope_1102"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "delivery_1989",
+    "delivery_1990",
+    "delivery_1991",
+    "outcome-report_4179",
+    "outcome-report_4180",
+    "outcome-report_4181",
+    "outcome-report_4182",
+    "outcome-report_4183",
+    "outcome-report_4184",
+    "scope_1102",
+    "scope_1103",
+    "secondary-report_2053",
+    "secondary-report_2054",
+    "secondary-report_2055"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4180"
+      ],
+      "delivery_ids": [
+       "delivery_1989"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2053"
+      ],
+      "label": "ad_54_scope_1102"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2054"
+      ],
+      "delivery_ids": [
+       "delivery_1990"
+      ],
+      "label": "ad_55_scope_1102",
+      "outcome_report_ids": [
+       "outcome-report_4182"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What visual cue or breakdown does the artwork show?",
+    "ad_id": "ad_54"
+   },
+   "ms": 24771,
+   "error": null,
+   "result_ids": [
+    "ad_54"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "case_75"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "campaign_briefs/ramp.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_75",
+    "scope_1102",
+    "scope_1103"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "campaign_12"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_637",
+    "ad-limit_638",
+    "ad-limit_640",
+    "ad-limit_641",
+    "ad_54",
+    "ad_55",
+    "scope_1102"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "delivery_1989",
+    "delivery_1990",
+    "delivery_1991",
+    "outcome-report_4179",
+    "outcome-report_4180",
+    "outcome-report_4181",
+    "outcome-report_4182",
+    "outcome-report_4183",
+    "outcome-report_4184",
+    "scope_1102",
+    "scope_1103",
+    "secondary-report_2053",
+    "secondary-report_2054",
+    "secondary-report_2055"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4180"
+      ],
+      "delivery_ids": [
+       "delivery_1989"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2053"
+      ],
+      "label": "ad_54_scope_1102"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2054"
+      ],
+      "delivery_ids": [
+       "delivery_1990"
+      ],
+      "label": "ad_55_scope_1102",
+      "outcome_report_ids": [
+       "outcome-report_4182"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What visual cue or breakdown does the artwork show?",
+    "ad_id": "ad_54"
+   },
+   "ms": 24771,
+   "error": null,
+   "result_ids": [
+    "ad_54"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1220,
+   "output_tokens": 700
+  }
+ ],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 6026,
+   "output": 1660,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 8332,
+   "output": 1723,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.6-flash": {
+   "calls": 1,
+   "input": 10093,
+   "output": 990,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 49.7,
+ "plan": {
+  "rationale": "Ad_54 is selected for the Northeast Ramp placement because it matches the placement sign-off requiring the low-commitment 'Learn More' CTA, whereas ad_55 uses 'Request a demo'. Ad_54 achieves a confirmed cost per outcome of 12.58 USD and passes the 20% max no-show rate limit with 17.74%. The artwork must retain the key-level spend ownership breakdown featuring the 'Claude Opus 4.6' line item upon refresh.",
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "detail": "Campaign budget of USD 130.0 for scope_1102 with cost_per_outcome objective.",
+    "source_id": "case_75"
+   },
+   {
+    "source_id": "ad-limit_638",
+    "detail": "Ad limit note requires artwork showing ownership breakdown and low-commitment Learn More CTA."
+   },
+   {
+    "detail": "Confirmed 40 attended demos for ad_54, yielding a cost per outcome of 12.58 USD.",
+    "source_id": "outcome-report_4180"
+   },
+   {
+    "detail": "Confirmed 17.74% no-show rate for ad_54 (22/124), passing the 20% limit.",
+    "source_id": "secondary-report_2053"
+   },
+   {
+    "source_id": "ad_54",
+    "detail": "Ad_54 media includes key-level ownership breakdown showing Claude Opus 4.6 spend line item."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_54",
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 12.58
+    },
+    "secondary": {
+     "operator": "<=",
+     "unit": "percent",
+     "value": 17.74,
+     "status": "confirmed",
+     "name": "qualified_demo_no_show_rate",
+     "limit": 20,
+     "meets_limit": true
+    },
+    "scope": {
+     "scope_id": "scope_1102"
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_54",
+    "scope_id": "scope_1102",
+    "allocation_usd": 130.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_75",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_1102\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":12.58},\"secondary\":{\"operator\":\"<=\",\"unit\":\"percent\",\"value\":17.74,\"status\":\"confirmed\",\"name\":\"qualified_demo_no_show_rate\",\"limit\":20,\"meets_limit\":true},\"scope\":{\"scope_id\":\"scope_1102\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Campaign budget of USD 130.0 for scope_1102 with cost_per_outcome objective.\",\"source_id\":\"case_75\"},{\"source_id\":\"ad-limit_638\",\"detail\":\"Ad limit note requires artwork showing ownership breakdown and low-commitment Learn More CTA.\"},{\"detail\":\"Confirmed 40 attended demos for ad_54, yielding a cost per outcome of 12.58 USD.\",\"source_id\":\"outcome-report_4180\"},{\"detail\":\"Confirmed 17.74% no-show rate for ad_54 (22/124), passing the 20% limit.\",\"source_id\":\"secondary-report_2053\"},{\"source_id\":\"ad_54\",\"detail\":\"Ad_54 media includes key-level ownership breakdown showing Claude Opus 4.6 spend line item.\"}]",
+  "rationale": "Ad_54 is selected for the Northeast Ramp placement because it matches the placement sign-off requiring the low-commitment 'Learn More' CTA, whereas ad_55 uses 'Request a demo'. Ad_54 achieves a confirmed cost per outcome of 12.58 USD and passes the 20% max no-show rate limit with 17.74%. The artwork must retain the key-level spend ownership breakdown featuring the 'Claude Opus 4.6' line item upon refresh."
+ },
+ "loop_log": []
+}

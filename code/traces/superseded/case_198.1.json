@@ -1,0 +1,397 @@
+{
+ "case_id": "case_198",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "case_198"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "campaign_briefs/amazon.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_198",
+    "scope_1166",
+    "scope_1167",
+    "scope_1168"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "campaign_18"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_81",
+    "ad_82",
+    "delivery_2079",
+    "delivery_2080",
+    "delivery_2081",
+    "delivery_2082",
+    "outcome-report_4367",
+    "outcome-report_4368",
+    "outcome-report_4369",
+    "outcome-report_4370",
+    "outcome-report_4371",
+    "outcome-report_4372",
+    "outcome-report_4373",
+    "outcome-report_4374",
+    "outcome-report_4375",
+    "scope_1166",
+    "scope_1167",
+    "scope_1168",
+    "secondary-report_2131",
+    "secondary-report_2132",
+    "secondary-report_2133"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4368"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2131"
+      ],
+      "label": "ad_81",
+      "delivery_ids": [
+       "delivery_2079"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2132"
+      ],
+      "label": "ad_82",
+      "outcome_report_ids": [
+       "outcome-report_4370"
+      ],
+      "delivery_ids": [
+       "delivery_2080"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: delivery_2079, delivery_2080",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "case_198"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "campaign_briefs/amazon.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_198",
+    "scope_1166",
+    "scope_1167",
+    "scope_1168"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "campaign_18"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_81",
+    "ad_82",
+    "delivery_2079",
+    "delivery_2080",
+    "delivery_2081",
+    "delivery_2082",
+    "outcome-report_4367",
+    "outcome-report_4368",
+    "outcome-report_4369",
+    "outcome-report_4370",
+    "outcome-report_4371",
+    "outcome-report_4372",
+    "outcome-report_4373",
+    "outcome-report_4374",
+    "outcome-report_4375",
+    "scope_1166",
+    "scope_1167",
+    "scope_1168",
+    "secondary-report_2131",
+    "secondary-report_2132",
+    "secondary-report_2133"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4368"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2131"
+      ],
+      "label": "ad_81",
+      "delivery_ids": [
+       "delivery_2079"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2132"
+      ],
+      "label": "ad_82",
+      "outcome_report_ids": [
+       "outcome-report_4370"
+      ],
+      "delivery_ids": [
+       "delivery_2080"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: delivery_2079, delivery_2080",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 14942,
+   "output": 3274,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 9574,
+   "output": 598,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 56.4,
+ "plan": {
+  "evidence_refs": [
+   {
+    "detail": "Delivery 2082 is not a usable benchmark as it occurred in an ineligible scope and lacked the required outcome event.",
+    "source_id": "delivery_2082"
+   },
+   {
+    "source_id": "scope_1167",
+    "detail": "Scope 1167 max spend cap is 160.0 USD."
+   },
+   {
+    "source_id": "delivery_2079",
+    "detail": "Ad 81 achieved $3.99 cost per outcome with a 6.25% substitution rate."
+   },
+   {
+    "source_id": "delivery_2080",
+    "detail": "Ad 82 achieved $4.92 cost per outcome with a 7.94% substitution rate."
+   }
+  ],
+  "creative_recommendations": [],
+  "rationale": "Delivery 2082 is not a usable benchmark because it lacks the success event for this campaign and occurred in an ineligible scope. In the eligible scope 1167, ad_81 outperformed ad_82 with a lower cost per outcome ($3.99 vs $4.92). Both ads met the substitution rate limit of 10%. Consequently, the full scope budget of $160 is allocated to ad_81.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_81",
+    "scope_id": "scope_1167",
+    "allocation_usd": 160.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "unit": "percent",
+     "status": "confirmed",
+     "limit": 10,
+     "meets_limit": true,
+     "operator": "<=",
+     "value": 6.25,
+     "name": "substitution_rate"
+    },
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 3.99
+    },
+    "ad_variant_id": "ad_81",
+    "scope": {
+     "scope_id": "scope_1167"
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_1167"
+    },
+    "ad_variant_id": "ad_82",
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 4.92
+    },
+    "secondary": {
+     "unit": "percent",
+     "value": 7.94,
+     "meets_limit": true,
+     "operator": "<=",
+     "status": "confirmed",
+     "name": "substitution_rate",
+     "limit": 10
+    }
+   }
+  ],
+  "comparisons": []
+ },
+ "row": {
+  "case_id": "case_198",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_1167\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"unit\":\"percent\",\"status\":\"confirmed\",\"limit\":10,\"meets_limit\":true,\"operator\":\"<=\",\"value\":6.25,\"name\":\"substitution_rate\"},\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":3.99},\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_1167\"}},{\"scope\":{\"scope_id\":\"scope_1167\"},\"ad_variant_id\":\"ad_82\",\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":4.92},\"secondary\":{\"unit\":\"percent\",\"value\":7.94,\"meets_limit\":true,\"operator\":\"<=\",\"status\":\"confirmed\",\"name\":\"substitution_rate\",\"limit\":10}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Delivery 2082 is not a usable benchmark as it occurred in an ineligible scope and lacked the required outcome event.\",\"source_id\":\"delivery_2082\"},{\"source_id\":\"scope_1167\",\"detail\":\"Scope 1167 max spend cap is 160.0 USD.\"},{\"source_id\":\"delivery_2079\",\"detail\":\"Ad 81 achieved $3.99 cost per outcome with a 6.25% substitution rate.\"},{\"source_id\":\"delivery_2080\",\"detail\":\"Ad 82 achieved $4.92 cost per outcome with a 7.94% substitution rate.\"}]",
+  "rationale": "Delivery 2082 is not a usable benchmark because it lacks the success event for this campaign and occurred in an ineligible scope. In the eligible scope 1167, ad_81 outperformed ad_82 with a lower cost per outcome ($3.99 vs $4.92). Both ads met the substitution rate limit of 10%. Consequently, the full scope budget of $160 is allocated to ad_81."
+ },
+ "loop_log": []
+}

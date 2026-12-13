@@ -1,0 +1,574 @@
+{
+ "case_id": "case_72",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 6,
+ "repairs": 2,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_72"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_72",
+    "scope_1097",
+    "scope_1098"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_85",
+    "ad_86",
+    "delivery_1981",
+    "delivery_1982",
+    "delivery_1983",
+    "outcome-report_4162",
+    "outcome-report_4163",
+    "outcome-report_4164",
+    "outcome-report_4165",
+    "outcome-report_4166",
+    "outcome-report_4167",
+    "outcome-report_4168",
+    "scope_1097",
+    "scope_1098",
+    "secondary-report_2047",
+    "secondary-report_2048",
+    "secondary-report_2049"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4163"
+      ],
+      "delivery_ids": [
+       "delivery_1981"
+      ],
+      "label": "ad_85_scope_1097",
+      "secondary_report_ids": [
+       "secondary-report_2047"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_1982"
+      ],
+      "label": "ad_86_scope_1097",
+      "outcome_report_ids": [
+       "outcome-report_4165"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2048"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_88",
+    "ad_91",
+    "campaign_19",
+    "delivery_1984",
+    "delivery_2187",
+    "delivery_734",
+    "delivery_735",
+    "delivery_736",
+    "delivery_737",
+    "outcome-report_1069",
+    "outcome-report_1070",
+    "outcome-report_1071",
+    "outcome-report_1072",
+    "outcome-report_1073",
+    "outcome-report_1074",
+    "outcome-report_1075",
+    "outcome-report_1076",
+    "outcome-report_4169",
+    "outcome-report_4170",
+    "outcome-report_4594",
+    "outcome-report_4595",
+    "scope_1096",
+    "scope_1242",
+    "scope_271",
+    "scope_272",
+    "scope_273",
+    "scope_274",
+    "secondary-report_596",
+    "secondary-report_597",
+    "secondary-report_598",
+    "secondary-report_599"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the exact text of the ad copy?",
+    "ad_id": "ad_91"
+   },
+   "ms": 51170,
+   "error": null,
+   "result_ids": [
+    "ad_91"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_91",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_72"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_72",
+    "scope_1097",
+    "scope_1098"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_85",
+    "ad_86",
+    "delivery_1981",
+    "delivery_1982",
+    "delivery_1983",
+    "outcome-report_4162",
+    "outcome-report_4163",
+    "outcome-report_4164",
+    "outcome-report_4165",
+    "outcome-report_4166",
+    "outcome-report_4167",
+    "outcome-report_4168",
+    "scope_1097",
+    "scope_1098",
+    "secondary-report_2047",
+    "secondary-report_2048",
+    "secondary-report_2049"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4163"
+      ],
+      "delivery_ids": [
+       "delivery_1981"
+      ],
+      "label": "ad_85_scope_1097",
+      "secondary_report_ids": [
+       "secondary-report_2047"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_1982"
+      ],
+      "label": "ad_86_scope_1097",
+      "outcome_report_ids": [
+       "outcome-report_4165"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2048"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_88",
+    "ad_91",
+    "campaign_19",
+    "delivery_1984",
+    "delivery_2187",
+    "delivery_734",
+    "delivery_735",
+    "delivery_736",
+    "delivery_737",
+    "outcome-report_1069",
+    "outcome-report_1070",
+    "outcome-report_1071",
+    "outcome-report_1072",
+    "outcome-report_1073",
+    "outcome-report_1074",
+    "outcome-report_1075",
+    "outcome-report_1076",
+    "outcome-report_4169",
+    "outcome-report_4170",
+    "outcome-report_4594",
+    "outcome-report_4595",
+    "scope_1096",
+    "scope_1242",
+    "scope_271",
+    "scope_272",
+    "scope_273",
+    "scope_274",
+    "secondary-report_596",
+    "secondary-report_597",
+    "secondary-report_598",
+    "secondary-report_599"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the exact text of the ad copy?",
+    "ad_id": "ad_91"
+   },
+   "ms": 51170,
+   "error": null,
+   "result_ids": [
+    "ad_91"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_91",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 417,
+   "output_tokens": 97
+  }
+ ],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 4,
+   "input": 41397,
+   "output": 8136,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 22619,
+   "output": 2303,
+   "cache_read": 2037,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 5943.6,
+ "plan": {
+  "comparisons": [
+   {
+    "varied": [
+     "Ad copy focus"
+    ],
+    "arms": [
+     "PIN code focus (Current)",
+     "Convenience markers (Proposed)"
+    ],
+    "decision_rule": "Switch if the convenience markers version lowers cost per first paid delivered eligible app order while maintaining a delivery failure rate of 10% or less.",
+    "held_fixed": [
+     "Hyderabad audience",
+     "First-order offer",
+     "Placement",
+     "CTA"
+    ],
+    "status": "proposed"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 5.23,
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_1097"
+    },
+    "qualifying_outcomes": 147,
+    "ad_variant_id": "ad_85",
+    "secondary": {
+     "operator": "<=",
+     "value": 6.25,
+     "meets_limit": true,
+     "unit": "percent",
+     "status": "confirmed",
+     "name": "first_order_delivery_failure_rate",
+     "limit": 10
+    },
+    "spend_usd": 768.74
+   },
+   {
+    "ad_variant_id": "ad_86",
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.46,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "qualifying_outcomes": 119,
+    "scope": {
+     "scope_id": "scope_1097"
+    },
+    "secondary": {
+     "limit": 10,
+     "operator": "<=",
+     "status": "confirmed",
+     "name": "first_order_delivery_failure_rate",
+     "value": 6.9,
+     "meets_limit": true,
+     "unit": "percent"
+    },
+    "spend_usd": 768.74
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_85",
+    "scope_id": "scope_1097",
+    "allocation_usd": 120.0
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "reference": "Ad copy: 'Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns'",
+    "element": "ad copy",
+    "proposed_change": "Incorporate explicit convenience benefits such as 'Free Delivery', 'Cash-on-delivery', and 'Easy returns' to build trust with first-time shoppers.",
+    "ad_variant_id": "ad_85"
+   }
+  ],
+  "rationale": "Fund ad_85 in scope_1097 ($120) as it has the best cost per outcome ($5.23) and meets the delivery failure limit (6.25%). We can use Meesho's delivery_1984 engagement rate (2.51%) as a target for the next creative test. We recommend testing convenience-focused copy inspired by Meesho's ad_91.",
+  "evidence_refs": [
+   {
+    "source_id": "case_72",
+    "detail": "Objective: cost_per_outcome; Budget: 120 USD; Cutoff: 2026-11-21."
+   },
+   {
+    "detail": "Eligible scope with max_spend_usd: 120.0.",
+    "source_id": "scope_1097"
+   },
+   {
+    "detail": "ad_85 in scope_1097 had 147 first paid delivered eligible app orders.",
+    "source_id": "outcome-report_4163"
+   },
+   {
+    "source_id": "secondary-report_2047",
+    "detail": "ad_85 in scope_1097 delivery failure rate was 6.25%."
+   },
+   {
+    "source_id": "outcome-report_4165",
+    "detail": "ad_86 in scope_1097 had 119 first paid delivered eligible app orders."
+   },
+   {
+    "detail": "ad_86 in scope_1097 delivery failure rate was 6.9%.",
+    "source_id": "secondary-report_2048"
+   },
+   {
+    "detail": "Meesho delivery_1984 engagement: 7,868 interactions over 312,970 impressions (2.51%).",
+    "source_id": "outcome-report_4169"
+   },
+   {
+    "detail": "Exact copy of Meesho ad_91: 'Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns'",
+    "source_id": "ad_91"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_72",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1097\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.23,\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_1097\"},\"qualifying_outcomes\":147,\"ad_variant_id\":\"ad_85\",\"secondary\":{\"operator\":\"<=\",\"value\":6.25,\"meets_limit\":true,\"unit\":\"percent\",\"status\":\"confirmed\",\"name\":\"first_order_delivery_failure_rate\",\"limit\":10},\"spend_usd\":768.74},{\"ad_variant_id\":\"ad_86\",\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.46,\"unit\":\"USD\",\"status\":\"confirmed\"},\"qualifying_outcomes\":119,\"scope\":{\"scope_id\":\"scope_1097\"},\"secondary\":{\"limit\":10,\"operator\":\"<=\",\"status\":\"confirmed\",\"name\":\"first_order_delivery_failure_rate\",\"value\":6.9,\"meets_limit\":true,\"unit\":\"percent\"},\"spend_usd\":768.74}]",
+  "creative_recommendations_json": "[{\"reference\":\"Ad copy: 'Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns'\",\"element\":\"ad copy\",\"proposed_change\":\"Incorporate explicit convenience benefits such as 'Free Delivery', 'Cash-on-delivery', and 'Easy returns' to build trust with first-time shoppers.\",\"ad_variant_id\":\"ad_85\"}]",
+  "comparisons_json": "[{\"varied\":[\"Ad copy focus\"],\"arms\":[\"PIN code focus (Current)\",\"Convenience markers (Proposed)\"],\"decision_rule\":\"Switch if the convenience markers version lowers cost per first paid delivered eligible app order while maintaining a delivery failure rate of 10% or less.\",\"held_fixed\":[\"Hyderabad audience\",\"First-order offer\",\"Placement\",\"CTA\"],\"status\":\"proposed\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_72\",\"detail\":\"Objective: cost_per_outcome; Budget: 120 USD; Cutoff: 2026-11-21.\"},{\"detail\":\"Eligible scope with max_spend_usd: 120.0.\",\"source_id\":\"scope_1097\"},{\"detail\":\"ad_85 in scope_1097 had 147 first paid delivered eligible app orders.\",\"source_id\":\"outcome-report_4163\"},{\"source_id\":\"secondary-report_2047\",\"detail\":\"ad_85 in scope_1097 delivery failure rate was 6.25%.\"},{\"source_id\":\"outcome-report_4165\",\"detail\":\"ad_86 in scope_1097 had 119 first paid delivered eligible app orders.\"},{\"detail\":\"ad_86 in scope_1097 delivery failure rate was 6.9%.\",\"source_id\":\"secondary-report_2048\"},{\"detail\":\"Meesho delivery_1984 engagement: 7,868 interactions over 312,970 impressions (2.51%).\",\"source_id\":\"outcome-report_4169\"},{\"detail\":\"Exact copy of Meesho ad_91: 'Another reason to try Meesho? 🤩 Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns'\",\"source_id\":\"ad_91\"}]",
+  "rationale": "Fund ad_85 in scope_1097 ($120) as it has the best cost per outcome ($5.23) and meets the delivery failure limit (6.25%). We can use Meesho's delivery_1984 engagement rate (2.51%) as a target for the next creative test. We recommend testing convenience-focused copy inspired by Meesho's ad_91."
+ },
+ "loop_log": [
+  {
+   "turn": 2,
+   "stop": "no_tool_call"
+  }
+ ]
+}

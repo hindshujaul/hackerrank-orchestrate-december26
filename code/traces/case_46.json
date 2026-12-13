@@ -1,0 +1,434 @@
+{
+ "case_id": "case_46",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_13",
+    "case_46"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 120,
+   "error": null,
+   "result_ids": [
+    "campaign_13",
+    "campaign_briefs/fanout.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_46",
+    "scope_1081",
+    "scope_1082",
+    "scope_1083"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 26,
+   "error": null,
+   "result_ids": [
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "campaign_13"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 5,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 91,
+   "error": null,
+   "result_ids": [
+    "ad_58",
+    "ad_61",
+    "delivery_1960",
+    "delivery_1961",
+    "delivery_1962",
+    "delivery_1963",
+    "outcome-report_4119",
+    "outcome-report_4120",
+    "outcome-report_4121",
+    "outcome-report_4122",
+    "outcome-report_4123",
+    "outcome-report_4124",
+    "outcome-report_4125",
+    "outcome-report_4126",
+    "scope_1081",
+    "scope_1082",
+    "scope_1083",
+    "secondary-report_2029",
+    "secondary-report_2030",
+    "secondary-report_2031"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 31,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1960"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2029"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4120"
+      ],
+      "label": "ad_58_scope_1082"
+     },
+     {
+      "delivery_ids": [
+       "delivery_1961"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2030"
+      ],
+      "label": "ad_61_scope_1082",
+      "outcome_report_ids": [
+       "outcome-report_4122"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (none for this case): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_13",
+    "case_46"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 120,
+   "error": null,
+   "result_ids": [
+    "campaign_13",
+    "campaign_briefs/fanout.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_46",
+    "scope_1081",
+    "scope_1082",
+    "scope_1083"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 26,
+   "error": null,
+   "result_ids": [
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "campaign_13"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 5,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 91,
+   "error": null,
+   "result_ids": [
+    "ad_58",
+    "ad_61",
+    "delivery_1960",
+    "delivery_1961",
+    "delivery_1962",
+    "delivery_1963",
+    "outcome-report_4119",
+    "outcome-report_4120",
+    "outcome-report_4121",
+    "outcome-report_4122",
+    "outcome-report_4123",
+    "outcome-report_4124",
+    "outcome-report_4125",
+    "outcome-report_4126",
+    "scope_1081",
+    "scope_1082",
+    "scope_1083",
+    "secondary-report_2029",
+    "secondary-report_2030",
+    "secondary-report_2031"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 31,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1960"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2029"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4120"
+      ],
+      "label": "ad_58_scope_1082"
+     },
+     {
+      "delivery_ids": [
+       "delivery_1961"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2030"
+      ],
+      "label": "ad_61_scope_1082",
+      "outcome_report_ids": [
+       "outcome-report_4122"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (none for this case): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 8296,
+   "output": 3686,
+   "cache_read": 4069,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 5205,
+   "output": 4440,
+   "cache_read": 2034,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1745.0,
+ "plan": {
+  "rationale": "delivery_1963 is not a usable benchmark as it does not measure the required success event or secondary metric. In the eligible scope_1082, ad_58 is the best performer with a $4.14 cost per outcome, well within the $135 budget and scope cap.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_58",
+    "scope_id": "scope_1082",
+    "allocation_usd": 135.0
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "proposed_change": "Test including the 'Scheduling checklist' line from ad_61 to see if it improves conversion efficiency.",
+    "element": "ad copy",
+    "ad_variant_id": "ad_58"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_1082"
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 4.14
+    },
+    "spend_usd": 310.15,
+    "ad_variant_id": "ad_58",
+    "qualifying_outcomes": 75,
+    "secondary": {
+     "status": "confirmed",
+     "meets_limit": true,
+     "operator": "<=",
+     "unit": "percent",
+     "name": "two_channel_publication_failure_rate",
+     "limit": 12,
+     "value": 10.42
+    }
+   },
+   {
+    "ad_variant_id": "ad_61",
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 5.64
+    },
+    "qualifying_outcomes": 55,
+    "secondary": {
+     "value": 9.8,
+     "status": "confirmed",
+     "limit": 12,
+     "operator": "<=",
+     "meets_limit": true,
+     "name": "two_channel_publication_failure_rate",
+     "unit": "percent"
+    },
+    "spend_usd": 310.15,
+    "scope": {
+     "scope_id": "scope_1082"
+    }
+   }
+  ],
+  "comparisons": [
+   {
+    "arms": [
+     "ad_58 (simple copy)",
+     "ad_61 (copy with checklist)"
+    ],
+    "decision_rule": "Switch to ad_61 if it provides a lower cost per first confirmed cross-post while maintaining a two-channel publication failure rate at or below 12%.",
+    "status": "proposed",
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer"
+    ],
+    "varied": [
+     "ad copy content"
+    ]
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_46",
+    "detail": "Case requirements and budget."
+   },
+   {
+    "source_id": "scope_1082",
+    "detail": "Scope 1082 is eligible with a $135.00 cap."
+   },
+   {
+    "detail": "ad_58 in scope_1082: $4.14 cost per outcome, 10.42% failure rate.",
+    "source_id": "outcome-report_4120"
+   },
+   {
+    "source_id": "secondary-report_2029",
+    "detail": "ad_58 in scope_1082: 10.42% failure rate."
+   },
+   {
+    "source_id": "outcome-report_4122",
+    "detail": "ad_61 in scope_1082: $5.64 cost per outcome, 9.8% failure rate."
+   },
+   {
+    "source_id": "secondary-report_2030",
+    "detail": "ad_61 in scope_1082: 9.8% failure rate."
+   },
+   {
+    "detail": "delivery_1963 lacks first_confirmed_two_channel_cross_post and failure rate metrics, so it's not a usable benchmark.",
+    "source_id": "delivery_1963"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_46",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_1082\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_1082\"},\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":4.14},\"spend_usd\":310.15,\"ad_variant_id\":\"ad_58\",\"qualifying_outcomes\":75,\"secondary\":{\"status\":\"confirmed\",\"meets_limit\":true,\"operator\":\"<=\",\"unit\":\"percent\",\"name\":\"two_channel_publication_failure_rate\",\"limit\":12,\"value\":10.42}},{\"ad_variant_id\":\"ad_61\",\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":5.64},\"qualifying_outcomes\":55,\"secondary\":{\"value\":9.8,\"status\":\"confirmed\",\"limit\":12,\"operator\":\"<=\",\"meets_limit\":true,\"name\":\"two_channel_publication_failure_rate\",\"unit\":\"percent\"},\"spend_usd\":310.15,\"scope\":{\"scope_id\":\"scope_1082\"}}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Test including the 'Scheduling checklist' line from ad_61 to see if it improves conversion efficiency.\",\"element\":\"ad copy\",\"ad_variant_id\":\"ad_58\"}]",
+  "comparisons_json": "[{\"arms\":[\"ad_58 (simple copy)\",\"ad_61 (copy with checklist)\"],\"decision_rule\":\"Switch to ad_61 if it provides a lower cost per first confirmed cross-post while maintaining a two-channel publication failure rate at or below 12%.\",\"status\":\"proposed\",\"held_fixed\":[\"audience\",\"placement\",\"offer\"],\"varied\":[\"ad copy content\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_46\",\"detail\":\"Case requirements and budget.\"},{\"source_id\":\"scope_1082\",\"detail\":\"Scope 1082 is eligible with a $135.00 cap.\"},{\"detail\":\"ad_58 in scope_1082: $4.14 cost per outcome, 10.42% failure rate.\",\"source_id\":\"outcome-report_4120\"},{\"source_id\":\"secondary-report_2029\",\"detail\":\"ad_58 in scope_1082: 10.42% failure rate.\"},{\"source_id\":\"outcome-report_4122\",\"detail\":\"ad_61 in scope_1082: $5.64 cost per outcome, 9.8% failure rate.\"},{\"source_id\":\"secondary-report_2030\",\"detail\":\"ad_61 in scope_1082: 9.8% failure rate.\"},{\"detail\":\"delivery_1963 lacks first_confirmed_two_channel_cross_post and failure rate metrics, so it's not a usable benchmark.\",\"source_id\":\"delivery_1963\"}]",
+  "rationale": "delivery_1963 is not a usable benchmark as it does not measure the required success event or secondary metric. In the eligible scope_1082, ad_58 is the best performer with a $4.14 cost per outcome, well within the $135 budget and scope cap."
+ },
+ "loop_log": []
+}

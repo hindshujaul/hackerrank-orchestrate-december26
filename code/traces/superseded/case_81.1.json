@@ -1,0 +1,410 @@
+{
+ "case_id": "case_81",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 4,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "case_81"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 61,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "campaign_briefs/bose.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_81",
+    "scope_355"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 3,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad-limit_75",
+    "ad_124",
+    "scope_355"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 4,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "delivery_853",
+    "delivery_854",
+    "outcome-report_1716",
+    "outcome-report_1717",
+    "outcome-report_1718",
+    "outcome-report_1719",
+    "outcome-report_1720",
+    "scope_355",
+    "secondary-report_922",
+    "secondary-report_923"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 73,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_922"
+      ],
+      "value_per_outcome_usd": 42,
+      "outcome_report_ids": [
+       "outcome-report_1720"
+      ],
+      "label": "ad_123",
+      "delivery_ids": [
+       "delivery_853"
+      ]
+     },
+     {
+      "label": "ad_124",
+      "value_per_outcome_usd": 42,
+      "outcome_report_ids": [
+       "outcome-report_1718"
+      ],
+      "delivery_ids": [
+       "delivery_854"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_923"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_355",
+      "ad_id": "ad_123",
+      "allocation_usd": 155
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "case_81"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 61,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "campaign_briefs/bose.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_81",
+    "scope_355"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 3,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad-limit_75",
+    "ad_124",
+    "scope_355"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 4,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "delivery_853",
+    "delivery_854",
+    "outcome-report_1716",
+    "outcome-report_1717",
+    "outcome-report_1718",
+    "outcome-report_1719",
+    "outcome-report_1720",
+    "scope_355",
+    "secondary-report_922",
+    "secondary-report_923"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 73,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_922"
+      ],
+      "value_per_outcome_usd": 42,
+      "outcome_report_ids": [
+       "outcome-report_1720"
+      ],
+      "label": "ad_123",
+      "delivery_ids": [
+       "delivery_853"
+      ]
+     },
+     {
+      "label": "ad_124",
+      "value_per_outcome_usd": 42,
+      "outcome_report_ids": [
+       "outcome-report_1718"
+      ],
+      "delivery_ids": [
+       "delivery_854"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_923"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_355",
+      "ad_id": "ad_123",
+      "allocation_usd": 155
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 6961,
+   "output": 5835,
+   "cache_read": 4063,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 10249,
+   "output": 2411,
+   "cache_read": 2030,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 606.5,
+ "plan": {
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_123",
+    "secondary": {
+     "meets_limit": true,
+     "unit": "percent",
+     "status": "confirmed",
+     "limit": 8,
+     "value": 5.56,
+     "operator": "<=",
+     "name": "coastal_collection_return_rate"
+    },
+    "primary": {
+     "value": 785.86,
+     "status": "confirmed",
+     "name": "net_value",
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_355"
+    }
+   },
+   {
+    "ad_variant_id": "ad_124",
+    "primary": {
+     "status": "confirmed",
+     "name": "net_value",
+     "unit": "USD",
+     "value": 407.86
+    },
+    "scope": {
+     "scope_id": "scope_355"
+    },
+    "secondary": {
+     "limit": 8,
+     "value": 5.83,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "meets_limit": true,
+     "name": "coastal_collection_return_rate"
+    }
+   }
+  ],
+  "rationale": "ad_123 is the most efficient ad for maximizing net value in scope_355, delivering $785.86 with a 5.56% return rate, which is well within the 8% limit. It also surpasses the 10-outcome threshold with 21 confirmed orders. ad_124 was rejected as it had a lower net value ($407.86) and was subject to a lower spend cap of $77.00.",
+  "comparisons": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope_id": "scope_355",
+    "allocation_usd": 155.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_81",
+    "detail": "Objective: net_value, Budget: $155, Secondary Limit: 8% return rate."
+   },
+   {
+    "source_id": "scope_355",
+    "detail": "Scope cap: $155."
+   },
+   {
+    "source_id": "outcome-report_1720",
+    "detail": "ad_123 had 21 confirmed outcomes."
+   },
+   {
+    "detail": "ad_123 return rate was 5.56%.",
+    "source_id": "secondary-report_922"
+   },
+   {
+    "source_id": "outcome-report_1718",
+    "detail": "ad_124 had 12 confirmed outcomes."
+   },
+   {
+    "source_id": "secondary-report_923",
+    "detail": "ad_124 return rate was 5.83%."
+   }
+  ],
+  "creative_recommendations": []
+ },
+ "row": {
+  "case_id": "case_81",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_355\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"secondary\":{\"meets_limit\":true,\"unit\":\"percent\",\"status\":\"confirmed\",\"limit\":8,\"value\":5.56,\"operator\":\"<=\",\"name\":\"coastal_collection_return_rate\"},\"primary\":{\"value\":785.86,\"status\":\"confirmed\",\"name\":\"net_value\",\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_355\"}},{\"ad_variant_id\":\"ad_124\",\"primary\":{\"status\":\"confirmed\",\"name\":\"net_value\",\"unit\":\"USD\",\"value\":407.86},\"scope\":{\"scope_id\":\"scope_355\"},\"secondary\":{\"limit\":8,\"value\":5.83,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"meets_limit\":true,\"name\":\"coastal_collection_return_rate\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_81\",\"detail\":\"Objective: net_value, Budget: $155, Secondary Limit: 8% return rate.\"},{\"source_id\":\"scope_355\",\"detail\":\"Scope cap: $155.\"},{\"source_id\":\"outcome-report_1720\",\"detail\":\"ad_123 had 21 confirmed outcomes.\"},{\"detail\":\"ad_123 return rate was 5.56%.\",\"source_id\":\"secondary-report_922\"},{\"source_id\":\"outcome-report_1718\",\"detail\":\"ad_124 had 12 confirmed outcomes.\"},{\"source_id\":\"secondary-report_923\",\"detail\":\"ad_124 return rate was 5.83%.\"}]",
+  "rationale": "ad_123 is the most efficient ad for maximizing net value in scope_355, delivering $785.86 with a 5.56% return rate, which is well within the 8% limit. It also surpasses the 10-outcome threshold with 21 confirmed orders. ad_124 was rejected as it had a lower net value ($407.86) and was subject to a lower spend cap of $77.00."
+ },
+ "loop_log": [
+  {
+   "turn": 3,
+   "stop": "no_tool_call"
+  }
+ ]
+}

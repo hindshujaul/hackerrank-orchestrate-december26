@@ -1,0 +1,485 @@
+{
+ "case_id": "case_304",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "case_304"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "campaign_briefs/bose.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_304",
+    "scope_1227",
+    "scope_1228"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_126",
+    "delivery_2163",
+    "delivery_2164",
+    "delivery_2165",
+    "outcome-report_4543",
+    "outcome-report_4544",
+    "outcome-report_4545",
+    "outcome-report_4546",
+    "outcome-report_4547",
+    "outcome-report_4548",
+    "scope_1227",
+    "scope_1228",
+    "secondary-report_2203",
+    "secondary-report_2204",
+    "secondary-report_2205"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_124_scope_1227",
+      "delivery_ids": [
+       "delivery_2164"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4546"
+      ],
+      "value_per_outcome_usd": 42,
+      "secondary_report_ids": [
+       "secondary-report_2204"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2163"
+      ],
+      "label": "ad_123_scope_1227",
+      "value_per_outcome_usd": 42,
+      "secondary_report_ids": [
+       "secondary-report_2203"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4544"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the sequence of text messages in this video? Specifically, when is 'QuietComfort Headphones' (sku availability) mentioned versus when is the 'Coastal Collection' (collection message) mentioned? Also, what are the key visual elements shown throughout?",
+    "ad_id": "ad_124"
+   },
+   "ms": 64095,
+   "error": null,
+   "result_ids": [
+    "ad_124"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "case_304"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "campaign_briefs/bose.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_304",
+    "scope_1227",
+    "scope_1228"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_126",
+    "delivery_2163",
+    "delivery_2164",
+    "delivery_2165",
+    "outcome-report_4543",
+    "outcome-report_4544",
+    "outcome-report_4545",
+    "outcome-report_4546",
+    "outcome-report_4547",
+    "outcome-report_4548",
+    "scope_1227",
+    "scope_1228",
+    "secondary-report_2203",
+    "secondary-report_2204",
+    "secondary-report_2205"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_124_scope_1227",
+      "delivery_ids": [
+       "delivery_2164"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4546"
+      ],
+      "value_per_outcome_usd": 42,
+      "secondary_report_ids": [
+       "secondary-report_2204"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2163"
+      ],
+      "label": "ad_123_scope_1227",
+      "value_per_outcome_usd": 42,
+      "secondary_report_ids": [
+       "secondary-report_2203"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4544"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the sequence of text messages in this video? Specifically, when is 'QuietComfort Headphones' (sku availability) mentioned versus when is the 'Coastal Collection' (collection message) mentioned? Also, what are the key visual elements shown throughout?",
+    "ad_id": "ad_124"
+   },
+   "ms": 64095,
+   "error": null,
+   "result_ids": [
+    "ad_124"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3407,
+   "output_tokens": 1301
+  }
+ ],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 14952,
+   "output": 3714,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 5211,
+   "output": 7645,
+   "cache_read": 10157,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 2043.8,
+ "plan": {
+  "evidence_refs": [
+   {
+    "source_id": "case_304",
+    "detail": "Case objective and budget requirements."
+   },
+   {
+    "source_id": "scope_1227",
+    "detail": "Eligible scope with max_spend_usd 155.0."
+   },
+   {
+    "detail": "ad_124 reported 84 qualifying outcomes.",
+    "source_id": "outcome-report_4546"
+   },
+   {
+    "source_id": "secondary-report_2204",
+    "detail": "ad_124 return rate was 4.84%."
+   },
+   {
+    "detail": "ad_123 reported 84 qualifying outcomes.",
+    "source_id": "outcome-report_4544"
+   },
+   {
+    "source_id": "secondary-report_2203",
+    "detail": "ad_123 return rate was 5.0%."
+   },
+   {
+    "detail": "Video sequence: 'Coastal Collection' (00:00.55) before 'QuietComfort' (00:06.02). Visuals: headphones, woman in denim, denim jacket.",
+    "source_id": "ad_124"
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "proposed",
+    "varied": [
+     "message sequence"
+    ],
+    "decision_rule": "Switch if the edit increases net_value and coastal_collection_return_rate stays <= 8% after both arms settle.",
+    "held_fixed": [
+     "audience (scope_1227)",
+     "copy",
+     "CTA",
+     "offer",
+     "placement"
+    ],
+    "arms": [
+     "current sequence",
+     "SKU first"
+    ]
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_124",
+    "scope_id": "scope_1227",
+    "allocation_usd": 155.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_124",
+    "secondary": {
+     "limit": 8,
+     "operator": "<=",
+     "unit": "percent",
+     "meets_limit": true,
+     "name": "coastal_collection_return_rate",
+     "value": 4.84,
+     "status": "confirmed"
+    },
+    "qualifying_outcomes": 84,
+    "spend_usd": 395.22,
+    "scope": {
+     "scope_id": "scope_1227"
+    },
+    "primary": {
+     "status": "confirmed",
+     "value": 3132.78,
+     "name": "net_value",
+     "unit": "USD"
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_1227"
+    },
+    "qualifying_outcomes": 84,
+    "spend_usd": 395.22,
+    "primary": {
+     "value": 3132.78,
+     "name": "net_value",
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "secondary": {
+     "meets_limit": true,
+     "value": 5,
+     "unit": "percent",
+     "operator": "<=",
+     "status": "confirmed",
+     "limit": 8,
+     "name": "coastal_collection_return_rate"
+    },
+    "ad_variant_id": "ad_123"
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "proposed_change": "Keep the white and light-blue headphones, the woman in denim, and the headphones resting on the denim jacket.",
+    "element": "visuals",
+    "ad_variant_id": "ad_124",
+    "reference": "00:00.55, 00:02.74, 00:08.21"
+   }
+  ],
+  "rationale": "We fund ad_124 in scope_1227 as it meets the creative requirement for QuietComfort Coastal Collection headphones and satisfies the return rate limit. ad_123 was excluded because it features Sport Open Earbuds. We propose a test to see if leading with SKU availability improves performance."
+ },
+ "row": {
+  "case_id": "case_304",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1227\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_124\",\"secondary\":{\"limit\":8,\"operator\":\"<=\",\"unit\":\"percent\",\"meets_limit\":true,\"name\":\"coastal_collection_return_rate\",\"value\":4.84,\"status\":\"confirmed\"},\"qualifying_outcomes\":84,\"spend_usd\":395.22,\"scope\":{\"scope_id\":\"scope_1227\"},\"primary\":{\"status\":\"confirmed\",\"value\":3132.78,\"name\":\"net_value\",\"unit\":\"USD\"}},{\"scope\":{\"scope_id\":\"scope_1227\"},\"qualifying_outcomes\":84,\"spend_usd\":395.22,\"primary\":{\"value\":3132.78,\"name\":\"net_value\",\"status\":\"confirmed\",\"unit\":\"USD\"},\"secondary\":{\"meets_limit\":true,\"value\":5,\"unit\":\"percent\",\"operator\":\"<=\",\"status\":\"confirmed\",\"limit\":8,\"name\":\"coastal_collection_return_rate\"},\"ad_variant_id\":\"ad_123\"}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Keep the white and light-blue headphones, the woman in denim, and the headphones resting on the denim jacket.\",\"element\":\"visuals\",\"ad_variant_id\":\"ad_124\",\"reference\":\"00:00.55, 00:02.74, 00:08.21\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"varied\":[\"message sequence\"],\"decision_rule\":\"Switch if the edit increases net_value and coastal_collection_return_rate stays <= 8% after both arms settle.\",\"held_fixed\":[\"audience (scope_1227)\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"arms\":[\"current sequence\",\"SKU first\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_304\",\"detail\":\"Case objective and budget requirements.\"},{\"source_id\":\"scope_1227\",\"detail\":\"Eligible scope with max_spend_usd 155.0.\"},{\"detail\":\"ad_124 reported 84 qualifying outcomes.\",\"source_id\":\"outcome-report_4546\"},{\"source_id\":\"secondary-report_2204\",\"detail\":\"ad_124 return rate was 4.84%.\"},{\"detail\":\"ad_123 reported 84 qualifying outcomes.\",\"source_id\":\"outcome-report_4544\"},{\"source_id\":\"secondary-report_2203\",\"detail\":\"ad_123 return rate was 5.0%.\"},{\"detail\":\"Video sequence: 'Coastal Collection' (00:00.55) before 'QuietComfort' (00:06.02). Visuals: headphones, woman in denim, denim jacket.\",\"source_id\":\"ad_124\"}]",
+  "rationale": "We fund ad_124 in scope_1227 as it meets the creative requirement for QuietComfort Coastal Collection headphones and satisfies the return rate limit. ad_123 was excluded because it features Sport Open Earbuds. We propose a test to see if leading with SKU availability improves performance."
+ },
+ "loop_log": [
+  {
+   "turn": 2,
+   "stop": "no_tool_call"
+  }
+ ]
+}

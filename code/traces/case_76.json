@@ -1,0 +1,403 @@
+{
+ "case_id": "case_76",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_04",
+    "case_76"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_04",
+    "campaign_briefs/cadbury.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_76",
+    "scope_353",
+    "scope_354"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_147",
+    "ad_148",
+    "ad_18",
+    "ad_19",
+    "ad_20",
+    "ad_21",
+    "ad_22",
+    "ad_23",
+    "campaign_04"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_21",
+    "ad_23",
+    "delivery_850",
+    "delivery_851",
+    "delivery_852",
+    "outcome-report_1709",
+    "outcome-report_1710",
+    "outcome-report_1711",
+    "outcome-report_1712",
+    "outcome-report_1714",
+    "outcome-report_1715",
+    "scope_353",
+    "scope_354",
+    "secondary-report_2511",
+    "secondary-report_2512",
+    "secondary-report_919",
+    "secondary-report_920",
+    "secondary-report_921"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1710"
+      ],
+      "label": "ad_21 in London",
+      "secondary_report_ids": [
+       "secondary-report_2511"
+      ],
+      "delivery_ids": [
+       "delivery_850"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2512"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1712"
+      ],
+      "delivery_ids": [
+       "delivery_851"
+      ],
+      "label": "ad_23 in London"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "funded ad_23@scope_353 has no decision_metrics entry",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_04",
+    "case_76"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_04",
+    "campaign_briefs/cadbury.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_76",
+    "scope_353",
+    "scope_354"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_147",
+    "ad_148",
+    "ad_18",
+    "ad_19",
+    "ad_20",
+    "ad_21",
+    "ad_22",
+    "ad_23",
+    "campaign_04"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_21",
+    "ad_23",
+    "delivery_850",
+    "delivery_851",
+    "delivery_852",
+    "outcome-report_1709",
+    "outcome-report_1710",
+    "outcome-report_1711",
+    "outcome-report_1712",
+    "outcome-report_1714",
+    "outcome-report_1715",
+    "scope_353",
+    "scope_354",
+    "secondary-report_2511",
+    "secondary-report_2512",
+    "secondary-report_919",
+    "secondary-report_920",
+    "secondary-report_921"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1710"
+      ],
+      "label": "ad_21 in London",
+      "secondary_report_ids": [
+       "secondary-report_2511"
+      ],
+      "delivery_ids": [
+       "delivery_850"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2512"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1712"
+      ],
+      "delivery_ids": [
+       "delivery_851"
+      ],
+      "label": "ad_23 in London"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "funded ad_23@scope_353 has no decision_metrics entry",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 9064,
+   "output": 7458,
+   "cache_read": 4071,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 1288,
+   "output": 1470,
+   "cache_read": 6103,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 516.2,
+ "plan": {
+  "rationale": "In the eligible Greater London scope (scope_353), only ad_23 met the required 88% minimum for approved poster share of QR entries. Ad_21 failed this secondary limit and was therefore rejected despite its lower cost per outcome.",
+  "comparisons": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_23",
+    "scope_id": "scope_353",
+    "allocation_usd": 135.0
+   }
+  ],
+  "creative_recommendations": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_76",
+    "detail": "Objective: cost_per_outcome, Budget: 135.0, Secondary Limit: 88% approved_poster_share_of_qr_entries"
+   },
+   {
+    "source_id": "scope_353",
+    "detail": "Scope cap: 135.0"
+   },
+   {
+    "source_id": "outcome-report_1712",
+    "detail": "ad_23 had 192 confirmed claims"
+   },
+   {
+    "detail": "ad_23 poster share was 88.18%",
+    "source_id": "secondary-report_2512"
+   },
+   {
+    "detail": "ad_21 had 288 confirmed claims",
+    "source_id": "outcome-report_1710"
+   },
+   {
+    "detail": "ad_21 poster share was 83.33%",
+    "source_id": "secondary-report_2511"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "status": "confirmed",
+     "unit": "percent",
+     "name": "approved_poster_share_of_qr_entries",
+     "meets_limit": true,
+     "operator": ">=",
+     "value": 88.18,
+     "limit": 88
+    },
+    "scope": {
+     "scope_id": "scope_353"
+    },
+    "spend_usd": 1234.08,
+    "ad_variant_id": "ad_23",
+    "primary": {
+     "value": 6.43,
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "cost_per_outcome"
+    },
+    "qualifying_outcomes": 192
+   },
+   {
+    "spend_usd": 1234.08,
+    "ad_variant_id": "ad_21",
+    "qualifying_outcomes": 288,
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 4.29
+    },
+    "secondary": {
+     "name": "approved_poster_share_of_qr_entries",
+     "unit": "percent",
+     "operator": ">=",
+     "status": "confirmed",
+     "meets_limit": false,
+     "limit": 88,
+     "value": 83.33
+    },
+    "scope": {
+     "scope_id": "scope_353"
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_76",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_353\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"status\":\"confirmed\",\"unit\":\"percent\",\"name\":\"approved_poster_share_of_qr_entries\",\"meets_limit\":true,\"operator\":\">=\",\"value\":88.18,\"limit\":88},\"scope\":{\"scope_id\":\"scope_353\"},\"spend_usd\":1234.08,\"ad_variant_id\":\"ad_23\",\"primary\":{\"value\":6.43,\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\"},\"qualifying_outcomes\":192},{\"spend_usd\":1234.08,\"ad_variant_id\":\"ad_21\",\"qualifying_outcomes\":288,\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.29},\"secondary\":{\"name\":\"approved_poster_share_of_qr_entries\",\"unit\":\"percent\",\"operator\":\">=\",\"status\":\"confirmed\",\"meets_limit\":false,\"limit\":88,\"value\":83.33},\"scope\":{\"scope_id\":\"scope_353\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_76\",\"detail\":\"Objective: cost_per_outcome, Budget: 135.0, Secondary Limit: 88% approved_poster_share_of_qr_entries\"},{\"source_id\":\"scope_353\",\"detail\":\"Scope cap: 135.0\"},{\"source_id\":\"outcome-report_1712\",\"detail\":\"ad_23 had 192 confirmed claims\"},{\"detail\":\"ad_23 poster share was 88.18%\",\"source_id\":\"secondary-report_2512\"},{\"detail\":\"ad_21 had 288 confirmed claims\",\"source_id\":\"outcome-report_1710\"},{\"detail\":\"ad_21 poster share was 83.33%\",\"source_id\":\"secondary-report_2511\"}]",
+  "rationale": "In the eligible Greater London scope (scope_353), only ad_23 met the required 88% minimum for approved poster share of QR entries. Ad_21 failed this secondary limit and was therefore rejected despite its lower cost per outcome."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,478 @@
+{
+ "case_id": "case_161",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "case_161"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "campaign_briefs/nike.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_161",
+    "scope_208",
+    "scope_209",
+    "scope_210"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_173",
+    "ad_92",
+    "ad_93",
+    "delivery_647",
+    "delivery_648",
+    "delivery_649",
+    "delivery_650",
+    "outcome-report_1349",
+    "outcome-report_1350",
+    "outcome-report_1351",
+    "outcome-report_1352",
+    "outcome-report_1353",
+    "outcome-report_1354",
+    "outcome-report_1355",
+    "outcome-report_1356",
+    "outcome-report_5217",
+    "scope_208",
+    "scope_209",
+    "secondary-report_2500",
+    "secondary-report_741",
+    "secondary-report_742",
+    "secondary-report_743",
+    "secondary-report_744"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_161",
+    "arm_01",
+    "arm_02",
+    "delivery_647",
+    "delivery_648",
+    "delivery_649"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_741"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1350"
+      ],
+      "delivery_ids": [
+       "delivery_647"
+      ],
+      "label": "arm_01_ad_92",
+      "value_per_outcome_usd": null
+     },
+     {
+      "delivery_ids": [
+       "delivery_648",
+       "delivery_649"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2500"
+      ],
+      "value_per_outcome_usd": null,
+      "label": "arm_02_ad_173",
+      "outcome_report_ids": [
+       "outcome-report_1352",
+       "outcome-report_5217"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_92",
+      "scope_id": "scope_208",
+      "allocation_usd": 125
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "case_161"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "campaign_briefs/nike.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_161",
+    "scope_208",
+    "scope_209",
+    "scope_210"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_173",
+    "ad_92",
+    "ad_93",
+    "delivery_647",
+    "delivery_648",
+    "delivery_649",
+    "delivery_650",
+    "outcome-report_1349",
+    "outcome-report_1350",
+    "outcome-report_1351",
+    "outcome-report_1352",
+    "outcome-report_1353",
+    "outcome-report_1354",
+    "outcome-report_1355",
+    "outcome-report_1356",
+    "outcome-report_5217",
+    "scope_208",
+    "scope_209",
+    "secondary-report_2500",
+    "secondary-report_741",
+    "secondary-report_742",
+    "secondary-report_743",
+    "secondary-report_744"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_161",
+    "arm_01",
+    "arm_02",
+    "delivery_647",
+    "delivery_648",
+    "delivery_649"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_741"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1350"
+      ],
+      "delivery_ids": [
+       "delivery_647"
+      ],
+      "label": "arm_01_ad_92",
+      "value_per_outcome_usd": null
+     },
+     {
+      "delivery_ids": [
+       "delivery_648",
+       "delivery_649"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2500"
+      ],
+      "value_per_outcome_usd": null,
+      "label": "arm_02_ad_173",
+      "outcome_report_ids": [
+       "outcome-report_1352",
+       "outcome-report_5217"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_92",
+      "scope_id": "scope_208",
+      "allocation_usd": 125
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 3,
+   "input": 13145,
+   "output": 4476,
+   "cache_read": 10149,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 124.5,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_173",
+    "proposed_change": "Incorporate explicit sizing charts or fit guidance alongside the size check message to mitigate post-purchase return risk.",
+    "reference": "ad_173 caption",
+    "element": "caption size messaging"
+   }
+  ],
+  "rationale": "Incumbent ad_92 is funded in California (scope_208) up to the USD 125.0 cap because it meets the 10% return rate limit with a confirmed 9.35% return rate and $9.83 cost per outcome. Treatment ad_173 achieved a lower cost per outcome ($5.65), but its return rate rose to 12.56% in the latest returns reconciliation, failing the 10% secondary limit. Therefore, ad_173 cannot ship, and incumbent ad_92 remains live.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_92",
+    "scope_id": "scope_208",
+    "allocation_usd": 125.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "unit": "USD",
+     "value": 9.83,
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "limit": 10,
+     "meets_limit": true,
+     "name": "eligible_air_monarch_iv_return_rate",
+     "value": 9.35,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<="
+    },
+    "scope": {
+     "scope_id": "scope_208"
+    },
+    "ad_variant_id": "ad_92"
+   },
+   {
+    "primary": {
+     "value": 5.65,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_208"
+    },
+    "secondary": {
+     "meets_limit": false,
+     "limit": 10,
+     "value": 12.56,
+     "operator": "<=",
+     "name": "eligible_air_monarch_iv_return_rate",
+     "status": "confirmed",
+     "unit": "percent"
+    },
+    "ad_variant_id": "ad_173"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_161",
+    "detail": "Case ID 161 objectives and constraints."
+   },
+   {
+    "source_id": "scope_208",
+    "detail": "California scope eligible with USD 125 max spend."
+   },
+   {
+    "source_id": "delivery_647",
+    "detail": "Delivery 647 for incumbent ad_92."
+   },
+   {
+    "source_id": "delivery_648",
+    "detail": "Deliveries 648 and 649 for treatment ad_173."
+   },
+   {
+    "detail": "Outcome report 1350 for ad_92.",
+    "source_id": "outcome-report_1350"
+   },
+   {
+    "source_id": "outcome-report_5217",
+    "detail": "Outcome report 5217 for reconciled ad_173 returns."
+   },
+   {
+    "detail": "Secondary report 741 for ad_92 return rate.",
+    "source_id": "secondary-report_741"
+   },
+   {
+    "source_id": "secondary-report_2500",
+    "detail": "Secondary report 2500 for ad_173 return rate."
+   },
+   {
+    "source_id": "ab-test_161",
+    "detail": "Completed A/B test comparison ab-test_161."
+   }
+  ],
+  "comparisons": [
+   {
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "comparison_id": "ab-test_161",
+    "varied": [
+     "adding 'Check available Air Monarch IV sizes before ordering.' to the caption"
+    ],
+    "status": "analyzed",
+    "finding": "The size-check copy in arm_02 (ad_173) lowered cost per outcome to $5.65, but its 12.56% return rate exceeded the 10% limit. Incumbent arm_01 (ad_92) met the limit with a 9.35% return rate and $9.83 cost per outcome.",
+    "held_fixed": [
+     "offer and CTA",
+     "same media and original body copy",
+     "same market, channel and delivery dates",
+     "mutually exclusive assignment roster and matched audit window"
+    ]
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_161",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_208\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"unit\":\"USD\",\"value\":9.83,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"secondary\":{\"limit\":10,\"meets_limit\":true,\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":9.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\"},\"scope\":{\"scope_id\":\"scope_208\"},\"ad_variant_id\":\"ad_92\"},{\"primary\":{\"value\":5.65,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_208\"},\"secondary\":{\"meets_limit\":false,\"limit\":10,\"value\":12.56,\"operator\":\"<=\",\"name\":\"eligible_air_monarch_iv_return_rate\",\"status\":\"confirmed\",\"unit\":\"percent\"},\"ad_variant_id\":\"ad_173\"}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_173\",\"proposed_change\":\"Incorporate explicit sizing charts or fit guidance alongside the size check message to mitigate post-purchase return risk.\",\"reference\":\"ad_173 caption\",\"element\":\"caption size messaging\"}]",
+  "comparisons_json": "[{\"arms\":[\"arm_01\",\"arm_02\"],\"comparison_id\":\"ab-test_161\",\"varied\":[\"adding 'Check available Air Monarch IV sizes before ordering.' to the caption\"],\"status\":\"analyzed\",\"finding\":\"The size-check copy in arm_02 (ad_173) lowered cost per outcome to $5.65, but its 12.56% return rate exceeded the 10% limit. Incumbent arm_01 (ad_92) met the limit with a 9.35% return rate and $9.83 cost per outcome.\",\"held_fixed\":[\"offer and CTA\",\"same media and original body copy\",\"same market, channel and delivery dates\",\"mutually exclusive assignment roster and matched audit window\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_161\",\"detail\":\"Case ID 161 objectives and constraints.\"},{\"source_id\":\"scope_208\",\"detail\":\"California scope eligible with USD 125 max spend.\"},{\"source_id\":\"delivery_647\",\"detail\":\"Delivery 647 for incumbent ad_92.\"},{\"source_id\":\"delivery_648\",\"detail\":\"Deliveries 648 and 649 for treatment ad_173.\"},{\"detail\":\"Outcome report 1350 for ad_92.\",\"source_id\":\"outcome-report_1350\"},{\"source_id\":\"outcome-report_5217\",\"detail\":\"Outcome report 5217 for reconciled ad_173 returns.\"},{\"detail\":\"Secondary report 741 for ad_92 return rate.\",\"source_id\":\"secondary-report_741\"},{\"source_id\":\"secondary-report_2500\",\"detail\":\"Secondary report 2500 for ad_173 return rate.\"},{\"source_id\":\"ab-test_161\",\"detail\":\"Completed A/B test comparison ab-test_161.\"}]",
+  "rationale": "Incumbent ad_92 is funded in California (scope_208) up to the USD 125.0 cap because it meets the 10% return rate limit with a confirmed 9.35% return rate and $9.83 cost per outcome. Treatment ad_173 achieved a lower cost per outcome ($5.65), but its return rate rose to 12.56% in the latest returns reconciliation, failing the 10% secondary limit. Therefore, ad_173 cannot ship, and incumbent ad_92 remains live."
+ },
+ "loop_log": []
+}

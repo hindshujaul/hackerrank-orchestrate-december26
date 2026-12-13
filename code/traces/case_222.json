@@ -1,0 +1,452 @@
+{
+ "case_id": "case_222",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "case_222"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "campaign_briefs/barnes-and-noble.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_222",
+    "scope_171",
+    "scope_172"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "campaign_11"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "delivery_590",
+    "delivery_591",
+    "delivery_592",
+    "outcome-report_1235",
+    "outcome-report_1236",
+    "outcome-report_1237",
+    "outcome-report_1238",
+    "outcome-report_1239",
+    "outcome-report_1240",
+    "scope_171",
+    "scope_172",
+    "secondary-report_681",
+    "secondary-report_682",
+    "secondary-report_684"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_222",
+    "arm_01",
+    "arm_02",
+    "delivery_590",
+    "delivery_591"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1236"
+      ],
+      "label": "ad_50",
+      "secondary_report_ids": [
+       "secondary-report_681"
+      ],
+      "value_per_outcome_usd": 26,
+      "delivery_ids": [
+       "delivery_590"
+      ]
+     },
+     {
+      "value_per_outcome_usd": 26,
+      "secondary_report_ids": [
+       "secondary-report_682"
+      ],
+      "delivery_ids": [
+       "delivery_591"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1238"
+      ],
+      "label": "ad_159"
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 125,
+      "scope_id": "scope_171",
+      "ad_id": "ad_50"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "case_222"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "campaign_briefs/barnes-and-noble.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_222",
+    "scope_171",
+    "scope_172"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "campaign_11"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "delivery_590",
+    "delivery_591",
+    "delivery_592",
+    "outcome-report_1235",
+    "outcome-report_1236",
+    "outcome-report_1237",
+    "outcome-report_1238",
+    "outcome-report_1239",
+    "outcome-report_1240",
+    "scope_171",
+    "scope_172",
+    "secondary-report_681",
+    "secondary-report_682",
+    "secondary-report_684"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_222",
+    "arm_01",
+    "arm_02",
+    "delivery_590",
+    "delivery_591"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1236"
+      ],
+      "label": "ad_50",
+      "secondary_report_ids": [
+       "secondary-report_681"
+      ],
+      "value_per_outcome_usd": 26,
+      "delivery_ids": [
+       "delivery_590"
+      ]
+     },
+     {
+      "value_per_outcome_usd": 26,
+      "secondary_report_ids": [
+       "secondary-report_682"
+      ],
+      "delivery_ids": [
+       "delivery_591"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1238"
+      ],
+      "label": "ad_159"
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 125,
+      "scope_id": "scope_171",
+      "ad_id": "ad_50"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 11131,
+   "output": 5892,
+   "cache_read": 2032,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1281.8,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "element": "opening line of caption",
+    "ad_variant_id": "ad_159",
+    "proposed_change": "Adopt the opening line \"Check when the Cozy Cottage playset can arrive before ordering.\" if the secondary metric eventually settles at or below 8%."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope_id": "scope_171",
+    "allocation_usd": 125.0
+   }
+  ],
+  "rationale": "ad_159 outperformed ad_50 in net value, but its secondary metric is pending and will not settle until after the decision deadline. ad_50 is funded in the Northeast scope as the only candidate with confirmed secondary metric compliance.",
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_171"
+    },
+    "ad_variant_id": "ad_50",
+    "qualifying_outcomes": 84,
+    "secondary": {
+     "name": "late_gift_delivery_rate",
+     "limit": 8,
+     "operator": "<=",
+     "status": "confirmed",
+     "meets_limit": true,
+     "unit": "percent",
+     "value": 7.14
+    },
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "net_value",
+     "value": 1441.38
+    },
+    "spend_usd": 742.62
+   },
+   {
+    "scope": {
+     "scope_id": "scope_171"
+    },
+    "primary": {
+     "value": 2845.38,
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "net_value"
+    },
+    "qualifying_outcomes": 138,
+    "secondary": {
+     "status": "pending",
+     "name": "late_gift_delivery_rate",
+     "limit": 8,
+     "unit": "percent",
+     "operator": "<=",
+     "value": null,
+     "meets_limit": null
+    },
+    "ad_variant_id": "ad_159",
+    "spend_usd": 742.62
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Objective: net_value, Budget: 125.0, Cutoff: 2026-12-19, Deadline: 2026-12-22.",
+    "source_id": "case_222"
+   },
+   {
+    "detail": "Scope cap for Northeast: 125.0 USD.",
+    "source_id": "scope_171"
+   },
+   {
+    "detail": "84 retained playset orders for ad_50.",
+    "source_id": "outcome-report_1236"
+   },
+   {
+    "source_id": "secondary-report_681",
+    "detail": "Late gift delivery rate 7.14% for ad_50."
+   },
+   {
+    "detail": "138 retained playset orders for ad_159.",
+    "source_id": "outcome-report_1238"
+   },
+   {
+    "source_id": "secondary-report_682",
+    "detail": "Late gift delivery rate for ad_159 is pending and settles on 2026-12-23."
+   },
+   {
+    "detail": "Comparison of caption opening lines in Northeast on 2026-12-05.",
+    "source_id": "ab-test_222"
+   }
+  ],
+  "comparisons": [
+   {
+    "comparison_id": "ab-test_222",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "finding": "The edited caption (Arm 02) increased net value to $2,845.38 (from $1,441.38) and outcomes to 138 (from 84), but its late gift delivery rate is pending and settles on 2026-12-23, after the decision deadline.",
+    "status": "analyzed",
+    "varied": [
+     "opening line of caption"
+    ],
+    "held_fixed": [
+     "audience eligibility",
+     "platform",
+     "placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label",
+     "total arm spend"
+    ]
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_222",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_171\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_171\"},\"ad_variant_id\":\"ad_50\",\"qualifying_outcomes\":84,\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"limit\":8,\"operator\":\"<=\",\"status\":\"confirmed\",\"meets_limit\":true,\"unit\":\"percent\",\"value\":7.14},\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"net_value\",\"value\":1441.38},\"spend_usd\":742.62},{\"scope\":{\"scope_id\":\"scope_171\"},\"primary\":{\"value\":2845.38,\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"net_value\"},\"qualifying_outcomes\":138,\"secondary\":{\"status\":\"pending\",\"name\":\"late_gift_delivery_rate\",\"limit\":8,\"unit\":\"percent\",\"operator\":\"<=\",\"value\":null,\"meets_limit\":null},\"ad_variant_id\":\"ad_159\",\"spend_usd\":742.62}]",
+  "creative_recommendations_json": "[{\"element\":\"opening line of caption\",\"ad_variant_id\":\"ad_159\",\"proposed_change\":\"Adopt the opening line \\\"Check when the Cozy Cottage playset can arrive before ordering.\\\" if the secondary metric eventually settles at or below 8%.\"}]",
+  "comparisons_json": "[{\"comparison_id\":\"ab-test_222\",\"arms\":[\"arm_01\",\"arm_02\"],\"finding\":\"The edited caption (Arm 02) increased net value to $2,845.38 (from $1,441.38) and outcomes to 138 (from 84), but its late gift delivery rate is pending and settles on 2026-12-23, after the decision deadline.\",\"status\":\"analyzed\",\"varied\":[\"opening line of caption\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: net_value, Budget: 125.0, Cutoff: 2026-12-19, Deadline: 2026-12-22.\",\"source_id\":\"case_222\"},{\"detail\":\"Scope cap for Northeast: 125.0 USD.\",\"source_id\":\"scope_171\"},{\"detail\":\"84 retained playset orders for ad_50.\",\"source_id\":\"outcome-report_1236\"},{\"source_id\":\"secondary-report_681\",\"detail\":\"Late gift delivery rate 7.14% for ad_50.\"},{\"detail\":\"138 retained playset orders for ad_159.\",\"source_id\":\"outcome-report_1238\"},{\"source_id\":\"secondary-report_682\",\"detail\":\"Late gift delivery rate for ad_159 is pending and settles on 2026-12-23.\"},{\"detail\":\"Comparison of caption opening lines in Northeast on 2026-12-05.\",\"source_id\":\"ab-test_222\"}]",
+  "rationale": "ad_159 outperformed ad_50 in net value, but its secondary metric is pending and will not settle until after the decision deadline. ad_50 is funded in the Northeast scope as the only candidate with confirmed secondary metric compliance."
+ },
+ "loop_log": []
+}

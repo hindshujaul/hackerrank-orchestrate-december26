@@ -1,0 +1,489 @@
+{
+ "case_id": "case_166",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 5,
+ "repairs": 2,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "case_166"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "campaign_briefs/lovable.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_166",
+    "scope_223",
+    "scope_224"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "campaign_24"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "ad_179",
+    "delivery_669",
+    "delivery_670",
+    "delivery_671",
+    "outcome-report_1393",
+    "outcome-report_1394",
+    "outcome-report_1395",
+    "outcome-report_1396",
+    "outcome-report_1397",
+    "outcome-report_1398",
+    "scope_223",
+    "scope_224",
+    "secondary-report_764",
+    "secondary-report_765",
+    "secondary-report_766"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_166",
+    "arm_01",
+    "arm_02",
+    "delivery_669",
+    "delivery_670"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "value_per_outcome_usd": null,
+      "label": "ad_113_scope_223",
+      "secondary_report_ids": [
+       "secondary-report_764"
+      ],
+      "delivery_ids": [
+       "delivery_669"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1394"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1396"
+      ],
+      "label": "ad_179_scope_223",
+      "value_per_outcome_usd": null,
+      "delivery_ids": [
+       "delivery_670"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_765"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_179",
+      "scope_id": "scope_223",
+      "allocation_usd": 145
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: delivery_669 and delivery_670 reports",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: outcome-report_1394, outcome-report_1396, secondary-report_764, secondary-report_765",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "case_166"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "campaign_briefs/lovable.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_166",
+    "scope_223",
+    "scope_224"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "campaign_24"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "ad_179",
+    "delivery_669",
+    "delivery_670",
+    "delivery_671",
+    "outcome-report_1393",
+    "outcome-report_1394",
+    "outcome-report_1395",
+    "outcome-report_1396",
+    "outcome-report_1397",
+    "outcome-report_1398",
+    "scope_223",
+    "scope_224",
+    "secondary-report_764",
+    "secondary-report_765",
+    "secondary-report_766"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_166",
+    "arm_01",
+    "arm_02",
+    "delivery_669",
+    "delivery_670"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "value_per_outcome_usd": null,
+      "label": "ad_113_scope_223",
+      "secondary_report_ids": [
+       "secondary-report_764"
+      ],
+      "delivery_ids": [
+       "delivery_669"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1394"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1396"
+      ],
+      "label": "ad_179_scope_223",
+      "value_per_outcome_usd": null,
+      "delivery_ids": [
+       "delivery_670"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_765"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_179",
+      "scope_id": "scope_223",
+      "allocation_usd": 145
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: delivery_669 and delivery_670 reports",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: outcome-report_1394, outcome-report_1396, secondary-report_764, secondary-report_765",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 3,
+   "input": 12231,
+   "output": 1737,
+   "cache_read": 10133,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 9495,
+   "output": 2172,
+   "cache_read": 6086,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 179.0,
+ "plan": {
+  "comparisons": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_166",
+    "varied": [
+     "added opening line to the existing ad copy"
+    ],
+    "arms": [
+     "arm_01 (ad_113)",
+     "arm_02 (ad_179)"
+    ],
+    "held_fixed": [
+     "audience eligibility",
+     "platform and placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label",
+     "total arm spend"
+    ],
+    "finding": "Adding the opening line 'Run the required workflow before publishing your first project.' reduced cost per outcome from $10.61 to $4.67 while maintaining a verification failure rate of 8.54% (within the 10% limit)."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "proposed_change": "Continue using the successful opening line 'Run the required workflow before publishing your first project.' in all relevant creatives.",
+    "element": "ad copy opening line",
+    "ad_variant_id": "ad_179",
+    "reference": "ab-test_166"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_179",
+    "secondary": {
+     "meets_limit": true,
+     "name": "post_publish_verification_failure_rate",
+     "unit": "percent",
+     "operator": "<=",
+     "limit": 10,
+     "value": 8.54,
+     "status": "confirmed"
+    },
+    "primary": {
+     "unit": "USD",
+     "value": 4.67,
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_223"
+    }
+   },
+   {
+    "primary": {
+     "unit": "USD",
+     "value": 10.61,
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "scope": {
+     "scope_id": "scope_223"
+    },
+    "secondary": {
+     "operator": "<=",
+     "name": "post_publish_verification_failure_rate",
+     "status": "confirmed",
+     "value": 8.8,
+     "limit": 10,
+     "meets_limit": true,
+     "unit": "percent"
+    },
+    "ad_variant_id": "ad_113"
+   }
+  ],
+  "rationale": "The creative edit of adding 'Run the required workflow before publishing your first project.' to the ad copy significantly improved efficiency, lowering cost per verified first published working project from $10.61 (ad_113) to $4.67 (ad_179). Ad_179 also met the secondary post-publish verification failure rate limit of 10% (at 8.54%). Consequently, I am allocating the full $145 budget to ad_179 in the only eligible scope, scope_223.",
+  "evidence_refs": [
+   {
+    "detail": "Comparison ab-test_166 isolates the effect of the added opening line.",
+    "source_id": "ab-test_166"
+   },
+   {
+    "source_id": "case_166",
+    "detail": "Scope scope_223 is the eligible scope."
+   },
+   {
+    "detail": "Outcome report 1394 for delivery 669.",
+    "source_id": "outcome-report_1394"
+   },
+   {
+    "detail": "Outcome report 1396 for delivery 670.",
+    "source_id": "outcome-report_1396"
+   },
+   {
+    "source_id": "secondary-report_764",
+    "detail": "Secondary report 764 for delivery 669."
+   },
+   {
+    "source_id": "secondary-report_765",
+    "detail": "Secondary report 765 for delivery 670."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_179",
+    "scope_id": "scope_223",
+    "allocation_usd": 145.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_166",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_179\",\"scope\":{\"scope_id\":\"scope_223\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_179\",\"secondary\":{\"meets_limit\":true,\"name\":\"post_publish_verification_failure_rate\",\"unit\":\"percent\",\"operator\":\"<=\",\"limit\":10,\"value\":8.54,\"status\":\"confirmed\"},\"primary\":{\"unit\":\"USD\",\"value\":4.67,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_223\"}},{\"primary\":{\"unit\":\"USD\",\"value\":10.61,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"scope\":{\"scope_id\":\"scope_223\"},\"secondary\":{\"operator\":\"<=\",\"name\":\"post_publish_verification_failure_rate\",\"status\":\"confirmed\",\"value\":8.8,\"limit\":10,\"meets_limit\":true,\"unit\":\"percent\"},\"ad_variant_id\":\"ad_113\"}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Continue using the successful opening line 'Run the required workflow before publishing your first project.' in all relevant creatives.\",\"element\":\"ad copy opening line\",\"ad_variant_id\":\"ad_179\",\"reference\":\"ab-test_166\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_166\",\"varied\":[\"added opening line to the existing ad copy\"],\"arms\":[\"arm_01 (ad_113)\",\"arm_02 (ad_179)\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"Adding the opening line 'Run the required workflow before publishing your first project.' reduced cost per outcome from $10.61 to $4.67 while maintaining a verification failure rate of 8.54% (within the 10% limit).\"}]",
+  "evidence_refs_json": "[{\"detail\":\"Comparison ab-test_166 isolates the effect of the added opening line.\",\"source_id\":\"ab-test_166\"},{\"source_id\":\"case_166\",\"detail\":\"Scope scope_223 is the eligible scope.\"},{\"detail\":\"Outcome report 1394 for delivery 669.\",\"source_id\":\"outcome-report_1394\"},{\"detail\":\"Outcome report 1396 for delivery 670.\",\"source_id\":\"outcome-report_1396\"},{\"source_id\":\"secondary-report_764\",\"detail\":\"Secondary report 764 for delivery 669.\"},{\"source_id\":\"secondary-report_765\",\"detail\":\"Secondary report 765 for delivery 670.\"}]",
+  "rationale": "The creative edit of adding 'Run the required workflow before publishing your first project.' to the ad copy significantly improved efficiency, lowering cost per verified first published working project from $10.61 (ad_113) to $4.67 (ad_179). Ad_179 also met the secondary post-publish verification failure rate limit of 10% (at 8.54%). Consequently, I am allocating the full $145 budget to ad_179 in the only eligible scope, scope_223."
+ },
+ "loop_log": []
+}

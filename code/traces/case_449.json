@@ -1,0 +1,521 @@
+{
+ "case_id": "case_449",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 5,
+ "repairs": 2,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "case_449"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "campaign_briefs/nike.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_449",
+    "scope_206",
+    "scope_207"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_173",
+    "ad_92",
+    "ad_93",
+    "delivery_643",
+    "delivery_644",
+    "delivery_645",
+    "delivery_646",
+    "outcome-report_1341",
+    "outcome-report_1342",
+    "outcome-report_1343",
+    "outcome-report_1344",
+    "outcome-report_1345",
+    "outcome-report_1346",
+    "outcome-report_1347",
+    "outcome-report_1348",
+    "scope_206",
+    "scope_207",
+    "secondary-report_737",
+    "secondary-report_738",
+    "secondary-report_739",
+    "secondary-report_740"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_449",
+    "arm_01",
+    "arm_02",
+    "delivery_643",
+    "delivery_644",
+    "delivery_645"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "arm_01",
+      "outcome_report_ids": [
+       "outcome-report_1342"
+      ],
+      "delivery_ids": [
+       "delivery_643"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_737"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_644",
+       "delivery_645"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_738",
+       "secondary-report_739"
+      ],
+      "label": "arm_02",
+      "outcome_report_ids": [
+       "outcome-report_1344",
+       "outcome-report_1346"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_173",
+    "question": "What is the exact text of the ad copy?"
+   },
+   "ms": 70724,
+   "error": null,
+   "result_ids": [
+    "ad_173"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_173",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "case_449"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "campaign_briefs/nike.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_449",
+    "scope_206",
+    "scope_207"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_173",
+    "ad_92",
+    "ad_93",
+    "delivery_643",
+    "delivery_644",
+    "delivery_645",
+    "delivery_646",
+    "outcome-report_1341",
+    "outcome-report_1342",
+    "outcome-report_1343",
+    "outcome-report_1344",
+    "outcome-report_1345",
+    "outcome-report_1346",
+    "outcome-report_1347",
+    "outcome-report_1348",
+    "scope_206",
+    "scope_207",
+    "secondary-report_737",
+    "secondary-report_738",
+    "secondary-report_739",
+    "secondary-report_740"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_449",
+    "arm_01",
+    "arm_02",
+    "delivery_643",
+    "delivery_644",
+    "delivery_645"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "arm_01",
+      "outcome_report_ids": [
+       "outcome-report_1342"
+      ],
+      "delivery_ids": [
+       "delivery_643"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_737"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_644",
+       "delivery_645"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_738",
+       "secondary-report_739"
+      ],
+      "label": "arm_02",
+      "outcome_report_ids": [
+       "outcome-report_1344",
+       "outcome-report_1346"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_173",
+    "question": "What is the exact text of the ad copy?"
+   },
+   "ms": 70724,
+   "error": null,
+   "result_ids": [
+    "ad_173"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_173",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 406,
+   "output_tokens": 267
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 3,
+   "input": 24368,
+   "output": 4580,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 13467,
+   "output": 3290,
+   "cache_read": 2035,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 2239.6,
+ "plan": {
+  "decision_metrics": [
+   {
+    "secondary": {
+     "name": "eligible_air_monarch_iv_return_rate",
+     "meets_limit": true,
+     "unit": "percent",
+     "limit": 10,
+     "value": 9.17,
+     "operator": "<=",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_206"
+    },
+    "spend_usd": 638.85,
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 5.32,
+     "unit": "USD"
+    },
+    "ad_variant_id": "ad_173",
+    "qualifying_outcomes": 120
+   },
+   {
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 9.83,
+     "unit": "USD"
+    },
+    "spend_usd": 638.85,
+    "ad_variant_id": "ad_92",
+    "secondary": {
+     "limit": 10,
+     "status": "confirmed",
+     "operator": "<=",
+     "meets_limit": true,
+     "unit": "percent",
+     "name": "eligible_air_monarch_iv_return_rate",
+     "value": 9.35
+    },
+    "scope": {
+     "scope_id": "scope_206"
+    },
+    "qualifying_outcomes": 65
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_173",
+    "scope_id": "scope_206",
+    "allocation_usd": 125.0
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "analyzed",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "held_fixed": [
+     "media",
+     "original body copy",
+     "market",
+     "channel",
+     "delivery dates",
+     "offer",
+     "CTA"
+    ],
+    "finding": "Adding the size message \"Check available Air Monarch IV sizes before ordering\" significantly reduced the cost per retained order from $9.83 to $5.32, while maintaining a return rate under the 10% limit (9.17% vs 9.35%).",
+    "comparison_id": "ab-test_449",
+    "varied": [
+     "inclusion of sizing prompt in caption"
+    ]
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "element": "caption opening",
+    "ad_variant_id": "ad_173",
+    "proposed_change": "Keep the \"Check available Air Monarch IV sizes before ordering\" prompt as it correlates with lower CPO and acceptable return rates.",
+    "reference": "Check available Air Monarch IV sizes before ordering."
+   },
+   {
+    "proposed_change": "Test adding a \"True to Size\" indicator or a direct link to a detailed sizing chart in the ad copy to further lower the return rate.",
+    "element": "return risk reduction"
+   }
+  ],
+  "rationale": "Ad 173 is funded in California as it achieved a significantly lower cost per retained order ($5.32) than Ad 92 ($9.83) while passing the 10% return rate limit. The A/B test confirms that adding the sizing prompt improved performance. Full budget is allocated to Ad 173 within the scope cap.",
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome; Budget: $125.0; Cutoff: 2026-09-26.",
+    "source_id": "case_449"
+   },
+   {
+    "source_id": "scope_206",
+    "detail": "California scope cap: $125.0."
+   },
+   {
+    "detail": "CPO $9.83, 65 retained orders.",
+    "source_id": "outcome-report_1342"
+   },
+   {
+    "source_id": "secondary-report_737",
+    "detail": "Return rate 9.35% (50/535)."
+   },
+   {
+    "detail": "CPO $5.32, 120 retained orders (sum of 30 and 90).",
+    "source_id": "outcome-report_1344"
+   },
+   {
+    "source_id": "outcome-report_1346",
+    "detail": "CPO $5.32, 120 retained orders (sum of 30 and 90)."
+   },
+   {
+    "source_id": "secondary-report_738",
+    "detail": "Return rate 9.17% (50/545) across deliveries 644 and 645."
+   },
+   {
+    "detail": "Return rate 9.17% (50/545) across deliveries 644 and 645.",
+    "source_id": "secondary-report_739"
+   },
+   {
+    "detail": "Isolated the size message addition as the variable.",
+    "source_id": "ab-test_449"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_449",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_173\",\"scope\":{\"scope_id\":\"scope_206\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"meets_limit\":true,\"unit\":\"percent\",\"limit\":10,\"value\":9.17,\"operator\":\"<=\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_206\"},\"spend_usd\":638.85,\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":5.32,\"unit\":\"USD\"},\"ad_variant_id\":\"ad_173\",\"qualifying_outcomes\":120},{\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":9.83,\"unit\":\"USD\"},\"spend_usd\":638.85,\"ad_variant_id\":\"ad_92\",\"secondary\":{\"limit\":10,\"status\":\"confirmed\",\"operator\":\"<=\",\"meets_limit\":true,\"unit\":\"percent\",\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":9.35},\"scope\":{\"scope_id\":\"scope_206\"},\"qualifying_outcomes\":65}]",
+  "creative_recommendations_json": "[{\"element\":\"caption opening\",\"ad_variant_id\":\"ad_173\",\"proposed_change\":\"Keep the \\\"Check available Air Monarch IV sizes before ordering\\\" prompt as it correlates with lower CPO and acceptable return rates.\",\"reference\":\"Check available Air Monarch IV sizes before ordering.\"},{\"proposed_change\":\"Test adding a \\\"True to Size\\\" indicator or a direct link to a detailed sizing chart in the ad copy to further lower the return rate.\",\"element\":\"return risk reduction\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"],\"held_fixed\":[\"media\",\"original body copy\",\"market\",\"channel\",\"delivery dates\",\"offer\",\"CTA\"],\"finding\":\"Adding the size message \\\"Check available Air Monarch IV sizes before ordering\\\" significantly reduced the cost per retained order from $9.83 to $5.32, while maintaining a return rate under the 10% limit (9.17% vs 9.35%).\",\"comparison_id\":\"ab-test_449\",\"varied\":[\"inclusion of sizing prompt in caption\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome; Budget: $125.0; Cutoff: 2026-09-26.\",\"source_id\":\"case_449\"},{\"source_id\":\"scope_206\",\"detail\":\"California scope cap: $125.0.\"},{\"detail\":\"CPO $9.83, 65 retained orders.\",\"source_id\":\"outcome-report_1342\"},{\"source_id\":\"secondary-report_737\",\"detail\":\"Return rate 9.35% (50/535).\"},{\"detail\":\"CPO $5.32, 120 retained orders (sum of 30 and 90).\",\"source_id\":\"outcome-report_1344\"},{\"source_id\":\"outcome-report_1346\",\"detail\":\"CPO $5.32, 120 retained orders (sum of 30 and 90).\"},{\"source_id\":\"secondary-report_738\",\"detail\":\"Return rate 9.17% (50/545) across deliveries 644 and 645.\"},{\"detail\":\"Return rate 9.17% (50/545) across deliveries 644 and 645.\",\"source_id\":\"secondary-report_739\"},{\"detail\":\"Isolated the size message addition as the variable.\",\"source_id\":\"ab-test_449\"}]",
+  "rationale": "Ad 173 is funded in California as it achieved a significantly lower cost per retained order ($5.32) than Ad 92 ($9.83) while passing the 10% return rate limit. The A/B test confirms that adding the sizing prompt improved performance. Full budget is allocated to Ad 173 within the scope cap."
+ },
+ "loop_log": []
+}

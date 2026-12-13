@@ -1,0 +1,476 @@
+{
+ "case_id": "case_219",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "case_219"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "campaign_briefs/starbucks.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_219",
+    "scope_137",
+    "scope_138",
+    "scope_139"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_146",
+    "delivery_539",
+    "delivery_540",
+    "delivery_541",
+    "delivery_542",
+    "outcome-report_1133",
+    "outcome-report_1134",
+    "outcome-report_1135",
+    "outcome-report_1136",
+    "outcome-report_1137",
+    "outcome-report_1138",
+    "outcome-report_1139",
+    "outcome-report_1140",
+    "scope_137",
+    "scope_138",
+    "scope_139",
+    "secondary-report_629",
+    "secondary-report_630",
+    "secondary-report_631",
+    "secondary-report_632"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_219",
+    "arm_01",
+    "arm_02",
+    "delivery_539",
+    "delivery_540",
+    "delivery_541"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1134"
+      ],
+      "delivery_ids": [
+       "delivery_539"
+      ],
+      "label": "Arm 01 (Control)",
+      "secondary_report_ids": [
+       "secondary-report_629"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_630",
+       "secondary-report_631"
+      ],
+      "label": "Arm 02 (Treatment)",
+      "delivery_ids": [
+       "delivery_540",
+       "delivery_541"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1136",
+       "outcome-report_1138"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_13",
+    "question": "What is shown in the video? Does it match the caption about choosing a pickup time?"
+   },
+   "ms": 60113,
+   "error": null,
+   "result_ids": [
+    "ad_13"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "case_219"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "campaign_briefs/starbucks.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_219",
+    "scope_137",
+    "scope_138",
+    "scope_139"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_146",
+    "delivery_539",
+    "delivery_540",
+    "delivery_541",
+    "delivery_542",
+    "outcome-report_1133",
+    "outcome-report_1134",
+    "outcome-report_1135",
+    "outcome-report_1136",
+    "outcome-report_1137",
+    "outcome-report_1138",
+    "outcome-report_1139",
+    "outcome-report_1140",
+    "scope_137",
+    "scope_138",
+    "scope_139",
+    "secondary-report_629",
+    "secondary-report_630",
+    "secondary-report_631",
+    "secondary-report_632"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_219",
+    "arm_01",
+    "arm_02",
+    "delivery_539",
+    "delivery_540",
+    "delivery_541"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1134"
+      ],
+      "delivery_ids": [
+       "delivery_539"
+      ],
+      "label": "Arm 01 (Control)",
+      "secondary_report_ids": [
+       "secondary-report_629"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_630",
+       "secondary-report_631"
+      ],
+      "label": "Arm 02 (Treatment)",
+      "delivery_ids": [
+       "delivery_540",
+       "delivery_541"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1136",
+       "outcome-report_1138"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_13",
+    "question": "What is shown in the video? Does it match the caption about choosing a pickup time?"
+   },
+   "ms": 60113,
+   "error": null,
+   "result_ids": [
+    "ad_13"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3375,
+   "output_tokens": 1466
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 8006,
+   "output": 5796,
+   "cache_read": 6107,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 8055,
+   "output": 3723,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1431.5,
+ "plan": {
+  "rationale": "The caption lift in test ab-test_219 cannot be credited because the treatment arm was contaminated by non-randomized audience expansion and high-intent pacing. Ad 13 is funded in Seattle as it is the best performing valid variant in the eligible scope.",
+  "creative_recommendations": [],
+  "evidence_refs": [
+   {
+    "detail": "Case 219 budget $130, objective cost_per_outcome, secondary limit <= 10% uninstall rate.",
+    "source_id": "case_219"
+   },
+   {
+    "source_id": "scope_137",
+    "detail": "Scope 137 (Seattle) is eligible with a max spend of $130."
+   },
+   {
+    "source_id": "outcome-report_1134",
+    "detail": "Ad 13 in scope 137 had 104 orders and $880.16 spend ($8.46 CPA)."
+   },
+   {
+    "source_id": "secondary-report_629",
+    "detail": "Ad 13 in scope 137 had a 8.73% uninstall rate."
+   },
+   {
+    "source_id": "outcome-report_1136",
+    "detail": "Ad 146 in scope 137 had 48 orders and $528.08 spend ($11.00 CPA)."
+   },
+   {
+    "source_id": "secondary-report_630",
+    "detail": "Ad 146 in scope 137 had a 8.0% uninstall rate."
+   },
+   {
+    "detail": "Arm 02 result contaminated by audience expansion and high-intent pacing in delivery_541.",
+    "source_id": "ab-test_219"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "unit": "USD",
+     "value": 8.46,
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "ad_variant_id": "ad_13",
+    "qualifying_outcomes": 104,
+    "spend_usd": 880.16,
+    "scope": {
+     "scope_id": "scope_137"
+    },
+    "secondary": {
+     "unit": "percent",
+     "name": "seven_day_uninstall_rate",
+     "value": 8.73,
+     "meets_limit": true,
+     "limit": 10,
+     "operator": "<=",
+     "status": "confirmed"
+    }
+   },
+   {
+    "spend_usd": 528.08,
+    "qualifying_outcomes": 48,
+    "scope": {
+     "scope_id": "scope_137"
+    },
+    "secondary": {
+     "meets_limit": true,
+     "value": 8,
+     "operator": "<=",
+     "status": "confirmed",
+     "name": "seven_day_uninstall_rate",
+     "unit": "percent",
+     "limit": 10
+    },
+    "ad_variant_id": "ad_146",
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 11
+    }
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope_id": "scope_137",
+    "allocation_usd": 130.0
+   }
+  ],
+  "comparisons": [
+   {
+    "comparison_id": "ab-test_219",
+    "varied": [
+     "caption opening sentence"
+    ],
+    "held_fixed": [
+     "offer",
+     "CTA",
+     "media",
+     "body copy",
+     "market",
+     "channel",
+     "delivery dates"
+    ],
+    "status": "analyzed",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "finding": "Arm 02 ($4.58 cost per outcome, 8.89% uninstall) appeared more efficient than Arm 01 ($8.46 cost per outcome, 8.73% uninstall). However, the result cannot be credited to the caption change because the treatment arm was contaminated by automatic audience expansion and high-intent pacing in delivery_541, violating the randomized assignment roster."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_219",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_137\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"unit\":\"USD\",\"value\":8.46,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"ad_variant_id\":\"ad_13\",\"qualifying_outcomes\":104,\"spend_usd\":880.16,\"scope\":{\"scope_id\":\"scope_137\"},\"secondary\":{\"unit\":\"percent\",\"name\":\"seven_day_uninstall_rate\",\"value\":8.73,\"meets_limit\":true,\"limit\":10,\"operator\":\"<=\",\"status\":\"confirmed\"}},{\"spend_usd\":528.08,\"qualifying_outcomes\":48,\"scope\":{\"scope_id\":\"scope_137\"},\"secondary\":{\"meets_limit\":true,\"value\":8,\"operator\":\"<=\",\"status\":\"confirmed\",\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"limit\":10},\"ad_variant_id\":\"ad_146\",\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":11}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"comparison_id\":\"ab-test_219\",\"varied\":[\"caption opening sentence\"],\"held_fixed\":[\"offer\",\"CTA\",\"media\",\"body copy\",\"market\",\"channel\",\"delivery dates\"],\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"],\"finding\":\"Arm 02 ($4.58 cost per outcome, 8.89% uninstall) appeared more efficient than Arm 01 ($8.46 cost per outcome, 8.73% uninstall). However, the result cannot be credited to the caption change because the treatment arm was contaminated by automatic audience expansion and high-intent pacing in delivery_541, violating the randomized assignment roster.\"}]",
+  "evidence_refs_json": "[{\"detail\":\"Case 219 budget $130, objective cost_per_outcome, secondary limit <= 10% uninstall rate.\",\"source_id\":\"case_219\"},{\"source_id\":\"scope_137\",\"detail\":\"Scope 137 (Seattle) is eligible with a max spend of $130.\"},{\"source_id\":\"outcome-report_1134\",\"detail\":\"Ad 13 in scope 137 had 104 orders and $880.16 spend ($8.46 CPA).\"},{\"source_id\":\"secondary-report_629\",\"detail\":\"Ad 13 in scope 137 had a 8.73% uninstall rate.\"},{\"source_id\":\"outcome-report_1136\",\"detail\":\"Ad 146 in scope 137 had 48 orders and $528.08 spend ($11.00 CPA).\"},{\"source_id\":\"secondary-report_630\",\"detail\":\"Ad 146 in scope 137 had a 8.0% uninstall rate.\"},{\"detail\":\"Arm 02 result contaminated by audience expansion and high-intent pacing in delivery_541.\",\"source_id\":\"ab-test_219\"}]",
+  "rationale": "The caption lift in test ab-test_219 cannot be credited because the treatment arm was contaminated by non-randomized audience expansion and high-intent pacing. Ad 13 is funded in Seattle as it is the best performing valid variant in the eligible scope."
+ },
+ "loop_log": []
+}

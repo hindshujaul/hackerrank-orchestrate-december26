@@ -1,0 +1,393 @@
+{
+ "case_id": "case_306",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_14",
+    "case_306"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_14",
+    "campaign_briefs/draftkings.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_306",
+    "scope_1231",
+    "scope_1232",
+    "scope_1233"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66",
+    "campaign_14"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_63",
+    "ad_64",
+    "delivery_2169",
+    "delivery_2170",
+    "delivery_2171",
+    "delivery_2172",
+    "outcome-report_4555",
+    "outcome-report_4556",
+    "outcome-report_4557",
+    "outcome-report_4558",
+    "outcome-report_4559",
+    "outcome-report_4560",
+    "outcome-report_4561",
+    "outcome-report_4562",
+    "scope_1231",
+    "scope_1232",
+    "scope_1233",
+    "secondary-report_2209",
+    "secondary-report_2210",
+    "secondary-report_2211"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4556"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2209"
+      ],
+      "label": "ad_63_scope_1232",
+      "delivery_ids": [
+       "delivery_2169"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2170"
+      ],
+      "label": "ad_64_scope_1232",
+      "secondary_report_ids": [
+       "secondary-report_2210"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4558"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_14",
+    "case_306"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_14",
+    "campaign_briefs/draftkings.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_306",
+    "scope_1231",
+    "scope_1232",
+    "scope_1233"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66",
+    "campaign_14"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_63",
+    "ad_64",
+    "delivery_2169",
+    "delivery_2170",
+    "delivery_2171",
+    "delivery_2172",
+    "outcome-report_4555",
+    "outcome-report_4556",
+    "outcome-report_4557",
+    "outcome-report_4558",
+    "outcome-report_4559",
+    "outcome-report_4560",
+    "outcome-report_4561",
+    "outcome-report_4562",
+    "scope_1231",
+    "scope_1232",
+    "scope_1233",
+    "secondary-report_2209",
+    "secondary-report_2210",
+    "secondary-report_2211"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4556"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2209"
+      ],
+      "label": "ad_63_scope_1232",
+      "delivery_ids": [
+       "delivery_2169"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2170"
+      ],
+      "label": "ad_64_scope_1232",
+      "secondary_report_ids": [
+       "secondary-report_2210"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4558"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 6195,
+   "output": 1481,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 4564,
+   "output": 5528,
+   "cache_read": 2034,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 656.8,
+ "plan": {
+  "creative_recommendations": [],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_1232"
+    },
+    "primary": {
+     "unit": "USD",
+     "value": 4.86,
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "spend_usd": 1292.2,
+    "ad_variant_id": "ad_63",
+    "qualifying_outcomes": 266,
+    "secondary": {
+     "unit": "percent",
+     "limit": 5,
+     "value": 2.56,
+     "status": "confirmed",
+     "meets_limit": true,
+     "name": "install_eligibility_rejection_rate",
+     "operator": "<="
+    }
+   },
+   {
+    "secondary": {
+     "status": "confirmed",
+     "unit": "percent",
+     "limit": 5,
+     "name": "install_eligibility_rejection_rate",
+     "value": 2.08,
+     "operator": "<=",
+     "meets_limit": true
+    },
+    "spend_usd": 1292.2,
+    "scope": {
+     "scope_id": "scope_1232"
+    },
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 6.15
+    },
+    "ad_variant_id": "ad_64",
+    "qualifying_outcomes": 210
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_306",
+    "detail": "Request for benchmark and spending recommendation."
+   },
+   {
+    "detail": "Eligible scope with max spend of $140.0.",
+    "source_id": "scope_1232"
+   },
+   {
+    "source_id": "outcome-report_4556",
+    "detail": "Outcome report for ad_63 in scope_1232."
+   },
+   {
+    "source_id": "secondary-report_2209",
+    "detail": "Secondary report for ad_63 in scope_1232."
+   },
+   {
+    "detail": "Outcome report for ad_64 in scope_1232.",
+    "source_id": "outcome-report_4558"
+   },
+   {
+    "source_id": "secondary-report_2210",
+    "detail": "Secondary report for ad_64 in scope_1232."
+   },
+   {
+    "detail": "Ineligible scope and lacks success event for benchmark.",
+    "source_id": "delivery_2172"
+   }
+  ],
+  "rationale": "delivery_2172 is not a usable benchmark because its scope (scope_1231) is ineligible and it lacks the required eligible_attributed_first_app_open success event. For current spend, only scope_1232 is eligible. In this scope, ad_63 is the most efficient performer with a cost per outcome of $4.86, while ad_64 costs $6.15; both pass the rejection rate limit of 5%.",
+  "comparisons": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_63",
+    "scope_id": "scope_1232",
+    "allocation_usd": 140.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_306",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1232\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_1232\"},\"primary\":{\"unit\":\"USD\",\"value\":4.86,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"spend_usd\":1292.2,\"ad_variant_id\":\"ad_63\",\"qualifying_outcomes\":266,\"secondary\":{\"unit\":\"percent\",\"limit\":5,\"value\":2.56,\"status\":\"confirmed\",\"meets_limit\":true,\"name\":\"install_eligibility_rejection_rate\",\"operator\":\"<=\"}},{\"secondary\":{\"status\":\"confirmed\",\"unit\":\"percent\",\"limit\":5,\"name\":\"install_eligibility_rejection_rate\",\"value\":2.08,\"operator\":\"<=\",\"meets_limit\":true},\"spend_usd\":1292.2,\"scope\":{\"scope_id\":\"scope_1232\"},\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":6.15},\"ad_variant_id\":\"ad_64\",\"qualifying_outcomes\":210}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_306\",\"detail\":\"Request for benchmark and spending recommendation.\"},{\"detail\":\"Eligible scope with max spend of $140.0.\",\"source_id\":\"scope_1232\"},{\"source_id\":\"outcome-report_4556\",\"detail\":\"Outcome report for ad_63 in scope_1232.\"},{\"source_id\":\"secondary-report_2209\",\"detail\":\"Secondary report for ad_63 in scope_1232.\"},{\"detail\":\"Outcome report for ad_64 in scope_1232.\",\"source_id\":\"outcome-report_4558\"},{\"source_id\":\"secondary-report_2210\",\"detail\":\"Secondary report for ad_64 in scope_1232.\"},{\"detail\":\"Ineligible scope and lacks success event for benchmark.\",\"source_id\":\"delivery_2172\"}]",
+  "rationale": "delivery_2172 is not a usable benchmark because its scope (scope_1231) is ineligible and it lacks the required eligible_attributed_first_app_open success event. For current spend, only scope_1232 is eligible. In this scope, ad_63 is the most efficient performer with a cost per outcome of $4.86, while ad_64 costs $6.15; both pass the rejection rate limit of 5%."
+ },
+ "loop_log": []
+}

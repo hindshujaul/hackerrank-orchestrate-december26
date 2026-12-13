@@ -1,0 +1,553 @@
+{
+ "case_id": "case_155",
+ "provider": "gemini",
+ "model": "gemini-3.6-flash",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "case_155"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "campaign_briefs/bose.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_155",
+    "scope_398",
+    "scope_399"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 6,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 22,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "delivery_920",
+    "delivery_921",
+    "delivery_922",
+    "outcome-report_1871",
+    "outcome-report_1872",
+    "outcome-report_1873",
+    "outcome-report_1874",
+    "outcome-report_1876",
+    "outcome-report_1877",
+    "scope_398",
+    "scope_399",
+    "secondary-report_989",
+    "secondary-report_990",
+    "secondary-report_991"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 17,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_989"
+      ],
+      "label": "ad_123_scope_398",
+      "delivery_ids": [
+       "delivery_920"
+      ],
+      "value_per_outcome_usd": 42,
+      "outcome_report_ids": [
+       "outcome-report_1872"
+      ]
+     },
+     {
+      "value_per_outcome_usd": 42,
+      "label": "ad_124_scope_398",
+      "outcome_report_ids": [
+       "outcome-report_1874"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_990"
+      ],
+      "delivery_ids": [
+       "delivery_921"
+      ]
+     },
+     {
+      "label": "ad_123_scope_399",
+      "value_per_outcome_usd": 42,
+      "outcome_report_ids": [
+       "outcome-report_1877"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_991"
+      ],
+      "delivery_ids": [
+       "delivery_922"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_921"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_921"
+   ]
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 155,
+      "ad_id": "ad_123",
+      "scope_id": "scope_398"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What does the image show? Describe the product, text, and visual elements.",
+    "ad_id": "ad_123"
+   },
+   "ms": 8951,
+   "error": null,
+   "result_ids": [
+    "ad_123"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "case_155"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "campaign_briefs/bose.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_155",
+    "scope_398",
+    "scope_399"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 6,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 22,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "delivery_920",
+    "delivery_921",
+    "delivery_922",
+    "outcome-report_1871",
+    "outcome-report_1872",
+    "outcome-report_1873",
+    "outcome-report_1874",
+    "outcome-report_1876",
+    "outcome-report_1877",
+    "scope_398",
+    "scope_399",
+    "secondary-report_989",
+    "secondary-report_990",
+    "secondary-report_991"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 17,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_989"
+      ],
+      "label": "ad_123_scope_398",
+      "delivery_ids": [
+       "delivery_920"
+      ],
+      "value_per_outcome_usd": 42,
+      "outcome_report_ids": [
+       "outcome-report_1872"
+      ]
+     },
+     {
+      "value_per_outcome_usd": 42,
+      "label": "ad_124_scope_398",
+      "outcome_report_ids": [
+       "outcome-report_1874"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_990"
+      ],
+      "delivery_ids": [
+       "delivery_921"
+      ]
+     },
+     {
+      "label": "ad_123_scope_399",
+      "value_per_outcome_usd": 42,
+      "outcome_report_ids": [
+       "outcome-report_1877"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_991"
+      ],
+      "delivery_ids": [
+       "delivery_922"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_921"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_921"
+   ]
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 155,
+      "ad_id": "ad_123",
+      "scope_id": "scope_398"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What does the image show? Describe the product, text, and visual elements.",
+    "ad_id": "ad_123"
+   },
+   "ms": 8951,
+   "error": null,
+   "result_ids": [
+    "ad_123"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.6-flash",
+   "purpose": "inspect_creative",
+   "input_tokens": 1219,
+   "output_tokens": 294
+  }
+ ],
+ "usage": {
+  "gemini-3.7-flash": {
+   "calls": 1,
+   "input": 5796,
+   "output": 1306,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.8-flash": {
+   "calls": 1,
+   "input": 4228,
+   "output": 1482,
+   "cache_read": 3460,
+   "cache_write": 0
+  },
+  "gemini-3.6-flash": {
+   "calls": 1,
+   "input": 9618,
+   "output": 3559,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 110.5,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope_id": "scope_398",
+    "allocation_usd": 155.0
+   }
+  ],
+  "rationale": "Orders placed (488 for ad_123) and final result (160 retained orders) disagree because orders placed reflects gross funnel activity before stock fulfillment filters and 28 customer returns. Both ad_123 (5.74%) and ad_124 (6.32%) pass the secondary limit of <= 8.0% return rate in eligible scope_398. The entire $155 budget is allocated to ad_123 because it delivered a significantly higher confirmed net value ($5,863.12) than ad_124 ($3,847.12).",
+  "evidence_refs": [
+   {
+    "source_id": "case_155",
+    "detail": "Case objective net_value with $155.0 budget, cutoff 2026-06-19."
+   },
+   {
+    "source_id": "scope_398",
+    "detail": "Eligible scope in New York with USD 155.0 max spend cap."
+   },
+   {
+    "detail": "Ineligible scope in Osaka.",
+    "source_id": "scope_399"
+   },
+   {
+    "source_id": "outcome-report_1871",
+    "detail": "488 gross orders placed for ad_123 at the funnel stage."
+   },
+   {
+    "detail": "160 retained eligible Coastal Collection orders for ad_123.",
+    "source_id": "outcome-report_1872"
+   },
+   {
+    "source_id": "secondary-report_989",
+    "detail": "28 returns out of 488 orders (5.74% return rate) for ad_123."
+   },
+   {
+    "detail": "190 gross orders placed for ad_124 at the funnel stage.",
+    "source_id": "outcome-report_1873"
+   },
+   {
+    "source_id": "outcome-report_1874",
+    "detail": "112 retained eligible Coastal Collection orders for ad_124."
+   },
+   {
+    "detail": "12 returns out of 190 orders (6.32% return rate) for ad_124.",
+    "source_id": "secondary-report_990"
+   },
+   {
+    "detail": "Image creative overlay text 'Flex a cool hue' and Sport Open Earbuds product focus.",
+    "source_id": "ad_123"
+   }
+  ],
+  "comparisons": [
+   {
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer",
+     "image media"
+    ],
+    "finding": null,
+    "arms": [
+     "ad_123",
+     "ad_182"
+    ],
+    "varied": [
+     "ad copy lead-in highlighting availability check first"
+    ],
+    "status": "proposed",
+    "decision_rule": "Switch allocation to ad_182 if it achieves higher net value while maintaining a return rate at or below 8.0%."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 160,
+    "secondary": {
+     "operator": "<=",
+     "limit": 8,
+     "meets_limit": true,
+     "name": "coastal_collection_return_rate",
+     "status": "confirmed",
+     "unit": "percent",
+     "value": 5.74
+    },
+    "ad_variant_id": "ad_123",
+    "primary": {
+     "value": 5863.12,
+     "status": "confirmed",
+     "name": "net_value",
+     "unit": "USD"
+    },
+    "spend_usd": 856.88,
+    "scope": {
+     "scope_id": "scope_398"
+    }
+   },
+   {
+    "ad_variant_id": "ad_124",
+    "secondary": {
+     "unit": "percent",
+     "operator": "<=",
+     "value": 6.32,
+     "status": "confirmed",
+     "name": "coastal_collection_return_rate",
+     "limit": 8,
+     "meets_limit": true
+    },
+    "qualifying_outcomes": 112,
+    "spend_usd": 856.88,
+    "scope": {
+     "scope_id": "scope_398"
+    },
+    "primary": {
+     "value": 3847.12,
+     "status": "confirmed",
+     "name": "net_value",
+     "unit": "USD"
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "element": "overlay text",
+    "proposed_change": "Retain the top overlay text 'Flex a cool hue' paired with the product close-up callout 'Sport Open Earbuds'.",
+    "ad_variant_id": "ad_123",
+    "reference": "Flex a cool hue"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_155",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_398\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":160,\"secondary\":{\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true,\"name\":\"coastal_collection_return_rate\",\"status\":\"confirmed\",\"unit\":\"percent\",\"value\":5.74},\"ad_variant_id\":\"ad_123\",\"primary\":{\"value\":5863.12,\"status\":\"confirmed\",\"name\":\"net_value\",\"unit\":\"USD\"},\"spend_usd\":856.88,\"scope\":{\"scope_id\":\"scope_398\"}},{\"ad_variant_id\":\"ad_124\",\"secondary\":{\"unit\":\"percent\",\"operator\":\"<=\",\"value\":6.32,\"status\":\"confirmed\",\"name\":\"coastal_collection_return_rate\",\"limit\":8,\"meets_limit\":true},\"qualifying_outcomes\":112,\"spend_usd\":856.88,\"scope\":{\"scope_id\":\"scope_398\"},\"primary\":{\"value\":3847.12,\"status\":\"confirmed\",\"name\":\"net_value\",\"unit\":\"USD\"}}]",
+  "creative_recommendations_json": "[{\"element\":\"overlay text\",\"proposed_change\":\"Retain the top overlay text 'Flex a cool hue' paired with the product close-up callout 'Sport Open Earbuds'.\",\"ad_variant_id\":\"ad_123\",\"reference\":\"Flex a cool hue\"}]",
+  "comparisons_json": "[{\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"image media\"],\"finding\":null,\"arms\":[\"ad_123\",\"ad_182\"],\"varied\":[\"ad copy lead-in highlighting availability check first\"],\"status\":\"proposed\",\"decision_rule\":\"Switch allocation to ad_182 if it achieves higher net value while maintaining a return rate at or below 8.0%.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_155\",\"detail\":\"Case objective net_value with $155.0 budget, cutoff 2026-06-19.\"},{\"source_id\":\"scope_398\",\"detail\":\"Eligible scope in New York with USD 155.0 max spend cap.\"},{\"detail\":\"Ineligible scope in Osaka.\",\"source_id\":\"scope_399\"},{\"source_id\":\"outcome-report_1871\",\"detail\":\"488 gross orders placed for ad_123 at the funnel stage.\"},{\"detail\":\"160 retained eligible Coastal Collection orders for ad_123.\",\"source_id\":\"outcome-report_1872\"},{\"source_id\":\"secondary-report_989\",\"detail\":\"28 returns out of 488 orders (5.74% return rate) for ad_123.\"},{\"detail\":\"190 gross orders placed for ad_124 at the funnel stage.\",\"source_id\":\"outcome-report_1873\"},{\"source_id\":\"outcome-report_1874\",\"detail\":\"112 retained eligible Coastal Collection orders for ad_124.\"},{\"detail\":\"12 returns out of 190 orders (6.32% return rate) for ad_124.\",\"source_id\":\"secondary-report_990\"},{\"detail\":\"Image creative overlay text 'Flex a cool hue' and Sport Open Earbuds product focus.\",\"source_id\":\"ad_123\"}]",
+  "rationale": "Orders placed (488 for ad_123) and final result (160 retained orders) disagree because orders placed reflects gross funnel activity before stock fulfillment filters and 28 customer returns. Both ad_123 (5.74%) and ad_124 (6.32%) pass the secondary limit of <= 8.0% return rate in eligible scope_398. The entire $155 budget is allocated to ad_123 because it delivered a significantly higher confirmed net value ($5,863.12) than ad_124 ($3,847.12)."
+ },
+ "loop_log": []
+}

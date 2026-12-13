@@ -1,0 +1,425 @@
+{
+ "case_id": "case_385",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "case_385"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "campaign_briefs/puma.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_385",
+    "scope_890",
+    "scope_891"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_314",
+    "ad-limit_315",
+    "ad-limit_316",
+    "ad-limit_317",
+    "ad_97",
+    "ad_98",
+    "scope_890",
+    "scope_891"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_97",
+    "ad_98",
+    "delivery_1679",
+    "delivery_1680",
+    "outcome-report_3529",
+    "outcome-report_3530",
+    "outcome-report_3531",
+    "outcome-report_3532",
+    "scope_890",
+    "scope_891",
+    "secondary-report_1748",
+    "secondary-report_1749"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1748"
+      ],
+      "delivery_ids": [
+       "delivery_1679"
+      ],
+      "label": "scope_890_ad_97",
+      "outcome_report_ids": [
+       "outcome-report_3530"
+      ]
+     },
+     {
+      "label": "scope_891_ad_98",
+      "secondary_report_ids": [
+       "secondary-report_1749"
+      ],
+      "delivery_ids": [
+       "delivery_1680"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3532"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_891",
+      "ad_id": "ad_98",
+      "allocation_usd": 65
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: query_performance",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "case_385"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "campaign_briefs/puma.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_385",
+    "scope_890",
+    "scope_891"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_314",
+    "ad-limit_315",
+    "ad-limit_316",
+    "ad-limit_317",
+    "ad_97",
+    "ad_98",
+    "scope_890",
+    "scope_891"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_97",
+    "ad_98",
+    "delivery_1679",
+    "delivery_1680",
+    "outcome-report_3529",
+    "outcome-report_3530",
+    "outcome-report_3531",
+    "outcome-report_3532",
+    "scope_890",
+    "scope_891",
+    "secondary-report_1748",
+    "secondary-report_1749"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1748"
+      ],
+      "delivery_ids": [
+       "delivery_1679"
+      ],
+      "label": "scope_890_ad_97",
+      "outcome_report_ids": [
+       "outcome-report_3530"
+      ]
+     },
+     {
+      "label": "scope_891_ad_98",
+      "secondary_report_ids": [
+       "secondary-report_1749"
+      ],
+      "delivery_ids": [
+       "delivery_1680"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3532"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_891",
+      "ad_id": "ad_98",
+      "allocation_usd": 65
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: query_performance",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 8912,
+   "output": 1177,
+   "cache_read": 4055,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 5520,
+   "output": 1687,
+   "cache_read": 10142,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 57.5,
+ "plan": {
+  "rationale": "We are allocating 65 USD to ad_98 in scope_891, which is the tightest cap (ad-limit_317) for the eligible ad. ad_97 in scope_890 is closed due to ad-limit_315. The remaining budget cannot be allocated as no other ads have verified performance evidence in eligible scopes with available capacity.",
+  "evidence_refs": [
+   {
+    "source_id": "ad-limit_317",
+    "detail": "ad_98 in scope_891 has an approved local backup capacity of 65 USD as per ad-limit_317."
+   },
+   {
+    "source_id": "ad-limit_315",
+    "detail": "ad_97 in scope_890 has 0 capacity effective from 2026-10-14 as per ad-limit_315."
+   },
+   {
+    "detail": "Performance metrics for ad_98 (scope_891) based on outcome-report_3532 and secondary-report_1749.",
+    "source_id": "outcome-report_3532"
+   },
+   {
+    "detail": "Performance metrics for ad_97 (scope_890) based on outcome-report_3530 and secondary-report_1748.",
+    "source_id": "outcome-report_3530"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "operator": "<=",
+     "meets_limit": true,
+     "name": "seven_day_uninstall_rate",
+     "value": 6.45,
+     "unit": "percent",
+     "status": "confirmed",
+     "limit": 10
+    },
+    "scope": {
+     "scope_id": "scope_891"
+    },
+    "ad_variant_id": "ad_98",
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 7.98,
+     "name": "cost_per_outcome"
+    },
+    "spend_usd": 1435.56,
+    "qualifying_outcomes": 180
+   },
+   {
+    "ad_variant_id": "ad_97",
+    "spend_usd": 1435.56,
+    "secondary": {
+     "name": "seven_day_uninstall_rate",
+     "status": "confirmed",
+     "operator": "<=",
+     "value": 6.12,
+     "meets_limit": true,
+     "unit": "percent",
+     "limit": 10
+    },
+    "scope": {
+     "scope_id": "scope_890"
+    },
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 5.7
+    },
+    "qualifying_outcomes": 252
+   }
+  ],
+  "comparisons": [],
+  "creative_recommendations": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_98",
+    "scope_id": "scope_891",
+    "allocation_usd": 65.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_385",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_891\"},\"allocation_usd\":65}]",
+  "unallocated_budget_usd": "65",
+  "decision_metrics_json": "[{\"secondary\":{\"operator\":\"<=\",\"meets_limit\":true,\"name\":\"seven_day_uninstall_rate\",\"value\":6.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"limit\":10},\"scope\":{\"scope_id\":\"scope_891\"},\"ad_variant_id\":\"ad_98\",\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":7.98,\"name\":\"cost_per_outcome\"},\"spend_usd\":1435.56,\"qualifying_outcomes\":180},{\"ad_variant_id\":\"ad_97\",\"spend_usd\":1435.56,\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"status\":\"confirmed\",\"operator\":\"<=\",\"value\":6.12,\"meets_limit\":true,\"unit\":\"percent\",\"limit\":10},\"scope\":{\"scope_id\":\"scope_890\"},\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.7},\"qualifying_outcomes\":252}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"ad-limit_317\",\"detail\":\"ad_98 in scope_891 has an approved local backup capacity of 65 USD as per ad-limit_317.\"},{\"source_id\":\"ad-limit_315\",\"detail\":\"ad_97 in scope_890 has 0 capacity effective from 2026-10-14 as per ad-limit_315.\"},{\"detail\":\"Performance metrics for ad_98 (scope_891) based on outcome-report_3532 and secondary-report_1749.\",\"source_id\":\"outcome-report_3532\"},{\"detail\":\"Performance metrics for ad_97 (scope_890) based on outcome-report_3530 and secondary-report_1748.\",\"source_id\":\"outcome-report_3530\"}]",
+  "rationale": "We are allocating 65 USD to ad_98 in scope_891, which is the tightest cap (ad-limit_317) for the eligible ad. ad_97 in scope_890 is closed due to ad-limit_315. The remaining budget cannot be allocated as no other ads have verified performance evidence in eligible scopes with available capacity."
+ },
+ "loop_log": []
+}

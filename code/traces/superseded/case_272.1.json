@@ -1,0 +1,417 @@
+{
+ "case_id": "case_272",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "case_272"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "campaign_briefs/target.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_272",
+    "scope_463",
+    "scope_464"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_09",
+    "ad_11",
+    "delivery_1019",
+    "delivery_1020",
+    "delivery_1021",
+    "outcome-report_2101",
+    "outcome-report_2102",
+    "outcome-report_2103",
+    "outcome-report_2104",
+    "outcome-report_2105",
+    "outcome-report_2106",
+    "outcome-report_2107",
+    "scope_463",
+    "scope_464",
+    "secondary-report_1088",
+    "secondary-report_1089",
+    "secondary-report_1090"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1019"
+      ],
+      "label": "ad_09_scope_463",
+      "secondary_report_ids": [
+       "secondary-report_1088"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2105"
+      ]
+     },
+     {
+      "label": "ad_11_scope_463",
+      "outcome_report_ids": [
+       "outcome-report_2104"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1089"
+      ],
+      "delivery_ids": [
+       "delivery_1020"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_11",
+      "allocation_usd": 125,
+      "scope_id": "scope_463"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 0
+   },
+   "error": "allocation {\"ad_variant_id\": \"ad_11\", \"scope_scope_id\": \"scope_463\", \"allocation_usd\": 125} needs ad_variant_id, scope_id and a numeric allocation_usd; decision_metrics for ad_09 in scope_463: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_11 in scope_463: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "case_272"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "campaign_briefs/target.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_272",
+    "scope_463",
+    "scope_464"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_09",
+    "ad_11",
+    "delivery_1019",
+    "delivery_1020",
+    "delivery_1021",
+    "outcome-report_2101",
+    "outcome-report_2102",
+    "outcome-report_2103",
+    "outcome-report_2104",
+    "outcome-report_2105",
+    "outcome-report_2106",
+    "outcome-report_2107",
+    "scope_463",
+    "scope_464",
+    "secondary-report_1088",
+    "secondary-report_1089",
+    "secondary-report_1090"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1019"
+      ],
+      "label": "ad_09_scope_463",
+      "secondary_report_ids": [
+       "secondary-report_1088"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2105"
+      ]
+     },
+     {
+      "label": "ad_11_scope_463",
+      "outcome_report_ids": [
+       "outcome-report_2104"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1089"
+      ],
+      "delivery_ids": [
+       "delivery_1020"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_11",
+      "allocation_usd": 125,
+      "scope_id": "scope_463"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 0
+   },
+   "error": "allocation {\"ad_variant_id\": \"ad_11\", \"scope_scope_id\": \"scope_463\", \"allocation_usd\": 125} needs ad_variant_id, scope_id and a numeric allocation_usd; decision_metrics for ad_09 in scope_463: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_11 in scope_463: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 12205,
+   "output": 4397,
+   "cache_read": 4065,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 9892,
+   "output": 502,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 78.3,
+ "plan": {
+  "creative_recommendations": [],
+  "rationale": "The discrepancy between checkout starts (gross orders) and final results is driven by funnel drop-offs, cancellations, and returns. Between eligible candidates in scope_463, ad_11 achieved the highest number of confirmed outcomes (195 units) while safely meeting the late fulfillment rate limit of 6.0% (at 4.17%). Therefore, the remaining $125 budget is allocated entirely to ad_11.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_11",
+    "scope_id": "scope_463",
+    "allocation_usd": 125.0
+   }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "scope_463",
+    "detail": "Eligible scope for Twin Cities gift shoppers on Instagram feed."
+   },
+   {
+    "detail": "Ad 09 yielded 143 confirmed net fulfilled units with a 3.85% late fulfillment rate.",
+    "source_id": "outcome-report_2105"
+   },
+   {
+    "source_id": "outcome-report_2104",
+    "detail": "Ad 11 yielded 195 confirmed net fulfilled units with a 4.17% late fulfillment rate."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "status": "confirmed",
+     "operator": "<=",
+     "value": 3.85,
+     "name": "late_gift_fulfillment_rate",
+     "meets_limit": true,
+     "limit": 6,
+     "unit": "percent"
+    },
+    "scope": {
+     "scope_id": "scope_463"
+    },
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "unit": "count",
+     "status": "confirmed",
+     "value": 143
+    },
+    "spend_usd": 1718.73,
+    "ad_variant_id": "ad_09",
+    "qualifying_outcomes": 143
+   },
+   {
+    "qualifying_outcomes": 195,
+    "scope": {
+     "scope_id": "scope_463"
+    },
+    "spend_usd": 1718.73,
+    "ad_variant_id": "ad_11",
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "status": "confirmed",
+     "unit": "count",
+     "value": 195
+    },
+    "secondary": {
+     "meets_limit": true,
+     "status": "confirmed",
+     "operator": "<=",
+     "name": "late_gift_fulfillment_rate",
+     "value": 4.17,
+     "limit": 6,
+     "unit": "percent"
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_272",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_463\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"status\":\"confirmed\",\"operator\":\"<=\",\"value\":3.85,\"name\":\"late_gift_fulfillment_rate\",\"meets_limit\":true,\"limit\":6,\"unit\":\"percent\"},\"scope\":{\"scope_id\":\"scope_463\"},\"primary\":{\"name\":\"max_confirmed_outcomes\",\"unit\":\"count\",\"status\":\"confirmed\",\"value\":143},\"spend_usd\":1718.73,\"ad_variant_id\":\"ad_09\",\"qualifying_outcomes\":143},{\"qualifying_outcomes\":195,\"scope\":{\"scope_id\":\"scope_463\"},\"spend_usd\":1718.73,\"ad_variant_id\":\"ad_11\",\"primary\":{\"name\":\"max_confirmed_outcomes\",\"status\":\"confirmed\",\"unit\":\"count\",\"value\":195},\"secondary\":{\"meets_limit\":true,\"status\":\"confirmed\",\"operator\":\"<=\",\"name\":\"late_gift_fulfillment_rate\",\"value\":4.17,\"limit\":6,\"unit\":\"percent\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"scope_463\",\"detail\":\"Eligible scope for Twin Cities gift shoppers on Instagram feed.\"},{\"detail\":\"Ad 09 yielded 143 confirmed net fulfilled units with a 3.85% late fulfillment rate.\",\"source_id\":\"outcome-report_2105\"},{\"source_id\":\"outcome-report_2104\",\"detail\":\"Ad 11 yielded 195 confirmed net fulfilled units with a 4.17% late fulfillment rate.\"}]",
+  "rationale": "The discrepancy between checkout starts (gross orders) and final results is driven by funnel drop-offs, cancellations, and returns. Between eligible candidates in scope_463, ad_11 achieved the highest number of confirmed outcomes (195 units) while safely meeting the late fulfillment rate limit of 6.0% (at 4.17%). Therefore, the remaining $125 budget is allocated entirely to ad_11."
+ },
+ "loop_log": []
+}

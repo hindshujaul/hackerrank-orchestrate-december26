@@ -1,0 +1,434 @@
+{
+ "case_id": "case_47",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_13",
+    "case_47"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_13",
+    "campaign_briefs/fanout.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_47",
+    "scope_177",
+    "scope_178"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "campaign_13"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_162",
+    "ad_58",
+    "ad_61",
+    "delivery_599",
+    "delivery_600",
+    "delivery_601",
+    "outcome-report_1253",
+    "outcome-report_1254",
+    "outcome-report_1255",
+    "outcome-report_1256",
+    "outcome-report_1257",
+    "outcome-report_1258",
+    "scope_177",
+    "scope_178",
+    "secondary-report_691",
+    "secondary-report_692",
+    "secondary-report_693"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_47",
+    "arm_01",
+    "arm_02",
+    "delivery_599",
+    "delivery_600"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_599"
+      ],
+      "label": "ad_58_scope_177",
+      "outcome_report_ids": [
+       "outcome-report_1254"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_691"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_692"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1256"
+      ],
+      "delivery_ids": [
+       "delivery_600"
+      ],
+      "label": "ad_162_scope_177"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_13",
+    "case_47"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_13",
+    "campaign_briefs/fanout.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_47",
+    "scope_177",
+    "scope_178"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "campaign_13"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_162",
+    "ad_58",
+    "ad_61",
+    "delivery_599",
+    "delivery_600",
+    "delivery_601",
+    "outcome-report_1253",
+    "outcome-report_1254",
+    "outcome-report_1255",
+    "outcome-report_1256",
+    "outcome-report_1257",
+    "outcome-report_1258",
+    "scope_177",
+    "scope_178",
+    "secondary-report_691",
+    "secondary-report_692",
+    "secondary-report_693"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_47",
+    "arm_01",
+    "arm_02",
+    "delivery_599",
+    "delivery_600"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_599"
+      ],
+      "label": "ad_58_scope_177",
+      "outcome_report_ids": [
+       "outcome-report_1254"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_691"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_692"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1256"
+      ],
+      "delivery_ids": [
+       "delivery_600"
+      ],
+      "label": "ad_162_scope_177"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 5679,
+   "output": 1051,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 9321,
+   "output": 4769,
+   "cache_read": 4066,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 803.1,
+ "plan": {
+  "evidence_refs": [
+   {
+    "source_id": "case_47",
+    "detail": "Request parameters and success definitions."
+   },
+   {
+    "detail": "Analysis of the creative edit impact on cost per outcome.",
+    "source_id": "ab-test_47"
+   },
+   {
+    "source_id": "outcome-report_1254",
+    "detail": "Control arm (ad_58) outcome count."
+   },
+   {
+    "detail": "Treatment arm (ad_162) outcome count.",
+    "source_id": "outcome-report_1256"
+   },
+   {
+    "source_id": "secondary-report_691",
+    "detail": "Control arm (ad_58) failure rate of 11.24%."
+   },
+   {
+    "detail": "Treatment arm (ad_162) failure rate of 10.75%.",
+    "source_id": "secondary-report_692"
+   },
+   {
+    "source_id": "scope_177",
+    "detail": "Eligible scope for funding with a $135.0 cap."
+   },
+   {
+    "detail": "Ineligible scope for expansion.",
+    "source_id": "scope_178"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_162",
+    "scope_id": "scope_177",
+    "allocation_usd": 135.0
+   }
+  ],
+  "comparisons": [
+   {
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "status": "analyzed",
+    "varied": [
+     "ad copy opening line"
+    ],
+    "finding": "Adding the opening line 'Open the preview and check both publishing destinations.' (arm_02/ad_162) reduced the cost per first confirmed cross-post from $9.44 to $4.36, while the publication failure rate remained below the 12% limit for both arms (11.24% vs 10.75%).",
+    "held_fixed": [
+     "audience",
+     "platform",
+     "placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label",
+     "total arm spend"
+    ]
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "proposed_change": "Add the opening line 'Open the preview and check both publishing destinations.' to the copy to improve cost efficiency.",
+    "reference": "ab-test_47",
+    "element": "ad copy",
+    "ad_variant_id": "ad_58"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_162",
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 4.36,
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_177"
+    },
+    "secondary": {
+     "name": "two_channel_publication_failure_rate",
+     "meets_limit": true,
+     "unit": "percent",
+     "value": 10.75,
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 12
+    }
+   },
+   {
+    "secondary": {
+     "value": 11.24,
+     "meets_limit": true,
+     "limit": 12,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "name": "two_channel_publication_failure_rate"
+    },
+    "scope": {
+     "scope_id": "scope_177"
+    },
+    "primary": {
+     "value": 9.44,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "ad_variant_id": "ad_58"
+   }
+  ],
+  "rationale": "The A/B test in US Eastern (scope_177) proved that adding the opening line 'Open the preview and check both publishing destinations.' to the ad copy reduced the cost per first confirmed cross-post from $9.44 to $4.36, while maintaining a failure rate under the 12% limit. We can claim this edit drives better efficiency and recommend repeating it in other markets, such as the US Pacific region (scope_178), once eligibility allows. We fund the winner, ad_162, in scope_177 up to the $135.0 budget and scope cap."
+ },
+ "row": {
+  "case_id": "case_47",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_162\",\"scope\":{\"scope_id\":\"scope_177\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_162\",\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":4.36,\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_177\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"meets_limit\":true,\"unit\":\"percent\",\"value\":10.75,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12}},{\"secondary\":{\"value\":11.24,\"meets_limit\":true,\"limit\":12,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"name\":\"two_channel_publication_failure_rate\"},\"scope\":{\"scope_id\":\"scope_177\"},\"primary\":{\"value\":9.44,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"ad_variant_id\":\"ad_58\"}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Add the opening line 'Open the preview and check both publishing destinations.' to the copy to improve cost efficiency.\",\"reference\":\"ab-test_47\",\"element\":\"ad copy\",\"ad_variant_id\":\"ad_58\"}]",
+  "comparisons_json": "[{\"arms\":[\"arm_01\",\"arm_02\"],\"status\":\"analyzed\",\"varied\":[\"ad copy opening line\"],\"finding\":\"Adding the opening line 'Open the preview and check both publishing destinations.' (arm_02/ad_162) reduced the cost per first confirmed cross-post from $9.44 to $4.36, while the publication failure rate remained below the 12% limit for both arms (11.24% vs 10.75%).\",\"held_fixed\":[\"audience\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_47\",\"detail\":\"Request parameters and success definitions.\"},{\"detail\":\"Analysis of the creative edit impact on cost per outcome.\",\"source_id\":\"ab-test_47\"},{\"source_id\":\"outcome-report_1254\",\"detail\":\"Control arm (ad_58) outcome count.\"},{\"detail\":\"Treatment arm (ad_162) outcome count.\",\"source_id\":\"outcome-report_1256\"},{\"source_id\":\"secondary-report_691\",\"detail\":\"Control arm (ad_58) failure rate of 11.24%.\"},{\"detail\":\"Treatment arm (ad_162) failure rate of 10.75%.\",\"source_id\":\"secondary-report_692\"},{\"source_id\":\"scope_177\",\"detail\":\"Eligible scope for funding with a $135.0 cap.\"},{\"detail\":\"Ineligible scope for expansion.\",\"source_id\":\"scope_178\"}]",
+  "rationale": "The A/B test in US Eastern (scope_177) proved that adding the opening line 'Open the preview and check both publishing destinations.' to the ad copy reduced the cost per first confirmed cross-post from $9.44 to $4.36, while maintaining a failure rate under the 12% limit. We can claim this edit drives better efficiency and recommend repeating it in other markets, such as the US Pacific region (scope_178), once eligibility allows. We fund the winner, ad_162, in scope_177 up to the $135.0 budget and scope cap."
+ },
+ "loop_log": [
+  {
+   "turn": 2,
+   "stop": "no_tool_call"
+  }
+ ]
+}

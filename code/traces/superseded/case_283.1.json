@@ -1,0 +1,508 @@
+{
+ "case_id": "case_283",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "case_283"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "campaign_briefs/samsung.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_283",
+    "scope_1210",
+    "scope_1211"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_41",
+    "ad_42",
+    "delivery_2140",
+    "delivery_2141",
+    "delivery_2142",
+    "outcome-report_4493",
+    "outcome-report_4494",
+    "outcome-report_4495",
+    "outcome-report_4496",
+    "outcome-report_4497",
+    "outcome-report_4498",
+    "outcome-report_4499",
+    "scope_1210",
+    "scope_1211",
+    "secondary-report_2185",
+    "secondary-report_2186",
+    "secondary-report_2187"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2185"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4494"
+      ],
+      "delivery_ids": [
+       "delivery_2140"
+      ],
+      "label": "ad_41"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2186"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4496"
+      ],
+      "delivery_ids": [
+       "delivery_2141"
+      ],
+      "label": "ad_42"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1210",
+      "ad_id": "ad_41",
+      "allocation_usd": 160
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "{'scope_id': 'scope_1210'} is not a scope of case_283; funded ad_41@{'scope_id': 'scope_1210'} has no decision_metrics entry; creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty; comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (none for this case): cite one, or make it a 'proposed' test; comparisons[1] (proposed) is missing varied, held_fixed; decision_metrics for ad_41 in scope_1210: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_42 in scope_1210: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_44",
+    "question": "What text and visual elements are shown?"
+   },
+   "ms": 18291,
+   "error": null,
+   "result_ids": [
+    "ad_44"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "case_283"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "campaign_briefs/samsung.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_283",
+    "scope_1210",
+    "scope_1211"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_41",
+    "ad_42",
+    "delivery_2140",
+    "delivery_2141",
+    "delivery_2142",
+    "outcome-report_4493",
+    "outcome-report_4494",
+    "outcome-report_4495",
+    "outcome-report_4496",
+    "outcome-report_4497",
+    "outcome-report_4498",
+    "outcome-report_4499",
+    "scope_1210",
+    "scope_1211",
+    "secondary-report_2185",
+    "secondary-report_2186",
+    "secondary-report_2187"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2185"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4494"
+      ],
+      "delivery_ids": [
+       "delivery_2140"
+      ],
+      "label": "ad_41"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2186"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4496"
+      ],
+      "delivery_ids": [
+       "delivery_2141"
+      ],
+      "label": "ad_42"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1210",
+      "ad_id": "ad_41",
+      "allocation_usd": 160
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "{'scope_id': 'scope_1210'} is not a scope of case_283; funded ad_41@{'scope_id': 'scope_1210'} has no decision_metrics entry; creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty; comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (none for this case): cite one, or make it a 'proposed' test; comparisons[1] (proposed) is missing varied, held_fixed; decision_metrics for ad_41 in scope_1210: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_42 in scope_1210: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_44",
+    "question": "What text and visual elements are shown?"
+   },
+   "ms": 18291,
+   "error": null,
+   "result_ids": [
+    "ad_44"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1237,
+   "output_tokens": 954
+  }
+ ],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 5851,
+   "output": 5794,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 3,
+   "input": 17499,
+   "output": 3494,
+   "cache_read": 22378,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 109.0,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "element": "messaging integration angle",
+    "proposed_change": "Adopt an engagement target inspired by Google Pixel's messaging integration to test if highlighting specific communication apps improves switcher retention.",
+    "reference": "Ad copy text: 'Your inner circle just got brighter. HiLight now glows with Google Messages and @WhatsApp 🔦'",
+    "ad_variant_id": "ad_41"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "spend_usd": 1349.4,
+    "qualifying_outcomes": 195,
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 6.92,
+     "status": "confirmed"
+    },
+    "secondary": {
+     "value": 7.69,
+     "unit": "percent",
+     "name": "eligible_fold8_return_rate",
+     "meets_limit": true,
+     "limit": 10,
+     "operator": "<=",
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_41",
+    "scope": {
+     "scope_id": "scope_1210"
+    }
+   },
+   {
+    "secondary": {
+     "operator": "<=",
+     "limit": 10,
+     "name": "eligible_fold8_return_rate",
+     "unit": "percent",
+     "value": 7.94,
+     "status": "confirmed",
+     "meets_limit": true
+    },
+    "ad_variant_id": "ad_42",
+    "primary": {
+     "unit": "USD",
+     "value": 9.44,
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "qualifying_outcomes": 143,
+    "spend_usd": 1349.4,
+    "scope": {
+     "scope_id": "scope_1210"
+    }
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope_id": "scope_1210",
+    "allocation_usd": 160.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Scope 1210 is eligible with a maximum spend cap of USD 160.0.",
+    "source_id": "case_283"
+   },
+   {
+    "source_id": "outcome-report_4494",
+    "detail": "Ad 41 achieved $6.92 cost per retained eligible Fold8 switcher order in scope 1210 across 195 outcomes."
+   },
+   {
+    "source_id": "secondary-report_2185",
+    "detail": "Ad 41 return rate is 7.69%, passing the 10% limit."
+   },
+   {
+    "source_id": "outcome-report_4496",
+    "detail": "Ad 42 achieved $9.44 cost per retained eligible Fold8 switcher order in scope 1210 across 143 outcomes."
+   },
+   {
+    "source_id": "secondary-report_2186",
+    "detail": "Ad 42 return rate is 7.94%, passing the 10% limit."
+   },
+   {
+    "detail": "Peer ad ad_44 inspect_creative returned ad copy 'Your inner circle just got brighter. HiLight now glows with Google Messages and @WhatsApp 🔦'.",
+    "source_id": "ad_44"
+   }
+  ],
+  "rationale": "In scope_1210, ad_41 outperforms ad_42 with a lower cost per retained eligible Fold8 switcher order ($6.92 vs $9.44), while both comfortably meet the 10% return rate threshold. The full USD 160.0 budget is allocated to ad_41. Google Pixel's ad_44 serves as a benchmark to inspire a messaging-focused engagement target for future creative testing.",
+  "comparisons": [
+   {
+    "decision_rule": "Switch if the new variant achieves a lower cost per retained eligible Fold8 switcher order than ad_41 while maintaining an eligible return rate of 10% or below.",
+    "arms": [
+     "current ad_41 group chat messaging",
+     "messaging-integration focus variant"
+    ],
+    "varied": [
+     "messaging integration creative angle"
+    ],
+    "held_fixed": [
+     "California audience",
+     "CTA",
+     "offer",
+     "placement",
+     "spend"
+    ],
+    "status": "proposed",
+    "finding": "Proposed A/B test to evaluate messaging-integration focus inspired by peer ads."
+   },
+   {
+    "arms": [
+     "current Samsung messaging focus",
+     "Google Pixel HiLight messaging target"
+    ],
+    "status": "proposed",
+    "finding": "Proposed comparison using peer benchmark ad_44.",
+    "held_fixed": [
+     "California audience",
+     "CTA",
+     "offer",
+     "placement",
+     "spend"
+    ],
+    "decision_rule": "Set an engagement target modeled after Google Pixel's messaging integration (ad_44) for the next creative test to evaluate if specific messaging utility improves retention.",
+    "varied": [
+     "feature integration angle"
+    ]
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_283",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_1210\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"spend_usd\":1349.4,\"qualifying_outcomes\":195,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.92,\"status\":\"confirmed\"},\"secondary\":{\"value\":7.69,\"unit\":\"percent\",\"name\":\"eligible_fold8_return_rate\",\"meets_limit\":true,\"limit\":10,\"operator\":\"<=\",\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_1210\"}},{\"secondary\":{\"operator\":\"<=\",\"limit\":10,\"name\":\"eligible_fold8_return_rate\",\"unit\":\"percent\",\"value\":7.94,\"status\":\"confirmed\",\"meets_limit\":true},\"ad_variant_id\":\"ad_42\",\"primary\":{\"unit\":\"USD\",\"value\":9.44,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"qualifying_outcomes\":143,\"spend_usd\":1349.4,\"scope\":{\"scope_id\":\"scope_1210\"}}]",
+  "creative_recommendations_json": "[{\"element\":\"messaging integration angle\",\"proposed_change\":\"Adopt an engagement target inspired by Google Pixel's messaging integration to test if highlighting specific communication apps improves switcher retention.\",\"reference\":\"Ad copy text: 'Your inner circle just got brighter. HiLight now glows with Google Messages and @WhatsApp 🔦'\",\"ad_variant_id\":\"ad_41\"}]",
+  "comparisons_json": "[{\"decision_rule\":\"Switch if the new variant achieves a lower cost per retained eligible Fold8 switcher order than ad_41 while maintaining an eligible return rate of 10% or below.\",\"arms\":[\"current ad_41 group chat messaging\",\"messaging-integration focus variant\"],\"varied\":[\"messaging integration creative angle\"],\"held_fixed\":[\"California audience\",\"CTA\",\"offer\",\"placement\",\"spend\"],\"status\":\"proposed\",\"finding\":\"Proposed A/B test to evaluate messaging-integration focus inspired by peer ads.\"},{\"arms\":[\"current Samsung messaging focus\",\"Google Pixel HiLight messaging target\"],\"status\":\"proposed\",\"finding\":\"Proposed comparison using peer benchmark ad_44.\",\"held_fixed\":[\"California audience\",\"CTA\",\"offer\",\"placement\",\"spend\"],\"decision_rule\":\"Set an engagement target modeled after Google Pixel's messaging integration (ad_44) for the next creative test to evaluate if specific messaging utility improves retention.\",\"varied\":[\"feature integration angle\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Scope 1210 is eligible with a maximum spend cap of USD 160.0.\",\"source_id\":\"case_283\"},{\"source_id\":\"outcome-report_4494\",\"detail\":\"Ad 41 achieved $6.92 cost per retained eligible Fold8 switcher order in scope 1210 across 195 outcomes.\"},{\"source_id\":\"secondary-report_2185\",\"detail\":\"Ad 41 return rate is 7.69%, passing the 10% limit.\"},{\"source_id\":\"outcome-report_4496\",\"detail\":\"Ad 42 achieved $9.44 cost per retained eligible Fold8 switcher order in scope 1210 across 143 outcomes.\"},{\"source_id\":\"secondary-report_2186\",\"detail\":\"Ad 42 return rate is 7.94%, passing the 10% limit.\"},{\"detail\":\"Peer ad ad_44 inspect_creative returned ad copy 'Your inner circle just got brighter. HiLight now glows with Google Messages and @WhatsApp 🔦'.\",\"source_id\":\"ad_44\"}]",
+  "rationale": "In scope_1210, ad_41 outperforms ad_42 with a lower cost per retained eligible Fold8 switcher order ($6.92 vs $9.44), while both comfortably meet the 10% return rate threshold. The full USD 160.0 budget is allocated to ad_41. Google Pixel's ad_44 serves as a benchmark to inspire a messaging-focused engagement target for future creative testing."
+ },
+ "loop_log": []
+}

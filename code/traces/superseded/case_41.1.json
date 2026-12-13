@@ -1,0 +1,441 @@
+{
+ "case_id": "case_41",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_04",
+    "case_41"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 35,
+   "error": null,
+   "result_ids": [
+    "campaign_04",
+    "campaign_briefs/cadbury.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_41",
+    "scope_140",
+    "scope_141"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 5,
+   "error": null,
+   "result_ids": [
+    "ad_147",
+    "ad_148",
+    "ad_18",
+    "ad_19",
+    "ad_20",
+    "ad_21",
+    "ad_22",
+    "ad_23",
+    "campaign_04"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 2,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 12,
+   "error": null,
+   "result_ids": [
+    "ad_147",
+    "ad_21",
+    "ad_23",
+    "delivery_543",
+    "delivery_544",
+    "delivery_545",
+    "outcome-report_1141",
+    "outcome-report_1142",
+    "outcome-report_1143",
+    "outcome-report_1144",
+    "outcome-report_1145",
+    "outcome-report_1146",
+    "scope_140",
+    "scope_141",
+    "secondary-report_633",
+    "secondary-report_634",
+    "secondary-report_635"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 53,
+   "error": null,
+   "result_ids": [
+    "ab-test_41",
+    "arm_01",
+    "arm_02",
+    "delivery_543",
+    "delivery_544"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_633"
+      ],
+      "label": "arm_01",
+      "outcome_report_ids": [
+       "outcome-report_1142"
+      ],
+      "delivery_ids": [
+       "delivery_543"
+      ],
+      "value_per_outcome_usd": 0
+     },
+     {
+      "delivery_ids": [
+       "delivery_544"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_634"
+      ],
+      "value_per_outcome_usd": 0,
+      "outcome_report_ids": [
+       "outcome-report_1144"
+      ],
+      "label": "arm_02"
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 135,
+      "scope_id": "scope_140",
+      "ad_id": "ad_147"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_04",
+    "case_41"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 35,
+   "error": null,
+   "result_ids": [
+    "campaign_04",
+    "campaign_briefs/cadbury.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_41",
+    "scope_140",
+    "scope_141"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 5,
+   "error": null,
+   "result_ids": [
+    "ad_147",
+    "ad_148",
+    "ad_18",
+    "ad_19",
+    "ad_20",
+    "ad_21",
+    "ad_22",
+    "ad_23",
+    "campaign_04"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 2,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 12,
+   "error": null,
+   "result_ids": [
+    "ad_147",
+    "ad_21",
+    "ad_23",
+    "delivery_543",
+    "delivery_544",
+    "delivery_545",
+    "outcome-report_1141",
+    "outcome-report_1142",
+    "outcome-report_1143",
+    "outcome-report_1144",
+    "outcome-report_1145",
+    "outcome-report_1146",
+    "scope_140",
+    "scope_141",
+    "secondary-report_633",
+    "secondary-report_634",
+    "secondary-report_635"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 53,
+   "error": null,
+   "result_ids": [
+    "ab-test_41",
+    "arm_01",
+    "arm_02",
+    "delivery_543",
+    "delivery_544"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_633"
+      ],
+      "label": "arm_01",
+      "outcome_report_ids": [
+       "outcome-report_1142"
+      ],
+      "delivery_ids": [
+       "delivery_543"
+      ],
+      "value_per_outcome_usd": 0
+     },
+     {
+      "delivery_ids": [
+       "delivery_544"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_634"
+      ],
+      "value_per_outcome_usd": 0,
+      "outcome_report_ids": [
+       "outcome-report_1144"
+      ],
+      "label": "arm_02"
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 135,
+      "scope_id": "scope_140",
+      "ad_id": "ad_147"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 6216,
+   "output": 1008,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 9317,
+   "output": 3128,
+   "cache_read": 4067,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 439.6,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "proposed_change": "Replace the opening line with 'Find a participating Secret Santa poster to start your gift claim.'",
+    "ad_variant_id": "ad_21",
+    "element": "caption opening",
+    "reference": "Ad 147 caption"
+   }
+  ],
+  "comparisons": [
+   {
+    "varied": [
+     "opening line of the caption"
+    ],
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "held_fixed": [
+     "audience eligibility",
+     "platform",
+     "placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label",
+     "total arm spend"
+    ],
+    "finding": "Adding the instructional opening line 'Find a participating Secret Santa poster to start your gift claim.' lowered the cost per confirmed free-gift claim from $8.64 to $3.80, while both versions passed the 8% rejected claim rate limit.",
+    "comparison_id": "ab-test_41",
+    "status": "analyzed"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_41",
+    "detail": "Budget $135, Cutoff 2026-12-12, Objective cost_per_outcome."
+   },
+   {
+    "source_id": "scope_140",
+    "detail": "Greater London scope cap $135.0."
+   },
+   {
+    "source_id": "outcome-report_1144",
+    "detail": "Ad 147 cost per confirmed free-gift claim $3.80 (175 outcomes for $665.35 spend)."
+   },
+   {
+    "source_id": "secondary-report_634",
+    "detail": "Ad 147 rejected eligible area claim rate 6.86% (49/714)."
+   },
+   {
+    "source_id": "outcome-report_1142",
+    "detail": "Ad 21 cost per confirmed free-gift claim $8.64 (77 outcomes for $665.35 spend)."
+   },
+   {
+    "source_id": "secondary-report_633",
+    "detail": "Ad 21 rejected eligible area claim rate 7.27% (56/770)."
+   },
+   {
+    "detail": "A/B test isolated the opening caption line.",
+    "source_id": "ab-test_41"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_147",
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 3.8,
+     "unit": "USD"
+    },
+    "secondary": {
+     "meets_limit": true,
+     "name": "rejected_eligible_area_claim_rate",
+     "operator": "<=",
+     "status": "confirmed",
+     "limit": 8,
+     "unit": "percent",
+     "value": 6.86
+    },
+    "scope": {
+     "scope_id": "scope_140"
+    }
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_147",
+    "scope_id": "scope_140",
+    "allocation_usd": 135.0
+   }
+  ],
+  "rationale": "Ad 147 significantly outperformed Ad 21 in cost per confirmed free-gift claim while remaining under the 8% rejected claim rate limit. The improvement is attributed to the instructional opening line in the caption, which should be repeated across other campaign ads to optimize conversion."
+ },
+ "row": {
+  "case_id": "case_41",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_147\",\"scope\":{\"scope_id\":\"scope_140\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_147\",\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":3.8,\"unit\":\"USD\"},\"secondary\":{\"meets_limit\":true,\"name\":\"rejected_eligible_area_claim_rate\",\"operator\":\"<=\",\"status\":\"confirmed\",\"limit\":8,\"unit\":\"percent\",\"value\":6.86},\"scope\":{\"scope_id\":\"scope_140\"}}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Replace the opening line with 'Find a participating Secret Santa poster to start your gift claim.'\",\"ad_variant_id\":\"ad_21\",\"element\":\"caption opening\",\"reference\":\"Ad 147 caption\"}]",
+  "comparisons_json": "[{\"varied\":[\"opening line of the caption\"],\"arms\":[\"arm_01\",\"arm_02\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"Adding the instructional opening line 'Find a participating Secret Santa poster to start your gift claim.' lowered the cost per confirmed free-gift claim from $8.64 to $3.80, while both versions passed the 8% rejected claim rate limit.\",\"comparison_id\":\"ab-test_41\",\"status\":\"analyzed\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_41\",\"detail\":\"Budget $135, Cutoff 2026-12-12, Objective cost_per_outcome.\"},{\"source_id\":\"scope_140\",\"detail\":\"Greater London scope cap $135.0.\"},{\"source_id\":\"outcome-report_1144\",\"detail\":\"Ad 147 cost per confirmed free-gift claim $3.80 (175 outcomes for $665.35 spend).\"},{\"source_id\":\"secondary-report_634\",\"detail\":\"Ad 147 rejected eligible area claim rate 6.86% (49/714).\"},{\"source_id\":\"outcome-report_1142\",\"detail\":\"Ad 21 cost per confirmed free-gift claim $8.64 (77 outcomes for $665.35 spend).\"},{\"source_id\":\"secondary-report_633\",\"detail\":\"Ad 21 rejected eligible area claim rate 7.27% (56/770).\"},{\"detail\":\"A/B test isolated the opening caption line.\",\"source_id\":\"ab-test_41\"}]",
+  "rationale": "Ad 147 significantly outperformed Ad 21 in cost per confirmed free-gift claim while remaining under the 8% rejected claim rate limit. The improvement is attributed to the instructional opening line in the caption, which should be repeated across other campaign ads to optimize conversion."
+ },
+ "loop_log": []
+}

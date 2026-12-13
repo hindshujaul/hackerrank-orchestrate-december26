@@ -1,0 +1,433 @@
+{
+ "case_id": "case_48",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "case_48"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "campaign_briefs/ramp.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_48",
+    "scope_173",
+    "scope_174"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "campaign_12"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_160",
+    "ad_54",
+    "ad_55",
+    "delivery_593",
+    "delivery_594",
+    "delivery_595",
+    "outcome-report_1241",
+    "outcome-report_1242",
+    "outcome-report_1243",
+    "outcome-report_1244",
+    "outcome-report_1245",
+    "outcome-report_1246",
+    "scope_173",
+    "scope_174",
+    "secondary-report_685",
+    "secondary-report_686",
+    "secondary-report_687"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_48",
+    "arm_01",
+    "arm_02",
+    "delivery_593",
+    "delivery_594"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1244"
+      ],
+      "delivery_ids": [
+       "delivery_594"
+      ],
+      "value_per_outcome_usd": null,
+      "label": "arm_02 (Treatment)",
+      "secondary_report_ids": [
+       "secondary-report_686"
+      ]
+     },
+     {
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_685"
+      ],
+      "label": "arm_01 (Control)",
+      "delivery_ids": [
+       "delivery_593"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1242"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "case_48"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_12",
+    "campaign_briefs/ramp.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_48",
+    "scope_173",
+    "scope_174"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "campaign_12"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_160",
+    "ad_54",
+    "ad_55",
+    "delivery_593",
+    "delivery_594",
+    "delivery_595",
+    "outcome-report_1241",
+    "outcome-report_1242",
+    "outcome-report_1243",
+    "outcome-report_1244",
+    "outcome-report_1245",
+    "outcome-report_1246",
+    "scope_173",
+    "scope_174",
+    "secondary-report_685",
+    "secondary-report_686",
+    "secondary-report_687"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_48",
+    "arm_01",
+    "arm_02",
+    "delivery_593",
+    "delivery_594"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1244"
+      ],
+      "delivery_ids": [
+       "delivery_594"
+      ],
+      "value_per_outcome_usd": null,
+      "label": "arm_02 (Treatment)",
+      "secondary_report_ids": [
+       "secondary-report_686"
+      ]
+     },
+     {
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_685"
+      ],
+      "label": "arm_01 (Control)",
+      "delivery_ids": [
+       "delivery_593"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1242"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 10117,
+   "output": 9570,
+   "cache_read": 2034,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 7435,
+   "output": 924,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 773.2,
+ "plan": {
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome, budget: $130, cutoff: 2026-01-16",
+    "source_id": "case_48"
+   },
+   {
+    "source_id": "scope_173",
+    "detail": "Eligible scope with cap of $130"
+   },
+   {
+    "detail": "100 attended qualified demos for ad_160",
+    "source_id": "outcome-report_1244"
+   },
+   {
+    "detail": "19.2% no-show rate for ad_160",
+    "source_id": "secondary-report_686"
+   },
+   {
+    "detail": "44 attended qualified demos for ad_54",
+    "source_id": "outcome-report_1242"
+   },
+   {
+    "source_id": "secondary-report_685",
+    "detail": "18.75% no-show rate for ad_54"
+   },
+   {
+    "detail": "Confirmed that adding the opening line improved cost per outcome",
+    "source_id": "ab-test_48"
+   }
+  ],
+  "comparisons": [
+   {
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "comparison_id": "ab-test_48",
+    "finding": "The treatment (arm_02) with the added opening line 'See which team owns a charge before your next AI-spend review.' significantly improved the cost per attended qualified demo from $7.78 to $3.42, while the no-show rate remained within the 20% limit (19.2% vs 18.75%).",
+    "held_fixed": [
+     "audience",
+     "platform",
+     "placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label",
+     "total arm spend"
+    ],
+    "status": "analyzed",
+    "varied": [
+     "opening line"
+    ]
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_160",
+    "scope_id": "scope_173",
+    "allocation_usd": 130.0
+   }
+  ],
+  "rationale": "Adding the opening line 'See which team owns a charge before your next AI-spend review.' to the ad copy (as seen in ad_160) reduced the cost per attended qualified demo from $7.78 to $3.42 while maintaining a no-show rate below 20%. This improvement is isolated to the opening line via ab-test_48 and can be repeated in the Northeast scope.",
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_160",
+    "primary": {
+     "value": 3.42,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_173"
+    },
+    "secondary": {
+     "name": "qualified_demo_no_show_rate",
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "meets_limit": true,
+     "limit": 20,
+     "value": 19.2
+    }
+   },
+   {
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 7.78,
+     "name": "cost_per_outcome"
+    },
+    "ad_variant_id": "ad_54",
+    "scope": {
+     "scope_id": "scope_173"
+    },
+    "secondary": {
+     "name": "qualified_demo_no_show_rate",
+     "unit": "percent",
+     "limit": 20,
+     "value": 18.75,
+     "status": "confirmed",
+     "meets_limit": true,
+     "operator": "<="
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "proposed_change": "Keep the opening line 'See which team owns a charge before your next AI-spend review.'",
+    "element": "opening line",
+    "reference": "ab-test_48",
+    "ad_variant_id": "ad_160"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_48",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_160\",\"scope\":{\"scope_id\":\"scope_173\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_160\",\"primary\":{\"value\":3.42,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_173\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"meets_limit\":true,\"limit\":20,\"value\":19.2}},{\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":7.78,\"name\":\"cost_per_outcome\"},\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_173\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"unit\":\"percent\",\"limit\":20,\"value\":18.75,\"status\":\"confirmed\",\"meets_limit\":true,\"operator\":\"<=\"}}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Keep the opening line 'See which team owns a charge before your next AI-spend review.'\",\"element\":\"opening line\",\"reference\":\"ab-test_48\",\"ad_variant_id\":\"ad_160\"}]",
+  "comparisons_json": "[{\"arms\":[\"arm_01\",\"arm_02\"],\"comparison_id\":\"ab-test_48\",\"finding\":\"The treatment (arm_02) with the added opening line 'See which team owns a charge before your next AI-spend review.' significantly improved the cost per attended qualified demo from $7.78 to $3.42, while the no-show rate remained within the 20% limit (19.2% vs 18.75%).\",\"held_fixed\":[\"audience\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"status\":\"analyzed\",\"varied\":[\"opening line\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome, budget: $130, cutoff: 2026-01-16\",\"source_id\":\"case_48\"},{\"source_id\":\"scope_173\",\"detail\":\"Eligible scope with cap of $130\"},{\"detail\":\"100 attended qualified demos for ad_160\",\"source_id\":\"outcome-report_1244\"},{\"detail\":\"19.2% no-show rate for ad_160\",\"source_id\":\"secondary-report_686\"},{\"detail\":\"44 attended qualified demos for ad_54\",\"source_id\":\"outcome-report_1242\"},{\"source_id\":\"secondary-report_685\",\"detail\":\"18.75% no-show rate for ad_54\"},{\"detail\":\"Confirmed that adding the opening line improved cost per outcome\",\"source_id\":\"ab-test_48\"}]",
+  "rationale": "Adding the opening line 'See which team owns a charge before your next AI-spend review.' to the ad copy (as seen in ad_160) reduced the cost per attended qualified demo from $7.78 to $3.42 while maintaining a no-show rate below 20%. This improvement is isolated to the opening line via ab-test_48 and can be repeated in the Northeast scope."
+ },
+ "loop_log": [
+  {
+   "turn": 2,
+   "stop": "no_tool_call"
+  }
+ ]
+}

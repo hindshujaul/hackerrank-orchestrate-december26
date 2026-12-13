@@ -1,0 +1,441 @@
+{
+ "case_id": "case_351",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "case_351"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "campaign_briefs/apple.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_351",
+    "scope_864",
+    "scope_865",
+    "scope_866"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "campaign_08"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_37",
+    "ad_38",
+    "delivery_1639",
+    "delivery_1640",
+    "delivery_1641",
+    "delivery_1642",
+    "delivery_1643",
+    "delivery_1644",
+    "outcome-report_3447",
+    "outcome-report_3448",
+    "outcome-report_3449",
+    "outcome-report_3450",
+    "outcome-report_3451",
+    "outcome-report_3452",
+    "outcome-report_3453",
+    "outcome-report_3454",
+    "outcome-report_3455",
+    "outcome-report_3456",
+    "outcome-report_3457",
+    "outcome-report_3458",
+    "scope_864",
+    "scope_865",
+    "scope_866",
+    "secondary-report_1708",
+    "secondary-report_1709",
+    "secondary-report_1710",
+    "secondary-report_1711",
+    "secondary-report_1712",
+    "secondary-report_1713"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1641"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3452"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1710"
+      ],
+      "label": "ad_37_scope_865"
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3454"
+      ],
+      "label": "ad_38_scope_865",
+      "secondary_report_ids": [
+       "secondary-report_1711"
+      ],
+      "delivery_ids": [
+       "delivery_1642"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_865",
+      "allocation_usd": 155,
+      "ad_id": "ad_38"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "case_351"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "campaign_briefs/apple.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_351",
+    "scope_864",
+    "scope_865",
+    "scope_866"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "campaign_08"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_37",
+    "ad_38",
+    "delivery_1639",
+    "delivery_1640",
+    "delivery_1641",
+    "delivery_1642",
+    "delivery_1643",
+    "delivery_1644",
+    "outcome-report_3447",
+    "outcome-report_3448",
+    "outcome-report_3449",
+    "outcome-report_3450",
+    "outcome-report_3451",
+    "outcome-report_3452",
+    "outcome-report_3453",
+    "outcome-report_3454",
+    "outcome-report_3455",
+    "outcome-report_3456",
+    "outcome-report_3457",
+    "outcome-report_3458",
+    "scope_864",
+    "scope_865",
+    "scope_866",
+    "secondary-report_1708",
+    "secondary-report_1709",
+    "secondary-report_1710",
+    "secondary-report_1711",
+    "secondary-report_1712",
+    "secondary-report_1713"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1641"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3452"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1710"
+      ],
+      "label": "ad_37_scope_865"
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3454"
+      ],
+      "label": "ad_38_scope_865",
+      "secondary_report_ids": [
+       "secondary-report_1711"
+      ],
+      "delivery_ids": [
+       "delivery_1642"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_865",
+      "allocation_usd": 155,
+      "ad_id": "ad_38"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 6526,
+   "output": 1760,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 11226,
+   "output": 1350,
+   "cache_read": 6088,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 44.9,
+ "plan": {
+  "evidence_refs": [
+   {
+    "source_id": "scope_865",
+    "detail": "Scope scope_865 is the only eligible scope with max_spend_usd of 155.0."
+   },
+   {
+    "source_id": "delivery_1642",
+    "detail": "Delivery 1642 for ad_38 in scope_865 delivered 190 outcomes with an invalid estimate rate of 6.06%."
+   },
+   {
+    "detail": "Outcome report 3454 confirms 190 first completed eligible trade-in estimates for ad_38.",
+    "source_id": "outcome-report_3454"
+   },
+   {
+    "detail": "Secondary report 1711 confirms 6.06% invalid estimate rate for ad_38.",
+    "source_id": "secondary-report_1711"
+   },
+   {
+    "source_id": "delivery_1641",
+    "detail": "Delivery 1641 for ad_37 in scope_865 delivered 60 outcomes with an invalid estimate rate of 5.3%."
+   },
+   {
+    "detail": "Outcome report 3452 confirms 60 first completed eligible trade-in estimates for ad_37.",
+    "source_id": "outcome-report_3452"
+   },
+   {
+    "detail": "Secondary report 1710 confirms 5.3% invalid estimate rate for ad_37.",
+    "source_id": "secondary-report_1710"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_38",
+    "scope_id": "scope_865",
+    "allocation_usd": 155.0
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "rationale": "Scope scope_865 is the only eligible scope for campaign_08, and its cap is USD 155.0. Between the two candidate ads tested in this scope, ad_38 achieved a lower cost per outcome ($3.91 vs. $12.39 for ad_37) while successfully meeting the invalid estimate rate limit of <=8.0% (at 6.06%). Therefore, the full remaining budget of USD 155.0 is allocated to ad_38 in scope_865.",
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_38",
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 3.91
+    },
+    "secondary": {
+     "name": "invalid_estimate_rate",
+     "unit": "percent",
+     "status": "confirmed",
+     "meets_limit": true,
+     "value": 6.06,
+     "operator": "<=",
+     "limit": 8
+    },
+    "scope": {
+     "scope_id": "scope_865"
+    }
+   },
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 12.39
+    },
+    "secondary": {
+     "limit": 8,
+     "value": 5.3,
+     "operator": "<=",
+     "name": "invalid_estimate_rate",
+     "unit": "percent",
+     "meets_limit": true,
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_865"
+    },
+    "ad_variant_id": "ad_37"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_351",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_865\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_38\",\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":3.91},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"unit\":\"percent\",\"status\":\"confirmed\",\"meets_limit\":true,\"value\":6.06,\"operator\":\"<=\",\"limit\":8},\"scope\":{\"scope_id\":\"scope_865\"}},{\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":12.39},\"secondary\":{\"limit\":8,\"value\":5.3,\"operator\":\"<=\",\"name\":\"invalid_estimate_rate\",\"unit\":\"percent\",\"meets_limit\":true,\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_865\"},\"ad_variant_id\":\"ad_37\"}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"scope_865\",\"detail\":\"Scope scope_865 is the only eligible scope with max_spend_usd of 155.0.\"},{\"source_id\":\"delivery_1642\",\"detail\":\"Delivery 1642 for ad_38 in scope_865 delivered 190 outcomes with an invalid estimate rate of 6.06%.\"},{\"detail\":\"Outcome report 3454 confirms 190 first completed eligible trade-in estimates for ad_38.\",\"source_id\":\"outcome-report_3454\"},{\"detail\":\"Secondary report 1711 confirms 6.06% invalid estimate rate for ad_38.\",\"source_id\":\"secondary-report_1711\"},{\"source_id\":\"delivery_1641\",\"detail\":\"Delivery 1641 for ad_37 in scope_865 delivered 60 outcomes with an invalid estimate rate of 5.3%.\"},{\"detail\":\"Outcome report 3452 confirms 60 first completed eligible trade-in estimates for ad_37.\",\"source_id\":\"outcome-report_3452\"},{\"detail\":\"Secondary report 1710 confirms 5.3% invalid estimate rate for ad_37.\",\"source_id\":\"secondary-report_1710\"}]",
+  "rationale": "Scope scope_865 is the only eligible scope for campaign_08, and its cap is USD 155.0. Between the two candidate ads tested in this scope, ad_38 achieved a lower cost per outcome ($3.91 vs. $12.39 for ad_37) while successfully meeting the invalid estimate rate limit of <=8.0% (at 6.06%). Therefore, the full remaining budget of USD 155.0 is allocated to ad_38 in scope_865."
+ },
+ "loop_log": []
+}

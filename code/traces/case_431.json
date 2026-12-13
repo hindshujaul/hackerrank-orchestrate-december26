@@ -1,0 +1,424 @@
+{
+ "case_id": "case_431",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "case_431"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 144,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "campaign_briefs/postman.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_431",
+    "scope_550",
+    "scope_551"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 32,
+   "error": null,
+   "result_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 3,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 61,
+   "error": null,
+   "result_ids": [
+    "ad_24",
+    "ad_25",
+    "delivery_1151",
+    "delivery_1152",
+    "delivery_1153",
+    "outcome-report_2401",
+    "outcome-report_2402",
+    "outcome-report_2403",
+    "outcome-report_2404",
+    "outcome-report_2405",
+    "outcome-report_2406",
+    "outcome-report_2407",
+    "scope_550",
+    "scope_551",
+    "secondary-report_1220",
+    "secondary-report_1221",
+    "secondary-report_1222",
+    "secondary-report_2503",
+    "secondary-report_2504"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 54,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_2405"
+      ],
+      "delivery_ids": [
+       "delivery_1151"
+      ],
+      "label": "ad_24_scope_550",
+      "secondary_report_ids": [
+       "secondary-report_2503"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2504"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2404"
+      ],
+      "delivery_ids": [
+       "delivery_1152"
+      ],
+      "label": "ad_25_scope_550"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 140,
+      "scope_id": "scope_550",
+      "ad_id": "ad_24"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "case_431"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 144,
+   "error": null,
+   "result_ids": [
+    "campaign_05",
+    "campaign_briefs/postman.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_431",
+    "scope_550",
+    "scope_551"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 32,
+   "error": null,
+   "result_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 3,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 61,
+   "error": null,
+   "result_ids": [
+    "ad_24",
+    "ad_25",
+    "delivery_1151",
+    "delivery_1152",
+    "delivery_1153",
+    "outcome-report_2401",
+    "outcome-report_2402",
+    "outcome-report_2403",
+    "outcome-report_2404",
+    "outcome-report_2405",
+    "outcome-report_2406",
+    "outcome-report_2407",
+    "scope_550",
+    "scope_551",
+    "secondary-report_1220",
+    "secondary-report_1221",
+    "secondary-report_1222",
+    "secondary-report_2503",
+    "secondary-report_2504"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 54,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_2405"
+      ],
+      "delivery_ids": [
+       "delivery_1151"
+      ],
+      "label": "ad_24_scope_550",
+      "secondary_report_ids": [
+       "secondary-report_2503"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2504"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2404"
+      ],
+      "delivery_ids": [
+       "delivery_1152"
+      ],
+      "label": "ad_25_scope_550"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 140,
+      "scope_id": "scope_550",
+      "ad_id": "ad_24"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 6344,
+   "output": 1350,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 6416,
+   "output": 4698,
+   "cache_read": 8129,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 959.9,
+ "plan": {
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_431",
+    "detail": "Budget: $140, Objective: cost_per_outcome, Secondary: intended_audience_share_of_delivered_guides >= 84%"
+   },
+   {
+    "detail": "Max spend cap: $140",
+    "source_id": "scope_550"
+   },
+   {
+    "detail": "ad_24 (scope_550) had 55 confirmed downloads",
+    "source_id": "outcome-report_2405"
+   },
+   {
+    "source_id": "secondary-report_2503",
+    "detail": "ad_24 (scope_550) had 85.71% intended audience share"
+   },
+   {
+    "source_id": "outcome-report_2404",
+    "detail": "ad_25 (scope_550) had 75 confirmed downloads"
+   },
+   {
+    "source_id": "secondary-report_2504",
+    "detail": "ad_25 (scope_550) had 78.69% intended audience share"
+   }
+  ],
+  "rationale": "Ad 24 is the only ad in scope 550 that passes the 84% intended audience share floor (85.71%). Ad 25 failed the quality check with 78.69% audience share, so it was excluded despite its lower cost per outcome.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_24",
+    "scope_id": "scope_550",
+    "allocation_usd": 140.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "status": "confirmed",
+     "value": 85.71,
+     "operator": ">=",
+     "meets_limit": true,
+     "name": "intended_audience_share_of_delivered_guides",
+     "limit": 84,
+     "unit": "percent"
+    },
+    "qualifying_outcomes": 55,
+    "primary": {
+     "value": 9.44,
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "spend_usd": 518.95,
+    "ad_variant_id": "ad_24",
+    "scope": {
+     "scope_id": "scope_550"
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_550"
+    },
+    "spend_usd": 518.95,
+    "secondary": {
+     "value": 78.69,
+     "name": "intended_audience_share_of_delivered_guides",
+     "operator": ">=",
+     "limit": 84,
+     "meets_limit": false,
+     "unit": "percent",
+     "status": "confirmed"
+    },
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 6.92,
+     "name": "cost_per_outcome"
+    },
+    "ad_variant_id": "ad_25",
+    "qualifying_outcomes": 75
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_431",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_550\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"status\":\"confirmed\",\"value\":85.71,\"operator\":\">=\",\"meets_limit\":true,\"name\":\"intended_audience_share_of_delivered_guides\",\"limit\":84,\"unit\":\"percent\"},\"qualifying_outcomes\":55,\"primary\":{\"value\":9.44,\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"spend_usd\":518.95,\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_550\"}},{\"scope\":{\"scope_id\":\"scope_550\"},\"spend_usd\":518.95,\"secondary\":{\"value\":78.69,\"name\":\"intended_audience_share_of_delivered_guides\",\"operator\":\">=\",\"limit\":84,\"meets_limit\":false,\"unit\":\"percent\",\"status\":\"confirmed\"},\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":6.92,\"name\":\"cost_per_outcome\"},\"ad_variant_id\":\"ad_25\",\"qualifying_outcomes\":75}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_431\",\"detail\":\"Budget: $140, Objective: cost_per_outcome, Secondary: intended_audience_share_of_delivered_guides >= 84%\"},{\"detail\":\"Max spend cap: $140\",\"source_id\":\"scope_550\"},{\"detail\":\"ad_24 (scope_550) had 55 confirmed downloads\",\"source_id\":\"outcome-report_2405\"},{\"source_id\":\"secondary-report_2503\",\"detail\":\"ad_24 (scope_550) had 85.71% intended audience share\"},{\"source_id\":\"outcome-report_2404\",\"detail\":\"ad_25 (scope_550) had 75 confirmed downloads\"},{\"source_id\":\"secondary-report_2504\",\"detail\":\"ad_25 (scope_550) had 78.69% intended audience share\"}]",
+  "rationale": "Ad 24 is the only ad in scope 550 that passes the 84% intended audience share floor (85.71%). Ad 25 failed the quality check with 78.69% audience share, so it was excluded despite its lower cost per outcome."
+ },
+ "loop_log": [
+  {
+   "turn": 2,
+   "stop": "no_tool_call"
+  }
+ ]
+}

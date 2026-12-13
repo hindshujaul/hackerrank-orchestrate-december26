@@ -1,0 +1,577 @@
+{
+ "case_id": "case_78",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 4,
+ "repairs": 2,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "case_78"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 130,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "campaign_briefs/nike.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_78",
+    "scope_1104",
+    "scope_1105"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 33,
+   "error": null,
+   "result_ids": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 31,
+   "error": null,
+   "result_ids": [
+    "ad-limit_923",
+    "ad-limit_925",
+    "ad-limit_927",
+    "ad-limit_928",
+    "ad_218",
+    "ad_219",
+    "scope_1104"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 104,
+   "error": null,
+   "result_ids": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "delivery_1992",
+    "delivery_1993",
+    "delivery_1994",
+    "outcome-report_4185",
+    "outcome-report_4186",
+    "outcome-report_4187",
+    "outcome-report_4188",
+    "outcome-report_4189",
+    "outcome-report_4190",
+    "outcome-report_5270",
+    "outcome-report_5271",
+    "scope_1104",
+    "scope_1105",
+    "secondary-report_2056",
+    "secondary-report_2057",
+    "secondary-report_2058"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 18,
+   "error": null,
+   "result_ids": [
+    "ab-test_78",
+    "arm_01",
+    "arm_02",
+    "delivery_1992",
+    "delivery_1993"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_218",
+    "question": "Does this image show a shoe with a light upper and a contrasting Swoosh (white SKU), or a dark/black shoe (black SKU)?"
+   },
+   "ms": 82943,
+   "error": null,
+   "result_ids": [
+    "ad_218"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_219",
+    "question": "Does this image show a shoe with a light upper and a contrasting Swoosh (white SKU), or a dark/black shoe (black SKU)?"
+   },
+   "ms": 20343,
+   "error": null,
+   "result_ids": [
+    "ad_219"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5270"
+      ],
+      "value_per_outcome_usd": 0,
+      "label": "ad_219_arm_02",
+      "secondary_report_ids": [
+       "secondary-report_2056"
+      ],
+      "delivery_ids": [
+       "delivery_1992"
+      ]
+     },
+     {
+      "value_per_outcome_usd": 0,
+      "label": "ad_218_arm_01",
+      "delivery_ids": [
+       "delivery_1993"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5271"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2057"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative:ad_218, inspect_creative:ad_219; comparisons[0].arms must list the recorded arm ids of ab-test_78 exactly (arm_01, arm_02), not [\"arm_01 (Ad 218)\", \"arm_02 (Ad 219)\"]",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_218_result_detail_was_provided_in_turn_1, inspect_creative_219_result_detail_was_provided_in_turn_1",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "case_78"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 130,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "campaign_briefs/nike.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_78",
+    "scope_1104",
+    "scope_1105"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 33,
+   "error": null,
+   "result_ids": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 31,
+   "error": null,
+   "result_ids": [
+    "ad-limit_923",
+    "ad-limit_925",
+    "ad-limit_927",
+    "ad-limit_928",
+    "ad_218",
+    "ad_219",
+    "scope_1104"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 104,
+   "error": null,
+   "result_ids": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "delivery_1992",
+    "delivery_1993",
+    "delivery_1994",
+    "outcome-report_4185",
+    "outcome-report_4186",
+    "outcome-report_4187",
+    "outcome-report_4188",
+    "outcome-report_4189",
+    "outcome-report_4190",
+    "outcome-report_5270",
+    "outcome-report_5271",
+    "scope_1104",
+    "scope_1105",
+    "secondary-report_2056",
+    "secondary-report_2057",
+    "secondary-report_2058"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 18,
+   "error": null,
+   "result_ids": [
+    "ab-test_78",
+    "arm_01",
+    "arm_02",
+    "delivery_1992",
+    "delivery_1993"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_218",
+    "question": "Does this image show a shoe with a light upper and a contrasting Swoosh (white SKU), or a dark/black shoe (black SKU)?"
+   },
+   "ms": 82943,
+   "error": null,
+   "result_ids": [
+    "ad_218"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_219",
+    "question": "Does this image show a shoe with a light upper and a contrasting Swoosh (white SKU), or a dark/black shoe (black SKU)?"
+   },
+   "ms": 20343,
+   "error": null,
+   "result_ids": [
+    "ad_219"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5270"
+      ],
+      "value_per_outcome_usd": 0,
+      "label": "ad_219_arm_02",
+      "secondary_report_ids": [
+       "secondary-report_2056"
+      ],
+      "delivery_ids": [
+       "delivery_1992"
+      ]
+     },
+     {
+      "value_per_outcome_usd": 0,
+      "label": "ad_218_arm_01",
+      "delivery_ids": [
+       "delivery_1993"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5271"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2057"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative:ad_218, inspect_creative:ad_219; comparisons[0].arms must list the recorded arm ids of ab-test_78 exactly (arm_01, arm_02), not [\"arm_01 (Ad 218)\", \"arm_02 (Ad 219)\"]",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_218_result_detail_was_provided_in_turn_1, inspect_creative_219_result_detail_was_provided_in_turn_1",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 408,
+   "output_tokens": 278
+  },
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 408,
+   "output_tokens": 81
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 3,
+   "input": 23378,
+   "output": 9780,
+   "cache_read": 4071,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 8268,
+   "output": 3567,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 2877.0,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_219",
+    "scope_id": "scope_1104",
+    "allocation_usd": 125.0
+   }
+  ],
+  "comparisons": [
+   {
+    "comparison_id": "ab-test_78",
+    "status": "analyzed",
+    "held_fixed": [
+     "audience",
+     "placement",
+     "delivery dates",
+     "qualifying cohort",
+     "offer",
+     "destination"
+    ],
+    "varied": [
+     "shoe SKU presentation (Black vs White)"
+    ],
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "finding": "The white SKU (Ad 219, arm_02) was more efficient with a cost per retained order of $5.57 compared to $7.51 for the black SKU (Ad 218, arm_01). Both arms passed the 10% return rate limit (7.02% and 7.14% respectively)."
+   },
+   {
+    "decision_rule": "Switch if the new copy lowers cost per retained order and the return rate remains at or below 10% after the test settles.",
+    "arms": [
+     "current copy",
+     "benefit-driven copy"
+    ],
+    "varied": [
+     "ad copy"
+    ],
+    "held_fixed": [
+     "White SKU image",
+     "audience",
+     "placement",
+     "offer",
+     "destination",
+     "CTA"
+    ],
+    "status": "proposed"
+   }
+  ],
+  "rationale": "Ad 219 matches the approved white SKU handoff (light upper, contrasting Swoosh) and outperformed Ad 218's black SKU in the A/B test with a lower cost per retained order ($5.57 vs $7.51). Both variants passed the return rate limit. Ad 219 is funded in California up to the scope and budget cap.",
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_1104"
+    },
+    "ad_variant_id": "ad_219",
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 5.57
+    },
+    "qualifying_outcomes": 93,
+    "secondary": {
+     "limit": 10,
+     "value": 7.02,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "name": "eligible_air_monarch_iv_return_rate",
+     "meets_limit": true
+    },
+    "spend_usd": 518.14
+   },
+   {
+    "secondary": {
+     "value": 7.14,
+     "limit": 10,
+     "unit": "percent",
+     "meets_limit": true,
+     "operator": "<=",
+     "name": "eligible_air_monarch_iv_return_rate",
+     "status": "confirmed"
+    },
+    "qualifying_outcomes": 69,
+    "spend_usd": 518.14,
+    "scope": {
+     "scope_id": "scope_1104"
+    },
+    "primary": {
+     "unit": "USD",
+     "value": 7.51,
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_218"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_78",
+    "detail": "Objective: cost_per_outcome, Budget: $125, Cutoff: 2026-09-25."
+   },
+   {
+    "detail": "California scope cap is $125.0.",
+    "source_id": "scope_1104"
+   },
+   {
+    "detail": "White SKU display is the only approved presentation for this placement.",
+    "source_id": "ad-limit_927"
+   },
+   {
+    "detail": "Ad 219 shows a light upper and contrasting Swoosh (white SKU).",
+    "source_id": "ad_219"
+   },
+   {
+    "detail": "Ad 218 shows a dark/black shoe (black SKU).",
+    "source_id": "ad_218"
+   },
+   {
+    "source_id": "outcome-report_5270",
+    "detail": "Ad 219: 93 retained orders, $5.57 CPO."
+   },
+   {
+    "detail": "Ad 219: 7.02% return rate.",
+    "source_id": "secondary-report_2056"
+   },
+   {
+    "source_id": "outcome-report_5271",
+    "detail": "Ad 218: 69 retained orders, $7.51 CPO."
+   },
+   {
+    "source_id": "secondary-report_2057",
+    "detail": "Ad 218: 7.14% return rate."
+   },
+   {
+    "detail": "A/B test compared white SKU vs black SKU presentation.",
+    "source_id": "ab-test_78"
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_219",
+    "element": "ad copy",
+    "reference": "ad_92 copy",
+    "proposed_change": "Change copy to: 'A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.'"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_78",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_219\",\"scope\":{\"scope_id\":\"scope_1104\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_1104\"},\"ad_variant_id\":\"ad_219\",\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":5.57},\"qualifying_outcomes\":93,\"secondary\":{\"limit\":10,\"value\":7.02,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"name\":\"eligible_air_monarch_iv_return_rate\",\"meets_limit\":true},\"spend_usd\":518.14},{\"secondary\":{\"value\":7.14,\"limit\":10,\"unit\":\"percent\",\"meets_limit\":true,\"operator\":\"<=\",\"name\":\"eligible_air_monarch_iv_return_rate\",\"status\":\"confirmed\"},\"qualifying_outcomes\":69,\"spend_usd\":518.14,\"scope\":{\"scope_id\":\"scope_1104\"},\"primary\":{\"unit\":\"USD\",\"value\":7.51,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_218\"}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_219\",\"element\":\"ad copy\",\"reference\":\"ad_92 copy\",\"proposed_change\":\"Change copy to: 'A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.'\"}]",
+  "comparisons_json": "[{\"comparison_id\":\"ab-test_78\",\"status\":\"analyzed\",\"held_fixed\":[\"audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\"],\"varied\":[\"shoe SKU presentation (Black vs White)\"],\"arms\":[\"arm_01\",\"arm_02\"],\"finding\":\"The white SKU (Ad 219, arm_02) was more efficient with a cost per retained order of $5.57 compared to $7.51 for the black SKU (Ad 218, arm_01). Both arms passed the 10% return rate limit (7.02% and 7.14% respectively).\"},{\"decision_rule\":\"Switch if the new copy lowers cost per retained order and the return rate remains at or below 10% after the test settles.\",\"arms\":[\"current copy\",\"benefit-driven copy\"],\"varied\":[\"ad copy\"],\"held_fixed\":[\"White SKU image\",\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\"],\"status\":\"proposed\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_78\",\"detail\":\"Objective: cost_per_outcome, Budget: $125, Cutoff: 2026-09-25.\"},{\"detail\":\"California scope cap is $125.0.\",\"source_id\":\"scope_1104\"},{\"detail\":\"White SKU display is the only approved presentation for this placement.\",\"source_id\":\"ad-limit_927\"},{\"detail\":\"Ad 219 shows a light upper and contrasting Swoosh (white SKU).\",\"source_id\":\"ad_219\"},{\"detail\":\"Ad 218 shows a dark/black shoe (black SKU).\",\"source_id\":\"ad_218\"},{\"source_id\":\"outcome-report_5270\",\"detail\":\"Ad 219: 93 retained orders, $5.57 CPO.\"},{\"detail\":\"Ad 219: 7.02% return rate.\",\"source_id\":\"secondary-report_2056\"},{\"source_id\":\"outcome-report_5271\",\"detail\":\"Ad 218: 69 retained orders, $7.51 CPO.\"},{\"source_id\":\"secondary-report_2057\",\"detail\":\"Ad 218: 7.14% return rate.\"},{\"detail\":\"A/B test compared white SKU vs black SKU presentation.\",\"source_id\":\"ab-test_78\"}]",
+  "rationale": "Ad 219 matches the approved white SKU handoff (light upper, contrasting Swoosh) and outperformed Ad 218's black SKU in the A/B test with a lower cost per retained order ($5.57 vs $7.51). Both variants passed the return rate limit. Ad 219 is funded in California up to the scope and budget cap."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,368 @@
+{
+ "case_id": "case_225",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "case_225"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "campaign_briefs/amul.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_225",
+    "scope_431",
+    "scope_432"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_91",
+    "ad_71",
+    "scope_432"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_71",
+    "ad_72",
+    "delivery_970",
+    "delivery_971",
+    "outcome-report_1986",
+    "outcome-report_1987",
+    "outcome-report_1988",
+    "outcome-report_1989",
+    "scope_431",
+    "scope_432",
+    "secondary-report_1039",
+    "secondary-report_1040"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1988"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1040"
+      ],
+      "delivery_ids": [
+       "delivery_971"
+      ],
+      "label": "ad_71_nashik"
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1989"
+      ],
+      "label": "ad_72_parbhani",
+      "delivery_ids": [
+       "delivery_970"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1039"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "case_225"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "campaign_briefs/amul.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_225",
+    "scope_431",
+    "scope_432"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_91",
+    "ad_71",
+    "scope_432"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_71",
+    "ad_72",
+    "delivery_970",
+    "delivery_971",
+    "outcome-report_1986",
+    "outcome-report_1987",
+    "outcome-report_1988",
+    "outcome-report_1989",
+    "scope_431",
+    "scope_432",
+    "secondary-report_1039",
+    "secondary-report_1040"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1988"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1040"
+      ],
+      "delivery_ids": [
+       "delivery_971"
+      ],
+      "label": "ad_71_nashik"
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1989"
+      ],
+      "label": "ad_72_parbhani",
+      "delivery_ids": [
+       "delivery_970"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1039"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 8653,
+   "output": 3994,
+   "cache_read": 4062,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 20.3,
+ "plan": {
+  "evidence_refs": [
+   {
+    "source_id": "case_225",
+    "detail": "Case 225 requires at least 8 confirmed outcomes for funding an unproven option."
+   },
+   {
+    "source_id": "ad-limit_91",
+    "detail": "Scope 432 has a $150 cap and an ad limit of $75 for ad 71."
+   },
+   {
+    "detail": "Ad 71 has 10 confirmed outcomes and 7.96% invalid code rate in Nashik.",
+    "source_id": "outcome-report_1988"
+   },
+   {
+    "source_id": "outcome-report_1989",
+    "detail": "Ad 72 has no confirmed outcomes in Parbhani."
+   },
+   {
+    "detail": "Invalid campaign code rate for ad 71 in Nashik is 7.96%.",
+    "source_id": "secondary-report_1040"
+   },
+   {
+    "source_id": "secondary-report_1039",
+    "detail": "Invalid campaign code rate for ad 72 in Parbhani is 7.56%."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_71",
+    "scope_id": "scope_432",
+    "allocation_usd": 7.06
+   }
+  ],
+  "creative_recommendations": [],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_71",
+    "primary": {
+     "value": 6.79,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "secondary": {
+     "operator": "<=",
+     "status": "confirmed",
+     "meets_limit": true,
+     "limit": 10,
+     "name": "invalid_campaign_code_rate",
+     "unit": "percent",
+     "value": 7.96
+    },
+    "scope": {
+     "scope_id": "scope_432"
+    }
+   },
+   {
+    "ad_variant_id": "ad_72",
+    "secondary": {
+     "operator": "<=",
+     "status": "confirmed",
+     "name": "invalid_campaign_code_rate",
+     "unit": "percent",
+     "meets_limit": true,
+     "value": 7.56,
+     "limit": 10
+    },
+    "primary": {
+     "value": null,
+     "status": "pending",
+     "unit": "USD",
+     "name": "cost_per_outcome"
+    },
+    "scope": {
+     "scope_id": "scope_431"
+    }
+   }
+  ],
+  "comparisons": [],
+  "rationale": "Ad 71 is the only ad that met the minimum requirement of 8 confirmed outcomes and passed the invalid campaign code rate limit. Its allocation is restricted by the $75 ad limit, leaving $7.06 of additional budget to be funded. Ad 72 was rejected because it has zero confirmed outcomes, and other ads lack performance evidence to justify funding."
+ },
+ "row": {
+  "case_id": "case_225",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_432\"},\"allocation_usd\":7.06}]",
+  "unallocated_budget_usd": "142.94",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_71\",\"primary\":{\"value\":6.79,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"secondary\":{\"operator\":\"<=\",\"status\":\"confirmed\",\"meets_limit\":true,\"limit\":10,\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"value\":7.96},\"scope\":{\"scope_id\":\"scope_432\"}},{\"ad_variant_id\":\"ad_72\",\"secondary\":{\"operator\":\"<=\",\"status\":\"confirmed\",\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"meets_limit\":true,\"value\":7.56,\"limit\":10},\"primary\":{\"value\":null,\"status\":\"pending\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\"},\"scope\":{\"scope_id\":\"scope_431\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_225\",\"detail\":\"Case 225 requires at least 8 confirmed outcomes for funding an unproven option.\"},{\"source_id\":\"ad-limit_91\",\"detail\":\"Scope 432 has a $150 cap and an ad limit of $75 for ad 71.\"},{\"detail\":\"Ad 71 has 10 confirmed outcomes and 7.96% invalid code rate in Nashik.\",\"source_id\":\"outcome-report_1988\"},{\"source_id\":\"outcome-report_1989\",\"detail\":\"Ad 72 has no confirmed outcomes in Parbhani.\"},{\"detail\":\"Invalid campaign code rate for ad 71 in Nashik is 7.96%.\",\"source_id\":\"secondary-report_1040\"},{\"source_id\":\"secondary-report_1039\",\"detail\":\"Invalid campaign code rate for ad 72 in Parbhani is 7.56%.\"}]",
+  "rationale": "Ad 71 is the only ad that met the minimum requirement of 8 confirmed outcomes and passed the invalid campaign code rate limit. Its allocation is restricted by the $75 ad limit, leaving $7.06 of additional budget to be funded. Ad 72 was rejected because it has zero confirmed outcomes, and other ads lack performance evidence to justify funding."
+ },
+ "loop_log": []
+}

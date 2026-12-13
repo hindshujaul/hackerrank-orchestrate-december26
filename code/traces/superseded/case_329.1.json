@@ -1,0 +1,393 @@
+{
+ "case_id": "case_329",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "case_329"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "campaign_briefs/amul.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_329",
+    "scope_493",
+    "scope_494",
+    "scope_495"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_71",
+    "ad_72",
+    "delivery_1066",
+    "delivery_1067",
+    "delivery_1068",
+    "outcome-report_2208",
+    "outcome-report_2209",
+    "outcome-report_2210",
+    "outcome-report_2211",
+    "outcome-report_2213",
+    "outcome-report_2214",
+    "scope_493",
+    "scope_494",
+    "scope_495",
+    "secondary-report_1135",
+    "secondary-report_1136",
+    "secondary-report_1137"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1066"
+      ],
+      "label": "scope_493_ad_72",
+      "secondary_report_ids": [
+       "secondary-report_1135"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2209"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1136"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2211"
+      ],
+      "delivery_ids": [
+       "delivery_1067"
+      ],
+      "label": "scope_494_ad_71"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 150,
+      "ad_id": "ad_72",
+      "scope_id": "scope_493"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "case_329"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "campaign_briefs/amul.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_329",
+    "scope_493",
+    "scope_494",
+    "scope_495"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_71",
+    "ad_72",
+    "delivery_1066",
+    "delivery_1067",
+    "delivery_1068",
+    "outcome-report_2208",
+    "outcome-report_2209",
+    "outcome-report_2210",
+    "outcome-report_2211",
+    "outcome-report_2213",
+    "outcome-report_2214",
+    "scope_493",
+    "scope_494",
+    "scope_495",
+    "secondary-report_1135",
+    "secondary-report_1136",
+    "secondary-report_1137"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1066"
+      ],
+      "label": "scope_493_ad_72",
+      "secondary_report_ids": [
+       "secondary-report_1135"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2209"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1136"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2211"
+      ],
+      "delivery_ids": [
+       "delivery_1067"
+      ],
+      "label": "scope_494_ad_71"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 150,
+      "ad_id": "ad_72",
+      "scope_id": "scope_493"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 5578,
+   "output": 820,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 14180,
+   "output": 1539,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 59.7,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_72",
+    "scope_id": "scope_493",
+    "allocation_usd": 150.0
+   }
+  ],
+  "rationale": "The discrepancy between parlour directions taps and verified purchases is driven by a lower conversion rate in Nashik (scope_494). The next $150 is allocated to scope_493, which performs best with a cost per outcome of $2.80, fitting within its scope cap of $150 and meeting the secondary metric limit.",
+  "creative_recommendations": [],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "unit": "percent",
+     "operator": "<=",
+     "meets_limit": true,
+     "status": "confirmed",
+     "limit": 10,
+     "value": 8
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 2.8
+    },
+    "ad_variant_id": "ad_72",
+    "scope": {
+     "scope_id": "scope_493"
+    }
+   },
+   {
+    "secondary": {
+     "operator": "<=",
+     "value": 6.67,
+     "name": "invalid_campaign_code_rate",
+     "unit": "percent",
+     "limit": 10,
+     "meets_limit": true,
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_494"
+    },
+    "ad_variant_id": "ad_71",
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 4,
+     "status": "confirmed"
+    }
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Parlour directions tap count vs verified purchase count shows a significantly lower conversion rate in Nashik (scope_494, 18.7%) than in Parbhani (scope_493, 36.9%).",
+    "source_id": "outcome-report_2209"
+   },
+   {
+    "detail": "Scope_493 (ad_72) has a lower cost per outcome ($2.80) than scope_494 (ad_71, $4.00), both meeting the 10% secondary metric limit.",
+    "source_id": "secondary-report_1135"
+   }
+  ],
+  "comparisons": []
+ },
+ "row": {
+  "case_id": "case_329",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_493\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"operator\":\"<=\",\"meets_limit\":true,\"status\":\"confirmed\",\"limit\":10,\"value\":8},\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":2.8},\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_493\"}},{\"secondary\":{\"operator\":\"<=\",\"value\":6.67,\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"limit\":10,\"meets_limit\":true,\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_494\"},\"ad_variant_id\":\"ad_71\",\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4,\"status\":\"confirmed\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Parlour directions tap count vs verified purchase count shows a significantly lower conversion rate in Nashik (scope_494, 18.7%) than in Parbhani (scope_493, 36.9%).\",\"source_id\":\"outcome-report_2209\"},{\"detail\":\"Scope_493 (ad_72) has a lower cost per outcome ($2.80) than scope_494 (ad_71, $4.00), both meeting the 10% secondary metric limit.\",\"source_id\":\"secondary-report_1135\"}]",
+  "rationale": "The discrepancy between parlour directions taps and verified purchases is driven by a lower conversion rate in Nashik (scope_494). The next $150 is allocated to scope_493, which performs best with a cost per outcome of $2.80, fitting within its scope cap of $150 and meeting the secondary metric limit."
+ },
+ "loop_log": []
+}

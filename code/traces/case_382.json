@@ -1,0 +1,407 @@
+{
+ "case_id": "case_382",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_23",
+    "case_382"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_23",
+    "campaign_briefs/stripe.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_382",
+    "scope_525",
+    "scope_526"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_107",
+    "ad_108",
+    "ad_109",
+    "ad_110",
+    "ad_111",
+    "ad_112",
+    "ad_177",
+    "ad_178",
+    "ad_191",
+    "ad_204",
+    "ad_205",
+    "campaign_23"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_107",
+    "ad_108",
+    "delivery_1113",
+    "delivery_1114",
+    "delivery_1115",
+    "outcome-report_2316",
+    "outcome-report_2317",
+    "outcome-report_2318",
+    "outcome-report_2319",
+    "outcome-report_2320",
+    "outcome-report_2321",
+    "outcome-report_2322",
+    "scope_525",
+    "scope_526",
+    "secondary-report_1182",
+    "secondary-report_1183",
+    "secondary-report_1184",
+    "secondary-report_2522",
+    "secondary-report_2523"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1113"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1182",
+       "secondary-report_2522"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2320"
+      ],
+      "label": "ad_107"
+     },
+     {
+      "delivery_ids": [
+       "delivery_1114"
+      ],
+      "label": "ad_108",
+      "secondary_report_ids": [
+       "secondary-report_1183",
+       "secondary-report_2523"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2319"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_23",
+    "case_382"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_23",
+    "campaign_briefs/stripe.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_382",
+    "scope_525",
+    "scope_526"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_107",
+    "ad_108",
+    "ad_109",
+    "ad_110",
+    "ad_111",
+    "ad_112",
+    "ad_177",
+    "ad_178",
+    "ad_191",
+    "ad_204",
+    "ad_205",
+    "campaign_23"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_107",
+    "ad_108",
+    "delivery_1113",
+    "delivery_1114",
+    "delivery_1115",
+    "outcome-report_2316",
+    "outcome-report_2317",
+    "outcome-report_2318",
+    "outcome-report_2319",
+    "outcome-report_2320",
+    "outcome-report_2321",
+    "outcome-report_2322",
+    "scope_525",
+    "scope_526",
+    "secondary-report_1182",
+    "secondary-report_1183",
+    "secondary-report_1184",
+    "secondary-report_2522",
+    "secondary-report_2523"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1113"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1182",
+       "secondary-report_2522"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2320"
+      ],
+      "label": "ad_107"
+     },
+     {
+      "delivery_ids": [
+       "delivery_1114"
+      ],
+      "label": "ad_108",
+      "secondary_report_ids": [
+       "secondary-report_1183",
+       "secondary-report_2523"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2319"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 4615,
+   "output": 2791,
+   "cache_read": 2036,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 7123,
+   "output": 3305,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 952.7,
+ "plan": {
+  "rationale": "Ad 107 is the only candidate in the US Eastern scope that passed both the zero live-mode misroute requirement and the 95% first-attempt routing floor. Ad 108 failed the routing floor with a 91% share.",
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 91,
+    "primary": {
+     "value": 6.95,
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "spend_usd": 632.03,
+    "secondary": {
+     "meets_limit": true,
+     "limit": 95,
+     "operator": ">=",
+     "unit": "percent",
+     "value": 95,
+     "status": "confirmed",
+     "name": "first_attempt_assigned_test_link_share"
+    },
+    "scope": {
+     "scope_id": "scope_525"
+    },
+    "ad_variant_id": "ad_107"
+   },
+   {
+    "secondary": {
+     "value": 91,
+     "operator": ">=",
+     "unit": "percent",
+     "limit": 95,
+     "meets_limit": false,
+     "status": "confirmed",
+     "name": "first_attempt_assigned_test_link_share"
+    },
+    "ad_variant_id": "ad_108",
+    "qualifying_outcomes": 119,
+    "primary": {
+     "value": 5.31,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "spend_usd": 632.03,
+    "scope": {
+     "scope_id": "scope_525"
+    }
+   }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "detail": "Cost per outcome objective, $140 budget, 2026-10-23 cutoff.",
+    "source_id": "case_382"
+   },
+   {
+    "source_id": "scope_525",
+    "detail": "US Eastern scope with $140 cap."
+   },
+   {
+    "detail": "91 audited outcomes.",
+    "source_id": "outcome-report_2320"
+   },
+   {
+    "detail": "95% first-attempt routing share (95/100).",
+    "source_id": "secondary-report_2522"
+   },
+   {
+    "detail": "0 live-mode misroutes (0/376).",
+    "source_id": "secondary-report_1182"
+   },
+   {
+    "source_id": "outcome-report_2319",
+    "detail": "119 outcomes."
+   },
+   {
+    "detail": "91% first-attempt routing share (91/100), fails 95% floor.",
+    "source_id": "secondary-report_2523"
+   },
+   {
+    "detail": "0 live-mode misroutes (0/609).",
+    "source_id": "secondary-report_1183"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_107",
+    "scope_id": "scope_525",
+    "allocation_usd": 140.0
+   }
+  ],
+  "creative_recommendations": []
+ },
+ "row": {
+  "case_id": "case_382",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_525\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":91,\"primary\":{\"value\":6.95,\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"spend_usd\":632.03,\"secondary\":{\"meets_limit\":true,\"limit\":95,\"operator\":\">=\",\"unit\":\"percent\",\"value\":95,\"status\":\"confirmed\",\"name\":\"first_attempt_assigned_test_link_share\"},\"scope\":{\"scope_id\":\"scope_525\"},\"ad_variant_id\":\"ad_107\"},{\"secondary\":{\"value\":91,\"operator\":\">=\",\"unit\":\"percent\",\"limit\":95,\"meets_limit\":false,\"status\":\"confirmed\",\"name\":\"first_attempt_assigned_test_link_share\"},\"ad_variant_id\":\"ad_108\",\"qualifying_outcomes\":119,\"primary\":{\"value\":5.31,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"spend_usd\":632.03,\"scope\":{\"scope_id\":\"scope_525\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Cost per outcome objective, $140 budget, 2026-10-23 cutoff.\",\"source_id\":\"case_382\"},{\"source_id\":\"scope_525\",\"detail\":\"US Eastern scope with $140 cap.\"},{\"detail\":\"91 audited outcomes.\",\"source_id\":\"outcome-report_2320\"},{\"detail\":\"95% first-attempt routing share (95/100).\",\"source_id\":\"secondary-report_2522\"},{\"detail\":\"0 live-mode misroutes (0/376).\",\"source_id\":\"secondary-report_1182\"},{\"source_id\":\"outcome-report_2319\",\"detail\":\"119 outcomes.\"},{\"detail\":\"91% first-attempt routing share (91/100), fails 95% floor.\",\"source_id\":\"secondary-report_2523\"},{\"detail\":\"0 live-mode misroutes (0/609).\",\"source_id\":\"secondary-report_1183\"}]",
+  "rationale": "Ad 107 is the only candidate in the US Eastern scope that passed both the zero live-mode misroute requirement and the 95% first-attempt routing floor. Ad 108 failed the routing floor with a 91% share."
+ },
+ "loop_log": []
+}

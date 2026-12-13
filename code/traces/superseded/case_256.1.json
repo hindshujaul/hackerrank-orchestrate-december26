@@ -1,0 +1,454 @@
+{
+ "case_id": "case_256",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_256"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_256",
+    "scope_800",
+    "scope_801"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_230",
+    "ad-limit_231",
+    "ad_85",
+    "ad_86",
+    "scope_800"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_85",
+    "ad_86",
+    "delivery_1545",
+    "delivery_1546",
+    "delivery_1547",
+    "outcome-report_3247",
+    "outcome-report_3248",
+    "outcome-report_3249",
+    "outcome-report_3250",
+    "outcome-report_3251",
+    "outcome-report_3252",
+    "outcome-report_3253",
+    "scope_800",
+    "scope_801",
+    "secondary-report_1614",
+    "secondary-report_1615",
+    "secondary-report_1616"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_3248"
+      ],
+      "delivery_ids": [
+       "delivery_1545"
+      ],
+      "label": "scope_800_ad_86",
+      "secondary_report_ids": [
+       "secondary-report_1614"
+      ]
+     },
+     {
+      "label": "scope_800_ad_85",
+      "delivery_ids": [
+       "delivery_1546"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1615"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3250"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3252"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1616"
+      ],
+      "label": "scope_801_ad_86",
+      "delivery_ids": [
+       "delivery_1547"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_256"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_256",
+    "scope_800",
+    "scope_801"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_230",
+    "ad-limit_231",
+    "ad_85",
+    "ad_86",
+    "scope_800"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_85",
+    "ad_86",
+    "delivery_1545",
+    "delivery_1546",
+    "delivery_1547",
+    "outcome-report_3247",
+    "outcome-report_3248",
+    "outcome-report_3249",
+    "outcome-report_3250",
+    "outcome-report_3251",
+    "outcome-report_3252",
+    "outcome-report_3253",
+    "scope_800",
+    "scope_801",
+    "secondary-report_1614",
+    "secondary-report_1615",
+    "secondary-report_1616"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_3248"
+      ],
+      "delivery_ids": [
+       "delivery_1545"
+      ],
+      "label": "scope_800_ad_86",
+      "secondary_report_ids": [
+       "secondary-report_1614"
+      ]
+     },
+     {
+      "label": "scope_800_ad_85",
+      "delivery_ids": [
+       "delivery_1546"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1615"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3250"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3252"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1616"
+      ],
+      "label": "scope_801_ad_86",
+      "delivery_ids": [
+       "delivery_1547"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 9124,
+   "output": 7386,
+   "cache_read": 6101,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 26.5,
+ "plan": {
+  "rationale": "Ad 86 outperformed Ad 85 in the Hyderabad iOS scope with a lower cost per outcome of $4.08, and it is the only variant in the Pune Android scope that satisfies the 10% delivery failure rate limit. All allocations respect their respective scope caps of $60 and $35, leaving $25 of the total budget unallocated as both available scopes have been fully funded to their limits.",
+  "evidence_refs": [
+   {
+    "detail": "Budget $120.0, objective cost_per_outcome, cutoff 2026-11-18.",
+    "source_id": "case_256"
+   },
+   {
+    "detail": "Eligible scope, max_spend_usd 60.0.",
+    "source_id": "scope_800"
+   },
+   {
+    "source_id": "scope_801",
+    "detail": "Eligible scope, max_spend_usd 35.0."
+   },
+   {
+    "detail": "ad_86 in scope_800, outcome-report_3248, secondary-report_1614.",
+    "source_id": "delivery_1545"
+   },
+   {
+    "detail": "ad_85 in scope_800, outcome-report_3250, secondary-report_1615.",
+    "source_id": "delivery_1546"
+   },
+   {
+    "source_id": "delivery_1547",
+    "detail": "ad_86 in scope_801, outcome-report_3252, secondary-report_1616."
+   },
+   {
+    "source_id": "ad-limit_230",
+    "detail": "ad_86 in scope_800 limit 60.0."
+   },
+   {
+    "detail": "ad_85 in scope_800 limit 60.0.",
+    "source_id": "ad-limit_231"
+   }
+  ],
+  "comparisons": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_86",
+    "scope_id": "scope_800",
+    "allocation_usd": 60.0
+   },
+   {
+    "ad_variant_id": "ad_86",
+    "scope_id": "scope_801",
+    "allocation_usd": 35.0
+   }
+  ],
+  "creative_recommendations": [],
+  "decision_metrics": [
+   {
+    "primary": {
+     "value": 4.08,
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_800"
+    },
+    "secondary": {
+     "operator": "<=",
+     "unit": "percent",
+     "value": 7.14,
+     "name": "first_order_delivery_failure_rate",
+     "status": "confirmed",
+     "meets_limit": true,
+     "limit": 10
+    },
+    "ad_variant_id": "ad_86"
+   },
+   {
+    "primary": {
+     "value": 5.71,
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "operator": "<=",
+     "unit": "percent",
+     "meets_limit": true,
+     "status": "confirmed",
+     "limit": 10,
+     "value": 7.65
+    },
+    "scope": {
+     "scope_id": "scope_800"
+    },
+    "ad_variant_id": "ad_85"
+   },
+   {
+    "ad_variant_id": "ad_86",
+    "scope": {
+     "scope_id": "scope_801"
+    },
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 7.58,
+     "unit": "USD"
+    },
+    "secondary": {
+     "operator": "<=",
+     "unit": "percent",
+     "meets_limit": true,
+     "name": "first_order_delivery_failure_rate",
+     "value": 7.41,
+     "status": "confirmed",
+     "limit": 10
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_256",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_800\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_801\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": "25",
+  "decision_metrics_json": "[{\"primary\":{\"value\":4.08,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_800\"},\"secondary\":{\"operator\":\"<=\",\"unit\":\"percent\",\"value\":7.14,\"name\":\"first_order_delivery_failure_rate\",\"status\":\"confirmed\",\"meets_limit\":true,\"limit\":10},\"ad_variant_id\":\"ad_86\"},{\"primary\":{\"value\":5.71,\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"operator\":\"<=\",\"unit\":\"percent\",\"meets_limit\":true,\"status\":\"confirmed\",\"limit\":10,\"value\":7.65},\"scope\":{\"scope_id\":\"scope_800\"},\"ad_variant_id\":\"ad_85\"},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_801\"},\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":7.58,\"unit\":\"USD\"},\"secondary\":{\"operator\":\"<=\",\"unit\":\"percent\",\"meets_limit\":true,\"name\":\"first_order_delivery_failure_rate\",\"value\":7.41,\"status\":\"confirmed\",\"limit\":10}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Budget $120.0, objective cost_per_outcome, cutoff 2026-11-18.\",\"source_id\":\"case_256\"},{\"detail\":\"Eligible scope, max_spend_usd 60.0.\",\"source_id\":\"scope_800\"},{\"source_id\":\"scope_801\",\"detail\":\"Eligible scope, max_spend_usd 35.0.\"},{\"detail\":\"ad_86 in scope_800, outcome-report_3248, secondary-report_1614.\",\"source_id\":\"delivery_1545\"},{\"detail\":\"ad_85 in scope_800, outcome-report_3250, secondary-report_1615.\",\"source_id\":\"delivery_1546\"},{\"source_id\":\"delivery_1547\",\"detail\":\"ad_86 in scope_801, outcome-report_3252, secondary-report_1616.\"},{\"source_id\":\"ad-limit_230\",\"detail\":\"ad_86 in scope_800 limit 60.0.\"},{\"detail\":\"ad_85 in scope_800 limit 60.0.\",\"source_id\":\"ad-limit_231\"}]",
+  "rationale": "Ad 86 outperformed Ad 85 in the Hyderabad iOS scope with a lower cost per outcome of $4.08, and it is the only variant in the Pune Android scope that satisfies the 10% delivery failure rate limit. All allocations respect their respective scope caps of $60 and $35, leaving $25 of the total budget unallocated as both available scopes have been fully funded to their limits."
+ },
+ "loop_log": []
+}

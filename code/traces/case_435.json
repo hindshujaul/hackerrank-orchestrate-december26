@@ -1,0 +1,656 @@
+{
+ "case_id": "case_435",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 6,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "case_435"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 118,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "campaign_briefs/amazon.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_435",
+    "scope_1289",
+    "scope_1290"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 34,
+   "error": null,
+   "result_ids": [
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "campaign_18"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 23,
+   "error": null,
+   "result_ids": [
+    "ad-limit_941",
+    "ad-limit_943",
+    "ad-limit_945",
+    "ad-limit_946",
+    "ad_220",
+    "ad_221",
+    "scope_1289"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 90,
+   "error": null,
+   "result_ids": [
+    "ad_220",
+    "ad_221",
+    "ad_83",
+    "delivery_2249",
+    "delivery_2250",
+    "delivery_2251",
+    "outcome-report_4726",
+    "outcome-report_4727",
+    "outcome-report_4728",
+    "outcome-report_4729",
+    "outcome-report_4730",
+    "outcome-report_4731",
+    "outcome-report_5276",
+    "outcome-report_5277",
+    "scope_1289",
+    "scope_1290",
+    "secondary-report_2275",
+    "secondary-report_2276",
+    "secondary-report_2277"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 66,
+   "error": null,
+   "result_ids": [
+    "ab-test_435",
+    "arm_01",
+    "arm_02",
+    "delivery_2249",
+    "delivery_2250"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5276"
+      ],
+      "delivery_ids": [
+       "delivery_2249"
+      ],
+      "label": "ad_221_atlanta",
+      "secondary_report_ids": [
+       "secondary-report_2275"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2250"
+      ],
+      "label": "ad_220_atlanta",
+      "secondary_report_ids": [
+       "secondary-report_2276"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5277"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2249"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2249",
+    "video-segment_621",
+    "video-segment_622",
+    "video-segment_623"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2250"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2250",
+    "video-segment_624",
+    "video-segment_625",
+    "video-segment_626"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this video show a family table or a solo kitchen-counter sequence? Please describe the key visual and provide a timestamp.",
+    "ad_id": "ad_221"
+   },
+   "ms": 57949,
+   "error": null,
+   "result_ids": [
+    "ad_221"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this video show a family table or a solo kitchen-counter sequence? Please describe the key visual and provide a timestamp.",
+    "ad_id": "ad_220"
+   },
+   "ms": 186835,
+   "error": null,
+   "result_ids": [
+    "ad_220"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_220",
+      "allocation_usd": 160,
+      "scope_id": "scope_1289"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative; comparisons[0].arms must list the recorded arm ids of ab-test_435 exactly (arm_01, arm_02), not [\"arm_01 (ad_221)\", \"arm_02 (ad_220)\"]",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "case_435"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 118,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "campaign_briefs/amazon.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_435",
+    "scope_1289",
+    "scope_1290"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 34,
+   "error": null,
+   "result_ids": [
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "campaign_18"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 23,
+   "error": null,
+   "result_ids": [
+    "ad-limit_941",
+    "ad-limit_943",
+    "ad-limit_945",
+    "ad-limit_946",
+    "ad_220",
+    "ad_221",
+    "scope_1289"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 90,
+   "error": null,
+   "result_ids": [
+    "ad_220",
+    "ad_221",
+    "ad_83",
+    "delivery_2249",
+    "delivery_2250",
+    "delivery_2251",
+    "outcome-report_4726",
+    "outcome-report_4727",
+    "outcome-report_4728",
+    "outcome-report_4729",
+    "outcome-report_4730",
+    "outcome-report_4731",
+    "outcome-report_5276",
+    "outcome-report_5277",
+    "scope_1289",
+    "scope_1290",
+    "secondary-report_2275",
+    "secondary-report_2276",
+    "secondary-report_2277"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 66,
+   "error": null,
+   "result_ids": [
+    "ab-test_435",
+    "arm_01",
+    "arm_02",
+    "delivery_2249",
+    "delivery_2250"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5276"
+      ],
+      "delivery_ids": [
+       "delivery_2249"
+      ],
+      "label": "ad_221_atlanta",
+      "secondary_report_ids": [
+       "secondary-report_2275"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2250"
+      ],
+      "label": "ad_220_atlanta",
+      "secondary_report_ids": [
+       "secondary-report_2276"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5277"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2249"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2249",
+    "video-segment_621",
+    "video-segment_622",
+    "video-segment_623"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2250"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2250",
+    "video-segment_624",
+    "video-segment_625",
+    "video-segment_626"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this video show a family table or a solo kitchen-counter sequence? Please describe the key visual and provide a timestamp.",
+    "ad_id": "ad_221"
+   },
+   "ms": 57949,
+   "error": null,
+   "result_ids": [
+    "ad_221"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this video show a family table or a solo kitchen-counter sequence? Please describe the key visual and provide a timestamp.",
+    "ad_id": "ad_220"
+   },
+   "ms": 186835,
+   "error": null,
+   "result_ids": [
+    "ad_220"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_220",
+      "allocation_usd": 160,
+      "scope_id": "scope_1289"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative; comparisons[0].arms must list the recorded arm ids of ab-test_435 exactly (arm_01, arm_02), not [\"arm_01 (ad_221)\", \"arm_02 (ad_220)\"]",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3376,
+   "output_tokens": 671
+  },
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3376,
+   "output_tokens": 141
+  }
+ ],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 3,
+   "input": 29274,
+   "output": 5294,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 3,
+   "input": 28553,
+   "output": 10137,
+   "cache_read": 6093,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 5100.3,
+ "plan": {
+  "decision_metrics": [
+   {
+    "secondary": {
+     "unit": "percent",
+     "operator": "<=",
+     "meets_limit": true,
+     "value": 7.41,
+     "status": "confirmed",
+     "limit": 10,
+     "name": "substitution_rate"
+    },
+    "spend_usd": 664.08,
+    "scope": {
+     "scope_id": "scope_1289"
+    },
+    "qualifying_outcomes": 110,
+    "ad_variant_id": "ad_220",
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 6.04,
+     "unit": "USD"
+    }
+   },
+   {
+    "primary": {
+     "value": 8.1,
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "cost_per_outcome"
+    },
+    "ad_variant_id": "ad_221",
+    "scope": {
+     "scope_id": "scope_1289"
+    },
+    "qualifying_outcomes": 82,
+    "spend_usd": 664.08,
+    "secondary": {
+     "unit": "percent",
+     "operator": "<=",
+     "status": "confirmed",
+     "limit": 10,
+     "value": 6.38,
+     "name": "substitution_rate",
+     "meets_limit": true
+    }
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_220",
+    "reference": "00:11.89",
+    "proposed_change": "Open with the single grocery bag on the table (00:11.89) to highlight product availability immediately.",
+    "element": "video opening"
+   }
+  ],
+  "rationale": "The trial (ab-test_435) compared the family table version (ad_221) against the solo kitchen-counter version (ad_220). ad_220 was more cost-efficient ($6.04 vs $8.10 CPA) and is the only approved variant for this placement per the signed handoff (ad-limit_945/946). I recommend funding ad_220 in Atlanta up to the $160 scope cap and proposing a test on the video opening.}",
+  "comparisons": [
+   {
+    "finding": "The solo kitchen-counter variant (ad_220) was more efficient at $6.04 per order compared to the family table variant (ad_221) at $8.10, with both meeting the <10% substitution rate limit.",
+    "held_fixed": [
+     "audience",
+     "placement",
+     "delivery dates",
+     "qualifying cohort",
+     "offer",
+     "destination"
+    ],
+    "status": "analyzed",
+    "varied": [
+     "video footage (family table vs solo kitchen-counter)"
+    ],
+    "comparison_id": "ab-test_435",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ]
+   },
+   {
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer",
+     "destination",
+     "CTA",
+     "copy"
+    ],
+    "status": "proposed",
+    "arms": [
+     "current opening",
+     "bag opening"
+    ],
+    "fits_budget": true,
+    "estimated_cost_usd": 0,
+    "decision_rule": "Switch if the bag-opening variant lowers cost per fulfilled first grocery order and substitution rate stays at or below 10% after both arms settle.",
+    "varied": [
+     "video opening"
+    ]
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_435",
+    "detail": "Request for Atlanta account creative approval and trial analysis."
+   },
+   {
+    "detail": "Completed trial comparing ad_221 and ad_220.",
+    "source_id": "ab-test_435"
+   },
+   {
+    "detail": "Performance for ad_221 (family table).",
+    "source_id": "delivery_2249"
+   },
+   {
+    "detail": "Performance for ad_220 (solo kitchen-counter).",
+    "source_id": "delivery_2250"
+   },
+   {
+    "detail": "82 outcomes for ad_221.",
+    "source_id": "outcome-report_5276"
+   },
+   {
+    "detail": "110 outcomes for ad_220.",
+    "source_id": "outcome-report_5277"
+   },
+   {
+    "source_id": "secondary-report_2275",
+    "detail": "6.38% substitution rate for ad_221."
+   },
+   {
+    "detail": "7.41% substitution rate for ad_220.",
+    "source_id": "secondary-report_2276"
+   },
+   {
+    "detail": "Disqualifies family table footage (ad_221) for this placement.",
+    "source_id": "ad-limit_945"
+   },
+   {
+    "source_id": "ad-limit_946",
+    "detail": "Approves solo kitchen-counter footage (ad_220) for this placement."
+   },
+   {
+    "detail": "Visual identification of family table (ad_221) and solo kitchen-counter (ad_220) sequences.",
+    "source_id": "ad_221"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_220",
+    "scope_id": "scope_1289",
+    "allocation_usd": 160.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_435",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_220\",\"scope\":{\"scope_id\":\"scope_1289\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"unit\":\"percent\",\"operator\":\"<=\",\"meets_limit\":true,\"value\":7.41,\"status\":\"confirmed\",\"limit\":10,\"name\":\"substitution_rate\"},\"spend_usd\":664.08,\"scope\":{\"scope_id\":\"scope_1289\"},\"qualifying_outcomes\":110,\"ad_variant_id\":\"ad_220\",\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":6.04,\"unit\":\"USD\"}},{\"primary\":{\"value\":8.1,\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\"},\"ad_variant_id\":\"ad_221\",\"scope\":{\"scope_id\":\"scope_1289\"},\"qualifying_outcomes\":82,\"spend_usd\":664.08,\"secondary\":{\"unit\":\"percent\",\"operator\":\"<=\",\"status\":\"confirmed\",\"limit\":10,\"value\":6.38,\"name\":\"substitution_rate\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_220\",\"reference\":\"00:11.89\",\"proposed_change\":\"Open with the single grocery bag on the table (00:11.89) to highlight product availability immediately.\",\"element\":\"video opening\"}]",
+  "comparisons_json": "[{\"finding\":\"The solo kitchen-counter variant (ad_220) was more efficient at $6.04 per order compared to the family table variant (ad_221) at $8.10, with both meeting the <10% substitution rate limit.\",\"held_fixed\":[\"audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\"],\"status\":\"analyzed\",\"varied\":[\"video footage (family table vs solo kitchen-counter)\"],\"comparison_id\":\"ab-test_435\",\"arms\":[\"arm_01\",\"arm_02\"]},{\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\",\"copy\"],\"status\":\"proposed\",\"arms\":[\"current opening\",\"bag opening\"],\"fits_budget\":true,\"estimated_cost_usd\":0,\"decision_rule\":\"Switch if the bag-opening variant lowers cost per fulfilled first grocery order and substitution rate stays at or below 10% after both arms settle.\",\"varied\":[\"video opening\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_435\",\"detail\":\"Request for Atlanta account creative approval and trial analysis.\"},{\"detail\":\"Completed trial comparing ad_221 and ad_220.\",\"source_id\":\"ab-test_435\"},{\"detail\":\"Performance for ad_221 (family table).\",\"source_id\":\"delivery_2249\"},{\"detail\":\"Performance for ad_220 (solo kitchen-counter).\",\"source_id\":\"delivery_2250\"},{\"detail\":\"82 outcomes for ad_221.\",\"source_id\":\"outcome-report_5276\"},{\"detail\":\"110 outcomes for ad_220.\",\"source_id\":\"outcome-report_5277\"},{\"source_id\":\"secondary-report_2275\",\"detail\":\"6.38% substitution rate for ad_221.\"},{\"detail\":\"7.41% substitution rate for ad_220.\",\"source_id\":\"secondary-report_2276\"},{\"detail\":\"Disqualifies family table footage (ad_221) for this placement.\",\"source_id\":\"ad-limit_945\"},{\"source_id\":\"ad-limit_946\",\"detail\":\"Approves solo kitchen-counter footage (ad_220) for this placement.\"},{\"detail\":\"Visual identification of family table (ad_221) and solo kitchen-counter (ad_220) sequences.\",\"source_id\":\"ad_221\"}]",
+  "rationale": "The trial (ab-test_435) compared the family table version (ad_221) against the solo kitchen-counter version (ad_220). ad_220 was more cost-efficient ($6.04 vs $8.10 CPA) and is the only approved variant for this placement per the signed handoff (ad-limit_945/946). I recommend funding ad_220 in Atlanta up to the $160 scope cap and proposing a test on the video opening.}"
+ },
+ "loop_log": [
+  {
+   "turn": 3,
+   "stop": "no_tool_call"
+  },
+  {
+   "turn": 4,
+   "stop": "no_tool_call"
+  }
+ ]
+}

@@ -1,0 +1,401 @@
+{
+ "case_id": "case_366",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "case_366"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "campaign_briefs/att.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_366",
+    "scope_517",
+    "scope_518"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_106",
+    "ad_29",
+    "scope_517"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_28",
+    "ad_29",
+    "delivery_1101",
+    "delivery_1102",
+    "delivery_1103",
+    "outcome-report_2288",
+    "outcome-report_2289",
+    "outcome-report_2290",
+    "outcome-report_2291",
+    "outcome-report_2293",
+    "outcome-report_2294",
+    "outcome-report_2295",
+    "scope_517",
+    "scope_518",
+    "secondary-report_1170",
+    "secondary-report_1171",
+    "secondary-report_1172"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_28_scope_517",
+      "delivery_ids": [
+       "delivery_1101"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2291"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1170"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1171"
+      ],
+      "delivery_ids": [
+       "delivery_1102"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2290"
+      ],
+      "label": "ad_29_scope_517"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_517",
+      "ad_id": "ad_29",
+      "allocation_usd": 72
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 0
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "case_366"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "campaign_briefs/att.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_366",
+    "scope_517",
+    "scope_518"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_106",
+    "ad_29",
+    "scope_517"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_28",
+    "ad_29",
+    "delivery_1101",
+    "delivery_1102",
+    "delivery_1103",
+    "outcome-report_2288",
+    "outcome-report_2289",
+    "outcome-report_2290",
+    "outcome-report_2291",
+    "outcome-report_2293",
+    "outcome-report_2294",
+    "outcome-report_2295",
+    "scope_517",
+    "scope_518",
+    "secondary-report_1170",
+    "secondary-report_1171",
+    "secondary-report_1172"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_28_scope_517",
+      "delivery_ids": [
+       "delivery_1101"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2291"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1170"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1171"
+      ],
+      "delivery_ids": [
+       "delivery_1102"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2290"
+      ],
+      "label": "ad_29_scope_517"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_517",
+      "ad_id": "ad_29",
+      "allocation_usd": 72
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 0
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 6028,
+   "output": 7638,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 13945,
+   "output": 444,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 41.2,
+ "plan": {
+  "allocations": [],
+  "rationale": "No budget can be committed because ad_28 has a pending outcome report that has not yet settled, and ad_29 in scope_517 has already exceeded its approved ad limit of 72.00 USD. Consequently, the entire budget remains unallocated. A follow-up creative test for ad_28 is not recommended yet since its qualifying outcome report remains pending past the as_of cutoff.",
+  "decision_metrics": [
+   {
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "pending",
+     "value": null
+    },
+    "scope": {
+     "scope_id": "scope_517"
+    },
+    "secondary": {
+     "unit": "percent",
+     "value": 7.87,
+     "meets_limit": true,
+     "name": "number_transfer_failure_rate",
+     "operator": "<=",
+     "status": "confirmed",
+     "limit": 10
+    },
+    "ad_variant_id": "ad_28"
+   },
+   {
+    "ad_variant_id": "ad_29",
+    "secondary": {
+     "operator": "<=",
+     "unit": "percent",
+     "meets_limit": true,
+     "value": 7.55,
+     "status": "confirmed",
+     "limit": 10,
+     "name": "number_transfer_failure_rate"
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 10.26
+    },
+    "scope": {
+     "scope_id": "scope_517"
+    }
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Ad 28 outcome report 2291 is pending qualification review.",
+    "source_id": "outcome-report_2291"
+   },
+   {
+    "detail": "Ad 29 spend exceeds the ad-limit of 72 USD.",
+    "source_id": "ad-limit_106"
+   },
+   {
+    "detail": "Scope 517 is the sole eligible scope in Dallas-Fort Worth.",
+    "source_id": "scope_517"
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": []
+ },
+ "row": {
+  "case_id": "case_366",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "145",
+  "decision_metrics_json": "[{\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"pending\",\"value\":null},\"scope\":{\"scope_id\":\"scope_517\"},\"secondary\":{\"unit\":\"percent\",\"value\":7.87,\"meets_limit\":true,\"name\":\"number_transfer_failure_rate\",\"operator\":\"<=\",\"status\":\"confirmed\",\"limit\":10},\"ad_variant_id\":\"ad_28\"},{\"ad_variant_id\":\"ad_29\",\"secondary\":{\"operator\":\"<=\",\"unit\":\"percent\",\"meets_limit\":true,\"value\":7.55,\"status\":\"confirmed\",\"limit\":10,\"name\":\"number_transfer_failure_rate\"},\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":10.26},\"scope\":{\"scope_id\":\"scope_517\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Ad 28 outcome report 2291 is pending qualification review.\",\"source_id\":\"outcome-report_2291\"},{\"detail\":\"Ad 29 spend exceeds the ad-limit of 72 USD.\",\"source_id\":\"ad-limit_106\"},{\"detail\":\"Scope 517 is the sole eligible scope in Dallas-Fort Worth.\",\"source_id\":\"scope_517\"}]",
+  "rationale": "No budget can be committed because ad_28 has a pending outcome report that has not yet settled, and ad_29 in scope_517 has already exceeded its approved ad limit of 72.00 USD. Consequently, the entire budget remains unallocated. A follow-up creative test for ad_28 is not recommended yet since its qualifying outcome report remains pending past the as_of cutoff."
+ },
+ "loop_log": []
+}

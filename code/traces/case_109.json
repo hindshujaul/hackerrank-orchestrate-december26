@@ -1,0 +1,418 @@
+{
+ "case_id": "case_109",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_13",
+    "case_109"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 120,
+   "error": null,
+   "result_ids": [
+    "campaign_13",
+    "campaign_briefs/fanout.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_109",
+    "scope_366",
+    "scope_367"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 28,
+   "error": null,
+   "result_ids": [
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "campaign_13"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 6,
+   "error": null,
+   "result_ids": [
+    "ad-limit_79",
+    "ad_61",
+    "scope_366"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 109,
+   "error": null,
+   "result_ids": [
+    "ad_58",
+    "ad_61",
+    "delivery_871",
+    "delivery_872",
+    "delivery_873",
+    "outcome-report_1758",
+    "outcome-report_1759",
+    "outcome-report_1760",
+    "outcome-report_1761",
+    "outcome-report_1762",
+    "outcome-report_1763",
+    "outcome-report_1764",
+    "outcome-report_1765",
+    "scope_366",
+    "scope_367",
+    "secondary-report_940",
+    "secondary-report_941",
+    "secondary-report_942"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 16,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_941"
+      ],
+      "label": "ad_61 in scope_366",
+      "delivery_ids": [
+       "delivery_872"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1760"
+      ]
+     },
+     {
+      "label": "ad_58 in scope_366",
+      "outcome_report_ids": [
+       "outcome-report_1762"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_940"
+      ],
+      "delivery_ids": [
+       "delivery_871"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_13",
+    "case_109"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 120,
+   "error": null,
+   "result_ids": [
+    "campaign_13",
+    "campaign_briefs/fanout.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_109",
+    "scope_366",
+    "scope_367"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 28,
+   "error": null,
+   "result_ids": [
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "campaign_13"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 6,
+   "error": null,
+   "result_ids": [
+    "ad-limit_79",
+    "ad_61",
+    "scope_366"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 109,
+   "error": null,
+   "result_ids": [
+    "ad_58",
+    "ad_61",
+    "delivery_871",
+    "delivery_872",
+    "delivery_873",
+    "outcome-report_1758",
+    "outcome-report_1759",
+    "outcome-report_1760",
+    "outcome-report_1761",
+    "outcome-report_1762",
+    "outcome-report_1763",
+    "outcome-report_1764",
+    "outcome-report_1765",
+    "scope_366",
+    "scope_367",
+    "secondary-report_940",
+    "secondary-report_941",
+    "secondary-report_942"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 16,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_941"
+      ],
+      "label": "ad_61 in scope_366",
+      "delivery_ids": [
+       "delivery_872"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1760"
+      ]
+     },
+     {
+      "label": "ad_58 in scope_366",
+      "outcome_report_ids": [
+       "outcome-report_1762"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_940"
+      ],
+      "delivery_ids": [
+       "delivery_871"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 3,
+   "input": 13460,
+   "output": 13869,
+   "cache_read": 6101,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 701.1,
+ "plan": {
+  "evidence_refs": [
+   {
+    "source_id": "case_109",
+    "detail": "Case objective, budget, and cutoff"
+   },
+   {
+    "detail": "Eligible scope considered",
+    "source_id": "scope_366"
+   },
+   {
+    "detail": "ad_61 confirmed outcomes",
+    "source_id": "outcome-report_1760"
+   },
+   {
+    "detail": "ad_61 confirmed secondary rate",
+    "source_id": "secondary-report_941"
+   },
+   {
+    "detail": "ad_58 confirmed zero outcomes",
+    "source_id": "outcome-report_1762"
+   },
+   {
+    "detail": "ad_58 confirmed secondary rate",
+    "source_id": "secondary-report_940"
+   },
+   {
+    "source_id": "ad-limit_79",
+    "detail": "ad_61 spend cap in scope_366"
+   }
+  ],
+  "rationale": "We can commit $67.0 to ad_61 in scope_366, as it is the best-performing ad that meets the secondary limit. Since the current cohort for ad_58 in scope_366 has a settled count of zero outcomes, we recommend a follow-up creative test to improve its performance.",
+  "creative_recommendations": [],
+  "comparisons": [
+   {
+    "fits_budget": true,
+    "estimated_cost_usd": 60,
+    "arms": [
+     "ad_58 current copy",
+     "ad_58 with checklist"
+    ],
+    "status": "proposed",
+    "varied": [
+     "ad copy"
+    ],
+    "held_fixed": [
+     "audience",
+     "platform",
+     "channel",
+     "device",
+     "os",
+     "language",
+     "age_band"
+    ],
+    "decision_rule": "Switch if the new copy lowers cost per first confirmed cross-post and the two-channel publication failure rate stays at or below 12% after both arms settle."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_61",
+    "scope_id": "scope_366",
+    "allocation_usd": 67.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 7.33
+    },
+    "secondary": {
+     "operator": "<=",
+     "status": "confirmed",
+     "name": "two_channel_publication_failure_rate",
+     "limit": 12,
+     "meets_limit": true,
+     "value": 10.11,
+     "unit": "percent"
+    },
+    "spend_usd": 322.44,
+    "qualifying_outcomes": 44,
+    "scope": {
+     "scope_id": "scope_366"
+    },
+    "ad_variant_id": "ad_61"
+   },
+   {
+    "secondary": {
+     "operator": "<=",
+     "limit": 12,
+     "value": 10.32,
+     "meets_limit": true,
+     "unit": "percent",
+     "status": "confirmed",
+     "name": "two_channel_publication_failure_rate"
+    },
+    "scope": {
+     "scope_id": "scope_366"
+    },
+    "primary": {
+     "value": null,
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_58",
+    "qualifying_outcomes": 0,
+    "spend_usd": 271.52
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_109",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_366\"},\"allocation_usd\":67}]",
+  "unallocated_budget_usd": "68",
+  "decision_metrics_json": "[{\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.33},\"secondary\":{\"operator\":\"<=\",\"status\":\"confirmed\",\"name\":\"two_channel_publication_failure_rate\",\"limit\":12,\"meets_limit\":true,\"value\":10.11,\"unit\":\"percent\"},\"spend_usd\":322.44,\"qualifying_outcomes\":44,\"scope\":{\"scope_id\":\"scope_366\"},\"ad_variant_id\":\"ad_61\"},{\"secondary\":{\"operator\":\"<=\",\"limit\":12,\"value\":10.32,\"meets_limit\":true,\"unit\":\"percent\",\"status\":\"confirmed\",\"name\":\"two_channel_publication_failure_rate\"},\"scope\":{\"scope_id\":\"scope_366\"},\"primary\":{\"value\":null,\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_58\",\"qualifying_outcomes\":0,\"spend_usd\":271.52}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"fits_budget\":true,\"estimated_cost_usd\":60,\"arms\":[\"ad_58 current copy\",\"ad_58 with checklist\"],\"status\":\"proposed\",\"varied\":[\"ad copy\"],\"held_fixed\":[\"audience\",\"platform\",\"channel\",\"device\",\"os\",\"language\",\"age_band\"],\"decision_rule\":\"Switch if the new copy lowers cost per first confirmed cross-post and the two-channel publication failure rate stays at or below 12% after both arms settle.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_109\",\"detail\":\"Case objective, budget, and cutoff\"},{\"detail\":\"Eligible scope considered\",\"source_id\":\"scope_366\"},{\"detail\":\"ad_61 confirmed outcomes\",\"source_id\":\"outcome-report_1760\"},{\"detail\":\"ad_61 confirmed secondary rate\",\"source_id\":\"secondary-report_941\"},{\"detail\":\"ad_58 confirmed zero outcomes\",\"source_id\":\"outcome-report_1762\"},{\"detail\":\"ad_58 confirmed secondary rate\",\"source_id\":\"secondary-report_940\"},{\"source_id\":\"ad-limit_79\",\"detail\":\"ad_61 spend cap in scope_366\"}]",
+  "rationale": "We can commit $67.0 to ad_61 in scope_366, as it is the best-performing ad that meets the secondary limit. Since the current cohort for ad_58 in scope_366 has a settled count of zero outcomes, we recommend a follow-up creative test to improve its performance."
+ },
+ "loop_log": [
+  {
+   "turn": 2,
+   "stop": "no_tool_call"
+  }
+ ]
+}

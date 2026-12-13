@@ -1,0 +1,406 @@
+{
+ "case_id": "case_213",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_13",
+    "case_213"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_13",
+    "campaign_briefs/fanout.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_213",
+    "scope_774",
+    "scope_775",
+    "scope_776"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "campaign_13"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_58",
+    "ad_61",
+    "delivery_1499",
+    "delivery_1500",
+    "delivery_1501",
+    "delivery_1502",
+    "delivery_1503",
+    "delivery_1504",
+    "outcome-report_3153",
+    "outcome-report_3154",
+    "outcome-report_3155",
+    "outcome-report_3156",
+    "outcome-report_3157",
+    "outcome-report_3158",
+    "outcome-report_3159",
+    "outcome-report_3160",
+    "outcome-report_3161",
+    "outcome-report_3162",
+    "outcome-report_3163",
+    "outcome-report_3164",
+    "scope_774",
+    "scope_775",
+    "scope_776",
+    "secondary-report_1568",
+    "secondary-report_1569",
+    "secondary-report_1570",
+    "secondary-report_1571",
+    "secondary-report_1572",
+    "secondary-report_1573"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_3154"
+      ],
+      "label": "ad_58_scope_774",
+      "delivery_ids": [
+       "delivery_1499"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1568"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1569"
+      ],
+      "label": "ad_61_scope_774",
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_3156"
+      ],
+      "delivery_ids": [
+       "delivery_1500"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_13",
+    "case_213"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_13",
+    "campaign_briefs/fanout.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_213",
+    "scope_774",
+    "scope_775",
+    "scope_776"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "campaign_13"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_58",
+    "ad_61",
+    "delivery_1499",
+    "delivery_1500",
+    "delivery_1501",
+    "delivery_1502",
+    "delivery_1503",
+    "delivery_1504",
+    "outcome-report_3153",
+    "outcome-report_3154",
+    "outcome-report_3155",
+    "outcome-report_3156",
+    "outcome-report_3157",
+    "outcome-report_3158",
+    "outcome-report_3159",
+    "outcome-report_3160",
+    "outcome-report_3161",
+    "outcome-report_3162",
+    "outcome-report_3163",
+    "outcome-report_3164",
+    "scope_774",
+    "scope_775",
+    "scope_776",
+    "secondary-report_1568",
+    "secondary-report_1569",
+    "secondary-report_1570",
+    "secondary-report_1571",
+    "secondary-report_1572",
+    "secondary-report_1573"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_3154"
+      ],
+      "label": "ad_58_scope_774",
+      "delivery_ids": [
+       "delivery_1499"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1568"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1569"
+      ],
+      "label": "ad_61_scope_774",
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_3156"
+      ],
+      "delivery_ids": [
+       "delivery_1500"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 13518,
+   "output": 2403,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 178.6,
+ "plan": {
+  "creative_recommendations": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_58",
+    "scope_id": "scope_774",
+    "allocation_usd": 135.0
+   }
+  ],
+  "comparisons": [],
+  "rationale": "Only scope_774 is eligible for funding. Ad_58 is the most efficient delivery, achieving the lowest cost per first confirmed two-channel cross-post while remaining under the 12% publication failure rate limit.",
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome, Budget: 135.0 USD, Cutoff: 2026-04-10.",
+    "source_id": "case_213"
+   },
+   {
+    "source_id": "scope_774",
+    "detail": "Scope eligible with max spend 135.0 USD."
+   },
+   {
+    "detail": "Ad_58: 57 first confirmed two-channel cross-posts.",
+    "source_id": "outcome-report_3154"
+   },
+   {
+    "source_id": "secondary-report_1568",
+    "detail": "Ad_58: 9.71% two-channel publication failure rate (30/309)."
+   },
+   {
+    "detail": "Ad_61: 33 first confirmed two-channel cross-posts.",
+    "source_id": "outcome-report_3156"
+   },
+   {
+    "source_id": "secondary-report_1569",
+    "detail": "Ad_61: 10.53% two-channel publication failure rate (18/171)."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "spend_usd": 209.01,
+    "primary": {
+     "status": "confirmed",
+     "value": 3.67,
+     "unit": "USD",
+     "name": "cost_per_outcome"
+    },
+    "secondary": {
+     "meets_limit": true,
+     "value": 9.71,
+     "unit": "percent",
+     "status": "confirmed",
+     "limit": 12,
+     "operator": "<=",
+     "name": "two_channel_publication_failure_rate"
+    },
+    "scope": {
+     "scope_id": "scope_774"
+    },
+    "qualifying_outcomes": 57,
+    "ad_variant_id": "ad_58"
+   },
+   {
+    "qualifying_outcomes": 33,
+    "secondary": {
+     "name": "two_channel_publication_failure_rate",
+     "operator": "<=",
+     "limit": 12,
+     "unit": "percent",
+     "meets_limit": true,
+     "value": 10.53,
+     "status": "confirmed"
+    },
+    "spend_usd": 209.01,
+    "ad_variant_id": "ad_61",
+    "scope": {
+     "scope_id": "scope_774"
+    },
+    "primary": {
+     "value": 6.33,
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "cost_per_outcome"
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_213",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_774\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"spend_usd\":209.01,\"primary\":{\"status\":\"confirmed\",\"value\":3.67,\"unit\":\"USD\",\"name\":\"cost_per_outcome\"},\"secondary\":{\"meets_limit\":true,\"value\":9.71,\"unit\":\"percent\",\"status\":\"confirmed\",\"limit\":12,\"operator\":\"<=\",\"name\":\"two_channel_publication_failure_rate\"},\"scope\":{\"scope_id\":\"scope_774\"},\"qualifying_outcomes\":57,\"ad_variant_id\":\"ad_58\"},{\"qualifying_outcomes\":33,\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"operator\":\"<=\",\"limit\":12,\"unit\":\"percent\",\"meets_limit\":true,\"value\":10.53,\"status\":\"confirmed\"},\"spend_usd\":209.01,\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_774\"},\"primary\":{\"value\":6.33,\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome, Budget: 135.0 USD, Cutoff: 2026-04-10.\",\"source_id\":\"case_213\"},{\"source_id\":\"scope_774\",\"detail\":\"Scope eligible with max spend 135.0 USD.\"},{\"detail\":\"Ad_58: 57 first confirmed two-channel cross-posts.\",\"source_id\":\"outcome-report_3154\"},{\"source_id\":\"secondary-report_1568\",\"detail\":\"Ad_58: 9.71% two-channel publication failure rate (30/309).\"},{\"detail\":\"Ad_61: 33 first confirmed two-channel cross-posts.\",\"source_id\":\"outcome-report_3156\"},{\"source_id\":\"secondary-report_1569\",\"detail\":\"Ad_61: 10.53% two-channel publication failure rate (18/171).\"}]",
+  "rationale": "Only scope_774 is eligible for funding. Ad_58 is the most efficient delivery, achieving the lowest cost per first confirmed two-channel cross-post while remaining under the 12% publication failure rate limit."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,479 @@
+{
+ "case_id": "case_581",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "case_581"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "campaign_briefs/red-bull.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_581",
+    "scope_1344",
+    "scope_1345"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_67",
+    "ad_68",
+    "ad_70",
+    "delivery_2325",
+    "delivery_2326",
+    "delivery_2327",
+    "outcome-report_4882",
+    "outcome-report_4883",
+    "outcome-report_4884",
+    "outcome-report_4885",
+    "outcome-report_4886",
+    "outcome-report_4887",
+    "scope_1344",
+    "scope_1345",
+    "secondary-report_2341",
+    "secondary-report_2342",
+    "secondary-report_2343"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4883"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2341"
+      ],
+      "label": "ad_67_scope_1344",
+      "delivery_ids": [
+       "delivery_2325"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2326"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2342"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4885"
+      ],
+      "label": "ad_68_scope_1344"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_67",
+    "question": "Is this the 'festive get-together multipack video'? Please describe the visual sequence. Does 'retailer availability' appear before or after the 'festive montage' (scenes of people gathering for the holidays)?"
+   },
+   "ms": 9956,
+   "error": null,
+   "result_ids": [
+    "ad_67"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Is this the 'festive get-together multipack video'? Please describe the visual sequence. Does 'retailer availability' appear before or after the 'festive montage' (scenes of people gathering for the holidays)?",
+    "ad_id": "ad_68"
+   },
+   "ms": 94484,
+   "error": null,
+   "result_ids": [
+    "ad_68"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "case_581"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "campaign_briefs/red-bull.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_581",
+    "scope_1344",
+    "scope_1345"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_67",
+    "ad_68",
+    "ad_70",
+    "delivery_2325",
+    "delivery_2326",
+    "delivery_2327",
+    "outcome-report_4882",
+    "outcome-report_4883",
+    "outcome-report_4884",
+    "outcome-report_4885",
+    "outcome-report_4886",
+    "outcome-report_4887",
+    "scope_1344",
+    "scope_1345",
+    "secondary-report_2341",
+    "secondary-report_2342",
+    "secondary-report_2343"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4883"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2341"
+      ],
+      "label": "ad_67_scope_1344",
+      "delivery_ids": [
+       "delivery_2325"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2326"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2342"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4885"
+      ],
+      "label": "ad_68_scope_1344"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_67",
+    "question": "Is this the 'festive get-together multipack video'? Please describe the visual sequence. Does 'retailer availability' appear before or after the 'festive montage' (scenes of people gathering for the holidays)?"
+   },
+   "ms": 9956,
+   "error": null,
+   "result_ids": [
+    "ad_67"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Is this the 'festive get-together multipack video'? Please describe the visual sequence. Does 'retailer availability' appear before or after the 'festive montage' (scenes of people gathering for the holidays)?",
+    "ad_id": "ad_68"
+   },
+   "ms": 94484,
+   "error": null,
+   "result_ids": [
+    "ad_68"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3400,
+   "output_tokens": 218
+  },
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3402,
+   "output_tokens": 266
+  }
+ ],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 12237,
+   "output": 3561,
+   "cache_read": 2034,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 5493,
+   "output": 5240,
+   "cache_read": 2032,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 2785.1,
+ "plan": {
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "detail": "Request for placement review in scope_1344 with $145 budget and primary metric cost_per_outcome.",
+    "source_id": "case_581"
+   },
+   {
+    "source_id": "scope_1344",
+    "detail": "Eligible scope with a $145.0 max_spend_usd cap."
+   },
+   {
+    "detail": "ad_67 performance in scope_1344: $4.48 cost per outcome and 5% cancellation rate.",
+    "source_id": "delivery_2325"
+   },
+   {
+    "source_id": "outcome-report_4883",
+    "detail": "136 fulfilled_featured_multipack_orders for ad_67."
+   },
+   {
+    "source_id": "secondary-report_2341",
+    "detail": "5% stock_related_cancellation_rate for ad_67."
+   },
+   {
+    "detail": "ad_68 performance in scope_1344: $4.48 cost per outcome and 6% cancellation rate.",
+    "source_id": "delivery_2326"
+   },
+   {
+    "detail": "136 fulfilled_featured_multipack_orders for ad_68.",
+    "source_id": "outcome-report_4885"
+   },
+   {
+    "detail": "6% stock_related_cancellation_rate for ad_68.",
+    "source_id": "secondary-report_2342"
+   },
+   {
+    "source_id": "ad_67",
+    "detail": "ad_67 uses the required festive get-together multipack video."
+   },
+   {
+    "source_id": "ad_68",
+    "detail": "ad_68 uses a video showing individual cans, not the multipack."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "element": "retailer availability and video sequence",
+    "proposed_change": "Add retailer availability as a text overlay at the start of the video (before 00:00.25) and keep the festive montage (00:00.25-00:02.26), reindeer (00:02.76), product in sleigh (00:04.26), and slogan (00:05.26) visible.",
+    "reference": "00:00.25-00:02.26",
+    "ad_variant_id": "ad_67"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 4.48,
+     "unit": "USD"
+    },
+    "ad_variant_id": "ad_67",
+    "scope": {
+     "scope_id": "scope_1344"
+    },
+    "spend_usd": 609.76,
+    "qualifying_outcomes": 136,
+    "secondary": {
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8,
+     "unit": "percent",
+     "name": "stock_related_cancellation_rate",
+     "value": 5,
+     "meets_limit": true
+    }
+   },
+   {
+    "qualifying_outcomes": 136,
+    "ad_variant_id": "ad_68",
+    "scope": {
+     "scope_id": "scope_1344"
+    },
+    "secondary": {
+     "operator": "<=",
+     "status": "confirmed",
+     "value": 6,
+     "limit": 8,
+     "meets_limit": true,
+     "name": "stock_related_cancellation_rate",
+     "unit": "percent"
+    },
+    "spend_usd": 609.76,
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 4.48
+    }
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_67",
+    "scope_id": "scope_1344",
+    "allocation_usd": 145.0
+   }
+  ],
+  "rationale": "We recommend funding ad_67 in scope_1344 up to the $145 scope cap, as it is the only eligible ad using the required festive multipack video that meets the 8% cancellation rate limit. Retailer availability should appear before the festive montage (00:00.25) to improve visibility, while maintaining the existing festive montage, reindeer, and product shots. ad_68 was rejected because its video does not feature the multipack."
+ },
+ "row": {
+  "case_id": "case_581",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1344\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":4.48,\"unit\":\"USD\"},\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1344\"},\"spend_usd\":609.76,\"qualifying_outcomes\":136,\"secondary\":{\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"unit\":\"percent\",\"name\":\"stock_related_cancellation_rate\",\"value\":5,\"meets_limit\":true}},{\"qualifying_outcomes\":136,\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1344\"},\"secondary\":{\"operator\":\"<=\",\"status\":\"confirmed\",\"value\":6,\"limit\":8,\"meets_limit\":true,\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\"},\"spend_usd\":609.76,\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":4.48}}]",
+  "creative_recommendations_json": "[{\"element\":\"retailer availability and video sequence\",\"proposed_change\":\"Add retailer availability as a text overlay at the start of the video (before 00:00.25) and keep the festive montage (00:00.25-00:02.26), reindeer (00:02.76), product in sleigh (00:04.26), and slogan (00:05.26) visible.\",\"reference\":\"00:00.25-00:02.26\",\"ad_variant_id\":\"ad_67\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Request for placement review in scope_1344 with $145 budget and primary metric cost_per_outcome.\",\"source_id\":\"case_581\"},{\"source_id\":\"scope_1344\",\"detail\":\"Eligible scope with a $145.0 max_spend_usd cap.\"},{\"detail\":\"ad_67 performance in scope_1344: $4.48 cost per outcome and 5% cancellation rate.\",\"source_id\":\"delivery_2325\"},{\"source_id\":\"outcome-report_4883\",\"detail\":\"136 fulfilled_featured_multipack_orders for ad_67.\"},{\"source_id\":\"secondary-report_2341\",\"detail\":\"5% stock_related_cancellation_rate for ad_67.\"},{\"detail\":\"ad_68 performance in scope_1344: $4.48 cost per outcome and 6% cancellation rate.\",\"source_id\":\"delivery_2326\"},{\"detail\":\"136 fulfilled_featured_multipack_orders for ad_68.\",\"source_id\":\"outcome-report_4885\"},{\"detail\":\"6% stock_related_cancellation_rate for ad_68.\",\"source_id\":\"secondary-report_2342\"},{\"source_id\":\"ad_67\",\"detail\":\"ad_67 uses the required festive get-together multipack video.\"},{\"source_id\":\"ad_68\",\"detail\":\"ad_68 uses a video showing individual cans, not the multipack.\"}]",
+  "rationale": "We recommend funding ad_67 in scope_1344 up to the $145 scope cap, as it is the only eligible ad using the required festive multipack video that meets the 8% cancellation rate limit. Retailer availability should appear before the festive montage (00:00.25) to improve visibility, while maintaining the existing festive montage, reindeer, and product shots. ad_68 was rejected because its video does not feature the multipack."
+ },
+ "loop_log": []
+}

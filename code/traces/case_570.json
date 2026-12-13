@@ -1,0 +1,448 @@
+{
+ "case_id": "case_570",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "case_570"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "campaign_briefs/starbucks.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_570",
+    "scope_1335",
+    "scope_1336"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_631",
+    "ad-limit_632",
+    "ad-limit_634",
+    "ad-limit_635",
+    "ad_12",
+    "ad_13",
+    "scope_1335"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_146",
+    "delivery_2312",
+    "delivery_2313",
+    "delivery_2314",
+    "outcome-report_4856",
+    "outcome-report_4857",
+    "outcome-report_4858",
+    "outcome-report_4859",
+    "outcome-report_4860",
+    "outcome-report_4861",
+    "scope_1335",
+    "scope_1336",
+    "secondary-report_2329",
+    "secondary-report_2330",
+    "secondary-report_2331"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4857"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2329"
+      ],
+      "label": "ad_13 in Seattle",
+      "delivery_ids": [
+       "delivery_2312"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2313"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2330"
+      ],
+      "label": "ad_12 in Seattle",
+      "outcome_report_ids": [
+       "outcome-report_4859"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (none for this case): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "case_570"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "campaign_briefs/starbucks.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_570",
+    "scope_1335",
+    "scope_1336"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_631",
+    "ad-limit_632",
+    "ad-limit_634",
+    "ad-limit_635",
+    "ad_12",
+    "ad_13",
+    "scope_1335"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_146",
+    "delivery_2312",
+    "delivery_2313",
+    "delivery_2314",
+    "outcome-report_4856",
+    "outcome-report_4857",
+    "outcome-report_4858",
+    "outcome-report_4859",
+    "outcome-report_4860",
+    "outcome-report_4861",
+    "scope_1335",
+    "scope_1336",
+    "secondary-report_2329",
+    "secondary-report_2330",
+    "secondary-report_2331"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4857"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2329"
+      ],
+      "label": "ad_13 in Seattle",
+      "delivery_ids": [
+       "delivery_2312"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2313"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2330"
+      ],
+      "label": "ad_12 in Seattle",
+      "outcome_report_ids": [
+       "outcome-report_4859"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (none for this case): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 10617,
+   "output": 4035,
+   "cache_read": 4071,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 7027,
+   "output": 3314,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1908.1,
+ "plan": {
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome, Budget: $130, Cutoff: 2026-06-04",
+    "source_id": "case_570"
+   },
+   {
+    "detail": "Seattle scope cap: $130.00",
+    "source_id": "scope_1335"
+   },
+   {
+    "source_id": "ad-limit_632",
+    "detail": "ad-limit_632: Inventory confirmed a caption-only placement. Show the pickup-time promise in copy with Install Now and send no attached image or video."
+   },
+   {
+    "detail": "ad_12: Matches caption-only requirement (no media, 'Install Now' CTA, pickup-time promise in copy).",
+    "source_id": "ad_12"
+   },
+   {
+    "source_id": "ad_13",
+    "detail": "ad_13: Violates caption-only requirement by including video media."
+   },
+   {
+    "source_id": "outcome-report_4859",
+    "detail": "ad_12 in Seattle: 104 first fulfilled orders, $732.08 spend, 6.52% uninstall rate."
+   },
+   {
+    "source_id": "outcome-report_4857",
+    "detail": "ad_13 in Seattle: 104 first fulfilled orders, $732.08 spend, 7.84% uninstall rate."
+   }
+  ],
+  "rationale": "We can fill the Seattle pickup placement using ad_12, which is the only current version that meets the caption-only placement requirement (no media, 'Install Now' CTA, and pickup-time promise in copy). Both ad_12 and ad_13 had an identical cost per outcome of $7.04 and passed the uninstall limit, but ad_13's video media makes it ineligible.",
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_12",
+    "proposed_change": "Start the copy with 'Skip the line!' to more strongly emphasize the convenience of the pickup-time promise.",
+    "element": "ad copy"
+   }
+  ],
+  "comparisons": [
+   {
+    "decision_rule": "Switch if the edit lowers cost per outcome and seven-day uninstalls stay at or below 10% after both arms settle.",
+    "held_fixed": [
+     "Seattle audience",
+     "placement",
+     "CTA",
+     "media",
+     "offer"
+    ],
+    "status": "proposed",
+    "varied": [
+     "ad copy"
+    ],
+    "arms": [
+     "current ad_12 copy",
+     "copy starting with 'Skip the line!'"
+    ]
+   }
+  ],
+  "decision_metrics": [
+   {
+    "spend_usd": 732.08,
+    "primary": {
+     "status": "confirmed",
+     "value": 7.04,
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "secondary": {
+     "value": 6.52,
+     "unit": "percent",
+     "name": "seven_day_uninstall_rate",
+     "meets_limit": true,
+     "status": "confirmed",
+     "limit": 10,
+     "operator": "<="
+    },
+    "ad_variant_id": "ad_12",
+    "qualifying_outcomes": 104,
+    "scope": {
+     "scope_id": "scope_1335"
+    }
+   },
+   {
+    "spend_usd": 732.08,
+    "qualifying_outcomes": 104,
+    "secondary": {
+     "meets_limit": true,
+     "unit": "percent",
+     "name": "seven_day_uninstall_rate",
+     "status": "confirmed",
+     "value": 7.84,
+     "limit": 10,
+     "operator": "<="
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 7.04,
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_1335"
+    },
+    "ad_variant_id": "ad_13"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_12",
+    "scope_id": "scope_1335",
+    "allocation_usd": 130.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_570",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_1335\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"spend_usd\":732.08,\"primary\":{\"status\":\"confirmed\",\"value\":7.04,\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"secondary\":{\"value\":6.52,\"unit\":\"percent\",\"name\":\"seven_day_uninstall_rate\",\"meets_limit\":true,\"status\":\"confirmed\",\"limit\":10,\"operator\":\"<=\"},\"ad_variant_id\":\"ad_12\",\"qualifying_outcomes\":104,\"scope\":{\"scope_id\":\"scope_1335\"}},{\"spend_usd\":732.08,\"qualifying_outcomes\":104,\"secondary\":{\"meets_limit\":true,\"unit\":\"percent\",\"name\":\"seven_day_uninstall_rate\",\"status\":\"confirmed\",\"value\":7.84,\"limit\":10,\"operator\":\"<=\"},\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.04,\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_1335\"},\"ad_variant_id\":\"ad_13\"}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_12\",\"proposed_change\":\"Start the copy with 'Skip the line!' to more strongly emphasize the convenience of the pickup-time promise.\",\"element\":\"ad copy\"}]",
+  "comparisons_json": "[{\"decision_rule\":\"Switch if the edit lowers cost per outcome and seven-day uninstalls stay at or below 10% after both arms settle.\",\"held_fixed\":[\"Seattle audience\",\"placement\",\"CTA\",\"media\",\"offer\"],\"status\":\"proposed\",\"varied\":[\"ad copy\"],\"arms\":[\"current ad_12 copy\",\"copy starting with 'Skip the line!'\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome, Budget: $130, Cutoff: 2026-06-04\",\"source_id\":\"case_570\"},{\"detail\":\"Seattle scope cap: $130.00\",\"source_id\":\"scope_1335\"},{\"source_id\":\"ad-limit_632\",\"detail\":\"ad-limit_632: Inventory confirmed a caption-only placement. Show the pickup-time promise in copy with Install Now and send no attached image or video.\"},{\"detail\":\"ad_12: Matches caption-only requirement (no media, 'Install Now' CTA, pickup-time promise in copy).\",\"source_id\":\"ad_12\"},{\"source_id\":\"ad_13\",\"detail\":\"ad_13: Violates caption-only requirement by including video media.\"},{\"source_id\":\"outcome-report_4859\",\"detail\":\"ad_12 in Seattle: 104 first fulfilled orders, $732.08 spend, 6.52% uninstall rate.\"},{\"source_id\":\"outcome-report_4857\",\"detail\":\"ad_13 in Seattle: 104 first fulfilled orders, $732.08 spend, 7.84% uninstall rate.\"}]",
+  "rationale": "We can fill the Seattle pickup placement using ad_12, which is the only current version that meets the caption-only placement requirement (no media, 'Install Now' CTA, and pickup-time promise in copy). Both ad_12 and ad_13 had an identical cost per outcome of $7.04 and passed the uninstall limit, but ad_13's video media makes it ineligible."
+ },
+ "loop_log": []
+}

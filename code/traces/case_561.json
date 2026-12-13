@@ -1,0 +1,428 @@
+{
+ "case_id": "case_561",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "case_561"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "campaign_briefs/red-bull.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_561",
+    "scope_187",
+    "scope_188"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "delivery_614",
+    "delivery_615",
+    "delivery_616",
+    "outcome-report_1283",
+    "outcome-report_1284",
+    "outcome-report_1285",
+    "outcome-report_1286",
+    "outcome-report_1287",
+    "outcome-report_1288",
+    "scope_187",
+    "scope_188",
+    "secondary-report_706",
+    "secondary-report_707",
+    "secondary-report_709"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_561",
+    "arm_01",
+    "arm_02",
+    "delivery_614",
+    "delivery_615"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1284"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_706"
+      ],
+      "label": "arm_01",
+      "delivery_ids": [
+       "delivery_614"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_615"
+      ],
+      "label": "arm_02",
+      "outcome_report_ids": [
+       "outcome-report_1286"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_707"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "arm_01 is not an ad of this campaign; comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_561): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "case_561"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "campaign_briefs/red-bull.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_561",
+    "scope_187",
+    "scope_188"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "delivery_614",
+    "delivery_615",
+    "delivery_616",
+    "outcome-report_1283",
+    "outcome-report_1284",
+    "outcome-report_1285",
+    "outcome-report_1286",
+    "outcome-report_1287",
+    "outcome-report_1288",
+    "scope_187",
+    "scope_188",
+    "secondary-report_706",
+    "secondary-report_707",
+    "secondary-report_709"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_561",
+    "arm_01",
+    "arm_02",
+    "delivery_614",
+    "delivery_615"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1284"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_706"
+      ],
+      "label": "arm_01",
+      "delivery_ids": [
+       "delivery_614"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_615"
+      ],
+      "label": "arm_02",
+      "outcome_report_ids": [
+       "outcome-report_1286"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_707"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "arm_01 is not an ad of this campaign; comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_561): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 3,
+   "input": 15999,
+   "output": 17516,
+   "cache_read": 4069,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1036.4,
+ "plan": {
+  "creative_recommendations": [],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_187"
+    },
+    "primary": {
+     "status": "confirmed",
+     "value": 6.54,
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "spend_usd": 641.41,
+    "qualifying_outcomes": 98,
+    "secondary": {
+     "value": 7.29,
+     "meets_limit": true,
+     "name": "stock_related_cancellation_rate",
+     "unit": "percent",
+     "status": "confirmed",
+     "limit": 8,
+     "operator": "<="
+    },
+    "ad_variant_id": "ad_67"
+   },
+   {
+    "primary": {
+     "value": 3.98,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "spend_usd": 641.41,
+    "scope": {
+     "scope_id": "scope_187"
+    },
+    "secondary": {
+     "value": null,
+     "status": "pending",
+     "operator": "<=",
+     "unit": "percent",
+     "name": "stock_related_cancellation_rate",
+     "limit": 8,
+     "meets_limit": null
+    },
+    "ad_variant_id": "ad_166",
+    "qualifying_outcomes": 161
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_67",
+    "scope_id": "scope_187",
+    "allocation_usd": 145.0
+   }
+  ],
+  "comparisons": [
+   {
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "opening line"
+    ],
+    "comparison_id": "ab-test_561",
+    "status": "analyzed",
+    "held_fixed": [
+     "audience eligibility",
+     "platform",
+     "placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label",
+     "total arm spend"
+    ],
+    "finding": "Arm B (treatment) achieved a lower cost per fulfilled order ($3.98 vs $6.54) compared to Arm A (control), but its stock-related cancellation rate is pending and will not settle until 2026-12-23, which is after the 2026-12-22 decision deadline."
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_561",
+    "detail": "Case request and decision deadline."
+   },
+   {
+    "detail": "Greater London scope cap of $145.0.",
+    "source_id": "scope_187"
+   },
+   {
+    "source_id": "outcome-report_1284",
+    "detail": "Arm A (ad_67) primary result."
+   },
+   {
+    "source_id": "secondary-report_706",
+    "detail": "Arm A (ad_67) secondary result."
+   },
+   {
+    "source_id": "outcome-report_1286",
+    "detail": "Arm B (ad_166) primary result."
+   },
+   {
+    "detail": "Arm B (ad_166) secondary pending status and settlement date.",
+    "source_id": "secondary-report_707"
+   },
+   {
+    "detail": "A/B test analysis.",
+    "source_id": "ab-test_561"
+   }
+  ],
+  "rationale": "The proposed creative edit (Arm B/ad_166) cannot be applied before the next flight because its secondary metric, the stock-related cancellation rate, is pending and will not be confirmed until 2026-12-23, missing the 2026-12-22 decision deadline. Therefore, we only fund the currently best-performing confirmed ad in Greater London (ad_67), which meets the 8.0% cancellation rate limit."
+ },
+ "row": {
+  "case_id": "case_561",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_187\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_187\"},\"primary\":{\"status\":\"confirmed\",\"value\":6.54,\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"spend_usd\":641.41,\"qualifying_outcomes\":98,\"secondary\":{\"value\":7.29,\"meets_limit\":true,\"name\":\"stock_related_cancellation_rate\",\"unit\":\"percent\",\"status\":\"confirmed\",\"limit\":8,\"operator\":\"<=\"},\"ad_variant_id\":\"ad_67\"},{\"primary\":{\"value\":3.98,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"spend_usd\":641.41,\"scope\":{\"scope_id\":\"scope_187\"},\"secondary\":{\"value\":null,\"status\":\"pending\",\"operator\":\"<=\",\"unit\":\"percent\",\"name\":\"stock_related_cancellation_rate\",\"limit\":8,\"meets_limit\":null},\"ad_variant_id\":\"ad_166\",\"qualifying_outcomes\":161}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"opening line\"],\"comparison_id\":\"ab-test_561\",\"status\":\"analyzed\",\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"Arm B (treatment) achieved a lower cost per fulfilled order ($3.98 vs $6.54) compared to Arm A (control), but its stock-related cancellation rate is pending and will not settle until 2026-12-23, which is after the 2026-12-22 decision deadline.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_561\",\"detail\":\"Case request and decision deadline.\"},{\"detail\":\"Greater London scope cap of $145.0.\",\"source_id\":\"scope_187\"},{\"source_id\":\"outcome-report_1284\",\"detail\":\"Arm A (ad_67) primary result.\"},{\"source_id\":\"secondary-report_706\",\"detail\":\"Arm A (ad_67) secondary result.\"},{\"source_id\":\"outcome-report_1286\",\"detail\":\"Arm B (ad_166) primary result.\"},{\"detail\":\"Arm B (ad_166) secondary pending status and settlement date.\",\"source_id\":\"secondary-report_707\"},{\"detail\":\"A/B test analysis.\",\"source_id\":\"ab-test_561\"}]",
+  "rationale": "The proposed creative edit (Arm B/ad_166) cannot be applied before the next flight because its secondary metric, the stock-related cancellation rate, is pending and will not be confirmed until 2026-12-23, missing the 2026-12-22 decision deadline. Therefore, we only fund the currently best-performing confirmed ad in Greater London (ad_67), which meets the 8.0% cancellation rate limit."
+ },
+ "loop_log": []
+}

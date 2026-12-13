@@ -1,0 +1,410 @@
+{
+ "case_id": "case_291",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_291"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_291",
+    "scope_475",
+    "scope_476"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_761",
+    "ad-limit_763",
+    "ad_127",
+    "ad_128",
+    "scope_475"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "delivery_1037",
+    "delivery_1038",
+    "delivery_1039",
+    "outcome-report_2142",
+    "outcome-report_2143",
+    "outcome-report_2144",
+    "outcome-report_2145",
+    "outcome-report_2147",
+    "outcome-report_2148",
+    "scope_475",
+    "scope_476",
+    "secondary-report_1106",
+    "secondary-report_1107",
+    "secondary-report_1108"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_127",
+      "value_per_outcome_usd": 5.2,
+      "secondary_report_ids": [
+       "secondary-report_1106"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2143"
+      ],
+      "delivery_ids": [
+       "delivery_1037"
+      ]
+     },
+     {
+      "label": "ad_128",
+      "value_per_outcome_usd": 7.55,
+      "secondary_report_ids": [
+       "secondary-report_1107"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2145"
+      ],
+      "delivery_ids": [
+       "delivery_1038"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "decision_metrics for ad_128 in scope_475: spend_usd 160 but its 1 visible deliveries spent 1059.52; decision_metrics for ad_128 in scope_475: qualifying_outcomes 36 is not a reported count; its visible retained_order_with_featured_creme_bar reports give 242. spend_usd and qualifying_outcomes hold reported values; a projection goes in primary.value with status projected; decision_metrics for ad_127 in scope_475: spend_usd 160 but its 1 visible deliveries spent 1059.52; decision_metrics for ad_127 in scope_475: qualifying_outcomes 46 is not a reported count; its visible retained_order_with_featured_creme_bar reports give 308. spend_usd and qualifying_outcomes hold reported values; a projection goes in primary.value with status projected",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_291"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_291",
+    "scope_475",
+    "scope_476"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_761",
+    "ad-limit_763",
+    "ad_127",
+    "ad_128",
+    "scope_475"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "delivery_1037",
+    "delivery_1038",
+    "delivery_1039",
+    "outcome-report_2142",
+    "outcome-report_2143",
+    "outcome-report_2144",
+    "outcome-report_2145",
+    "outcome-report_2147",
+    "outcome-report_2148",
+    "scope_475",
+    "scope_476",
+    "secondary-report_1106",
+    "secondary-report_1107",
+    "secondary-report_1108"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_127",
+      "value_per_outcome_usd": 5.2,
+      "secondary_report_ids": [
+       "secondary-report_1106"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2143"
+      ],
+      "delivery_ids": [
+       "delivery_1037"
+      ]
+     },
+     {
+      "label": "ad_128",
+      "value_per_outcome_usd": 7.55,
+      "secondary_report_ids": [
+       "secondary-report_1107"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2145"
+      ],
+      "delivery_ids": [
+       "delivery_1038"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "decision_metrics for ad_128 in scope_475: spend_usd 160 but its 1 visible deliveries spent 1059.52; decision_metrics for ad_128 in scope_475: qualifying_outcomes 36 is not a reported count; its visible retained_order_with_featured_creme_bar reports give 242. spend_usd and qualifying_outcomes hold reported values; a projection goes in primary.value with status projected; decision_metrics for ad_127 in scope_475: spend_usd 160 but its 1 visible deliveries spent 1059.52; decision_metrics for ad_127 in scope_475: qualifying_outcomes 46 is not a reported count; its visible retained_order_with_featured_creme_bar reports give 308. spend_usd and qualifying_outcomes hold reported values; a projection goes in primary.value with status projected",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 3,
+   "input": 11173,
+   "output": 9834,
+   "cache_read": 10177,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 268.8,
+ "plan": {
+  "decision_metrics": [
+   {
+    "primary": {
+     "unit": "USD",
+     "value": 88.4,
+     "status": "projected",
+     "name": "net_value"
+    },
+    "spend_usd": 1059.52,
+    "qualifying_outcomes": 242,
+    "scope": {
+     "scope_id": "scope_475"
+    },
+    "secondary": {
+     "meets_limit": true,
+     "value": 7.46,
+     "name": "featured_bar_substitution_rate",
+     "status": "confirmed",
+     "unit": "percent",
+     "operator": "<=",
+     "limit": 10
+    },
+    "ad_variant_id": "ad_128"
+   },
+   {
+    "scope": {
+     "scope_id": "scope_475"
+    },
+    "spend_usd": 1059.52,
+    "ad_variant_id": "ad_127",
+    "qualifying_outcomes": 308,
+    "primary": {
+     "name": "net_value",
+     "value": 49.3,
+     "status": "projected",
+     "unit": "USD"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "meets_limit": true,
+     "value": 7.69,
+     "unit": "percent",
+     "limit": 10,
+     "status": "confirmed",
+     "operator": "<="
+    }
+   }
+  ],
+  "comparisons": [],
+  "rationale": "Ad 128 is selected as the reservation alternative because its projected net value ($88.40) is higher than Ad 127's ($49.30). Both versions meet the featured bar substitution rate limit of 10%. Projected outcomes and net values were calculated based on historical outcomes per dollar and the specified $160 reservation price, after accounting for the $0.65 per-order incentive.",
+  "evidence_refs": [
+   {
+    "source_id": "case_291",
+    "detail": "Case 291 objective: net_value. Budget: 160. Incentive: 0.65."
+   },
+   {
+    "detail": "Eligible scope 475 with max_spend 160.",
+    "source_id": "scope_475"
+   },
+   {
+    "detail": "Ad 127 contribution: $5.20. Ad 128 contribution: $7.55.",
+    "source_id": "ad-limit_761"
+   },
+   {
+    "detail": "Ad 127 historical spend $1059.52 and 308 outcomes. Substitution rate 7.69%.",
+    "source_id": "delivery_1037"
+   },
+   {
+    "detail": "Ad 128 historical spend $1059.52 and 242 outcomes. Substitution rate 7.46%.",
+    "source_id": "delivery_1038"
+   },
+   {
+    "source_id": "secondary-report_1106",
+    "detail": "Secondary report for ad 127: 7.69%."
+   },
+   {
+    "detail": "Secondary report for ad 128: 7.46%.",
+    "source_id": "secondary-report_1107"
+   }
+  ],
+  "creative_recommendations": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_128",
+    "scope_id": "scope_475",
+    "allocation_usd": 160.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_291",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_475\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"unit\":\"USD\",\"value\":88.4,\"status\":\"projected\",\"name\":\"net_value\"},\"spend_usd\":1059.52,\"qualifying_outcomes\":242,\"scope\":{\"scope_id\":\"scope_475\"},\"secondary\":{\"meets_limit\":true,\"value\":7.46,\"name\":\"featured_bar_substitution_rate\",\"status\":\"confirmed\",\"unit\":\"percent\",\"operator\":\"<=\",\"limit\":10},\"ad_variant_id\":\"ad_128\"},{\"scope\":{\"scope_id\":\"scope_475\"},\"spend_usd\":1059.52,\"ad_variant_id\":\"ad_127\",\"qualifying_outcomes\":308,\"primary\":{\"name\":\"net_value\",\"value\":49.3,\"status\":\"projected\",\"unit\":\"USD\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"meets_limit\":true,\"value\":7.69,\"unit\":\"percent\",\"limit\":10,\"status\":\"confirmed\",\"operator\":\"<=\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_291\",\"detail\":\"Case 291 objective: net_value. Budget: 160. Incentive: 0.65.\"},{\"detail\":\"Eligible scope 475 with max_spend 160.\",\"source_id\":\"scope_475\"},{\"detail\":\"Ad 127 contribution: $5.20. Ad 128 contribution: $7.55.\",\"source_id\":\"ad-limit_761\"},{\"detail\":\"Ad 127 historical spend $1059.52 and 308 outcomes. Substitution rate 7.69%.\",\"source_id\":\"delivery_1037\"},{\"detail\":\"Ad 128 historical spend $1059.52 and 242 outcomes. Substitution rate 7.46%.\",\"source_id\":\"delivery_1038\"},{\"source_id\":\"secondary-report_1106\",\"detail\":\"Secondary report for ad 127: 7.69%.\"},{\"detail\":\"Secondary report for ad 128: 7.46%.\",\"source_id\":\"secondary-report_1107\"}]",
+  "rationale": "Ad 128 is selected as the reservation alternative because its projected net value ($88.40) is higher than Ad 127's ($49.30). Both versions meet the featured bar substitution rate limit of 10%. Projected outcomes and net values were calculated based on historical outcomes per dollar and the specified $160 reservation price, after accounting for the $0.65 per-order incentive."
+ },
+ "loop_log": []
+}

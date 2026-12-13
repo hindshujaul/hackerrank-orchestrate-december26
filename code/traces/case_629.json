@@ -1,0 +1,435 @@
+{
+ "case_id": "case_629",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_629"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_629",
+    "scope_1077",
+    "scope_1078"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_483",
+    "ad-limit_484",
+    "ad-limit_485",
+    "ad-limit_486",
+    "ad_75",
+    "ad_76",
+    "scope_1077",
+    "scope_1078"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_75",
+    "ad_76",
+    "delivery_1955",
+    "delivery_1956",
+    "outcome-report_4108",
+    "outcome-report_4109",
+    "outcome-report_4110",
+    "outcome-report_4111",
+    "scope_1077",
+    "scope_1078",
+    "secondary-report_2024",
+    "secondary-report_2025"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2024"
+      ],
+      "delivery_ids": [
+       "delivery_1955"
+      ],
+      "label": "ad_75_scope_1077",
+      "outcome_report_ids": [
+       "outcome-report_4109"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2025"
+      ],
+      "delivery_ids": [
+       "delivery_1956"
+      ],
+      "label": "ad_76_scope_1078",
+      "outcome_report_ids": [
+       "outcome-report_4111"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_76",
+      "allocation_usd": 77,
+      "scope_id": "scope_1078"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_629"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_629",
+    "scope_1077",
+    "scope_1078"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_483",
+    "ad-limit_484",
+    "ad-limit_485",
+    "ad-limit_486",
+    "ad_75",
+    "ad_76",
+    "scope_1077",
+    "scope_1078"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_75",
+    "ad_76",
+    "delivery_1955",
+    "delivery_1956",
+    "outcome-report_4108",
+    "outcome-report_4109",
+    "outcome-report_4110",
+    "outcome-report_4111",
+    "scope_1077",
+    "scope_1078",
+    "secondary-report_2024",
+    "secondary-report_2025"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2024"
+      ],
+      "delivery_ids": [
+       "delivery_1955"
+      ],
+      "label": "ad_75_scope_1077",
+      "outcome_report_ids": [
+       "outcome-report_4109"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2025"
+      ],
+      "delivery_ids": [
+       "delivery_1956"
+      ],
+      "label": "ad_76_scope_1078",
+      "outcome_report_ids": [
+       "outcome-report_4111"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_76",
+      "allocation_usd": 77,
+      "scope_id": "scope_1078"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 8896,
+   "output": 4593,
+   "cache_read": 4068,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 4606,
+   "output": 4761,
+   "cache_read": 2034,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 571.7,
+ "plan": {
+  "decision_metrics": [
+   {
+    "spend_usd": 290.96,
+    "ad_variant_id": "ad_75",
+    "scope": {
+     "scope_id": "scope_1077"
+    },
+    "secondary": {
+     "operator": "<=",
+     "name": "dealer_no_show_rate",
+     "limit": 18,
+     "value": 15.62,
+     "unit": "percent",
+     "meets_limit": true,
+     "status": "confirmed"
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 3.31
+    },
+    "qualifying_outcomes": 88
+   },
+   {
+    "qualifying_outcomes": 64,
+    "ad_variant_id": "ad_76",
+    "spend_usd": 290.96,
+    "scope": {
+     "scope_id": "scope_1078"
+    },
+    "primary": {
+     "status": "confirmed",
+     "value": 4.55,
+     "unit": "USD",
+     "name": "cost_per_outcome"
+    },
+    "secondary": {
+     "name": "dealer_no_show_rate",
+     "value": 15.07,
+     "status": "confirmed",
+     "operator": "<=",
+     "meets_limit": true,
+     "limit": 18,
+     "unit": "percent"
+    }
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_76",
+    "scope_id": "scope_1078",
+    "allocation_usd": 77.0
+   }
+  ],
+  "comparisons": [],
+  "rationale": "Ad 75 in Greater London (scope 1077) is excluded due to a spend limit of 0 USD (ad-limit_484). Ad 76 in West Midlands (scope 1078) passes the secondary limit and is funded up to its ad limit of 77 USD. The remaining budget is unallocated as no other eligible ads meet the criteria.",
+  "creative_recommendations": [],
+  "evidence_refs": [
+   {
+    "detail": "Case 629: objective cost_per_outcome, budget 155 USD, cutoff 2026-04-23.",
+    "source_id": "case_629"
+   },
+   {
+    "detail": "Scope 1077 cap 120 USD.",
+    "source_id": "scope_1077"
+   },
+   {
+    "detail": "Scope 1078 cap 130 USD.",
+    "source_id": "scope_1078"
+   },
+   {
+    "detail": "Ad 75 outcomes: 88 attended eligible Kangoo E-Tech test drives.",
+    "source_id": "outcome-report_4109"
+   },
+   {
+    "detail": "Ad 75 dealer no-show rate: 15.62% (60/384).",
+    "source_id": "secondary-report_2024"
+   },
+   {
+    "source_id": "ad-limit_484",
+    "detail": "Ad 75 in scope 1077 spend limit set to 0 USD on 2026-04-22."
+   },
+   {
+    "source_id": "outcome-report_4111",
+    "detail": "Ad 76 outcomes: 64 attended eligible Kangoo E-Tech test drives."
+   },
+   {
+    "detail": "Ad 76 dealer no-show rate: 15.07% (44/292).",
+    "source_id": "secondary-report_2025"
+   },
+   {
+    "detail": "Ad 76 in scope 1078 spend limit set to 77 USD on 2026-04-22.",
+    "source_id": "ad-limit_486"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_629",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_1078\"},\"allocation_usd\":77}]",
+  "unallocated_budget_usd": "78",
+  "decision_metrics_json": "[{\"spend_usd\":290.96,\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1077\"},\"secondary\":{\"operator\":\"<=\",\"name\":\"dealer_no_show_rate\",\"limit\":18,\"value\":15.62,\"unit\":\"percent\",\"meets_limit\":true,\"status\":\"confirmed\"},\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":3.31},\"qualifying_outcomes\":88},{\"qualifying_outcomes\":64,\"ad_variant_id\":\"ad_76\",\"spend_usd\":290.96,\"scope\":{\"scope_id\":\"scope_1078\"},\"primary\":{\"status\":\"confirmed\",\"value\":4.55,\"unit\":\"USD\",\"name\":\"cost_per_outcome\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":15.07,\"status\":\"confirmed\",\"operator\":\"<=\",\"meets_limit\":true,\"limit\":18,\"unit\":\"percent\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Case 629: objective cost_per_outcome, budget 155 USD, cutoff 2026-04-23.\",\"source_id\":\"case_629\"},{\"detail\":\"Scope 1077 cap 120 USD.\",\"source_id\":\"scope_1077\"},{\"detail\":\"Scope 1078 cap 130 USD.\",\"source_id\":\"scope_1078\"},{\"detail\":\"Ad 75 outcomes: 88 attended eligible Kangoo E-Tech test drives.\",\"source_id\":\"outcome-report_4109\"},{\"detail\":\"Ad 75 dealer no-show rate: 15.62% (60/384).\",\"source_id\":\"secondary-report_2024\"},{\"source_id\":\"ad-limit_484\",\"detail\":\"Ad 75 in scope 1077 spend limit set to 0 USD on 2026-04-22.\"},{\"source_id\":\"outcome-report_4111\",\"detail\":\"Ad 76 outcomes: 64 attended eligible Kangoo E-Tech test drives.\"},{\"detail\":\"Ad 76 dealer no-show rate: 15.07% (44/292).\",\"source_id\":\"secondary-report_2025\"},{\"detail\":\"Ad 76 in scope 1078 spend limit set to 77 USD on 2026-04-22.\",\"source_id\":\"ad-limit_486\"}]",
+  "rationale": "Ad 75 in Greater London (scope 1077) is excluded due to a spend limit of 0 USD (ad-limit_484). Ad 76 in West Midlands (scope 1078) passes the secondary limit and is funded up to its ad limit of 77 USD. The remaining budget is unallocated as no other eligible ads meet the criteria."
+ },
+ "loop_log": []
+}

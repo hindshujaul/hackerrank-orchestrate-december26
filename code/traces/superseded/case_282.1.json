@@ -1,0 +1,437 @@
+{
+ "case_id": "case_282",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "case_282"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "campaign_briefs/dailyobjects.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_282",
+    "scope_471",
+    "scope_472"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "campaign_07"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_746",
+    "ad-limit_748",
+    "ad_33",
+    "ad_34",
+    "scope_471"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_33",
+    "ad_34",
+    "delivery_1031",
+    "delivery_1032",
+    "delivery_1033",
+    "outcome-report_2129",
+    "outcome-report_2130",
+    "outcome-report_2131",
+    "outcome-report_2132",
+    "outcome-report_2134",
+    "outcome-report_2135",
+    "scope_471",
+    "scope_472",
+    "secondary-report_1100",
+    "secondary-report_1101",
+    "secondary-report_1102"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_2130"
+      ],
+      "value_per_outcome_usd": null,
+      "label": "ad_33",
+      "secondary_report_ids": [
+       "secondary-report_1100"
+      ],
+      "delivery_ids": [
+       "delivery_1031"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_1032"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1101"
+      ],
+      "value_per_outcome_usd": null,
+      "label": "ad_34",
+      "outcome_report_ids": [
+       "outcome-report_2132"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_471",
+      "allocation_usd": 150,
+      "ad_id": "ad_34"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "{'scope_id': 'scope_471'} is not a scope of case_282; funded ad_34@{'scope_id': 'scope_471'} has no decision_metrics entry",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "case_282"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "campaign_briefs/dailyobjects.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_282",
+    "scope_471",
+    "scope_472"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "campaign_07"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_746",
+    "ad-limit_748",
+    "ad_33",
+    "ad_34",
+    "scope_471"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_33",
+    "ad_34",
+    "delivery_1031",
+    "delivery_1032",
+    "delivery_1033",
+    "outcome-report_2129",
+    "outcome-report_2130",
+    "outcome-report_2131",
+    "outcome-report_2132",
+    "outcome-report_2134",
+    "outcome-report_2135",
+    "scope_471",
+    "scope_472",
+    "secondary-report_1100",
+    "secondary-report_1101",
+    "secondary-report_1102"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_2130"
+      ],
+      "value_per_outcome_usd": null,
+      "label": "ad_33",
+      "secondary_report_ids": [
+       "secondary-report_1100"
+      ],
+      "delivery_ids": [
+       "delivery_1031"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_1032"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1101"
+      ],
+      "value_per_outcome_usd": null,
+      "label": "ad_34",
+      "outcome_report_ids": [
+       "outcome-report_2132"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_471",
+      "allocation_usd": 150,
+      "ad_id": "ad_34"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "{'scope_id': 'scope_471'} is not a scope of case_282; funded ad_34@{'scope_id': 'scope_471'} has no decision_metrics entry",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 6632,
+   "output": 3606,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 14224,
+   "output": 2584,
+   "cache_read": 8131,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 51.1,
+ "plan": {
+  "decision_metrics": [
+   {
+    "primary": {
+     "name": "net_value",
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 21.2
+    },
+    "ad_variant_id": "ad_33",
+    "scope": {
+     "scope_id": "scope_471"
+    },
+    "secondary": {
+     "value": 7.63,
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10,
+     "unit": "percent",
+     "name": "eligible_case_return_rate",
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_34",
+    "scope": {
+     "scope_id": "scope_471"
+    },
+    "secondary": {
+     "operator": "<=",
+     "meets_limit": true,
+     "status": "confirmed",
+     "value": 7.25,
+     "limit": 10,
+     "name": "eligible_case_return_rate",
+     "unit": "percent"
+    },
+    "primary": {
+     "name": "net_value",
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 68.75
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_34",
+    "scope_id": "scope_471",
+    "allocation_usd": 150.0
+   }
+  ],
+  "rationale": "Between the two full-budget signed reservations in Mumbai (scope_471), both ad_33 and ad_34 satisfy the 10% return rate limit (7.63% and 7.25% respectively). Projecting qualifying outcomes from historical performance and applying the specific contribution terms, ad_33 yields a net value of $21.20 ($6.00 contribution minus $0.65 incentive, times 32 projected outcomes, minus $150 reservation), while ad_34 yields a superior net value of $68.75 ($9.40 contribution minus $0.65 incentive, times 25 projected outcomes, minus $150 reservation). Therefore, we fund ad_34 with the full $150 budget.",
+  "evidence_refs": [
+   {
+    "detail": "ad_33 projected 32 qualifying outcomes for $150 reservation spend, yielding $21.20 net value after incentives and reservation price.",
+    "source_id": "delivery_1031"
+   },
+   {
+    "source_id": "delivery_1032",
+    "detail": "ad_34 projected 25 qualifying outcomes for $150 reservation spend, yielding $68.75 net value after incentives and reservation price."
+   },
+   {
+    "source_id": "secondary-report_1100",
+    "detail": "ad_33 return rate is 7.63%, passing the 10% limit."
+   },
+   {
+    "detail": "ad_34 return rate is 7.25%, passing the 10% limit.",
+    "source_id": "secondary-report_1101"
+   },
+   {
+    "detail": "ad_33 signed reservation terms and contribution of $6.00 per order.",
+    "source_id": "ad-limit_746"
+   },
+   {
+    "detail": "ad_34 signed reservation terms and contribution of $9.40 per order.",
+    "source_id": "ad-limit_748"
+   }
+  ],
+  "comparisons": []
+ },
+ "row": {
+  "case_id": "case_282",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_471\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":21.2},\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_471\"},\"secondary\":{\"value\":7.63,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"unit\":\"percent\",\"name\":\"eligible_case_return_rate\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_471\"},\"secondary\":{\"operator\":\"<=\",\"meets_limit\":true,\"status\":\"confirmed\",\"value\":7.25,\"limit\":10,\"name\":\"eligible_case_return_rate\",\"unit\":\"percent\"},\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":68.75}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"ad_33 projected 32 qualifying outcomes for $150 reservation spend, yielding $21.20 net value after incentives and reservation price.\",\"source_id\":\"delivery_1031\"},{\"source_id\":\"delivery_1032\",\"detail\":\"ad_34 projected 25 qualifying outcomes for $150 reservation spend, yielding $68.75 net value after incentives and reservation price.\"},{\"source_id\":\"secondary-report_1100\",\"detail\":\"ad_33 return rate is 7.63%, passing the 10% limit.\"},{\"detail\":\"ad_34 return rate is 7.25%, passing the 10% limit.\",\"source_id\":\"secondary-report_1101\"},{\"detail\":\"ad_33 signed reservation terms and contribution of $6.00 per order.\",\"source_id\":\"ad-limit_746\"},{\"detail\":\"ad_34 signed reservation terms and contribution of $9.40 per order.\",\"source_id\":\"ad-limit_748\"}]",
+  "rationale": "Between the two full-budget signed reservations in Mumbai (scope_471), both ad_33 and ad_34 satisfy the 10% return rate limit (7.63% and 7.25% respectively). Projecting qualifying outcomes from historical performance and applying the specific contribution terms, ad_33 yields a net value of $21.20 ($6.00 contribution minus $0.65 incentive, times 32 projected outcomes, minus $150 reservation), while ad_34 yields a superior net value of $68.75 ($9.40 contribution minus $0.65 incentive, times 25 projected outcomes, minus $150 reservation). Therefore, we fund ad_34 with the full $150 budget."
+ },
+ "loop_log": []
+}

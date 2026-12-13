@@ -1,0 +1,536 @@
+{
+ "case_id": "case_283",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "case_283"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "campaign_briefs/samsung.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_283",
+    "scope_1210",
+    "scope_1211"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_41",
+    "ad_42",
+    "delivery_2140",
+    "delivery_2141",
+    "delivery_2142",
+    "outcome-report_4493",
+    "outcome-report_4494",
+    "outcome-report_4495",
+    "outcome-report_4496",
+    "outcome-report_4497",
+    "outcome-report_4498",
+    "outcome-report_4499",
+    "scope_1210",
+    "scope_1211",
+    "secondary-report_2185",
+    "secondary-report_2186",
+    "secondary-report_2187"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "value_per_outcome_usd": null,
+      "delivery_ids": [
+       "delivery_2140"
+      ],
+      "label": "ad_41_scope_1210",
+      "secondary_report_ids": [
+       "secondary-report_2185"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4494"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2141"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2186"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4496"
+      ],
+      "label": "ad_42_scope_1210",
+      "value_per_outcome_usd": null
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_44",
+    "campaign_09",
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_728",
+    "delivery_729",
+    "outcome-report_1057",
+    "outcome-report_1058",
+    "outcome-report_1059",
+    "outcome-report_1060",
+    "outcome-report_4337",
+    "outcome-report_4338",
+    "outcome-report_4500",
+    "outcome-report_4501",
+    "scope_1153",
+    "scope_1209",
+    "scope_265",
+    "scope_266",
+    "secondary-report_590",
+    "secondary-report_591"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_44",
+    "question": "Describe the visual detail of the 'HiLight' feature and the associated copy."
+   },
+   "ms": 51343,
+   "error": null,
+   "result_ids": [
+    "ad_44"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 160,
+      "ad_id": "ad_41",
+      "scope_id": "scope_1210"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "case_283"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "campaign_briefs/samsung.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_283",
+    "scope_1210",
+    "scope_1211"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_41",
+    "ad_42",
+    "delivery_2140",
+    "delivery_2141",
+    "delivery_2142",
+    "outcome-report_4493",
+    "outcome-report_4494",
+    "outcome-report_4495",
+    "outcome-report_4496",
+    "outcome-report_4497",
+    "outcome-report_4498",
+    "outcome-report_4499",
+    "scope_1210",
+    "scope_1211",
+    "secondary-report_2185",
+    "secondary-report_2186",
+    "secondary-report_2187"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "value_per_outcome_usd": null,
+      "delivery_ids": [
+       "delivery_2140"
+      ],
+      "label": "ad_41_scope_1210",
+      "secondary_report_ids": [
+       "secondary-report_2185"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4494"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2141"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2186"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4496"
+      ],
+      "label": "ad_42_scope_1210",
+      "value_per_outcome_usd": null
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_44",
+    "campaign_09",
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_728",
+    "delivery_729",
+    "outcome-report_1057",
+    "outcome-report_1058",
+    "outcome-report_1059",
+    "outcome-report_1060",
+    "outcome-report_4337",
+    "outcome-report_4338",
+    "outcome-report_4500",
+    "outcome-report_4501",
+    "scope_1153",
+    "scope_1209",
+    "scope_265",
+    "scope_266",
+    "secondary-report_590",
+    "secondary-report_591"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_44",
+    "question": "Describe the visual detail of the 'HiLight' feature and the associated copy."
+   },
+   "ms": 51343,
+   "error": null,
+   "result_ids": [
+    "ad_44"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 160,
+      "ad_id": "ad_41",
+      "scope_id": "scope_1210"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 403,
+   "output_tokens": 621
+  }
+ ],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 15086,
+   "output": 5948,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1339.8,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "proposed_change": "Incorporate glowing highlight effects on group chat bubbles to emphasize a 'bright' and easy transition, drawing from the peer's 'HiLight' aesthetic.",
+    "ad_variant_id": "ad_41",
+    "element": "visual effects",
+    "reference": "glowing, vertical oval lights on a black smartwatch screen"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope_id": "scope_1210",
+    "allocation_usd": 160.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome, Budget: 160 USD, Cutoff: 2026-03-28.",
+    "source_id": "case_283"
+   },
+   {
+    "detail": "Eligible scope with max spend of 160 USD.",
+    "source_id": "scope_1210"
+   },
+   {
+    "source_id": "outcome-report_4494",
+    "detail": "195 retained_eligible_fold8_switcher_orders."
+   },
+   {
+    "detail": "Return rate of 7.69% (39/507).",
+    "source_id": "secondary-report_2185"
+   },
+   {
+    "detail": "143 retained_eligible_fold8_switcher_orders.",
+    "source_id": "outcome-report_4496"
+   },
+   {
+    "detail": "Return rate of 7.94% (45/567).",
+    "source_id": "secondary-report_2186"
+   },
+   {
+    "source_id": "delivery_2143",
+    "detail": "Reference delivery for Pixel engagement benchmarks."
+   },
+   {
+    "source_id": "outcome-report_4500",
+    "detail": "4,140 outbound clicks on 101,050 impressions (4.1% rate)."
+   },
+   {
+    "source_id": "ad_44",
+    "detail": "Creative features glowing, vertical oval lights on a smartwatch screen."
+   }
+  ],
+  "rationale": "ad_41 is funded in scope_1210 as it achieved the lowest cost per retained Fold8 switcher order ($6.92) and passed the 10% return rate limit. Google Pixel's delivery_2143 can be used for engagement targets, showing an outbound click rate of 4.1%. The proposed creative edit uses the 'glowing' visual motif from ad_44 to enhance the Fold8 transition demonstration.",
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_1210"
+    },
+    "qualifying_outcomes": 195,
+    "ad_variant_id": "ad_41",
+    "spend_usd": 1349.4,
+    "primary": {
+     "value": 6.92,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "secondary": {
+     "limit": 10,
+     "meets_limit": true,
+     "status": "confirmed",
+     "operator": "<=",
+     "unit": "percent",
+     "name": "eligible_fold8_return_rate",
+     "value": 7.69
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_1210"
+    },
+    "spend_usd": 1349.4,
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 9.44
+    },
+    "ad_variant_id": "ad_42",
+    "qualifying_outcomes": 143,
+    "secondary": {
+     "status": "confirmed",
+     "value": 7.94,
+     "operator": "<=",
+     "meets_limit": true,
+     "limit": 10,
+     "unit": "percent",
+     "name": "eligible_fold8_return_rate"
+    }
+   }
+  ],
+  "comparisons": [
+   {
+    "held_fixed": [
+     "scope_1210 audience",
+     "copy",
+     "CTA",
+     "offer"
+    ],
+    "status": "proposed",
+    "varied": [
+     "visual highlights on chat bubbles"
+    ],
+    "arms": [
+     "original ad_41",
+     "ad_41 with glowing highlight effects"
+    ],
+    "decision_rule": "Switch if the edit reduces cost per retained Fold8 switcher order and the return rate remains at or below 10% after the test settles."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_283",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_1210\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_1210\"},\"qualifying_outcomes\":195,\"ad_variant_id\":\"ad_41\",\"spend_usd\":1349.4,\"primary\":{\"value\":6.92,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"secondary\":{\"limit\":10,\"meets_limit\":true,\"status\":\"confirmed\",\"operator\":\"<=\",\"unit\":\"percent\",\"name\":\"eligible_fold8_return_rate\",\"value\":7.69}},{\"scope\":{\"scope_id\":\"scope_1210\"},\"spend_usd\":1349.4,\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":9.44},\"ad_variant_id\":\"ad_42\",\"qualifying_outcomes\":143,\"secondary\":{\"status\":\"confirmed\",\"value\":7.94,\"operator\":\"<=\",\"meets_limit\":true,\"limit\":10,\"unit\":\"percent\",\"name\":\"eligible_fold8_return_rate\"}}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Incorporate glowing highlight effects on group chat bubbles to emphasize a 'bright' and easy transition, drawing from the peer's 'HiLight' aesthetic.\",\"ad_variant_id\":\"ad_41\",\"element\":\"visual effects\",\"reference\":\"glowing, vertical oval lights on a black smartwatch screen\"}]",
+  "comparisons_json": "[{\"held_fixed\":[\"scope_1210 audience\",\"copy\",\"CTA\",\"offer\"],\"status\":\"proposed\",\"varied\":[\"visual highlights on chat bubbles\"],\"arms\":[\"original ad_41\",\"ad_41 with glowing highlight effects\"],\"decision_rule\":\"Switch if the edit reduces cost per retained Fold8 switcher order and the return rate remains at or below 10% after the test settles.\"}]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome, Budget: 160 USD, Cutoff: 2026-03-28.\",\"source_id\":\"case_283\"},{\"detail\":\"Eligible scope with max spend of 160 USD.\",\"source_id\":\"scope_1210\"},{\"source_id\":\"outcome-report_4494\",\"detail\":\"195 retained_eligible_fold8_switcher_orders.\"},{\"detail\":\"Return rate of 7.69% (39/507).\",\"source_id\":\"secondary-report_2185\"},{\"detail\":\"143 retained_eligible_fold8_switcher_orders.\",\"source_id\":\"outcome-report_4496\"},{\"detail\":\"Return rate of 7.94% (45/567).\",\"source_id\":\"secondary-report_2186\"},{\"source_id\":\"delivery_2143\",\"detail\":\"Reference delivery for Pixel engagement benchmarks.\"},{\"source_id\":\"outcome-report_4500\",\"detail\":\"4,140 outbound clicks on 101,050 impressions (4.1% rate).\"},{\"source_id\":\"ad_44\",\"detail\":\"Creative features glowing, vertical oval lights on a smartwatch screen.\"}]",
+  "rationale": "ad_41 is funded in scope_1210 as it achieved the lowest cost per retained Fold8 switcher order ($6.92) and passed the 10% return rate limit. Google Pixel's delivery_2143 can be used for engagement targets, showing an outbound click rate of 4.1%. The proposed creative edit uses the 'glowing' visual motif from ad_44 to enhance the Fold8 transition demonstration."
+ },
+ "loop_log": []
+}

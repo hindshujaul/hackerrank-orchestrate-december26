@@ -1,0 +1,462 @@
+{
+ "case_id": "case_591",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "case_591"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "campaign_briefs/bose.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_591",
+    "scope_1039",
+    "scope_1040"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_464",
+    "ad-limit_465",
+    "ad_123",
+    "ad_124",
+    "scope_1039"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "delivery_1890",
+    "delivery_1891",
+    "delivery_1892",
+    "outcome-report_3974",
+    "outcome-report_3975",
+    "outcome-report_3976",
+    "outcome-report_3977",
+    "outcome-report_3978",
+    "outcome-report_3979",
+    "outcome-report_3980",
+    "scope_1039",
+    "scope_1040",
+    "secondary-report_1959",
+    "secondary-report_1960",
+    "secondary-report_1961"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_3975"
+      ],
+      "label": "ad_124_ny",
+      "delivery_ids": [
+       "delivery_1890"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1959"
+      ],
+      "value_per_outcome_usd": 42
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3977"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1960"
+      ],
+      "label": "ad_123_ny",
+      "delivery_ids": [
+       "delivery_1891"
+      ],
+      "value_per_outcome_usd": 42
+     },
+     {
+      "label": "ad_124_ma",
+      "delivery_ids": [
+       "delivery_1892"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1961"
+      ],
+      "value_per_outcome_usd": 42,
+      "outcome_report_ids": [
+       "outcome-report_3979"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "case_591"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "campaign_briefs/bose.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_591",
+    "scope_1039",
+    "scope_1040"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_464",
+    "ad-limit_465",
+    "ad_123",
+    "ad_124",
+    "scope_1039"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "delivery_1890",
+    "delivery_1891",
+    "delivery_1892",
+    "outcome-report_3974",
+    "outcome-report_3975",
+    "outcome-report_3976",
+    "outcome-report_3977",
+    "outcome-report_3978",
+    "outcome-report_3979",
+    "outcome-report_3980",
+    "scope_1039",
+    "scope_1040",
+    "secondary-report_1959",
+    "secondary-report_1960",
+    "secondary-report_1961"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_3975"
+      ],
+      "label": "ad_124_ny",
+      "delivery_ids": [
+       "delivery_1890"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1959"
+      ],
+      "value_per_outcome_usd": 42
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3977"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1960"
+      ],
+      "label": "ad_123_ny",
+      "delivery_ids": [
+       "delivery_1891"
+      ],
+      "value_per_outcome_usd": 42
+     },
+     {
+      "label": "ad_124_ma",
+      "delivery_ids": [
+       "delivery_1892"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1961"
+      ],
+      "value_per_outcome_usd": 42,
+      "outcome_report_ids": [
+       "outcome-report_3979"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 10883,
+   "output": 8633,
+   "cache_read": 2035,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1666.4,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_124",
+    "scope_id": "scope_1039",
+    "allocation_usd": 77.0
+   },
+   {
+    "ad_variant_id": "ad_124",
+    "scope_id": "scope_1040",
+    "allocation_usd": 35.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 176,
+    "spend_usd": 1281.28,
+    "ad_variant_id": "ad_124",
+    "scope": {
+     "scope_id": "scope_1039"
+    },
+    "secondary": {
+     "operator": "<=",
+     "limit": 8,
+     "unit": "percent",
+     "name": "coastal_collection_return_rate",
+     "status": "confirmed",
+     "value": 5.56,
+     "meets_limit": true
+    },
+    "primary": {
+     "value": 6110.72,
+     "name": "net_value",
+     "unit": "USD",
+     "status": "confirmed"
+    }
+   },
+   {
+    "spend_usd": 1281.28,
+    "secondary": {
+     "value": 6.25,
+     "meets_limit": true,
+     "operator": "<=",
+     "name": "coastal_collection_return_rate",
+     "status": "confirmed",
+     "unit": "percent",
+     "limit": 8
+    },
+    "qualifying_outcomes": 110,
+    "scope": {
+     "scope_id": "scope_1039"
+    },
+    "ad_variant_id": "ad_123",
+    "primary": {
+     "value": 3338.72,
+     "unit": "USD",
+     "name": "net_value",
+     "status": "confirmed"
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_1040"
+    },
+    "qualifying_outcomes": 77,
+    "primary": {
+     "status": "confirmed",
+     "name": "net_value",
+     "value": 1872.64,
+     "unit": "USD"
+    },
+    "spend_usd": 1361.36,
+    "ad_variant_id": "ad_124",
+    "secondary": {
+     "value": 4.55,
+     "meets_limit": true,
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8,
+     "unit": "percent",
+     "name": "coastal_collection_return_rate"
+    }
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Request objective and constraints.",
+    "source_id": "case_591"
+   },
+   {
+    "source_id": "scope_1039",
+    "detail": "NY scope cap $77.0."
+   },
+   {
+    "source_id": "scope_1040",
+    "detail": "MA scope cap $35.0."
+   },
+   {
+    "detail": "ad_124 NY qualifying outcomes: 176.",
+    "source_id": "outcome-report_3975"
+   },
+   {
+    "detail": "ad_124 NY return rate: 5.56%.",
+    "source_id": "secondary-report_1959"
+   },
+   {
+    "source_id": "outcome-report_3977",
+    "detail": "ad_123 NY qualifying outcomes: 110."
+   },
+   {
+    "source_id": "secondary-report_1960",
+    "detail": "ad_123 NY return rate: 6.25%."
+   },
+   {
+    "detail": "ad_124 MA qualifying outcomes: 77.",
+    "source_id": "outcome-report_3979"
+   },
+   {
+    "detail": "ad_124 MA return rate: 4.55%.",
+    "source_id": "secondary-report_1961"
+   },
+   {
+    "source_id": "ad-limit_464",
+    "detail": "ad_124 NY limit $77.0."
+   },
+   {
+    "source_id": "ad-limit_465",
+    "detail": "ad_123 NY limit $77.0."
+   }
+  ],
+  "rationale": "The QuietComfort video (ad_124) is the top performer for net value in New York and Massachusetts, with return rates well below the 8% limit. Funding is limited by the scope caps in New York ($77.0) and Massachusetts ($35.0).",
+  "comparisons": [],
+  "creative_recommendations": []
+ },
+ "row": {
+  "case_id": "case_591",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1039\"},\"allocation_usd\":77},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1040\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": "43",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":176,\"spend_usd\":1281.28,\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1039\"},\"secondary\":{\"operator\":\"<=\",\"limit\":8,\"unit\":\"percent\",\"name\":\"coastal_collection_return_rate\",\"status\":\"confirmed\",\"value\":5.56,\"meets_limit\":true},\"primary\":{\"value\":6110.72,\"name\":\"net_value\",\"unit\":\"USD\",\"status\":\"confirmed\"}},{\"spend_usd\":1281.28,\"secondary\":{\"value\":6.25,\"meets_limit\":true,\"operator\":\"<=\",\"name\":\"coastal_collection_return_rate\",\"status\":\"confirmed\",\"unit\":\"percent\",\"limit\":8},\"qualifying_outcomes\":110,\"scope\":{\"scope_id\":\"scope_1039\"},\"ad_variant_id\":\"ad_123\",\"primary\":{\"value\":3338.72,\"unit\":\"USD\",\"name\":\"net_value\",\"status\":\"confirmed\"}},{\"scope\":{\"scope_id\":\"scope_1040\"},\"qualifying_outcomes\":77,\"primary\":{\"status\":\"confirmed\",\"name\":\"net_value\",\"value\":1872.64,\"unit\":\"USD\"},\"spend_usd\":1361.36,\"ad_variant_id\":\"ad_124\",\"secondary\":{\"value\":4.55,\"meets_limit\":true,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"unit\":\"percent\",\"name\":\"coastal_collection_return_rate\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Request objective and constraints.\",\"source_id\":\"case_591\"},{\"source_id\":\"scope_1039\",\"detail\":\"NY scope cap $77.0.\"},{\"source_id\":\"scope_1040\",\"detail\":\"MA scope cap $35.0.\"},{\"detail\":\"ad_124 NY qualifying outcomes: 176.\",\"source_id\":\"outcome-report_3975\"},{\"detail\":\"ad_124 NY return rate: 5.56%.\",\"source_id\":\"secondary-report_1959\"},{\"source_id\":\"outcome-report_3977\",\"detail\":\"ad_123 NY qualifying outcomes: 110.\"},{\"source_id\":\"secondary-report_1960\",\"detail\":\"ad_123 NY return rate: 6.25%.\"},{\"detail\":\"ad_124 MA qualifying outcomes: 77.\",\"source_id\":\"outcome-report_3979\"},{\"detail\":\"ad_124 MA return rate: 4.55%.\",\"source_id\":\"secondary-report_1961\"},{\"source_id\":\"ad-limit_464\",\"detail\":\"ad_124 NY limit $77.0.\"},{\"source_id\":\"ad-limit_465\",\"detail\":\"ad_123 NY limit $77.0.\"}]",
+  "rationale": "The QuietComfort video (ad_124) is the top performer for net value in New York and Massachusetts, with return rates well below the 8% limit. Funding is limited by the scope caps in New York ($77.0) and Massachusetts ($35.0)."
+ },
+ "loop_log": []
+}

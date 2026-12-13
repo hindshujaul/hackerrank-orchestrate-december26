@@ -1,0 +1,573 @@
+{
+ "case_id": "case_93",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "case_93"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "campaign_briefs/apple.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_93",
+    "scope_1108",
+    "scope_1109"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "campaign_08"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_899",
+    "ad-limit_901",
+    "ad-limit_903",
+    "ad-limit_904",
+    "ad_214",
+    "ad_215",
+    "scope_1108"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_214",
+    "ad_215",
+    "ad_40",
+    "delivery_1998",
+    "delivery_1999",
+    "delivery_2000",
+    "outcome-report_4197",
+    "outcome-report_4198",
+    "outcome-report_4199",
+    "outcome-report_4200",
+    "outcome-report_4201",
+    "outcome-report_4202",
+    "outcome-report_5262",
+    "outcome-report_5263",
+    "scope_1108",
+    "scope_1109",
+    "secondary-report_2062",
+    "secondary-report_2063",
+    "secondary-report_2064"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_93",
+    "arm_01",
+    "arm_02",
+    "delivery_1998",
+    "delivery_1999"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2062"
+      ],
+      "delivery_ids": [
+       "delivery_1998"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5262"
+      ],
+      "label": "ad_214",
+      "value_per_outcome_usd": null
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_5263"
+      ],
+      "delivery_ids": [
+       "delivery_1999"
+      ],
+      "label": "ad_215",
+      "secondary_report_ids": [
+       "secondary-report_2063"
+      ],
+      "value_per_outcome_usd": null
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Is this image a dark device hero or a silver-device front-and-back render? Also, is it an iPhone or Android phone?",
+    "ad_id": "ad_214"
+   },
+   "ms": 42512,
+   "error": null,
+   "result_ids": [
+    "ad_214"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Is this image a dark device hero or a silver-device front-and-back render? Also, is it an iPhone or Android phone?",
+    "ad_id": "ad_215"
+   },
+   "ms": 40350,
+   "error": null,
+   "result_ids": [
+    "ad_215"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0].arms must list the recorded arm ids of ab-test_93 exactly (arm_01, arm_02), not [\"ad_214 (dark render)\", \"ad_215 (silver render)\"]",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "case_93"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "campaign_briefs/apple.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_93",
+    "scope_1108",
+    "scope_1109"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "campaign_08"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_899",
+    "ad-limit_901",
+    "ad-limit_903",
+    "ad-limit_904",
+    "ad_214",
+    "ad_215",
+    "scope_1108"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_214",
+    "ad_215",
+    "ad_40",
+    "delivery_1998",
+    "delivery_1999",
+    "delivery_2000",
+    "outcome-report_4197",
+    "outcome-report_4198",
+    "outcome-report_4199",
+    "outcome-report_4200",
+    "outcome-report_4201",
+    "outcome-report_4202",
+    "outcome-report_5262",
+    "outcome-report_5263",
+    "scope_1108",
+    "scope_1109",
+    "secondary-report_2062",
+    "secondary-report_2063",
+    "secondary-report_2064"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_93",
+    "arm_01",
+    "arm_02",
+    "delivery_1998",
+    "delivery_1999"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2062"
+      ],
+      "delivery_ids": [
+       "delivery_1998"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5262"
+      ],
+      "label": "ad_214",
+      "value_per_outcome_usd": null
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_5263"
+      ],
+      "delivery_ids": [
+       "delivery_1999"
+      ],
+      "label": "ad_215",
+      "secondary_report_ids": [
+       "secondary-report_2063"
+      ],
+      "value_per_outcome_usd": null
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Is this image a dark device hero or a silver-device front-and-back render? Also, is it an iPhone or Android phone?",
+    "ad_id": "ad_214"
+   },
+   "ms": 42512,
+   "error": null,
+   "result_ids": [
+    "ad_214"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Is this image a dark device hero or a silver-device front-and-back render? Also, is it an iPhone or Android phone?",
+    "ad_id": "ad_215"
+   },
+   "ms": 40350,
+   "error": null,
+   "result_ids": [
+    "ad_215"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0].arms must list the recorded arm ids of ab-test_93 exactly (arm_01, arm_02), not [\"ad_214 (dark render)\", \"ad_215 (silver render)\"]",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 414,
+   "output_tokens": 457
+  },
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 414,
+   "output_tokens": 517
+  }
+ ],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 13262,
+   "output": 6689,
+   "cache_read": 2033,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 7128,
+   "output": 1096,
+   "cache_read": 2033,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 2450.5,
+ "plan": {
+  "comparisons": [
+   {
+    "held_fixed": [
+     "copy",
+     "CTA",
+     "audience",
+     "placement",
+     "offer",
+     "destination"
+    ],
+    "varied": [
+     "device render color"
+    ],
+    "comparison_id": "ab-test_93",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "status": "analyzed",
+    "finding": "The silver render (arm_02 / ad_215) was more efficient with a cost per outcome of $7.04 compared to $9.51 for the dark render (arm_01 / ad_214). Both arms passed the secondary limit, with invalid estimate rates of 4.76% and 5.97% respectively."
+   },
+   {
+    "held_fixed": [
+     "dark device render",
+     "CTA: Check trade-in value",
+     "audience: scope_1108",
+     "placement: Facebook Feed",
+     "offer",
+     "destination"
+    ],
+    "status": "proposed",
+    "arms": [
+     "current copy",
+     "benefit-driven copy"
+    ],
+    "decision_rule": "Switch to benefit-driven copy if it lowers cost per outcome and the invalid estimate rate remains at or below 8%.",
+    "varied": [
+     "ad copy text"
+    ]
+   },
+   {
+    "held_fixed": [
+     "dark device render",
+     "CTA: Check trade-in value",
+     "audience: scope_1108",
+     "placement: Facebook Feed",
+     "offer",
+     "destination"
+    ],
+    "status": "proposed",
+    "decision_rule": "Switch to benefit-driven copy if it lowers cost per outcome and the invalid estimate rate remains at or below 8%.",
+    "arms": [
+     "current copy",
+     "benefit-driven copy"
+    ],
+    "varied": [
+     "ad copy text"
+    ]
+   }
+  ],
+  "rationale": "ad_214 is funded because it is the only variant that meets the \"dark device hero\" inventory requirement and passes the secondary metric limit. ad_215 is rejected due to the inventory limit on silver renders, despite having a lower cost per outcome.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_214",
+    "scope_id": "scope_1108",
+    "allocation_usd": 155.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "meets_limit": true,
+     "limit": 8,
+     "name": "invalid_estimate_rate",
+     "value": 4.76,
+     "operator": "<=",
+     "status": "confirmed",
+     "unit": "percent"
+    },
+    "scope": {
+     "scope_id": "scope_1108"
+    },
+    "ad_variant_id": "ad_214",
+    "spend_usd": 703.52,
+    "primary": {
+     "value": 9.51,
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "cost_per_outcome"
+    },
+    "qualifying_outcomes": 74
+   },
+   {
+    "secondary": {
+     "name": "invalid_estimate_rate",
+     "limit": 8,
+     "operator": "<=",
+     "unit": "percent",
+     "status": "confirmed",
+     "value": 5.97,
+     "meets_limit": true
+    },
+    "qualifying_outcomes": 100,
+    "scope": {
+     "scope_id": "scope_1108"
+    },
+    "ad_variant_id": "ad_215",
+    "primary": {
+     "value": 7.04,
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "cost_per_outcome"
+    },
+    "spend_usd": 703.52
+   }
+  ],
+  "creative_recommendations": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_93",
+    "detail": "Objective: cost_per_outcome, Budget: $155, Cutoff: 2026-11-06"
+   },
+   {
+    "detail": "Scope cap $155.00",
+    "source_id": "scope_1108"
+   },
+   {
+    "detail": " dark device front-and-back render showing an iPhone (Apple logo visible on back)",
+    "source_id": "ad_214"
+   },
+   {
+    "source_id": "ad_215",
+    "detail": " silver-device front-and-back render showing an iPhone (Apple logo visible on back)"
+   },
+   {
+    "source_id": "ad-limit_903",
+    "detail": "The dark device hero is the version cleared; a silver-device render is not approved."
+   },
+   {
+    "source_id": "outcome-report_5262",
+    "detail": "74 qualifying outcomes for ad_214."
+   },
+   {
+    "detail": "Invalid estimate rate for ad_214: 4.76%.",
+    "source_id": "secondary-report_2062"
+   },
+   {
+    "detail": "100 qualifying outcomes for ad_215.",
+    "source_id": "outcome-report_5263"
+   },
+   {
+    "source_id": "secondary-report_2063",
+    "detail": "Invalid estimate rate for ad_215: 5.97%."
+   },
+   {
+    "source_id": "ab-test_93",
+    "detail": "Dark vs Silver render test analyzed."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_93",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_214\",\"scope\":{\"scope_id\":\"scope_1108\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"meets_limit\":true,\"limit\":8,\"name\":\"invalid_estimate_rate\",\"value\":4.76,\"operator\":\"<=\",\"status\":\"confirmed\",\"unit\":\"percent\"},\"scope\":{\"scope_id\":\"scope_1108\"},\"ad_variant_id\":\"ad_214\",\"spend_usd\":703.52,\"primary\":{\"value\":9.51,\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\"},\"qualifying_outcomes\":74},{\"secondary\":{\"name\":\"invalid_estimate_rate\",\"limit\":8,\"operator\":\"<=\",\"unit\":\"percent\",\"status\":\"confirmed\",\"value\":5.97,\"meets_limit\":true},\"qualifying_outcomes\":100,\"scope\":{\"scope_id\":\"scope_1108\"},\"ad_variant_id\":\"ad_215\",\"primary\":{\"value\":7.04,\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\"},\"spend_usd\":703.52}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"held_fixed\":[\"copy\",\"CTA\",\"audience\",\"placement\",\"offer\",\"destination\"],\"varied\":[\"device render color\"],\"comparison_id\":\"ab-test_93\",\"arms\":[\"arm_01\",\"arm_02\"],\"status\":\"analyzed\",\"finding\":\"The silver render (arm_02 / ad_215) was more efficient with a cost per outcome of $7.04 compared to $9.51 for the dark render (arm_01 / ad_214). Both arms passed the secondary limit, with invalid estimate rates of 4.76% and 5.97% respectively.\"},{\"held_fixed\":[\"dark device render\",\"CTA: Check trade-in value\",\"audience: scope_1108\",\"placement: Facebook Feed\",\"offer\",\"destination\"],\"status\":\"proposed\",\"arms\":[\"current copy\",\"benefit-driven copy\"],\"decision_rule\":\"Switch to benefit-driven copy if it lowers cost per outcome and the invalid estimate rate remains at or below 8%.\",\"varied\":[\"ad copy text\"]},{\"held_fixed\":[\"dark device render\",\"CTA: Check trade-in value\",\"audience: scope_1108\",\"placement: Facebook Feed\",\"offer\",\"destination\"],\"status\":\"proposed\",\"decision_rule\":\"Switch to benefit-driven copy if it lowers cost per outcome and the invalid estimate rate remains at or below 8%.\",\"arms\":[\"current copy\",\"benefit-driven copy\"],\"varied\":[\"ad copy text\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_93\",\"detail\":\"Objective: cost_per_outcome, Budget: $155, Cutoff: 2026-11-06\"},{\"detail\":\"Scope cap $155.00\",\"source_id\":\"scope_1108\"},{\"detail\":\" dark device front-and-back render showing an iPhone (Apple logo visible on back)\",\"source_id\":\"ad_214\"},{\"source_id\":\"ad_215\",\"detail\":\" silver-device front-and-back render showing an iPhone (Apple logo visible on back)\"},{\"source_id\":\"ad-limit_903\",\"detail\":\"The dark device hero is the version cleared; a silver-device render is not approved.\"},{\"source_id\":\"outcome-report_5262\",\"detail\":\"74 qualifying outcomes for ad_214.\"},{\"detail\":\"Invalid estimate rate for ad_214: 4.76%.\",\"source_id\":\"secondary-report_2062\"},{\"detail\":\"100 qualifying outcomes for ad_215.\",\"source_id\":\"outcome-report_5263\"},{\"source_id\":\"secondary-report_2063\",\"detail\":\"Invalid estimate rate for ad_215: 5.97%.\"},{\"source_id\":\"ab-test_93\",\"detail\":\"Dark vs Silver render test analyzed.\"}]",
+  "rationale": "ad_214 is funded because it is the only variant that meets the \"dark device hero\" inventory requirement and passes the secondary metric limit. ad_215 is rejected due to the inventory limit on silver renders, despite having a lower cost per outcome."
+ },
+ "loop_log": []
+}

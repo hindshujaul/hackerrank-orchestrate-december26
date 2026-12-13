@@ -1,0 +1,467 @@
+{
+ "case_id": "case_201",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "case_201"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 90,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "campaign_briefs/samsung.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_201",
+    "scope_760",
+    "scope_761"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 15,
+   "error": null,
+   "result_ids": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 8,
+   "error": null,
+   "result_ids": [
+    "ad-limit_208",
+    "ad-limit_209",
+    "ad_41",
+    "ad_42",
+    "scope_760"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 99,
+   "error": null,
+   "result_ids": [
+    "ad_41",
+    "ad_42",
+    "delivery_1476",
+    "delivery_1477",
+    "delivery_1478",
+    "outcome-report_3104",
+    "outcome-report_3105",
+    "outcome-report_3106",
+    "outcome-report_3107",
+    "outcome-report_3108",
+    "outcome-report_3109",
+    "outcome-report_3110",
+    "scope_760",
+    "scope_761",
+    "secondary-report_1545",
+    "secondary-report_1546",
+    "secondary-report_1547"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 27,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1476"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3105"
+      ],
+      "value_per_outcome_usd": null,
+      "label": "ad_41_scope_760",
+      "secondary_report_ids": [
+       "secondary-report_1545"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1546"
+      ],
+      "value_per_outcome_usd": null,
+      "label": "ad_42_scope_760",
+      "outcome_report_ids": [
+       "outcome-report_3107"
+      ],
+      "delivery_ids": [
+       "delivery_1477"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_1478"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1547"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3109"
+      ],
+      "label": "ad_42_scope_761",
+      "value_per_outcome_usd": null
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "case_201"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 90,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "campaign_briefs/samsung.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_201",
+    "scope_760",
+    "scope_761"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 15,
+   "error": null,
+   "result_ids": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 8,
+   "error": null,
+   "result_ids": [
+    "ad-limit_208",
+    "ad-limit_209",
+    "ad_41",
+    "ad_42",
+    "scope_760"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 99,
+   "error": null,
+   "result_ids": [
+    "ad_41",
+    "ad_42",
+    "delivery_1476",
+    "delivery_1477",
+    "delivery_1478",
+    "outcome-report_3104",
+    "outcome-report_3105",
+    "outcome-report_3106",
+    "outcome-report_3107",
+    "outcome-report_3108",
+    "outcome-report_3109",
+    "outcome-report_3110",
+    "scope_760",
+    "scope_761",
+    "secondary-report_1545",
+    "secondary-report_1546",
+    "secondary-report_1547"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 27,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1476"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3105"
+      ],
+      "value_per_outcome_usd": null,
+      "label": "ad_41_scope_760",
+      "secondary_report_ids": [
+       "secondary-report_1545"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1546"
+      ],
+      "value_per_outcome_usd": null,
+      "label": "ad_42_scope_760",
+      "outcome_report_ids": [
+       "outcome-report_3107"
+      ],
+      "delivery_ids": [
+       "delivery_1477"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_1478"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1547"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3109"
+      ],
+      "label": "ad_42_scope_761",
+      "value_per_outcome_usd": null
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 10219,
+   "output": 4883,
+   "cache_read": 4059,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 9682,
+   "output": 1038,
+   "cache_read": 2035,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 107.4,
+ "plan": {
+  "creative_recommendations": [],
+  "decision_metrics": [
+   {
+    "spend_usd": 1242.56,
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 5.55
+    },
+    "ad_variant_id": "ad_41",
+    "qualifying_outcomes": 224,
+    "secondary": {
+     "value": 7.06,
+     "operator": "<=",
+     "limit": 10,
+     "unit": "percent",
+     "meets_limit": true,
+     "status": "confirmed",
+     "name": "eligible_fold8_return_rate"
+    },
+    "scope": {
+     "scope_id": "scope_760"
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_760"
+    },
+    "qualifying_outcomes": 128,
+    "secondary": {
+     "status": "confirmed",
+     "name": "eligible_fold8_return_rate",
+     "operator": "<=",
+     "meets_limit": true,
+     "value": 6.25,
+     "limit": 10,
+     "unit": "percent"
+    },
+    "ad_variant_id": "ad_42",
+    "primary": {
+     "value": 9.71,
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "spend_usd": 1242.56
+   },
+   {
+    "scope": {
+     "scope_id": "scope_761"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "name": "eligible_fold8_return_rate",
+     "operator": "<=",
+     "meets_limit": true,
+     "limit": 10,
+     "unit": "percent",
+     "value": 7.25
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 16.5,
+     "status": "confirmed"
+    },
+    "spend_usd": 1320.16,
+    "ad_variant_id": "ad_42",
+    "qualifying_outcomes": 80
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_41",
+    "scope_id": "scope_760",
+    "allocation_usd": 80.0
+   },
+   {
+    "ad_variant_id": "ad_42",
+    "scope_id": "scope_761",
+    "allocation_usd": 35.0
+   }
+  ],
+  "rationale": "In California (scope_760), ad_41 outperformed ad_42 with a lower cost per retained Fold8 switcher order ($5.55 vs $9.71) while meeting the 10% return rate limit. In Texas (scope_761), ad_42 met the return rate limit and was funded up to its scope cap of $35.00. The remaining budget of $45.00 is left unallocated due to market and ad spending caps.",
+  "evidence_refs": [
+   {
+    "source_id": "delivery_1476",
+    "detail": "ad_41 in scope_760 achieved cost per outcome of $5.55 with 7.06% return rate."
+   },
+   {
+    "detail": "ad_42 in scope_760 achieved cost per outcome of $9.71 with 6.25% return rate.",
+    "source_id": "delivery_1477"
+   },
+   {
+    "source_id": "delivery_1478",
+    "detail": "ad_42 in scope_761 achieved cost per outcome of $16.50 with 7.25% return rate."
+   },
+   {
+    "detail": "Scope 760 cap is $80.00 and ad_41 limit is $80.00.",
+    "source_id": "ad-limit_208"
+   },
+   {
+    "detail": "Scope 761 cap is $35.00.",
+    "source_id": "scope_761"
+   }
+  ],
+  "comparisons": []
+ },
+ "row": {
+  "case_id": "case_201",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_760\"},\"allocation_usd\":80},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_761\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": "45",
+  "decision_metrics_json": "[{\"spend_usd\":1242.56,\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":5.55},\"ad_variant_id\":\"ad_41\",\"qualifying_outcomes\":224,\"secondary\":{\"value\":7.06,\"operator\":\"<=\",\"limit\":10,\"unit\":\"percent\",\"meets_limit\":true,\"status\":\"confirmed\",\"name\":\"eligible_fold8_return_rate\"},\"scope\":{\"scope_id\":\"scope_760\"}},{\"scope\":{\"scope_id\":\"scope_760\"},\"qualifying_outcomes\":128,\"secondary\":{\"status\":\"confirmed\",\"name\":\"eligible_fold8_return_rate\",\"operator\":\"<=\",\"meets_limit\":true,\"value\":6.25,\"limit\":10,\"unit\":\"percent\"},\"ad_variant_id\":\"ad_42\",\"primary\":{\"value\":9.71,\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\"},\"spend_usd\":1242.56},{\"scope\":{\"scope_id\":\"scope_761\"},\"secondary\":{\"status\":\"confirmed\",\"name\":\"eligible_fold8_return_rate\",\"operator\":\"<=\",\"meets_limit\":true,\"limit\":10,\"unit\":\"percent\",\"value\":7.25},\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":16.5,\"status\":\"confirmed\"},\"spend_usd\":1320.16,\"ad_variant_id\":\"ad_42\",\"qualifying_outcomes\":80}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"delivery_1476\",\"detail\":\"ad_41 in scope_760 achieved cost per outcome of $5.55 with 7.06% return rate.\"},{\"detail\":\"ad_42 in scope_760 achieved cost per outcome of $9.71 with 6.25% return rate.\",\"source_id\":\"delivery_1477\"},{\"source_id\":\"delivery_1478\",\"detail\":\"ad_42 in scope_761 achieved cost per outcome of $16.50 with 7.25% return rate.\"},{\"detail\":\"Scope 760 cap is $80.00 and ad_41 limit is $80.00.\",\"source_id\":\"ad-limit_208\"},{\"detail\":\"Scope 761 cap is $35.00.\",\"source_id\":\"scope_761\"}]",
+  "rationale": "In California (scope_760), ad_41 outperformed ad_42 with a lower cost per retained Fold8 switcher order ($5.55 vs $9.71) while meeting the 10% return rate limit. In Texas (scope_761), ad_42 met the return rate limit and was funded up to its scope cap of $35.00. The remaining budget of $45.00 is left unallocated due to market and ad spending caps."
+ },
+ "loop_log": []
+}

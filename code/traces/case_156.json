@@ -1,0 +1,460 @@
+{
+ "case_id": "case_156",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "case_156"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "campaign_briefs/target.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_156",
+    "scope_725",
+    "scope_726"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_186",
+    "ad-limit_187",
+    "ad_09",
+    "ad_11",
+    "scope_725"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_09",
+    "ad_11",
+    "delivery_1417",
+    "delivery_1418",
+    "delivery_1419",
+    "outcome-report_2983",
+    "outcome-report_2984",
+    "outcome-report_2985",
+    "outcome-report_2986",
+    "outcome-report_2987",
+    "outcome-report_2988",
+    "outcome-report_2989",
+    "scope_725",
+    "scope_726",
+    "secondary-report_1486",
+    "secondary-report_1487",
+    "secondary-report_1488"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_09_scope_725",
+      "delivery_ids": [
+       "delivery_1417"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2984"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1486"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_2986"
+      ],
+      "delivery_ids": [
+       "delivery_1418"
+      ],
+      "label": "ad_11_scope_725",
+      "secondary_report_ids": [
+       "secondary-report_1487"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_2988"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1488"
+      ],
+      "delivery_ids": [
+       "delivery_1419"
+      ],
+      "label": "ad_11_scope_726"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "case_156"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "campaign_briefs/target.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_156",
+    "scope_725",
+    "scope_726"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_186",
+    "ad-limit_187",
+    "ad_09",
+    "ad_11",
+    "scope_725"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_09",
+    "ad_11",
+    "delivery_1417",
+    "delivery_1418",
+    "delivery_1419",
+    "outcome-report_2983",
+    "outcome-report_2984",
+    "outcome-report_2985",
+    "outcome-report_2986",
+    "outcome-report_2987",
+    "outcome-report_2988",
+    "outcome-report_2989",
+    "scope_725",
+    "scope_726",
+    "secondary-report_1486",
+    "secondary-report_1487",
+    "secondary-report_1488"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_09_scope_725",
+      "delivery_ids": [
+       "delivery_1417"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2984"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1486"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_2986"
+      ],
+      "delivery_ids": [
+       "delivery_1418"
+      ],
+      "label": "ad_11_scope_725",
+      "secondary_report_ids": [
+       "secondary-report_1487"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_2988"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1488"
+      ],
+      "delivery_ids": [
+       "delivery_1419"
+      ],
+      "label": "ad_11_scope_726"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 13335,
+   "output": 9511,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 618.3,
+ "plan": {
+  "rationale": "Funded ad_09 in Twin Cities and ad_11 in Chicago as they provided the highest confirmed outcomes while meeting the secondary fulfillment rate limit. The allocation is capped by the scope limits for both markets.",
+  "creative_recommendations": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope_id": "scope_725",
+    "allocation_usd": 62.0
+   },
+   {
+    "ad_variant_id": "ad_11",
+    "scope_id": "scope_726",
+    "allocation_usd": 35.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 187,
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "status": "confirmed",
+     "value": 187,
+     "unit": "count"
+    },
+    "secondary": {
+     "limit": 6,
+     "unit": "percent",
+     "meets_limit": true,
+     "operator": "<=",
+     "status": "confirmed",
+     "value": 2.41,
+     "name": "late_gift_fulfillment_rate"
+    },
+    "ad_variant_id": "ad_09",
+    "scope": {
+     "scope_id": "scope_725"
+    },
+    "spend_usd": 1090.65
+   },
+   {
+    "primary": {
+     "value": 121,
+     "name": "max_confirmed_outcomes",
+     "status": "confirmed",
+     "unit": "count"
+    },
+    "spend_usd": 1090.65,
+    "ad_variant_id": "ad_11",
+    "secondary": {
+     "limit": 6,
+     "meets_limit": true,
+     "unit": "percent",
+     "value": 3.7,
+     "name": "late_gift_fulfillment_rate",
+     "status": "confirmed",
+     "operator": "<="
+    },
+    "qualifying_outcomes": 121,
+    "scope": {
+     "scope_id": "scope_725"
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_726"
+    },
+    "ad_variant_id": "ad_11",
+    "secondary": {
+     "status": "confirmed",
+     "operator": "<=",
+     "name": "late_gift_fulfillment_rate",
+     "limit": 6,
+     "meets_limit": true,
+     "unit": "percent",
+     "value": 3.45
+    },
+    "spend_usd": 1158.85,
+    "qualifying_outcomes": 88,
+    "primary": {
+     "unit": "count",
+     "status": "confirmed",
+     "value": 88,
+     "name": "max_confirmed_outcomes"
+    }
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Budget $125, objective max_confirmed_outcomes, cutoff 2026-12-17.",
+    "source_id": "case_156"
+   },
+   {
+    "detail": "Scope cap $62.0.",
+    "source_id": "scope_725"
+   },
+   {
+    "source_id": "scope_726",
+    "detail": "Scope cap $35.0."
+   },
+   {
+    "detail": "187 net fulfilled featured Apple units.",
+    "source_id": "outcome-report_2984"
+   },
+   {
+    "source_id": "secondary-report_1486",
+    "detail": "2.41% late gift fulfillment rate."
+   },
+   {
+    "detail": "Ad spend limit $62.0 for ad_09 in scope_725.",
+    "source_id": "ad-limit_186"
+   },
+   {
+    "detail": "121 net fulfilled featured Apple units.",
+    "source_id": "outcome-report_2986"
+   },
+   {
+    "detail": "3.7% late gift fulfillment rate.",
+    "source_id": "secondary-report_1487"
+   },
+   {
+    "detail": "Ad spend limit $62.0 for ad_11 in scope_725.",
+    "source_id": "ad-limit_187"
+   },
+   {
+    "detail": "88 net fulfilled featured Apple units.",
+    "source_id": "outcome-report_2988"
+   },
+   {
+    "source_id": "secondary-report_1488",
+    "detail": "3.45% late gift fulfillment rate."
+   }
+  ],
+  "comparisons": []
+ },
+ "row": {
+  "case_id": "case_156",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_725\"},\"allocation_usd\":62},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_726\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": "28",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":187,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"status\":\"confirmed\",\"value\":187,\"unit\":\"count\"},\"secondary\":{\"limit\":6,\"unit\":\"percent\",\"meets_limit\":true,\"operator\":\"<=\",\"status\":\"confirmed\",\"value\":2.41,\"name\":\"late_gift_fulfillment_rate\"},\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_725\"},\"spend_usd\":1090.65},{\"primary\":{\"value\":121,\"name\":\"max_confirmed_outcomes\",\"status\":\"confirmed\",\"unit\":\"count\"},\"spend_usd\":1090.65,\"ad_variant_id\":\"ad_11\",\"secondary\":{\"limit\":6,\"meets_limit\":true,\"unit\":\"percent\",\"value\":3.7,\"name\":\"late_gift_fulfillment_rate\",\"status\":\"confirmed\",\"operator\":\"<=\"},\"qualifying_outcomes\":121,\"scope\":{\"scope_id\":\"scope_725\"}},{\"scope\":{\"scope_id\":\"scope_726\"},\"ad_variant_id\":\"ad_11\",\"secondary\":{\"status\":\"confirmed\",\"operator\":\"<=\",\"name\":\"late_gift_fulfillment_rate\",\"limit\":6,\"meets_limit\":true,\"unit\":\"percent\",\"value\":3.45},\"spend_usd\":1158.85,\"qualifying_outcomes\":88,\"primary\":{\"unit\":\"count\",\"status\":\"confirmed\",\"value\":88,\"name\":\"max_confirmed_outcomes\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Budget $125, objective max_confirmed_outcomes, cutoff 2026-12-17.\",\"source_id\":\"case_156\"},{\"detail\":\"Scope cap $62.0.\",\"source_id\":\"scope_725\"},{\"source_id\":\"scope_726\",\"detail\":\"Scope cap $35.0.\"},{\"detail\":\"187 net fulfilled featured Apple units.\",\"source_id\":\"outcome-report_2984\"},{\"source_id\":\"secondary-report_1486\",\"detail\":\"2.41% late gift fulfillment rate.\"},{\"detail\":\"Ad spend limit $62.0 for ad_09 in scope_725.\",\"source_id\":\"ad-limit_186\"},{\"detail\":\"121 net fulfilled featured Apple units.\",\"source_id\":\"outcome-report_2986\"},{\"detail\":\"3.7% late gift fulfillment rate.\",\"source_id\":\"secondary-report_1487\"},{\"detail\":\"Ad spend limit $62.0 for ad_11 in scope_725.\",\"source_id\":\"ad-limit_187\"},{\"detail\":\"88 net fulfilled featured Apple units.\",\"source_id\":\"outcome-report_2988\"},{\"source_id\":\"secondary-report_1488\",\"detail\":\"3.45% late gift fulfillment rate.\"}]",
+  "rationale": "Funded ad_09 in Twin Cities and ad_11 in Chicago as they provided the highest confirmed outcomes while meeting the secondary fulfillment rate limit. The allocation is capped by the scope limits for both markets."
+ },
+ "loop_log": []
+}

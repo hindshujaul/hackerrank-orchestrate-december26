@@ -1,0 +1,501 @@
+{
+ "case_id": "case_222",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 6,
+ "repairs": 2,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "case_222"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "campaign_briefs/barnes-and-noble.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_222",
+    "scope_171",
+    "scope_172"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "campaign_11"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "delivery_590",
+    "delivery_591",
+    "delivery_592",
+    "outcome-report_1235",
+    "outcome-report_1236",
+    "outcome-report_1237",
+    "outcome-report_1238",
+    "outcome-report_1239",
+    "outcome-report_1240",
+    "scope_171",
+    "scope_172",
+    "secondary-report_681",
+    "secondary-report_682",
+    "secondary-report_684"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_222",
+    "arm_01",
+    "arm_02",
+    "delivery_590",
+    "delivery_591"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_590"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1236"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_681"
+      ],
+      "value_per_outcome_usd": 26,
+      "label": "Arm A (ad_50)"
+     },
+     {
+      "label": "Arm B (ad_159)",
+      "outcome_report_ids": [
+       "outcome-report_1238"
+      ],
+      "delivery_ids": [
+       "delivery_591"
+      ],
+      "value_per_outcome_usd": 26,
+      "secondary_report_ids": [
+       "secondary-report_682"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 125,
+      "ad_id": "ad_50",
+      "scope_id": "scope_171"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the opening line of ad copy or text shown?",
+    "ad_id": "ad_159"
+   },
+   "ms": 5362,
+   "error": null,
+   "result_ids": [
+    "ad_159"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_159",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "case_222"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "campaign_briefs/barnes-and-noble.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_222",
+    "scope_171",
+    "scope_172"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "campaign_11"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "delivery_590",
+    "delivery_591",
+    "delivery_592",
+    "outcome-report_1235",
+    "outcome-report_1236",
+    "outcome-report_1237",
+    "outcome-report_1238",
+    "outcome-report_1239",
+    "outcome-report_1240",
+    "scope_171",
+    "scope_172",
+    "secondary-report_681",
+    "secondary-report_682",
+    "secondary-report_684"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_222",
+    "arm_01",
+    "arm_02",
+    "delivery_590",
+    "delivery_591"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_590"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1236"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_681"
+      ],
+      "value_per_outcome_usd": 26,
+      "label": "Arm A (ad_50)"
+     },
+     {
+      "label": "Arm B (ad_159)",
+      "outcome_report_ids": [
+       "outcome-report_1238"
+      ],
+      "delivery_ids": [
+       "delivery_591"
+      ],
+      "value_per_outcome_usd": 26,
+      "secondary_report_ids": [
+       "secondary-report_682"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 125,
+      "ad_id": "ad_50",
+      "scope_id": "scope_171"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the opening line of ad copy or text shown?",
+    "ad_id": "ad_159"
+   },
+   "ms": 5362,
+   "error": null,
+   "result_ids": [
+    "ad_159"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_159",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3388,
+   "output_tokens": 70
+  }
+ ],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 3,
+   "input": 11879,
+   "output": 1413,
+   "cache_read": 10138,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 3,
+   "input": 13969,
+   "output": 3609,
+   "cache_read": 14205,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 94.4,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "element": "opening line of ad copy",
+    "ad_variant_id": "ad_159",
+    "proposed_change": "Use the treatment copy: 'Check when the Cozy Cottage playset can arrive before ordering.'",
+    "reference": "Check when the Cozy Cottage playset can arrive before ordering. (ad_copy)"
+   }
+  ],
+  "comparisons": [
+   {
+    "arms": [
+     "arm_01 (ad_50)",
+     "arm_02 (ad_159)"
+    ],
+    "held_fixed": [
+     "audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend"
+    ],
+    "comparison_id": "ab-test_222",
+    "finding": "Ad 159 outperformed Ad 50 with a net value of USD 2845.38 vs USD 1441.38. However, Ad 159's secondary metric is pending and settles on 2026-12-23, past the decision deadline. Ad 50 passed the secondary metric with a confirmed late gift delivery rate of 7.14%.",
+    "status": "analyzed",
+    "varied": [
+     "opening line of ad copy"
+    ]
+   }
+  ],
+  "rationale": "Ad 159 showed superior net value, but its late gift delivery rate is pending and does not settle until after the decision deadline, failing the secondary requirement for immediate rollout. Ad 50 is the only eligible, confirmed performer in scope 171 and is funded for the full available budget of USD 125.0. The team should not apply the edit until the secondary metric for Ad 159 is confirmed to meet the limit.",
+  "evidence_refs": [
+   {
+    "detail": "Budget is USD 125.0, cutoff date 2026-12-19.",
+    "source_id": "case_222"
+   },
+   {
+    "detail": "Scope 171 has a cap of USD 125.0.",
+    "source_id": "scope_171"
+   },
+   {
+    "source_id": "secondary-report_681",
+    "detail": "Ad 50 (Arm A) had 84 outcomes and a confirmed late gift delivery rate of 7.14% (18/252)."
+   },
+   {
+    "detail": "Ad 159 (Arm B) had 138 outcomes, but its late gift delivery rate is pending (settles 2026-12-23).",
+    "source_id": "secondary-report_682"
+   },
+   {
+    "detail": "Ad copy confirmed via ad inspection.",
+    "source_id": "ad_159"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope_id": "scope_171",
+    "allocation_usd": 125.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "operator": "<=",
+     "status": "confirmed",
+     "limit": 8,
+     "meets_limit": true,
+     "unit": "percent",
+     "name": "late_gift_delivery_rate",
+     "value": 7.14
+    },
+    "ad_variant_id": "ad_50",
+    "primary": {
+     "value": 1441.38,
+     "unit": "USD",
+     "name": "net_value",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_171"
+    }
+   },
+   {
+    "primary": {
+     "name": "net_value",
+     "unit": "USD",
+     "value": 2845.38,
+     "status": "confirmed"
+    },
+    "secondary": {
+     "operator": "<=",
+     "limit": 8,
+     "name": "late_gift_delivery_rate",
+     "unit": "percent",
+     "status": "pending"
+    },
+    "ad_variant_id": "ad_159",
+    "scope": {
+     "scope_id": "scope_171"
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_222",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_171\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"operator\":\"<=\",\"status\":\"confirmed\",\"limit\":8,\"meets_limit\":true,\"unit\":\"percent\",\"name\":\"late_gift_delivery_rate\",\"value\":7.14},\"ad_variant_id\":\"ad_50\",\"primary\":{\"value\":1441.38,\"unit\":\"USD\",\"name\":\"net_value\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_171\"}},{\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"value\":2845.38,\"status\":\"confirmed\"},\"secondary\":{\"operator\":\"<=\",\"limit\":8,\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"status\":\"pending\"},\"ad_variant_id\":\"ad_159\",\"scope\":{\"scope_id\":\"scope_171\"}}]",
+  "creative_recommendations_json": "[{\"element\":\"opening line of ad copy\",\"ad_variant_id\":\"ad_159\",\"proposed_change\":\"Use the treatment copy: 'Check when the Cozy Cottage playset can arrive before ordering.'\",\"reference\":\"Check when the Cozy Cottage playset can arrive before ordering. (ad_copy)\"}]",
+  "comparisons_json": "[{\"arms\":[\"arm_01 (ad_50)\",\"arm_02 (ad_159)\"],\"held_fixed\":[\"audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend\"],\"comparison_id\":\"ab-test_222\",\"finding\":\"Ad 159 outperformed Ad 50 with a net value of USD 2845.38 vs USD 1441.38. However, Ad 159's secondary metric is pending and settles on 2026-12-23, past the decision deadline. Ad 50 passed the secondary metric with a confirmed late gift delivery rate of 7.14%.\",\"status\":\"analyzed\",\"varied\":[\"opening line of ad copy\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Budget is USD 125.0, cutoff date 2026-12-19.\",\"source_id\":\"case_222\"},{\"detail\":\"Scope 171 has a cap of USD 125.0.\",\"source_id\":\"scope_171\"},{\"source_id\":\"secondary-report_681\",\"detail\":\"Ad 50 (Arm A) had 84 outcomes and a confirmed late gift delivery rate of 7.14% (18/252).\"},{\"detail\":\"Ad 159 (Arm B) had 138 outcomes, but its late gift delivery rate is pending (settles 2026-12-23).\",\"source_id\":\"secondary-report_682\"},{\"detail\":\"Ad copy confirmed via ad inspection.\",\"source_id\":\"ad_159\"}]",
+  "rationale": "Ad 159 showed superior net value, but its late gift delivery rate is pending and does not settle until after the decision deadline, failing the secondary requirement for immediate rollout. Ad 50 is the only eligible, confirmed performer in scope 171 and is funded for the full available budget of USD 125.0. The team should not apply the edit until the secondary metric for Ad 159 is confirmed to meet the limit."
+ },
+ "loop_log": []
+}

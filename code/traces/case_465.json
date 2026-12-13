@@ -1,0 +1,615 @@
+{
+ "case_id": "case_465",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 6,
+ "repairs": 2,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "case_465"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "campaign_briefs/apple.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_465",
+    "scope_1431",
+    "scope_1432"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "campaign_08"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_585",
+    "ad-limit_586",
+    "ad-limit_587",
+    "ad-limit_588",
+    "ad_37",
+    "ad_38",
+    "scope_1431",
+    "scope_1432"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_154",
+    "ad_37",
+    "ad_38",
+    "delivery_2438",
+    "delivery_2439",
+    "delivery_2440",
+    "outcome-report_5111",
+    "outcome-report_5112",
+    "outcome-report_5113",
+    "outcome-report_5114",
+    "outcome-report_5115",
+    "outcome-report_5116",
+    "scope_1431",
+    "scope_1432",
+    "secondary-report_2449",
+    "secondary-report_2450",
+    "secondary-report_2451"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2438"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5112"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2449"
+      ],
+      "label": "ad_37_scope_1431"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2451"
+      ],
+      "label": "ad_154_scope_1431",
+      "outcome_report_ids": [
+       "outcome-report_5116"
+      ],
+      "delivery_ids": [
+       "delivery_2440"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2450"
+      ],
+      "label": "ad_38_scope_1432",
+      "delivery_ids": [
+       "delivery_2439"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5114"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 57,
+      "scope_id": "scope_1431",
+      "ad_id": "ad_37"
+     },
+     {
+      "ad_id": "ad_38",
+      "scope_id": "scope_1432",
+      "allocation_usd": 88
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_154",
+    "question": "What is the exact text of the ad copy?"
+   },
+   "ms": 22579,
+   "error": null,
+   "result_ids": [
+    "ad_154"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_154",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "case_465"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "campaign_briefs/apple.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_465",
+    "scope_1431",
+    "scope_1432"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "campaign_08"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_585",
+    "ad-limit_586",
+    "ad-limit_587",
+    "ad-limit_588",
+    "ad_37",
+    "ad_38",
+    "scope_1431",
+    "scope_1432"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_154",
+    "ad_37",
+    "ad_38",
+    "delivery_2438",
+    "delivery_2439",
+    "delivery_2440",
+    "outcome-report_5111",
+    "outcome-report_5112",
+    "outcome-report_5113",
+    "outcome-report_5114",
+    "outcome-report_5115",
+    "outcome-report_5116",
+    "scope_1431",
+    "scope_1432",
+    "secondary-report_2449",
+    "secondary-report_2450",
+    "secondary-report_2451"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2438"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5112"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2449"
+      ],
+      "label": "ad_37_scope_1431"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2451"
+      ],
+      "label": "ad_154_scope_1431",
+      "outcome_report_ids": [
+       "outcome-report_5116"
+      ],
+      "delivery_ids": [
+       "delivery_2440"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2450"
+      ],
+      "label": "ad_38_scope_1432",
+      "delivery_ids": [
+       "delivery_2439"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5114"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 57,
+      "scope_id": "scope_1431",
+      "ad_id": "ad_37"
+     },
+     {
+      "ad_id": "ad_38",
+      "scope_id": "scope_1432",
+      "allocation_usd": 88
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_154",
+    "question": "What is the exact text of the ad copy?"
+   },
+   "ms": 22579,
+   "error": null,
+   "result_ids": [
+    "ad_154"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_154",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 408,
+   "output_tokens": 303
+  }
+ ],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 3,
+   "input": 21915,
+   "output": 6944,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 3,
+   "input": 17591,
+   "output": 8858,
+   "cache_read": 12201,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 4965.0,
+ "plan": {
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_1431"
+    },
+    "ad_variant_id": "ad_37",
+    "secondary": {
+     "status": "confirmed",
+     "unit": "percent",
+     "operator": "<=",
+     "value": 6.25,
+     "meets_limit": true,
+     "limit": 8,
+     "name": "invalid_estimate_rate"
+    },
+    "qualifying_outcomes": 190,
+    "spend_usd": 1336.8,
+    "primary": {
+     "unit": "USD",
+     "value": 7.04,
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    }
+   },
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 4.95
+    },
+    "qualifying_outcomes": 270,
+    "secondary": {
+     "unit": "percent",
+     "status": "confirmed",
+     "meets_limit": false,
+     "value": 13.4,
+     "operator": "<=",
+     "name": "invalid_estimate_rate",
+     "limit": 8
+    },
+    "scope": {
+     "scope_id": "scope_1431"
+    },
+    "spend_usd": 1336.8,
+    "ad_variant_id": "ad_154"
+   },
+   {
+    "qualifying_outcomes": 120,
+    "secondary": {
+     "meets_limit": true,
+     "status": "confirmed",
+     "name": "invalid_estimate_rate",
+     "operator": "<=",
+     "unit": "percent",
+     "limit": 8,
+     "value": 5.59
+    },
+    "ad_variant_id": "ad_38",
+    "scope": {
+     "scope_id": "scope_1432"
+    },
+    "primary": {
+     "value": 11.14,
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "spend_usd": 1336.8
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "reference": "Check whether your Android model qualifies before starting an estimate.",
+    "proposed_change": "Refine the explicit model check language to better qualify users, as the current version resulted in a 13.4% invalid estimate rate compared to 6.25% for the implicit version.",
+    "element": "ad copy",
+    "ad_variant_id": "ad_154"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome, budget $155, limit 8% invalid_estimate_rate.",
+    "source_id": "case_465"
+   },
+   {
+    "source_id": "scope_1431",
+    "detail": "CA scope cap is $155.0."
+   },
+   {
+    "source_id": "scope_1432",
+    "detail": "NY scope is eligible."
+   },
+   {
+    "detail": "ad_37 CPO $7.04 with 190 outcomes.",
+    "source_id": "outcome-report_5112"
+   },
+   {
+    "detail": "ad_37 invalid rate 6.25% (Passes limit).",
+    "source_id": "secondary-report_2449"
+   },
+   {
+    "source_id": "outcome-report_5116",
+    "detail": "ad_154 CPO $4.95 with 270 outcomes."
+   },
+   {
+    "source_id": "secondary-report_2451",
+    "detail": "ad_154 invalid rate 13.4% (Fails limit)."
+   },
+   {
+    "detail": "ad_38 CPO $11.14 with 120 outcomes.",
+    "source_id": "outcome-report_5114"
+   },
+   {
+    "source_id": "secondary-report_2450",
+    "detail": "ad_38 invalid rate 5.59% (Passes limit)."
+   },
+   {
+    "detail": "CA allocation for ad_37 capped at $57.0.",
+    "source_id": "ad-limit_586"
+   },
+   {
+    "detail": "NY allocation for ad_38 capped at $88.0.",
+    "source_id": "ad-limit_587"
+   },
+   {
+    "source_id": "ad_154",
+    "detail": "Exact copy for ad_154 used for recommendation."
+   }
+  ],
+  "comparisons": [
+   {
+    "decision_rule": "Switch to the new explicit copy if it reduces the invalid estimate rate to <= 8% and maintains a cost per outcome competitive with $7.04.",
+    "varied": [
+     "ad copy wording"
+    ],
+    "estimated_cost_usd": null,
+    "status": "proposed",
+    "held_fixed": [
+     "audience",
+     "placement",
+     "media",
+     "offer"
+    ],
+    "fits_budget": true,
+    "available_for_test_usd": 10,
+    "arms": [
+     "ad_37 (Implicit)",
+     "New Explicit Copy"
+    ]
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_37",
+    "scope_id": "scope_1431",
+    "allocation_usd": 57.0
+   },
+   {
+    "ad_variant_id": "ad_38",
+    "scope_id": "scope_1432",
+    "allocation_usd": 88.0
+   }
+  ],
+  "rationale": "Fund ad_37 in CA and ad_38 in NY as they are the only ads passing the 8% invalid estimate rate limit. Allocations are capped by active ad limits of $57 and $88 respectively, leaving $10 unallocated. The proposed creative comparison does not affect today's spend because the test is awaiting approval and the current rollout is based on confirmed data."
+ },
+ "row": {
+  "case_id": "case_465",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_1431\"},\"allocation_usd\":57},{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_1432\"},\"allocation_usd\":88}]",
+  "unallocated_budget_usd": "10",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_1431\"},\"ad_variant_id\":\"ad_37\",\"secondary\":{\"status\":\"confirmed\",\"unit\":\"percent\",\"operator\":\"<=\",\"value\":6.25,\"meets_limit\":true,\"limit\":8,\"name\":\"invalid_estimate_rate\"},\"qualifying_outcomes\":190,\"spend_usd\":1336.8,\"primary\":{\"unit\":\"USD\",\"value\":7.04,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"}},{\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":4.95},\"qualifying_outcomes\":270,\"secondary\":{\"unit\":\"percent\",\"status\":\"confirmed\",\"meets_limit\":false,\"value\":13.4,\"operator\":\"<=\",\"name\":\"invalid_estimate_rate\",\"limit\":8},\"scope\":{\"scope_id\":\"scope_1431\"},\"spend_usd\":1336.8,\"ad_variant_id\":\"ad_154\"},{\"qualifying_outcomes\":120,\"secondary\":{\"meets_limit\":true,\"status\":\"confirmed\",\"name\":\"invalid_estimate_rate\",\"operator\":\"<=\",\"unit\":\"percent\",\"limit\":8,\"value\":5.59},\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_1432\"},\"primary\":{\"value\":11.14,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\"},\"spend_usd\":1336.8}]",
+  "creative_recommendations_json": "[{\"reference\":\"Check whether your Android model qualifies before starting an estimate.\",\"proposed_change\":\"Refine the explicit model check language to better qualify users, as the current version resulted in a 13.4% invalid estimate rate compared to 6.25% for the implicit version.\",\"element\":\"ad copy\",\"ad_variant_id\":\"ad_154\"}]",
+  "comparisons_json": "[{\"decision_rule\":\"Switch to the new explicit copy if it reduces the invalid estimate rate to <= 8% and maintains a cost per outcome competitive with $7.04.\",\"varied\":[\"ad copy wording\"],\"estimated_cost_usd\":null,\"status\":\"proposed\",\"held_fixed\":[\"audience\",\"placement\",\"media\",\"offer\"],\"fits_budget\":true,\"available_for_test_usd\":10,\"arms\":[\"ad_37 (Implicit)\",\"New Explicit Copy\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome, budget $155, limit 8% invalid_estimate_rate.\",\"source_id\":\"case_465\"},{\"source_id\":\"scope_1431\",\"detail\":\"CA scope cap is $155.0.\"},{\"source_id\":\"scope_1432\",\"detail\":\"NY scope is eligible.\"},{\"detail\":\"ad_37 CPO $7.04 with 190 outcomes.\",\"source_id\":\"outcome-report_5112\"},{\"detail\":\"ad_37 invalid rate 6.25% (Passes limit).\",\"source_id\":\"secondary-report_2449\"},{\"source_id\":\"outcome-report_5116\",\"detail\":\"ad_154 CPO $4.95 with 270 outcomes.\"},{\"source_id\":\"secondary-report_2451\",\"detail\":\"ad_154 invalid rate 13.4% (Fails limit).\"},{\"detail\":\"ad_38 CPO $11.14 with 120 outcomes.\",\"source_id\":\"outcome-report_5114\"},{\"source_id\":\"secondary-report_2450\",\"detail\":\"ad_38 invalid rate 5.59% (Passes limit).\"},{\"detail\":\"CA allocation for ad_37 capped at $57.0.\",\"source_id\":\"ad-limit_586\"},{\"detail\":\"NY allocation for ad_38 capped at $88.0.\",\"source_id\":\"ad-limit_587\"},{\"source_id\":\"ad_154\",\"detail\":\"Exact copy for ad_154 used for recommendation.\"}]",
+  "rationale": "Fund ad_37 in CA and ad_38 in NY as they are the only ads passing the 8% invalid estimate rate limit. Allocations are capped by active ad limits of $57 and $88 respectively, leaving $10 unallocated. The proposed creative comparison does not affect today's spend because the test is awaiting approval and the current rollout is based on confirmed data."
+ },
+ "loop_log": [
+  {
+   "turn": 5,
+   "stop": "no_tool_call"
+  }
+ ]
+}

@@ -1,0 +1,447 @@
+{
+ "case_id": "case_295",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "case_295"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "campaign_briefs/ikea.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_295",
+    "scope_828",
+    "scope_829",
+    "scope_830"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_05",
+    "delivery_1586",
+    "delivery_1587",
+    "delivery_1588",
+    "delivery_1589",
+    "delivery_1590",
+    "delivery_1591",
+    "outcome-report_3336",
+    "outcome-report_3337",
+    "outcome-report_3338",
+    "outcome-report_3339",
+    "outcome-report_3340",
+    "outcome-report_3341",
+    "outcome-report_3342",
+    "outcome-report_3343",
+    "outcome-report_3344",
+    "outcome-report_3345",
+    "outcome-report_3346",
+    "outcome-report_3347",
+    "scope_828",
+    "scope_829",
+    "scope_830",
+    "secondary-report_1655",
+    "secondary-report_1656",
+    "secondary-report_1657",
+    "secondary-report_1658",
+    "secondary-report_1659",
+    "secondary-report_1660"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1586"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3337"
+      ],
+      "label": "ad_01 in scope_828",
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_1655"
+      ]
+     },
+     {
+      "label": "ad_05 in scope_828",
+      "secondary_report_ids": [
+       "secondary-report_1656"
+      ],
+      "delivery_ids": [
+       "delivery_1587"
+      ],
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_3339"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 120,
+      "ad_id": "ad_01",
+      "scope_id": "scope_828"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "case_295"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "campaign_briefs/ikea.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_295",
+    "scope_828",
+    "scope_829",
+    "scope_830"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_05",
+    "delivery_1586",
+    "delivery_1587",
+    "delivery_1588",
+    "delivery_1589",
+    "delivery_1590",
+    "delivery_1591",
+    "outcome-report_3336",
+    "outcome-report_3337",
+    "outcome-report_3338",
+    "outcome-report_3339",
+    "outcome-report_3340",
+    "outcome-report_3341",
+    "outcome-report_3342",
+    "outcome-report_3343",
+    "outcome-report_3344",
+    "outcome-report_3345",
+    "outcome-report_3346",
+    "outcome-report_3347",
+    "scope_828",
+    "scope_829",
+    "scope_830",
+    "secondary-report_1655",
+    "secondary-report_1656",
+    "secondary-report_1657",
+    "secondary-report_1658",
+    "secondary-report_1659",
+    "secondary-report_1660"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1586"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3337"
+      ],
+      "label": "ad_01 in scope_828",
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_1655"
+      ]
+     },
+     {
+      "label": "ad_05 in scope_828",
+      "secondary_report_ids": [
+       "secondary-report_1656"
+      ],
+      "delivery_ids": [
+       "delivery_1587"
+      ],
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_3339"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 120,
+      "ad_id": "ad_01",
+      "scope_id": "scope_828"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 10486,
+   "output": 3923,
+   "cache_read": 4073,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 7563,
+   "output": 2223,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1003.9,
+ "plan": {
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome, Budget: 120 USD, Cutoff: 2026-01-30.",
+    "source_id": "case_295"
+   },
+   {
+    "detail": "Eligible scope with max spend of 120 USD.",
+    "source_id": "scope_828"
+   },
+   {
+    "source_id": "outcome-report_3337",
+    "detail": "119 confirmed eligible kit requests at $3.71 each; 9.24% rejection rate."
+   },
+   {
+    "source_id": "secondary-report_1655",
+    "detail": "Kit eligibility rejection rate of 9.24% over 833 requests."
+   },
+   {
+    "source_id": "outcome-report_3339",
+    "detail": "63 confirmed eligible kit requests at $7.00 each; 9.59% rejection rate."
+   },
+   {
+    "detail": "Kit eligibility rejection rate of 9.59% over 511 requests.",
+    "source_id": "secondary-report_1656"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "meets_limit": true,
+     "unit": "percent",
+     "operator": "<=",
+     "status": "confirmed",
+     "name": "kit_eligibility_rejection_rate",
+     "limit": 12,
+     "value": 9.24
+    },
+    "qualifying_outcomes": 119,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 3.71,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_828"
+    },
+    "spend_usd": 441.21,
+    "ad_variant_id": "ad_01"
+   },
+   {
+    "spend_usd": 441.21,
+    "scope": {
+     "scope_id": "scope_828"
+    },
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 7,
+     "name": "cost_per_outcome"
+    },
+    "qualifying_outcomes": 63,
+    "secondary": {
+     "operator": "<=",
+     "name": "kit_eligibility_rejection_rate",
+     "status": "confirmed",
+     "value": 9.59,
+     "meets_limit": true,
+     "unit": "percent",
+     "limit": 12
+    },
+    "ad_variant_id": "ad_05"
+   }
+  ],
+  "comparisons": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_01",
+    "scope_id": "scope_828",
+    "allocation_usd": 120.0
+   }
+  ],
+  "creative_recommendations": [],
+  "rationale": "The spend is allocated to ad_01 in scope_828, as it is the most efficient delivery ($3.71 cost per outcome) that meets the secondary rejection rate limit (9.24% <= 12%). Ad_05 also passed the limit but was less efficient at $7.00 per outcome. The allocation is capped by the scope limit of $120.00."
+ },
+ "row": {
+  "case_id": "case_295",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_828\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"meets_limit\":true,\"unit\":\"percent\",\"operator\":\"<=\",\"status\":\"confirmed\",\"name\":\"kit_eligibility_rejection_rate\",\"limit\":12,\"value\":9.24},\"qualifying_outcomes\":119,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.71,\"unit\":\"USD\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_828\"},\"spend_usd\":441.21,\"ad_variant_id\":\"ad_01\"},{\"spend_usd\":441.21,\"scope\":{\"scope_id\":\"scope_828\"},\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":7,\"name\":\"cost_per_outcome\"},\"qualifying_outcomes\":63,\"secondary\":{\"operator\":\"<=\",\"name\":\"kit_eligibility_rejection_rate\",\"status\":\"confirmed\",\"value\":9.59,\"meets_limit\":true,\"unit\":\"percent\",\"limit\":12},\"ad_variant_id\":\"ad_05\"}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome, Budget: 120 USD, Cutoff: 2026-01-30.\",\"source_id\":\"case_295\"},{\"detail\":\"Eligible scope with max spend of 120 USD.\",\"source_id\":\"scope_828\"},{\"source_id\":\"outcome-report_3337\",\"detail\":\"119 confirmed eligible kit requests at $3.71 each; 9.24% rejection rate.\"},{\"source_id\":\"secondary-report_1655\",\"detail\":\"Kit eligibility rejection rate of 9.24% over 833 requests.\"},{\"source_id\":\"outcome-report_3339\",\"detail\":\"63 confirmed eligible kit requests at $7.00 each; 9.59% rejection rate.\"},{\"detail\":\"Kit eligibility rejection rate of 9.59% over 511 requests.\",\"source_id\":\"secondary-report_1656\"}]",
+  "rationale": "The spend is allocated to ad_01 in scope_828, as it is the most efficient delivery ($3.71 cost per outcome) that meets the secondary rejection rate limit (9.24% <= 12%). Ad_05 also passed the limit but was less efficient at $7.00 per outcome. The allocation is capped by the scope limit of $120.00."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,441 @@
+{
+ "case_id": "case_346",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "case_346"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "campaign_briefs/nike.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_346",
+    "scope_504",
+    "scope_505"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_752",
+    "ad-limit_754",
+    "ad_92",
+    "ad_93",
+    "scope_504"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_92",
+    "ad_93",
+    "delivery_1081",
+    "delivery_1082",
+    "delivery_1083",
+    "outcome-report_2243",
+    "outcome-report_2244",
+    "outcome-report_2245",
+    "outcome-report_2246",
+    "outcome-report_2248",
+    "outcome-report_2249",
+    "scope_504",
+    "scope_505",
+    "secondary-report_1150",
+    "secondary-report_1151",
+    "secondary-report_1152"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1081"
+      ],
+      "label": "ad_92_booking",
+      "secondary_report_ids": [
+       "secondary-report_1150"
+      ],
+      "value_per_outcome_usd": 14.8,
+      "outcome_report_ids": [
+       "outcome-report_2244"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1151"
+      ],
+      "delivery_ids": [
+       "delivery_1082"
+      ],
+      "value_per_outcome_usd": 24.85,
+      "label": "ad_93_booking",
+      "outcome_report_ids": [
+       "outcome-report_2246"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_93",
+      "allocation_usd": 125,
+      "scope_id": "scope_504"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "decision_metrics for ad_93 in scope_504: spend_usd 125 but its 1 visible deliveries spent 899.19; decision_metrics for ad_92 in scope_504: spend_usd 125 but its 1 visible deliveries spent 899.19",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "case_346"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_20",
+    "campaign_briefs/nike.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_346",
+    "scope_504",
+    "scope_505"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_752",
+    "ad-limit_754",
+    "ad_92",
+    "ad_93",
+    "scope_504"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_92",
+    "ad_93",
+    "delivery_1081",
+    "delivery_1082",
+    "delivery_1083",
+    "outcome-report_2243",
+    "outcome-report_2244",
+    "outcome-report_2245",
+    "outcome-report_2246",
+    "outcome-report_2248",
+    "outcome-report_2249",
+    "scope_504",
+    "scope_505",
+    "secondary-report_1150",
+    "secondary-report_1151",
+    "secondary-report_1152"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1081"
+      ],
+      "label": "ad_92_booking",
+      "secondary_report_ids": [
+       "secondary-report_1150"
+      ],
+      "value_per_outcome_usd": 14.8,
+      "outcome_report_ids": [
+       "outcome-report_2244"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1151"
+      ],
+      "delivery_ids": [
+       "delivery_1082"
+      ],
+      "value_per_outcome_usd": 24.85,
+      "label": "ad_93_booking",
+      "outcome_report_ids": [
+       "outcome-report_2246"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_93",
+      "allocation_usd": 125,
+      "scope_id": "scope_504"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "decision_metrics for ad_93 in scope_504: spend_usd 125 but its 1 visible deliveries spent 899.19; decision_metrics for ad_92 in scope_504: spend_usd 125 but its 1 visible deliveries spent 899.19",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 6421,
+   "output": 3580,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 13380,
+   "output": 2161,
+   "cache_read": 8127,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 44.7,
+ "plan": {
+  "rationale": "Both ad_92 and ad_93 were evaluated for the $125 California Air Monarch IV reservation under scope_504. Both met the 10% return rate ceiling with confirmed rates of 7.14% and 7.0% respectively. Ad_93 yielded a higher historical net value ($2443.86 vs $1543.41) based on its account terms and was allocated the full $125 budget.",
+  "comparisons": [],
+  "creative_recommendations": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_346",
+    "detail": "Case 346 specifies objective as net_value, budget as $125, and success event as retained_eligible_air_monarch_iv_order."
+   },
+   {
+    "source_id": "ad-limit_754",
+    "detail": "Ad 93 has a signed account finance term of $27.85 contribution per qualifying order before incentive in scope 504."
+   },
+   {
+    "source_id": "ad-limit_752",
+    "detail": "Ad 92 has a signed account finance term of $17.80 contribution per qualifying order before incentive in scope 504."
+   },
+   {
+    "detail": "Ad 93 confirmed 153 outcomes in delivery 1082 with a 7.0% return rate.",
+    "source_id": "secondary-report_1151"
+   },
+   {
+    "source_id": "secondary-report_1150",
+    "detail": "Ad 92 confirmed 207 outcomes in delivery 1081 with a 7.14% return rate."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "meets_limit": true,
+     "name": "eligible_air_monarch_iv_return_rate",
+     "value": 7,
+     "operator": "<=",
+     "limit": 10,
+     "status": "confirmed",
+     "unit": "percent"
+    },
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "net_value",
+     "value": 2443.86
+    },
+    "spend_usd": 899.19,
+    "ad_variant_id": "ad_93",
+    "scope": {
+     "scope_id": "scope_504"
+    },
+    "qualifying_outcomes": 153
+   },
+   {
+    "primary": {
+     "value": 1543.41,
+     "name": "net_value",
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_504"
+    },
+    "qualifying_outcomes": 207,
+    "ad_variant_id": "ad_92",
+    "secondary": {
+     "status": "confirmed",
+     "name": "eligible_air_monarch_iv_return_rate",
+     "meets_limit": true,
+     "limit": 10,
+     "operator": "<=",
+     "value": 7.14,
+     "unit": "percent"
+    },
+    "spend_usd": 899.19
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_93",
+    "scope_id": "scope_504",
+    "allocation_usd": 125.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_346",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_504\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"meets_limit\":true,\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7,\"operator\":\"<=\",\"limit\":10,\"status\":\"confirmed\",\"unit\":\"percent\"},\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"net_value\",\"value\":2443.86},\"spend_usd\":899.19,\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_504\"},\"qualifying_outcomes\":153},{\"primary\":{\"value\":1543.41,\"name\":\"net_value\",\"status\":\"confirmed\",\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_504\"},\"qualifying_outcomes\":207,\"ad_variant_id\":\"ad_92\",\"secondary\":{\"status\":\"confirmed\",\"name\":\"eligible_air_monarch_iv_return_rate\",\"meets_limit\":true,\"limit\":10,\"operator\":\"<=\",\"value\":7.14,\"unit\":\"percent\"},\"spend_usd\":899.19}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_346\",\"detail\":\"Case 346 specifies objective as net_value, budget as $125, and success event as retained_eligible_air_monarch_iv_order.\"},{\"source_id\":\"ad-limit_754\",\"detail\":\"Ad 93 has a signed account finance term of $27.85 contribution per qualifying order before incentive in scope 504.\"},{\"source_id\":\"ad-limit_752\",\"detail\":\"Ad 92 has a signed account finance term of $17.80 contribution per qualifying order before incentive in scope 504.\"},{\"detail\":\"Ad 93 confirmed 153 outcomes in delivery 1082 with a 7.0% return rate.\",\"source_id\":\"secondary-report_1151\"},{\"source_id\":\"secondary-report_1150\",\"detail\":\"Ad 92 confirmed 207 outcomes in delivery 1081 with a 7.14% return rate.\"}]",
+  "rationale": "Both ad_92 and ad_93 were evaluated for the $125 California Air Monarch IV reservation under scope_504. Both met the 10% return rate ceiling with confirmed rates of 7.14% and 7.0% respectively. Ad_93 yielded a higher historical net value ($2443.86 vs $1543.41) based on its account terms and was allocated the full $125 budget."
+ },
+ "loop_log": []
+}

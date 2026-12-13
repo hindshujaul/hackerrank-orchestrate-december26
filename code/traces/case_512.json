@@ -1,0 +1,467 @@
+{
+ "case_id": "case_512",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "case_512"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "campaign_briefs/target.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_512",
+    "scope_980",
+    "scope_981"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_398",
+    "ad-limit_399",
+    "ad_09",
+    "ad_11",
+    "scope_980"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_09",
+    "ad_11",
+    "delivery_1809",
+    "delivery_1810",
+    "delivery_1811",
+    "outcome-report_3799",
+    "outcome-report_3800",
+    "outcome-report_3801",
+    "outcome-report_3802",
+    "outcome-report_3803",
+    "outcome-report_3804",
+    "outcome-report_3805",
+    "scope_980",
+    "scope_981",
+    "secondary-report_1878",
+    "secondary-report_1879",
+    "secondary-report_1880"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_3802"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1879"
+      ],
+      "label": "ad_11 in scope_980",
+      "delivery_ids": [
+       "delivery_1810"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3804"
+      ],
+      "delivery_ids": [
+       "delivery_1811"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1880"
+      ],
+      "label": "ad_11 in scope_981"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1878"
+      ],
+      "label": "ad_09 in scope_980",
+      "delivery_ids": [
+       "delivery_1809"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3800"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "case_512"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "campaign_briefs/target.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_512",
+    "scope_980",
+    "scope_981"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_398",
+    "ad-limit_399",
+    "ad_09",
+    "ad_11",
+    "scope_980"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_09",
+    "ad_11",
+    "delivery_1809",
+    "delivery_1810",
+    "delivery_1811",
+    "outcome-report_3799",
+    "outcome-report_3800",
+    "outcome-report_3801",
+    "outcome-report_3802",
+    "outcome-report_3803",
+    "outcome-report_3804",
+    "outcome-report_3805",
+    "scope_980",
+    "scope_981",
+    "secondary-report_1878",
+    "secondary-report_1879",
+    "secondary-report_1880"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_3802"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1879"
+      ],
+      "label": "ad_11 in scope_980",
+      "delivery_ids": [
+       "delivery_1810"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3804"
+      ],
+      "delivery_ids": [
+       "delivery_1811"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1880"
+      ],
+      "label": "ad_11 in scope_981"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1878"
+      ],
+      "label": "ad_09 in scope_980",
+      "delivery_ids": [
+       "delivery_1809"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3800"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 4295,
+   "output": 4358,
+   "cache_read": 2036,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 6906,
+   "output": 3675,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 604.4,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_11",
+    "scope_id": "scope_980",
+    "allocation_usd": 62.0
+   },
+   {
+    "ad_variant_id": "ad_11",
+    "scope_id": "scope_981",
+    "allocation_usd": 35.0
+   }
+  ],
+  "creative_recommendations": [],
+  "rationale": "ad_11 is funded in both scopes as it delivered the most confirmed outcomes and passed the late fulfillment rate limit. The planning deck misattributed ad_11's success in scope_980 to ad_09, but outcome reports confirm ad_11 as the superior performer. Funding is capped by scope limits and the ad limit in scope_980.",
+  "evidence_refs": [
+   {
+    "detail": "Objective: max_confirmed_outcomes; Budget: $125.0; Cutoff: 2026-12-17.",
+    "source_id": "case_512"
+   },
+   {
+    "detail": "Twin Cities scope cap: $62.0.",
+    "source_id": "scope_980"
+   },
+   {
+    "detail": "Chicago scope cap: $35.0.",
+    "source_id": "scope_981"
+   },
+   {
+    "source_id": "outcome-report_3802",
+    "detail": "ad_11 in scope_980 had 238 outcomes and 3.7% late fulfillment."
+   },
+   {
+    "detail": "ad_11 in scope_980 late fulfillment rate: 3.7%.",
+    "source_id": "secondary-report_1879"
+   },
+   {
+    "source_id": "outcome-report_3800",
+    "detail": "ad_09 in scope_980 had 154 outcomes and 2.41% late fulfillment."
+   },
+   {
+    "source_id": "secondary-report_1878",
+    "detail": "ad_09 in scope_980 late fulfillment rate: 2.41%."
+   },
+   {
+    "detail": "ad_11 in scope_981 had 112 outcomes and 3.45% late fulfillment.",
+    "source_id": "outcome-report_3804"
+   },
+   {
+    "source_id": "secondary-report_1880",
+    "detail": "ad_11 in scope_981 late fulfillment rate: 3.45%."
+   },
+   {
+    "source_id": "ad-limit_399",
+    "detail": "Placement approval for ad_11 in scope_980: max spend $62.0."
+   },
+   {
+    "detail": "Planning deck attributed 238 units to ad_09, but delivery data confirms this count belongs to ad_11.",
+    "source_id": "outcome-report_3805"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_980"
+    },
+    "secondary": {
+     "meets_limit": true,
+     "status": "confirmed",
+     "unit": "percent",
+     "limit": 6,
+     "value": 3.7,
+     "name": "late_gift_fulfillment_rate",
+     "operator": "<="
+    },
+    "spend_usd": 1310.68,
+    "qualifying_outcomes": 238,
+    "ad_variant_id": "ad_11",
+    "primary": {
+     "status": "confirmed",
+     "value": 238,
+     "name": "max_confirmed_outcomes",
+     "unit": "count"
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_980"
+    },
+    "secondary": {
+     "operator": "<=",
+     "name": "late_gift_fulfillment_rate",
+     "meets_limit": true,
+     "value": 2.41,
+     "unit": "percent",
+     "status": "confirmed",
+     "limit": 6
+    },
+    "primary": {
+     "unit": "count",
+     "name": "max_confirmed_outcomes",
+     "value": 154,
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_09",
+    "spend_usd": 1310.68,
+    "qualifying_outcomes": 154
+   },
+   {
+    "qualifying_outcomes": 112,
+    "secondary": {
+     "operator": "<=",
+     "value": 3.45,
+     "name": "late_gift_fulfillment_rate",
+     "meets_limit": true,
+     "limit": 6,
+     "unit": "percent",
+     "status": "confirmed"
+    },
+    "spend_usd": 1392.58,
+    "ad_variant_id": "ad_11",
+    "scope": {
+     "scope_id": "scope_981"
+    },
+    "primary": {
+     "unit": "count",
+     "name": "max_confirmed_outcomes",
+     "status": "confirmed",
+     "value": 112
+    }
+   }
+  ],
+  "comparisons": []
+ },
+ "row": {
+  "case_id": "case_512",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_980\"},\"allocation_usd\":62},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_981\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": "28",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_980\"},\"secondary\":{\"meets_limit\":true,\"status\":\"confirmed\",\"unit\":\"percent\",\"limit\":6,\"value\":3.7,\"name\":\"late_gift_fulfillment_rate\",\"operator\":\"<=\"},\"spend_usd\":1310.68,\"qualifying_outcomes\":238,\"ad_variant_id\":\"ad_11\",\"primary\":{\"status\":\"confirmed\",\"value\":238,\"name\":\"max_confirmed_outcomes\",\"unit\":\"count\"}},{\"scope\":{\"scope_id\":\"scope_980\"},\"secondary\":{\"operator\":\"<=\",\"name\":\"late_gift_fulfillment_rate\",\"meets_limit\":true,\"value\":2.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"limit\":6},\"primary\":{\"unit\":\"count\",\"name\":\"max_confirmed_outcomes\",\"value\":154,\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_09\",\"spend_usd\":1310.68,\"qualifying_outcomes\":154},{\"qualifying_outcomes\":112,\"secondary\":{\"operator\":\"<=\",\"value\":3.45,\"name\":\"late_gift_fulfillment_rate\",\"meets_limit\":true,\"limit\":6,\"unit\":\"percent\",\"status\":\"confirmed\"},\"spend_usd\":1392.58,\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_981\"},\"primary\":{\"unit\":\"count\",\"name\":\"max_confirmed_outcomes\",\"status\":\"confirmed\",\"value\":112}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: max_confirmed_outcomes; Budget: $125.0; Cutoff: 2026-12-17.\",\"source_id\":\"case_512\"},{\"detail\":\"Twin Cities scope cap: $62.0.\",\"source_id\":\"scope_980\"},{\"detail\":\"Chicago scope cap: $35.0.\",\"source_id\":\"scope_981\"},{\"source_id\":\"outcome-report_3802\",\"detail\":\"ad_11 in scope_980 had 238 outcomes and 3.7% late fulfillment.\"},{\"detail\":\"ad_11 in scope_980 late fulfillment rate: 3.7%.\",\"source_id\":\"secondary-report_1879\"},{\"source_id\":\"outcome-report_3800\",\"detail\":\"ad_09 in scope_980 had 154 outcomes and 2.41% late fulfillment.\"},{\"source_id\":\"secondary-report_1878\",\"detail\":\"ad_09 in scope_980 late fulfillment rate: 2.41%.\"},{\"detail\":\"ad_11 in scope_981 had 112 outcomes and 3.45% late fulfillment.\",\"source_id\":\"outcome-report_3804\"},{\"source_id\":\"secondary-report_1880\",\"detail\":\"ad_11 in scope_981 late fulfillment rate: 3.45%.\"},{\"source_id\":\"ad-limit_399\",\"detail\":\"Placement approval for ad_11 in scope_980: max spend $62.0.\"},{\"detail\":\"Planning deck attributed 238 units to ad_09, but delivery data confirms this count belongs to ad_11.\",\"source_id\":\"outcome-report_3805\"}]",
+  "rationale": "ad_11 is funded in both scopes as it delivered the most confirmed outcomes and passed the late fulfillment rate limit. The planning deck misattributed ad_11's success in scope_980 to ad_09, but outcome reports confirm ad_11 as the superior performer. Funding is capped by scope limits and the ad limit in scope_980."
+ },
+ "loop_log": []
+}

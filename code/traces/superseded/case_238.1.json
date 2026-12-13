@@ -1,0 +1,401 @@
+{
+ "case_id": "case_238",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "case_238"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "campaign_briefs/puma.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_238",
+    "scope_444"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_95",
+    "ad_98",
+    "scope_444"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_97",
+    "ad_98",
+    "delivery_989",
+    "delivery_990",
+    "outcome-report_2031",
+    "outcome-report_2032",
+    "outcome-report_2033",
+    "outcome-report_2034",
+    "outcome-report_2035",
+    "scope_444",
+    "secondary-report_1058",
+    "secondary-report_1059"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_989"
+      ],
+      "label": "ad_97_scope_444",
+      "secondary_report_ids": [
+       "secondary-report_1058"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2035"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_990"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2033"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1059"
+      ],
+      "label": "ad_98_scope_444"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_444",
+      "allocation_usd": 130,
+      "ad_id": "ad_97"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "case_238"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "campaign_briefs/puma.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_238",
+    "scope_444"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_95",
+    "ad_98",
+    "scope_444"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_97",
+    "ad_98",
+    "delivery_989",
+    "delivery_990",
+    "outcome-report_2031",
+    "outcome-report_2032",
+    "outcome-report_2033",
+    "outcome-report_2034",
+    "outcome-report_2035",
+    "scope_444",
+    "secondary-report_1058",
+    "secondary-report_1059"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_989"
+      ],
+      "label": "ad_97_scope_444",
+      "secondary_report_ids": [
+       "secondary-report_1058"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2035"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_990"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2033"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1059"
+      ],
+      "label": "ad_98_scope_444"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_444",
+      "allocation_usd": 130,
+      "ad_id": "ad_97"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 13344,
+   "output": 3351,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 7665,
+   "output": 390,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 63.9,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_97",
+    "scope_id": "scope_444",
+    "allocation_usd": 130.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Campaign brief for campaign_21 sets goal to minimize cost per fulfilled first app order from new install.",
+    "source_id": "campaign_briefs/puma.md"
+   },
+   {
+    "detail": "Scope 444 (Colorado) is eligible with a maximum spend cap of USD 130.0.",
+    "source_id": "case_238"
+   },
+   {
+    "source_id": "outcome-report_2035",
+    "detail": "Ad 97 (delivery 989) achieved 20 confirmed outcomes at $6.01 cost_per_outcome, passing the uninstall rate limit."
+   },
+   {
+    "detail": "Ad 98 (delivery 990) achieved 11 confirmed outcomes at $10.92 cost_per_outcome, passing the uninstall rate limit.",
+    "source_id": "outcome-report_2033"
+   },
+   {
+    "detail": "Ad 97 seven-day uninstall rate is 7.25% confirmed.",
+    "source_id": "secondary-report_1058"
+   },
+   {
+    "detail": "Ad 98 seven-day uninstall rate is 7.95% confirmed.",
+    "source_id": "secondary-report_1059"
+   }
+  ],
+  "rationale": "Ad 97 outperformed Ad 98 on the primary metric (cost per outcome) while both adhered to the seven-day uninstall rate limit. Ad 97 is allocated the full remaining $130 budget, which is within the scope's cap and the total campaign budget.",
+  "comparisons": [],
+  "creative_recommendations": [],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_97",
+    "scope": {
+     "scope_id": "scope_444"
+    },
+    "secondary": {
+     "operator": "<=",
+     "name": "seven_day_uninstall_rate",
+     "unit": "percent",
+     "meets_limit": true,
+     "limit": 10,
+     "status": "confirmed",
+     "value": 7.25
+    },
+    "primary": {
+     "value": 6.01,
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed"
+    }
+   },
+   {
+    "ad_variant_id": "ad_98",
+    "secondary": {
+     "operator": "<=",
+     "value": 7.95,
+     "unit": "percent",
+     "name": "seven_day_uninstall_rate",
+     "status": "confirmed",
+     "limit": 10,
+     "meets_limit": true
+    },
+    "scope": {
+     "scope_id": "scope_444"
+    },
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 10.92
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_238",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_444\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_444\"},\"secondary\":{\"operator\":\"<=\",\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"meets_limit\":true,\"limit\":10,\"status\":\"confirmed\",\"value\":7.25},\"primary\":{\"value\":6.01,\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\"}},{\"ad_variant_id\":\"ad_98\",\"secondary\":{\"operator\":\"<=\",\"value\":7.95,\"unit\":\"percent\",\"name\":\"seven_day_uninstall_rate\",\"status\":\"confirmed\",\"limit\":10,\"meets_limit\":true},\"scope\":{\"scope_id\":\"scope_444\"},\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":10.92}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Campaign brief for campaign_21 sets goal to minimize cost per fulfilled first app order from new install.\",\"source_id\":\"campaign_briefs/puma.md\"},{\"detail\":\"Scope 444 (Colorado) is eligible with a maximum spend cap of USD 130.0.\",\"source_id\":\"case_238\"},{\"source_id\":\"outcome-report_2035\",\"detail\":\"Ad 97 (delivery 989) achieved 20 confirmed outcomes at $6.01 cost_per_outcome, passing the uninstall rate limit.\"},{\"detail\":\"Ad 98 (delivery 990) achieved 11 confirmed outcomes at $10.92 cost_per_outcome, passing the uninstall rate limit.\",\"source_id\":\"outcome-report_2033\"},{\"detail\":\"Ad 97 seven-day uninstall rate is 7.25% confirmed.\",\"source_id\":\"secondary-report_1058\"},{\"detail\":\"Ad 98 seven-day uninstall rate is 7.95% confirmed.\",\"source_id\":\"secondary-report_1059\"}]",
+  "rationale": "Ad 97 outperformed Ad 98 on the primary metric (cost per outcome) while both adhered to the seven-day uninstall rate limit. Ad 97 is allocated the full remaining $130 budget, which is within the scope's cap and the total campaign budget."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,533 @@
+{
+ "case_id": "case_592",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 4,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_592"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_592",
+    "scope_315",
+    "scope_316"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_51",
+    "ad-limit_52",
+    "ad_75",
+    "scope_315"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_75",
+    "ad_76",
+    "delivery_792",
+    "delivery_793",
+    "delivery_794",
+    "outcome-report_1583",
+    "outcome-report_1584",
+    "outcome-report_1585",
+    "outcome-report_1586",
+    "outcome-report_1587",
+    "outcome-report_1588",
+    "scope_315",
+    "scope_316",
+    "secondary-report_861",
+    "secondary-report_862",
+    "secondary-report_863"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_861"
+      ],
+      "delivery_ids": [
+       "delivery_792"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1583"
+      ],
+      "label": "ad_75_scope_315"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_863"
+      ],
+      "delivery_ids": [
+       "delivery_794"
+      ],
+      "label": "ad_76_scope_315",
+      "outcome_report_ids": [
+       "outcome-report_1587"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_862"
+      ],
+      "delivery_ids": [
+       "delivery_793"
+      ],
+      "label": "ad_76_scope_316",
+      "outcome_report_ids": [
+       "outcome-report_1585"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_315",
+      "allocation_usd": 69,
+      "ad_id": "ad_75"
+     },
+     {
+      "scope_id": "scope_316",
+      "allocation_usd": 78,
+      "ad_id": "ad_76"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_592"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_592",
+    "scope_315",
+    "scope_316"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_51",
+    "ad-limit_52",
+    "ad_75",
+    "scope_315"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_75",
+    "ad_76",
+    "delivery_792",
+    "delivery_793",
+    "delivery_794",
+    "outcome-report_1583",
+    "outcome-report_1584",
+    "outcome-report_1585",
+    "outcome-report_1586",
+    "outcome-report_1587",
+    "outcome-report_1588",
+    "scope_315",
+    "scope_316",
+    "secondary-report_861",
+    "secondary-report_862",
+    "secondary-report_863"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_861"
+      ],
+      "delivery_ids": [
+       "delivery_792"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1583"
+      ],
+      "label": "ad_75_scope_315"
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_863"
+      ],
+      "delivery_ids": [
+       "delivery_794"
+      ],
+      "label": "ad_76_scope_315",
+      "outcome_report_ids": [
+       "outcome-report_1587"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_862"
+      ],
+      "delivery_ids": [
+       "delivery_793"
+      ],
+      "label": "ad_76_scope_316",
+      "outcome_report_ids": [
+       "outcome-report_1585"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_315",
+      "allocation_usd": 69,
+      "ad_id": "ad_75"
+     },
+     {
+      "scope_id": "scope_316",
+      "allocation_usd": 78,
+      "ad_id": "ad_76"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 3,
+   "input": 21844,
+   "output": 6727,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 4957,
+   "output": 12293,
+   "cache_read": 2033,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1737.0,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_75",
+    "scope_id": "scope_315",
+    "allocation_usd": 69.0
+   },
+   {
+    "ad_variant_id": "ad_76",
+    "scope_id": "scope_316",
+    "allocation_usd": 78.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_592",
+    "detail": "Request for rollout and A/B test with $28/arm minimum."
+   },
+   {
+    "source_id": "scope_315",
+    "detail": "Greater London scope cap of $103."
+   },
+   {
+    "detail": "West Midlands scope cap of $78.",
+    "source_id": "scope_316"
+   },
+   {
+    "source_id": "ad-limit_52",
+    "detail": "Ad limit for ad_75 in scope_315 is $69."
+   },
+   {
+    "source_id": "outcome-report_1583",
+    "detail": "ad_75 in scope_315 had 23 outcomes."
+   },
+   {
+    "detail": "ad_75 in scope_315 had 16% no-show rate.",
+    "source_id": "secondary-report_861"
+   },
+   {
+    "source_id": "outcome-report_1585",
+    "detail": "ad_76 in scope_316 had 16 outcomes."
+   },
+   {
+    "source_id": "secondary-report_862",
+    "detail": "ad_76 in scope_316 had 15.22% no-show rate."
+   },
+   {
+    "detail": "ad_76 in scope_315 had 30 outcomes.",
+    "source_id": "outcome-report_1587"
+   },
+   {
+    "source_id": "secondary-report_863",
+    "detail": "ad_76 in scope_315 had 20.69% no-show rate, failing the 18% limit."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "spend_usd": 104,
+    "scope": {
+     "scope_id": "scope_315"
+    },
+    "ad_variant_id": "ad_75",
+    "secondary": {
+     "status": "confirmed",
+     "operator": "<=",
+     "name": "dealer_no_show_rate",
+     "unit": "percent",
+     "limit": 18,
+     "value": 16,
+     "meets_limit": true
+    },
+    "qualifying_outcomes": 23,
+    "primary": {
+     "value": 4.52,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    }
+   },
+   {
+    "qualifying_outcomes": 16,
+    "primary": {
+     "value": 6.5,
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "dealer_no_show_rate",
+     "limit": 18,
+     "value": 15.22,
+     "status": "confirmed",
+     "operator": "<=",
+     "unit": "percent",
+     "meets_limit": true
+    },
+    "ad_variant_id": "ad_76",
+    "spend_usd": 104,
+    "scope": {
+     "scope_id": "scope_316"
+    }
+   },
+   {
+    "ad_variant_id": "ad_76",
+    "scope": {
+     "scope_id": "scope_315"
+    },
+    "qualifying_outcomes": 30,
+    "spend_usd": 104,
+    "secondary": {
+     "meets_limit": false,
+     "operator": "<=",
+     "name": "dealer_no_show_rate",
+     "unit": "percent",
+     "limit": 18,
+     "value": 20.69,
+     "status": "confirmed"
+    },
+    "primary": {
+     "value": 3.47,
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed"
+    }
+   }
+  ],
+  "comparisons": [
+   {
+    "estimated_cost_usd": 57,
+    "held_fixed": [
+     "Greater London audience",
+     "platform",
+     "placement"
+    ],
+    "status": "proposed",
+    "varied": [
+     "CTA",
+     "ad copy"
+    ],
+    "arms": [
+     "ad_75 (indirect cue)",
+     "ad_80 (direct cue)"
+    ],
+    "decision_rule": "Switch to the direct cue (ad_80) if it delivers a lower cost per attended test drive while maintaining a dealer no-show rate of 18% or less.",
+    "fits_budget": true,
+    "fits_deadline": false
+   }
+  ],
+  "rationale": "I am funding ad_75 in Greater London up to its $69 ad limit and ad_76 in the West Midlands up to its $78 scope cap, as both meet the 18% no-show limit. ad_76 in London is rejected due to its 20.69% no-show rate. I propose an A/B test in Greater London comparing the indirect cue in ad_75 to the direct cue in ad_80, using the remaining $57 budget; this meets the $28/arm requirement but the 4-day deadline is likely too short for the test to settle.",
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_75",
+    "proposed_change": "Test a more direct booking cue (e.g., 'Book Now' CTA with copy starting with 'Book a test drive...') against the current indirect cue ('See Details' and 'Get a closer look...') to see if it improves cost per outcome.",
+    "element": "CTA and copy"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_592",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_315\"},\"allocation_usd\":69},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_316\"},\"allocation_usd\":78}]",
+  "unallocated_budget_usd": "57",
+  "decision_metrics_json": "[{\"spend_usd\":104,\"scope\":{\"scope_id\":\"scope_315\"},\"ad_variant_id\":\"ad_75\",\"secondary\":{\"status\":\"confirmed\",\"operator\":\"<=\",\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"limit\":18,\"value\":16,\"meets_limit\":true},\"qualifying_outcomes\":23,\"primary\":{\"value\":4.52,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"}},{\"qualifying_outcomes\":16,\"primary\":{\"value\":6.5,\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"limit\":18,\"value\":15.22,\"status\":\"confirmed\",\"operator\":\"<=\",\"unit\":\"percent\",\"meets_limit\":true},\"ad_variant_id\":\"ad_76\",\"spend_usd\":104,\"scope\":{\"scope_id\":\"scope_316\"}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_315\"},\"qualifying_outcomes\":30,\"spend_usd\":104,\"secondary\":{\"meets_limit\":false,\"operator\":\"<=\",\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"limit\":18,\"value\":20.69,\"status\":\"confirmed\"},\"primary\":{\"value\":3.47,\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\"}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_75\",\"proposed_change\":\"Test a more direct booking cue (e.g., 'Book Now' CTA with copy starting with 'Book a test drive...') against the current indirect cue ('See Details' and 'Get a closer look...') to see if it improves cost per outcome.\",\"element\":\"CTA and copy\"}]",
+  "comparisons_json": "[{\"estimated_cost_usd\":57,\"held_fixed\":[\"Greater London audience\",\"platform\",\"placement\"],\"status\":\"proposed\",\"varied\":[\"CTA\",\"ad copy\"],\"arms\":[\"ad_75 (indirect cue)\",\"ad_80 (direct cue)\"],\"decision_rule\":\"Switch to the direct cue (ad_80) if it delivers a lower cost per attended test drive while maintaining a dealer no-show rate of 18% or less.\",\"fits_budget\":true,\"fits_deadline\":false}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_592\",\"detail\":\"Request for rollout and A/B test with $28/arm minimum.\"},{\"source_id\":\"scope_315\",\"detail\":\"Greater London scope cap of $103.\"},{\"detail\":\"West Midlands scope cap of $78.\",\"source_id\":\"scope_316\"},{\"source_id\":\"ad-limit_52\",\"detail\":\"Ad limit for ad_75 in scope_315 is $69.\"},{\"source_id\":\"outcome-report_1583\",\"detail\":\"ad_75 in scope_315 had 23 outcomes.\"},{\"detail\":\"ad_75 in scope_315 had 16% no-show rate.\",\"source_id\":\"secondary-report_861\"},{\"source_id\":\"outcome-report_1585\",\"detail\":\"ad_76 in scope_316 had 16 outcomes.\"},{\"source_id\":\"secondary-report_862\",\"detail\":\"ad_76 in scope_316 had 15.22% no-show rate.\"},{\"detail\":\"ad_76 in scope_315 had 30 outcomes.\",\"source_id\":\"outcome-report_1587\"},{\"source_id\":\"secondary-report_863\",\"detail\":\"ad_76 in scope_315 had 20.69% no-show rate, failing the 18% limit.\"}]",
+  "rationale": "I am funding ad_75 in Greater London up to its $69 ad limit and ad_76 in the West Midlands up to its $78 scope cap, as both meet the 18% no-show limit. ad_76 in London is rejected due to its 20.69% no-show rate. I propose an A/B test in Greater London comparing the indirect cue in ad_75 to the direct cue in ad_80, using the remaining $57 budget; this meets the $28/arm requirement but the 4-day deadline is likely too short for the test to settle."
+ },
+ "loop_log": [
+  {
+   "turn": 3,
+   "stop": "no_tool_call"
+  }
+ ]
+}

@@ -1,0 +1,514 @@
+{
+ "case_id": "case_251",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 6,
+ "repairs": 2,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_251"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_251",
+    "scope_235",
+    "scope_236"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_183",
+    "delivery_687",
+    "delivery_688",
+    "delivery_689",
+    "outcome-report_1429",
+    "outcome-report_1430",
+    "outcome-report_1431",
+    "outcome-report_1432",
+    "outcome-report_1433",
+    "outcome-report_1434",
+    "scope_235",
+    "scope_236",
+    "secondary-report_784",
+    "secondary-report_785",
+    "secondary-report_786"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_251",
+    "arm_01",
+    "arm_02",
+    "delivery_687",
+    "delivery_688"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "value_per_outcome_usd": null,
+      "delivery_ids": [
+       "delivery_687"
+      ],
+      "label": "Arm A (Control)",
+      "secondary_report_ids": [
+       "secondary-report_784"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1430"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1432"
+      ],
+      "label": "Arm B (Treatment)",
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_785"
+      ],
+      "delivery_ids": [
+       "delivery_688"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the exact text of the ad copy?",
+    "ad_id": "ad_183"
+   },
+   "ms": 20845,
+   "error": null,
+   "result_ids": [
+    "ad_183"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative(ad_183)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_251"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_251",
+    "scope_235",
+    "scope_236"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_183",
+    "delivery_687",
+    "delivery_688",
+    "delivery_689",
+    "outcome-report_1429",
+    "outcome-report_1430",
+    "outcome-report_1431",
+    "outcome-report_1432",
+    "outcome-report_1433",
+    "outcome-report_1434",
+    "scope_235",
+    "scope_236",
+    "secondary-report_784",
+    "secondary-report_785",
+    "secondary-report_786"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_251",
+    "arm_01",
+    "arm_02",
+    "delivery_687",
+    "delivery_688"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "value_per_outcome_usd": null,
+      "delivery_ids": [
+       "delivery_687"
+      ],
+      "label": "Arm A (Control)",
+      "secondary_report_ids": [
+       "secondary-report_784"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1430"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1432"
+      ],
+      "label": "Arm B (Treatment)",
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_785"
+      ],
+      "delivery_ids": [
+       "delivery_688"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the exact text of the ad copy?",
+    "ad_id": "ad_183"
+   },
+   "ms": 20845,
+   "error": null,
+   "result_ids": [
+    "ad_183"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative(ad_183)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3390,
+   "output_tokens": 99
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 4,
+   "input": 26655,
+   "output": 5568,
+   "cache_read": 8140,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 15290,
+   "output": 3788,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 3926.9,
+ "plan": {
+  "comparisons": [
+   {
+    "comparison_id": "ab-test_251",
+    "finding": "Adding the opening line 'Look for the Affogato Creme Bar in your retailer’s current stock.' reduced the cost per retained order from $6.09 to $3.70. Both arms passed the 10% substitution rate limit (8.79% for control and 8.77% for treatment).",
+    "status": "analyzed",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "held_fixed": [
+     "audience eligibility",
+     "platform",
+     "placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label",
+     "total arm spend"
+    ],
+    "varied": [
+     "opening line of ad copy"
+    ]
+   }
+  ],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_183",
+    "secondary": {
+     "status": "confirmed",
+     "value": 8.77,
+     "meets_limit": true,
+     "name": "featured_bar_substitution_rate",
+     "unit": "percent",
+     "limit": 10,
+     "operator": "<="
+    },
+    "scope": {
+     "scope_id": "scope_235"
+    },
+    "qualifying_outcomes": 161,
+    "spend_usd": 596.4,
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 3.7
+    }
+   },
+   {
+    "primary": {
+     "value": 6.09,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "secondary": {
+     "limit": 10,
+     "operator": "<=",
+     "meets_limit": true,
+     "name": "featured_bar_substitution_rate",
+     "unit": "percent",
+     "status": "confirmed",
+     "value": 8.79
+    },
+    "spend_usd": 596.4,
+    "ad_variant_id": "ad_127",
+    "scope": {
+     "scope_id": "scope_235"
+    },
+    "qualifying_outcomes": 98
+   }
+  ],
+  "rationale": "The A/B test confirms that adding the proposed opening line to the ad copy reduced the cost per outcome from $6.09 to $3.70 while staying within the 10% substitution rate limit. Consequently, the treatment ad (ad_183) is funded in the Northeast scope up to the cap.",
+  "evidence_refs": [
+   {
+    "detail": "Cost per outcome and substitution rate objective, $160 budget, and May 8 cutoff.",
+    "source_id": "case_251"
+   },
+   {
+    "source_id": "scope_235",
+    "detail": "Eligible scope for Northeast with a $160 spend cap."
+   },
+   {
+    "source_id": "delivery_687",
+    "detail": "Control Arm A (ad_127) had a cost per outcome of $6.09 and a substitution rate of 8.79%."
+   },
+   {
+    "detail": "Treatment Arm B (ad_183) had a cost per outcome of $3.70 and a substitution rate of 8.77%.",
+    "source_id": "delivery_688"
+   },
+   {
+    "source_id": "ab-test_251",
+    "detail": "A/B test isolated the addition of the opening line 'Look for the Affogato Creme Bar in your retailer’s current stock.'"
+   },
+   {
+    "source_id": "outcome-report_1430",
+    "detail": "98 retained orders with featured Creme Bar."
+   },
+   {
+    "source_id": "outcome-report_1432",
+    "detail": "161 retained orders with featured Creme Bar."
+   },
+   {
+    "source_id": "secondary-report_784",
+    "detail": "Substitution rate of 8.79% over 455 denominators."
+   },
+   {
+    "source_id": "secondary-report_785",
+    "detail": "Substitution rate of 8.77% over 399 denominators."
+   },
+   {
+    "detail": "Ad copy verified to contain the winning opening line.",
+    "source_id": "ad_183"
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "reference": "Look for the Affogato Creme Bar in your retailer’s current stock.",
+    "ad_variant_id": "ad_183",
+    "element": "ad copy opening",
+    "proposed_change": "Maintain the addition of the opening line 'Look for the Affogato Creme Bar in your retailer’s current stock.' as it significantly lowered cost per outcome."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_183",
+    "scope_id": "scope_235",
+    "allocation_usd": 160.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_251",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_183\",\"scope\":{\"scope_id\":\"scope_235\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_183\",\"secondary\":{\"status\":\"confirmed\",\"value\":8.77,\"meets_limit\":true,\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"limit\":10,\"operator\":\"<=\"},\"scope\":{\"scope_id\":\"scope_235\"},\"qualifying_outcomes\":161,\"spend_usd\":596.4,\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.7}},{\"primary\":{\"value\":6.09,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"secondary\":{\"limit\":10,\"operator\":\"<=\",\"meets_limit\":true,\"name\":\"featured_bar_substitution_rate\",\"unit\":\"percent\",\"status\":\"confirmed\",\"value\":8.79},\"spend_usd\":596.4,\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_235\"},\"qualifying_outcomes\":98}]",
+  "creative_recommendations_json": "[{\"reference\":\"Look for the Affogato Creme Bar in your retailer’s current stock.\",\"ad_variant_id\":\"ad_183\",\"element\":\"ad copy opening\",\"proposed_change\":\"Maintain the addition of the opening line 'Look for the Affogato Creme Bar in your retailer’s current stock.' as it significantly lowered cost per outcome.\"}]",
+  "comparisons_json": "[{\"comparison_id\":\"ab-test_251\",\"finding\":\"Adding the opening line 'Look for the Affogato Creme Bar in your retailer’s current stock.' reduced the cost per retained order from $6.09 to $3.70. Both arms passed the 10% substitution rate limit (8.79% for control and 8.77% for treatment).\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"varied\":[\"opening line of ad copy\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Cost per outcome and substitution rate objective, $160 budget, and May 8 cutoff.\",\"source_id\":\"case_251\"},{\"source_id\":\"scope_235\",\"detail\":\"Eligible scope for Northeast with a $160 spend cap.\"},{\"source_id\":\"delivery_687\",\"detail\":\"Control Arm A (ad_127) had a cost per outcome of $6.09 and a substitution rate of 8.79%.\"},{\"detail\":\"Treatment Arm B (ad_183) had a cost per outcome of $3.70 and a substitution rate of 8.77%.\",\"source_id\":\"delivery_688\"},{\"source_id\":\"ab-test_251\",\"detail\":\"A/B test isolated the addition of the opening line 'Look for the Affogato Creme Bar in your retailer’s current stock.'\"},{\"source_id\":\"outcome-report_1430\",\"detail\":\"98 retained orders with featured Creme Bar.\"},{\"source_id\":\"outcome-report_1432\",\"detail\":\"161 retained orders with featured Creme Bar.\"},{\"source_id\":\"secondary-report_784\",\"detail\":\"Substitution rate of 8.79% over 455 denominators.\"},{\"source_id\":\"secondary-report_785\",\"detail\":\"Substitution rate of 8.77% over 399 denominators.\"},{\"detail\":\"Ad copy verified to contain the winning opening line.\",\"source_id\":\"ad_183\"}]",
+  "rationale": "The A/B test confirms that adding the proposed opening line to the ad copy reduced the cost per outcome from $6.09 to $3.70 while staying within the 10% substitution rate limit. Consequently, the treatment ad (ad_183) is funded in the Northeast scope up to the cap."
+ },
+ "loop_log": [
+  {
+   "turn": 5,
+   "stop": "no_tool_call"
+  }
+ ]
+}

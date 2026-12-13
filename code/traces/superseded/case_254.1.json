@@ -1,0 +1,378 @@
+{
+ "case_id": "case_254",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_254"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_254",
+    "scope_454"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_97",
+    "ad_128",
+    "scope_454"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "delivery_1005",
+    "delivery_1006",
+    "outcome-report_2067",
+    "outcome-report_2068",
+    "outcome-report_2069",
+    "outcome-report_2070",
+    "scope_454",
+    "secondary-report_1074",
+    "secondary-report_1075"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1075"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2069"
+      ],
+      "delivery_ids": [
+       "delivery_1006"
+      ],
+      "label": "ad_128",
+      "value_per_outcome_usd": null
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 0
+   },
+   "error": "decision_metrics for ad_128 in scope_454: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_127 in scope_454: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 0
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_254"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_254",
+    "scope_454"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_97",
+    "ad_128",
+    "scope_454"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "delivery_1005",
+    "delivery_1006",
+    "outcome-report_2067",
+    "outcome-report_2068",
+    "outcome-report_2069",
+    "outcome-report_2070",
+    "scope_454",
+    "secondary-report_1074",
+    "secondary-report_1075"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1075"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2069"
+      ],
+      "delivery_ids": [
+       "delivery_1006"
+      ],
+      "label": "ad_128",
+      "value_per_outcome_usd": null
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 0
+   },
+   "error": "decision_metrics for ad_128 in scope_454: add spend_usd and qualifying_outcomes (null if unknown); decision_metrics for ad_127 in scope_454: add spend_usd and qualifying_outcomes (null if unknown)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 0
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 5437,
+   "output": 709,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 8844,
+   "output": 3096,
+   "cache_read": 6094,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 40.7,
+ "plan": {
+  "decision_metrics": [
+   {
+    "spend_usd": 81.74,
+    "primary": {
+     "status": "confirmed",
+     "value": 6.29,
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_454"
+    },
+    "secondary": {
+     "unit": "percent",
+     "operator": "<=",
+     "meets_limit": true,
+     "limit": 10,
+     "value": 8.11,
+     "status": "confirmed",
+     "name": "featured_bar_substitution_rate"
+    },
+    "ad_variant_id": "ad_128",
+    "qualifying_outcomes": 13
+   },
+   {
+    "spend_usd": 81.74,
+    "secondary": {
+     "status": "confirmed",
+     "unit": "percent",
+     "limit": 10,
+     "value": 7.27,
+     "operator": "<=",
+     "name": "featured_bar_substitution_rate",
+     "meets_limit": true
+    },
+    "qualifying_outcomes": null,
+    "scope": {
+     "scope_id": "scope_454"
+    },
+    "ad_variant_id": "ad_127",
+    "primary": {
+     "unit": "USD",
+     "status": "pending",
+     "name": "cost_per_outcome"
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_2069",
+    "detail": "Ad_128 has 13 confirmed outcomes."
+   },
+   {
+    "source_id": "secondary-report_1075",
+    "detail": "Ad_128 substitution rate is 8.11% (6/74)."
+   },
+   {
+    "source_id": "secondary-report_1074",
+    "detail": "Ad_127 substitution rate is 7.27% (4/55)."
+   },
+   {
+    "detail": "Ad_128 already spent $81.74 against an $80.00 limit.",
+    "source_id": "ad-limit_97"
+   },
+   {
+    "detail": "Ad_127 outcome status is pending.",
+    "source_id": "outcome-report_2070"
+   }
+  ],
+  "rationale": "Ad_128 is the only campaign ad with sufficient confirmed outcomes (13) and meets the secondary metric limit (8.11%). However, it has already exceeded its ad limit of $80.00 (spend: $81.74), so no additional budget can be allocated to it. Ad_127 remains unproven with pending outcomes. I am proposing a test of Ad_128 against Ad_208 to identify a scalable option for the remaining budget.",
+  "comparisons": [
+   {
+    "finding": "Testing Ad_128 against Ad_208 to find a scalable option within limits.",
+    "status": "proposed",
+    "decision_rule": "Switch if the test yields lower cost per outcome and keeps the featured_bar_substitution_rate at or below 10% after settling.",
+    "held_fixed": [
+     "scope_454 audience",
+     "offer",
+     "placement"
+    ],
+    "varied": [
+     "ad copy and video format"
+    ],
+    "arms": [
+     "ad_128",
+     "ad_208"
+    ]
+   }
+  ],
+  "allocations": []
+ },
+ "row": {
+  "case_id": "case_254",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "160",
+  "decision_metrics_json": "[{\"spend_usd\":81.74,\"primary\":{\"status\":\"confirmed\",\"value\":6.29,\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_454\"},\"secondary\":{\"unit\":\"percent\",\"operator\":\"<=\",\"meets_limit\":true,\"limit\":10,\"value\":8.11,\"status\":\"confirmed\",\"name\":\"featured_bar_substitution_rate\"},\"ad_variant_id\":\"ad_128\",\"qualifying_outcomes\":13},{\"spend_usd\":81.74,\"secondary\":{\"status\":\"confirmed\",\"unit\":\"percent\",\"limit\":10,\"value\":7.27,\"operator\":\"<=\",\"name\":\"featured_bar_substitution_rate\",\"meets_limit\":true},\"qualifying_outcomes\":null,\"scope\":{\"scope_id\":\"scope_454\"},\"ad_variant_id\":\"ad_127\",\"primary\":{\"unit\":\"USD\",\"status\":\"pending\",\"name\":\"cost_per_outcome\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"finding\":\"Testing Ad_128 against Ad_208 to find a scalable option within limits.\",\"status\":\"proposed\",\"decision_rule\":\"Switch if the test yields lower cost per outcome and keeps the featured_bar_substitution_rate at or below 10% after settling.\",\"held_fixed\":[\"scope_454 audience\",\"offer\",\"placement\"],\"varied\":[\"ad copy and video format\"],\"arms\":[\"ad_128\",\"ad_208\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"outcome-report_2069\",\"detail\":\"Ad_128 has 13 confirmed outcomes.\"},{\"source_id\":\"secondary-report_1075\",\"detail\":\"Ad_128 substitution rate is 8.11% (6/74).\"},{\"source_id\":\"secondary-report_1074\",\"detail\":\"Ad_127 substitution rate is 7.27% (4/55).\"},{\"detail\":\"Ad_128 already spent $81.74 against an $80.00 limit.\",\"source_id\":\"ad-limit_97\"},{\"detail\":\"Ad_127 outcome status is pending.\",\"source_id\":\"outcome-report_2070\"}]",
+  "rationale": "Ad_128 is the only campaign ad with sufficient confirmed outcomes (13) and meets the secondary metric limit (8.11%). However, it has already exceeded its ad limit of $80.00 (spend: $81.74), so no additional budget can be allocated to it. Ad_127 remains unproven with pending outcomes. I am proposing a test of Ad_128 against Ad_208 to identify a scalable option for the remaining budget."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,653 @@
+{
+ "case_id": "case_132",
+ "provider": "gemini",
+ "model": "gemini-3.8-flash",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "case_132"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "campaign_briefs/target.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_132",
+    "scope_1127",
+    "scope_1128"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 8,
+   "error": null,
+   "result_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 21,
+   "error": null,
+   "result_ids": [
+    "ad_09",
+    "ad_11",
+    "ad_145",
+    "delivery_2025",
+    "delivery_2026",
+    "delivery_2027",
+    "outcome-report_4254",
+    "outcome-report_4255",
+    "outcome-report_4256",
+    "outcome-report_4257",
+    "outcome-report_4258",
+    "outcome-report_4259",
+    "scope_1127",
+    "scope_1128",
+    "secondary-report_2086",
+    "secondary-report_2087",
+    "secondary-report_2088"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 10,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2025"
+      ],
+      "label": "ad_09_scope_1127",
+      "outcome_report_ids": [
+       "outcome-report_4255"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2086"
+      ]
+     },
+     {
+      "label": "ad_11_scope_1127",
+      "outcome_report_ids": [
+       "outcome-report_4257"
+      ],
+      "delivery_ids": [
+       "delivery_2026"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2087"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2027"
+      ],
+      "label": "ad_145_scope_1128",
+      "outcome_report_ids": [
+       "outcome-report_4259"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2088"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is shown in the image? Describe what is visible, especially any Apple Watch close-up details, text, angles, band, screen, or other elements.",
+    "ad_id": "ad_09"
+   },
+   "ms": 4493,
+   "error": null,
+   "result_ids": [
+    "ad_09"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is shown in the image? Describe what is visible.",
+    "ad_id": "ad_145"
+   },
+   "ms": 30074,
+   "error": null,
+   "result_ids": [
+    "ad_145"
+   ]
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_10",
+    "campaign_02",
+    "delivery_2024",
+    "delivery_2290",
+    "delivery_722",
+    "delivery_723",
+    "outcome-report_1045",
+    "outcome-report_1046",
+    "outcome-report_1047",
+    "outcome-report_1048",
+    "outcome-report_4252",
+    "outcome-report_4253",
+    "outcome-report_4809",
+    "outcome-report_4810",
+    "scope_1124",
+    "scope_1317",
+    "scope_259",
+    "scope_260",
+    "secondary-report_584",
+    "secondary-report_585"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 125,
+      "ad_id": "ad_09",
+      "scope_id": "scope_1127"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "case_132"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "campaign_briefs/target.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_132",
+    "scope_1127",
+    "scope_1128"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 8,
+   "error": null,
+   "result_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 21,
+   "error": null,
+   "result_ids": [
+    "ad_09",
+    "ad_11",
+    "ad_145",
+    "delivery_2025",
+    "delivery_2026",
+    "delivery_2027",
+    "outcome-report_4254",
+    "outcome-report_4255",
+    "outcome-report_4256",
+    "outcome-report_4257",
+    "outcome-report_4258",
+    "outcome-report_4259",
+    "scope_1127",
+    "scope_1128",
+    "secondary-report_2086",
+    "secondary-report_2087",
+    "secondary-report_2088"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 10,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2025"
+      ],
+      "label": "ad_09_scope_1127",
+      "outcome_report_ids": [
+       "outcome-report_4255"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2086"
+      ]
+     },
+     {
+      "label": "ad_11_scope_1127",
+      "outcome_report_ids": [
+       "outcome-report_4257"
+      ],
+      "delivery_ids": [
+       "delivery_2026"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2087"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2027"
+      ],
+      "label": "ad_145_scope_1128",
+      "outcome_report_ids": [
+       "outcome-report_4259"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2088"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is shown in the image? Describe what is visible, especially any Apple Watch close-up details, text, angles, band, screen, or other elements.",
+    "ad_id": "ad_09"
+   },
+   "ms": 4493,
+   "error": null,
+   "result_ids": [
+    "ad_09"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is shown in the image? Describe what is visible.",
+    "ad_id": "ad_145"
+   },
+   "ms": 30074,
+   "error": null,
+   "result_ids": [
+    "ad_145"
+   ]
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_10",
+    "campaign_02",
+    "delivery_2024",
+    "delivery_2290",
+    "delivery_722",
+    "delivery_723",
+    "outcome-report_1045",
+    "outcome-report_1046",
+    "outcome-report_1047",
+    "outcome-report_1048",
+    "outcome-report_4252",
+    "outcome-report_4253",
+    "outcome-report_4809",
+    "outcome-report_4810",
+    "scope_1124",
+    "scope_1317",
+    "scope_259",
+    "scope_260",
+    "secondary-report_584",
+    "secondary-report_585"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 125,
+      "ad_id": "ad_09",
+      "scope_id": "scope_1127"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.7-flash",
+   "purpose": "inspect_creative",
+   "input_tokens": 1278,
+   "output_tokens": 275
+  },
+  {
+   "model": "gemini-3.7-flash",
+   "purpose": "inspect_creative",
+   "input_tokens": 1270,
+   "output_tokens": 279
+  }
+ ],
+ "usage": {
+  "gemini-3.7-flash": {
+   "calls": 1,
+   "input": 6057,
+   "output": 2270,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.8-flash": {
+   "calls": 1,
+   "input": 11368,
+   "output": 9612,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 228.9,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "reference": "front display reading '62 BPM' and rear casing with active green heart rate sensor",
+    "element": "product imagery",
+    "ad_variant_id": "ad_09",
+    "proposed_change": "Keep the Apple Watch Series 12 close-up visible, displaying the front screen with the 62 BPM heart rate interface and the rear casing with the illuminated green sensor, to satisfy placement review requirements."
+   },
+   {
+    "reference": "Check holiday pickup availability for this Apple Watch before you order.",
+    "element": "copy lead",
+    "ad_variant_id": "ad_09",
+    "proposed_change": "Do not lead with holiday pickup availability in rollout creative; keep the direct Apple Watch Series 12 opening because ad_145's holiday pickup copy was only delivered in an ineligible Chicago scope and remains unvalidated in scope_1127."
+   }
+  ],
+  "rationale": "We allocate the full $125.00 budget to ad_09 in eligible scope_1127, as it satisfies the placement review requirement with an Apple Watch Series 12 close-up and achieves 170 confirmed net fulfilled units while passing the secondary late fulfillment threshold at 4.17% (limit <= 6.0%). Although ad_11 also confirmed 170 units, it features AirPods Max sound waves and fails placement approval. Holiday pickup availability should not lead the rollout creative because ad_145 was only delivered in an ineligible Chicago Android scope (scope_1128), confounding the comparison; an isolated A/B test in scope_1127 is proposed before changing ad copy.",
+  "comparisons": [
+   {
+    "status": "proposed",
+    "held_fixed": [
+     "audience (Twin Cities, iOS, age 18-24)",
+     "creative imagery (Apple Watch Series 12 close-up)",
+     "placement (Google Display)",
+     "CTA (Shop Now)",
+     "Target Circle Card 5% offer"
+    ],
+    "arms": [
+     "ad_09 (standard Apple Watch lead)",
+     "ad_145 (holiday pickup lead)"
+    ],
+    "decision_rule": "Adopt the holiday pickup lead copy if it yields more net fulfilled featured Apple units in scope_1127 while maintaining late_gift_fulfillment_rate <= 6.0% after both arms settle.",
+    "varied": [
+     "copy lead: holiday pickup availability check versus direct Apple Watch Series 12 mention"
+    ]
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope_id": "scope_1127",
+    "allocation_usd": 125.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_1127"
+    },
+    "qualifying_outcomes": 170,
+    "secondary": {
+     "meets_limit": true,
+     "name": "late_gift_fulfillment_rate",
+     "value": 4.17,
+     "operator": "<=",
+     "unit": "percent",
+     "status": "confirmed",
+     "limit": 6
+    },
+    "primary": {
+     "status": "confirmed",
+     "name": "max_confirmed_outcomes",
+     "unit": "count",
+     "value": 170
+    },
+    "ad_variant_id": "ad_09",
+    "spend_usd": 790.8
+   },
+   {
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "unit": "count",
+     "value": 170,
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_11",
+    "secondary": {
+     "limit": 6,
+     "status": "confirmed",
+     "unit": "percent",
+     "meets_limit": true,
+     "value": 2.94,
+     "operator": "<=",
+     "name": "late_gift_fulfillment_rate"
+    },
+    "scope": {
+     "scope_id": "scope_1127"
+    },
+    "qualifying_outcomes": 170,
+    "spend_usd": 790.8
+   },
+   {
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "value": 3.7,
+     "meets_limit": true,
+     "status": "confirmed",
+     "unit": "percent",
+     "limit": 6,
+     "operator": "<="
+    },
+    "primary": {
+     "value": 230,
+     "name": "max_confirmed_outcomes",
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_1128"
+    },
+    "qualifying_outcomes": 230,
+    "spend_usd": 916.2,
+    "ad_variant_id": "ad_145"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Objective max_confirmed_outcomes with budget $125.0, cutoff 2026-12-18, secondary metric late_gift_fulfillment_rate <= 6.0%, and qualifying outcome net_fulfilled_featured_apple_unit.",
+    "source_id": "case_132"
+   },
+   {
+    "detail": "Eligible scope in Twin Cities (iOS, mobile, age 18-24) with a spend cap of $125.0.",
+    "source_id": "scope_1127"
+   },
+   {
+    "source_id": "scope_1128",
+    "detail": "Ineligible scope in Chicago (Android, mobile, age 18-24); cannot be funded."
+   },
+   {
+    "detail": "Delivery for ad_09 in scope_1127 on 2026-12-07 with $790.80 spend and 87,969 impressions.",
+    "source_id": "delivery_2025"
+   },
+   {
+    "source_id": "outcome-report_4255",
+    "detail": "Confirmed 170 net fulfilled featured Apple units for ad_09 reported on 2026-12-12, matching the qualifying outcome definition deducting cancellations and returns."
+   },
+   {
+    "detail": "Funnel snapshot of 480 ordered units for ad_09; rejected as primary because it precedes fulfillment and return deductions.",
+    "source_id": "outcome-report_4254"
+   },
+   {
+    "detail": "Confirmed late fulfillment rate of 4.17% (20 of 480 orders over 3-day window) for ad_09, meeting the <= 6.0% limit.",
+    "source_id": "secondary-report_2086"
+   },
+   {
+    "source_id": "delivery_2026",
+    "detail": "Delivery for ad_11 in scope_1127 on 2026-12-07 with $790.80 spend and 59,325 impressions."
+   },
+   {
+    "detail": "Confirmed 170 net fulfilled featured Apple units for ad_11 reported on 2026-12-12.",
+    "source_id": "outcome-report_4257"
+   },
+   {
+    "source_id": "outcome-report_4256",
+    "detail": "Funnel snapshot of 306 ordered units for ad_11; rejected as primary metric."
+   },
+   {
+    "source_id": "secondary-report_2087",
+    "detail": "Confirmed late fulfillment rate of 2.94% (9 of 306 orders over 3-day window) for ad_11, meeting the <= 6.0% limit."
+   },
+   {
+    "source_id": "delivery_2027",
+    "detail": "Delivery for ad_145 in ineligible scope_1128 on 2026-11-23 with $916.20 spend and 82,603 impressions."
+   },
+   {
+    "detail": "Confirmed 230 net fulfilled featured Apple units for ad_145 in ineligible scope_1128.",
+    "source_id": "outcome-report_4259"
+   },
+   {
+    "source_id": "secondary-report_2088",
+    "detail": "Confirmed late fulfillment rate of 3.70% (27 of 729 orders over 3-day window) for ad_145 in scope_1128."
+   },
+   {
+    "detail": "Image features Apple Watch Series 12 close-up with Milanese mesh loops, front display showing 62 BPM, illuminated green rear sensor, and Series 12 logo, meeting placement review requirement.",
+    "source_id": "ad_09"
+   },
+   {
+    "source_id": "ad_11",
+    "detail": "Image features AirPods Max sound waves rather than Apple Watch close-up, disqualifying it under placement review."
+   },
+   {
+    "source_id": "ad_145",
+    "detail": "Ad copy leads with holiday pickup availability, but delivery occurred only in ineligible Chicago scope (scope_1128)."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_132",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1127\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_1127\"},\"qualifying_outcomes\":170,\"secondary\":{\"meets_limit\":true,\"name\":\"late_gift_fulfillment_rate\",\"value\":4.17,\"operator\":\"<=\",\"unit\":\"percent\",\"status\":\"confirmed\",\"limit\":6},\"primary\":{\"status\":\"confirmed\",\"name\":\"max_confirmed_outcomes\",\"unit\":\"count\",\"value\":170},\"ad_variant_id\":\"ad_09\",\"spend_usd\":790.8},{\"primary\":{\"name\":\"max_confirmed_outcomes\",\"unit\":\"count\",\"value\":170,\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_11\",\"secondary\":{\"limit\":6,\"status\":\"confirmed\",\"unit\":\"percent\",\"meets_limit\":true,\"value\":2.94,\"operator\":\"<=\",\"name\":\"late_gift_fulfillment_rate\"},\"scope\":{\"scope_id\":\"scope_1127\"},\"qualifying_outcomes\":170,\"spend_usd\":790.8},{\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.7,\"meets_limit\":true,\"status\":\"confirmed\",\"unit\":\"percent\",\"limit\":6,\"operator\":\"<=\"},\"primary\":{\"value\":230,\"name\":\"max_confirmed_outcomes\",\"unit\":\"count\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_1128\"},\"qualifying_outcomes\":230,\"spend_usd\":916.2,\"ad_variant_id\":\"ad_145\"}]",
+  "creative_recommendations_json": "[{\"reference\":\"front display reading '62 BPM' and rear casing with active green heart rate sensor\",\"element\":\"product imagery\",\"ad_variant_id\":\"ad_09\",\"proposed_change\":\"Keep the Apple Watch Series 12 close-up visible, displaying the front screen with the 62 BPM heart rate interface and the rear casing with the illuminated green sensor, to satisfy placement review requirements.\"},{\"reference\":\"Check holiday pickup availability for this Apple Watch before you order.\",\"element\":\"copy lead\",\"ad_variant_id\":\"ad_09\",\"proposed_change\":\"Do not lead with holiday pickup availability in rollout creative; keep the direct Apple Watch Series 12 opening because ad_145's holiday pickup copy was only delivered in an ineligible Chicago scope and remains unvalidated in scope_1127.\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"held_fixed\":[\"audience (Twin Cities, iOS, age 18-24)\",\"creative imagery (Apple Watch Series 12 close-up)\",\"placement (Google Display)\",\"CTA (Shop Now)\",\"Target Circle Card 5% offer\"],\"arms\":[\"ad_09 (standard Apple Watch lead)\",\"ad_145 (holiday pickup lead)\"],\"decision_rule\":\"Adopt the holiday pickup lead copy if it yields more net fulfilled featured Apple units in scope_1127 while maintaining late_gift_fulfillment_rate <= 6.0% after both arms settle.\",\"varied\":[\"copy lead: holiday pickup availability check versus direct Apple Watch Series 12 mention\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Objective max_confirmed_outcomes with budget $125.0, cutoff 2026-12-18, secondary metric late_gift_fulfillment_rate <= 6.0%, and qualifying outcome net_fulfilled_featured_apple_unit.\",\"source_id\":\"case_132\"},{\"detail\":\"Eligible scope in Twin Cities (iOS, mobile, age 18-24) with a spend cap of $125.0.\",\"source_id\":\"scope_1127\"},{\"source_id\":\"scope_1128\",\"detail\":\"Ineligible scope in Chicago (Android, mobile, age 18-24); cannot be funded.\"},{\"detail\":\"Delivery for ad_09 in scope_1127 on 2026-12-07 with $790.80 spend and 87,969 impressions.\",\"source_id\":\"delivery_2025\"},{\"source_id\":\"outcome-report_4255\",\"detail\":\"Confirmed 170 net fulfilled featured Apple units for ad_09 reported on 2026-12-12, matching the qualifying outcome definition deducting cancellations and returns.\"},{\"detail\":\"Funnel snapshot of 480 ordered units for ad_09; rejected as primary because it precedes fulfillment and return deductions.\",\"source_id\":\"outcome-report_4254\"},{\"detail\":\"Confirmed late fulfillment rate of 4.17% (20 of 480 orders over 3-day window) for ad_09, meeting the <= 6.0% limit.\",\"source_id\":\"secondary-report_2086\"},{\"source_id\":\"delivery_2026\",\"detail\":\"Delivery for ad_11 in scope_1127 on 2026-12-07 with $790.80 spend and 59,325 impressions.\"},{\"detail\":\"Confirmed 170 net fulfilled featured Apple units for ad_11 reported on 2026-12-12.\",\"source_id\":\"outcome-report_4257\"},{\"source_id\":\"outcome-report_4256\",\"detail\":\"Funnel snapshot of 306 ordered units for ad_11; rejected as primary metric.\"},{\"source_id\":\"secondary-report_2087\",\"detail\":\"Confirmed late fulfillment rate of 2.94% (9 of 306 orders over 3-day window) for ad_11, meeting the <= 6.0% limit.\"},{\"source_id\":\"delivery_2027\",\"detail\":\"Delivery for ad_145 in ineligible scope_1128 on 2026-11-23 with $916.20 spend and 82,603 impressions.\"},{\"detail\":\"Confirmed 230 net fulfilled featured Apple units for ad_145 in ineligible scope_1128.\",\"source_id\":\"outcome-report_4259\"},{\"source_id\":\"secondary-report_2088\",\"detail\":\"Confirmed late fulfillment rate of 3.70% (27 of 729 orders over 3-day window) for ad_145 in scope_1128.\"},{\"detail\":\"Image features Apple Watch Series 12 close-up with Milanese mesh loops, front display showing 62 BPM, illuminated green rear sensor, and Series 12 logo, meeting placement review requirement.\",\"source_id\":\"ad_09\"},{\"source_id\":\"ad_11\",\"detail\":\"Image features AirPods Max sound waves rather than Apple Watch close-up, disqualifying it under placement review.\"},{\"source_id\":\"ad_145\",\"detail\":\"Ad copy leads with holiday pickup availability, but delivery occurred only in ineligible Chicago scope (scope_1128).\"}]",
+  "rationale": "We allocate the full $125.00 budget to ad_09 in eligible scope_1127, as it satisfies the placement review requirement with an Apple Watch Series 12 close-up and achieves 170 confirmed net fulfilled units while passing the secondary late fulfillment threshold at 4.17% (limit <= 6.0%). Although ad_11 also confirmed 170 units, it features AirPods Max sound waves and fails placement approval. Holiday pickup availability should not lead the rollout creative because ad_145 was only delivered in an ineligible Chicago Android scope (scope_1128), confounding the comparison; an isolated A/B test in scope_1127 is proposed before changing ad copy."
+ },
+ "loop_log": []
+}

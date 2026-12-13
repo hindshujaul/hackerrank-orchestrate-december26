@@ -1,0 +1,432 @@
+{
+ "case_id": "case_267",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "case_267"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "campaign_briefs/nvidia.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_267",
+    "scope_1194",
+    "scope_1195"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_46",
+    "ad_47",
+    "ad_49",
+    "delivery_2119",
+    "delivery_2120",
+    "delivery_2121",
+    "outcome-report_4450",
+    "outcome-report_4451",
+    "outcome-report_4452",
+    "outcome-report_4453",
+    "outcome-report_4454",
+    "outcome-report_4455",
+    "scope_1194",
+    "scope_1195",
+    "secondary-report_2167",
+    "secondary-report_2168",
+    "secondary-report_2169"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_46",
+      "delivery_ids": [
+       "delivery_2119"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4451"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2167"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_4453"
+      ],
+      "delivery_ids": [
+       "delivery_2120"
+      ],
+      "label": "ad_47",
+      "secondary_report_ids": [
+       "secondary-report_2168"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_46",
+    "question": "Does the copy or image mention cost and capacity sizing guide?"
+   },
+   "ms": 4238,
+   "error": null,
+   "result_ids": [
+    "ad_46"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the copy or image mention cost and capacity sizing guide?",
+    "ad_id": "ad_47"
+   },
+   "ms": 2848,
+   "error": null,
+   "result_ids": [
+    "ad_47"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative, list_case_scopes",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "case_267"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "campaign_briefs/nvidia.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_267",
+    "scope_1194",
+    "scope_1195"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_46",
+    "ad_47",
+    "ad_49",
+    "delivery_2119",
+    "delivery_2120",
+    "delivery_2121",
+    "outcome-report_4450",
+    "outcome-report_4451",
+    "outcome-report_4452",
+    "outcome-report_4453",
+    "outcome-report_4454",
+    "outcome-report_4455",
+    "scope_1194",
+    "scope_1195",
+    "secondary-report_2167",
+    "secondary-report_2168",
+    "secondary-report_2169"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_46",
+      "delivery_ids": [
+       "delivery_2119"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4451"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2167"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_4453"
+      ],
+      "delivery_ids": [
+       "delivery_2120"
+      ],
+      "label": "ad_47",
+      "secondary_report_ids": [
+       "secondary-report_2168"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_46",
+    "question": "Does the copy or image mention cost and capacity sizing guide?"
+   },
+   "ms": 4238,
+   "error": null,
+   "result_ids": [
+    "ad_46"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the copy or image mention cost and capacity sizing guide?",
+    "ad_id": "ad_47"
+   },
+   "ms": 2848,
+   "error": null,
+   "result_ids": [
+    "ad_47"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative, list_case_scopes",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 406,
+   "output_tokens": 93
+  },
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 402,
+   "output_tokens": 46
+  }
+ ],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 5491,
+   "output": 842,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 9569,
+   "output": 2739,
+   "cache_read": 6083,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 60.8,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_47",
+    "scope_id": "scope_1194",
+    "allocation_usd": 120.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_267",
+    "detail": "Scope cap for scope_1194 is 120.0 USD."
+   },
+   {
+    "source_id": "ad_47",
+    "detail": "ad_47 meets the creative requirement of mentioning cost and capacity considerations for infrastructure teams."
+   },
+   {
+    "source_id": "outcome-report_4453",
+    "detail": "45 confirmed unique_confirmed_ai_factory_guide_download outcomes for ad_47."
+   },
+   {
+    "detail": "6.12% failed_guide_delivery_rate for ad_47, which is below the 8% limit.",
+    "source_id": "secondary-report_2168"
+   }
+  ],
+  "comparisons": [],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "value": 6.12,
+     "operator": "<=",
+     "meets_limit": true,
+     "limit": 8,
+     "unit": "percent",
+     "name": "failed_guide_delivery_rate",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_1194"
+    },
+    "primary": {
+     "value": 3.88,
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "ad_variant_id": "ad_47"
+   }
+  ],
+  "rationale": "We are funding ad_47 in scope_1194 as it is the only ad that meets the specific creative requirement of mentioning cost and capacity sizing guide considerations. It also fulfills the secondary metric limit of 8% with a 6.12% failed delivery rate. The existing copy of ad_47 explicitly addresses infrastructure teams and cost/capacity considerations, so no changes to audience targeting in the copy are needed. The 120 USD allocation reaches the scope's maximum spend capacity.",
+  "creative_recommendations": [
+   {
+    "proposed_change": "Maintain existing copy as it already includes cost and capacity considerations for infrastructure teams.",
+    "reference": "Ad copy: 'Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.'",
+    "element": "ad copy",
+    "ad_variant_id": "ad_47"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_267",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1194\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"value\":6.12,\"operator\":\"<=\",\"meets_limit\":true,\"limit\":8,\"unit\":\"percent\",\"name\":\"failed_guide_delivery_rate\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_1194\"},\"primary\":{\"value\":3.88,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\"},\"ad_variant_id\":\"ad_47\"}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Maintain existing copy as it already includes cost and capacity considerations for infrastructure teams.\",\"reference\":\"Ad copy: 'Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.'\",\"element\":\"ad copy\",\"ad_variant_id\":\"ad_47\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_267\",\"detail\":\"Scope cap for scope_1194 is 120.0 USD.\"},{\"source_id\":\"ad_47\",\"detail\":\"ad_47 meets the creative requirement of mentioning cost and capacity considerations for infrastructure teams.\"},{\"source_id\":\"outcome-report_4453\",\"detail\":\"45 confirmed unique_confirmed_ai_factory_guide_download outcomes for ad_47.\"},{\"detail\":\"6.12% failed_guide_delivery_rate for ad_47, which is below the 8% limit.\",\"source_id\":\"secondary-report_2168\"}]",
+  "rationale": "We are funding ad_47 in scope_1194 as it is the only ad that meets the specific creative requirement of mentioning cost and capacity sizing guide considerations. It also fulfills the secondary metric limit of 8% with a 6.12% failed delivery rate. The existing copy of ad_47 explicitly addresses infrastructure teams and cost/capacity considerations, so no changes to audience targeting in the copy are needed. The 120 USD allocation reaches the scope's maximum spend capacity."
+ },
+ "loop_log": []
+}

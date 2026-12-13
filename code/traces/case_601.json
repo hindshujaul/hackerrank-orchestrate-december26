@@ -1,0 +1,516 @@
+{
+ "case_id": "case_601",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "case_601"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "campaign_briefs/starbucks.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_601",
+    "scope_1361",
+    "scope_1362"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "delivery_2345",
+    "delivery_2346",
+    "delivery_2347",
+    "outcome-report_4923",
+    "outcome-report_4924",
+    "outcome-report_4925",
+    "outcome-report_4926",
+    "outcome-report_4927",
+    "outcome-report_4928",
+    "outcome-report_4929",
+    "scope_1361",
+    "scope_1362",
+    "secondary-report_2359",
+    "secondary-report_2360",
+    "secondary-report_2361"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2345"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2359"
+      ],
+      "label": "ad_13 in scope_1361",
+      "outcome_report_ids": [
+       "outcome-report_4924"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2346"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4926"
+      ],
+      "label": "ad_12 in scope_1361",
+      "secondary_report_ids": [
+       "secondary-report_2360"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_17",
+    "campaign_03",
+    "delivery_2218",
+    "delivery_2348",
+    "delivery_724",
+    "delivery_725",
+    "outcome-report_1049",
+    "outcome-report_1050",
+    "outcome-report_1051",
+    "outcome-report_1052",
+    "outcome-report_4661",
+    "outcome-report_4662",
+    "outcome-report_4930",
+    "outcome-report_4931",
+    "scope_1265",
+    "scope_1360",
+    "scope_261",
+    "scope_262",
+    "secondary-report_586",
+    "secondary-report_587"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the specific offer shown in the image?",
+    "ad_id": "ad_17"
+   },
+   "ms": 5396,
+   "error": null,
+   "result_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "case_601"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_03",
+    "campaign_briefs/starbucks.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_601",
+    "scope_1361",
+    "scope_1362"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_12",
+    "ad_13",
+    "delivery_2345",
+    "delivery_2346",
+    "delivery_2347",
+    "outcome-report_4923",
+    "outcome-report_4924",
+    "outcome-report_4925",
+    "outcome-report_4926",
+    "outcome-report_4927",
+    "outcome-report_4928",
+    "outcome-report_4929",
+    "scope_1361",
+    "scope_1362",
+    "secondary-report_2359",
+    "secondary-report_2360",
+    "secondary-report_2361"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2345"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2359"
+      ],
+      "label": "ad_13 in scope_1361",
+      "outcome_report_ids": [
+       "outcome-report_4924"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2346"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4926"
+      ],
+      "label": "ad_12 in scope_1361",
+      "secondary_report_ids": [
+       "secondary-report_2360"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_17",
+    "campaign_03",
+    "delivery_2218",
+    "delivery_2348",
+    "delivery_724",
+    "delivery_725",
+    "outcome-report_1049",
+    "outcome-report_1050",
+    "outcome-report_1051",
+    "outcome-report_1052",
+    "outcome-report_4661",
+    "outcome-report_4662",
+    "outcome-report_4930",
+    "outcome-report_4931",
+    "scope_1265",
+    "scope_1360",
+    "scope_261",
+    "scope_262",
+    "secondary-report_586",
+    "secondary-report_587"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the specific offer shown in the image?",
+    "ad_id": "ad_17"
+   },
+   "ms": 5396,
+   "error": null,
+   "result_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 405,
+   "output_tokens": 127
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 15002,
+   "output": 7478,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 9993,
+   "output": 899,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 925.4,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "ad_variant_id": null,
+    "proposed_change": "Introduce a breakfast bundle (e.g., sandwich and coffee) to drive engagement.",
+    "element": "offer",
+    "reference": "$6 Meal Deal (text overlay)"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope_id": "scope_1361",
+    "allocation_usd": 130.0
+   }
+  ],
+  "comparisons": [
+   {
+    "decision_rule": "Switch if the bundle offer lowers cost per first fulfilled order and seven-day uninstalls stay at or below 10%.",
+    "varied": [
+     "offer"
+    ],
+    "arms": [
+     "current creative",
+     "breakfast bundle"
+    ],
+    "held_fixed": [
+     "audience (Seattle)",
+     "placement (Facebook Feed)",
+     "platform (iOS)",
+     "language (en-US)"
+    ],
+    "status": "proposed"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_601",
+    "detail": "Objective, budget, and cutoff context."
+   },
+   {
+    "detail": "Seattle scope cap is $130.0.",
+    "source_id": "scope_1361"
+   },
+   {
+    "source_id": "scope_1362",
+    "detail": "Boston scope is ineligible."
+   },
+   {
+    "source_id": "outcome-report_4924",
+    "detail": "ad_13 in scope_1361 had 160 outcomes."
+   },
+   {
+    "source_id": "secondary-report_2359",
+    "detail": "ad_13 in scope_1361 had a 6.52% uninstall rate."
+   },
+   {
+    "source_id": "outcome-report_4926",
+    "detail": "ad_12 in scope_1361 had 128 outcomes."
+   },
+   {
+    "detail": "ad_12 in scope_1361 had a 7.69% uninstall rate.",
+    "source_id": "secondary-report_2360"
+   },
+   {
+    "detail": "Dunkin' engagement (CTR) was 3.50% (1134 clicks / 32242 impressions).",
+    "source_id": "delivery_2348"
+   },
+   {
+    "detail": "Peer bundle idea inspired by Dunkin's $6 Meal Deal.",
+    "source_id": "ad_17"
+   }
+  ],
+  "rationale": "The Dunkin' engagement target (CTR) from delivery_2348 is 3.50%. In Seattle (scope_1361), ad_13 is the most efficient option with a $4.58 cost per first fulfilled order and a 6.52% uninstall rate, both passing the 10% limit. I recommend allocating the $130 budget to ad_13 and testing a breakfast bundle offer inspired by Dunkin's $6 Meal Deal.",
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 160,
+    "secondary": {
+     "meets_limit": true,
+     "unit": "percent",
+     "name": "seven_day_uninstall_rate",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10,
+     "value": 6.52
+    },
+    "ad_variant_id": "ad_13",
+    "spend_usd": 732.72,
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 4.58
+    },
+    "scope": {
+     "scope_id": "scope_1361"
+    }
+   },
+   {
+    "spend_usd": 732.72,
+    "qualifying_outcomes": 128,
+    "secondary": {
+     "status": "confirmed",
+     "meets_limit": true,
+     "unit": "percent",
+     "name": "seven_day_uninstall_rate",
+     "limit": 10,
+     "value": 7.69,
+     "operator": "<="
+    },
+    "scope": {
+     "scope_id": "scope_1361"
+    },
+    "ad_variant_id": "ad_12",
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 5.72,
+     "unit": "USD"
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_601",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1361\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":160,\"secondary\":{\"meets_limit\":true,\"unit\":\"percent\",\"name\":\"seven_day_uninstall_rate\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"value\":6.52},\"ad_variant_id\":\"ad_13\",\"spend_usd\":732.72,\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":4.58},\"scope\":{\"scope_id\":\"scope_1361\"}},{\"spend_usd\":732.72,\"qualifying_outcomes\":128,\"secondary\":{\"status\":\"confirmed\",\"meets_limit\":true,\"unit\":\"percent\",\"name\":\"seven_day_uninstall_rate\",\"limit\":10,\"value\":7.69,\"operator\":\"<=\"},\"scope\":{\"scope_id\":\"scope_1361\"},\"ad_variant_id\":\"ad_12\",\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":5.72,\"unit\":\"USD\"}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":null,\"proposed_change\":\"Introduce a breakfast bundle (e.g., sandwich and coffee) to drive engagement.\",\"element\":\"offer\",\"reference\":\"$6 Meal Deal (text overlay)\"}]",
+  "comparisons_json": "[{\"decision_rule\":\"Switch if the bundle offer lowers cost per first fulfilled order and seven-day uninstalls stay at or below 10%.\",\"varied\":[\"offer\"],\"arms\":[\"current creative\",\"breakfast bundle\"],\"held_fixed\":[\"audience (Seattle)\",\"placement (Facebook Feed)\",\"platform (iOS)\",\"language (en-US)\"],\"status\":\"proposed\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_601\",\"detail\":\"Objective, budget, and cutoff context.\"},{\"detail\":\"Seattle scope cap is $130.0.\",\"source_id\":\"scope_1361\"},{\"source_id\":\"scope_1362\",\"detail\":\"Boston scope is ineligible.\"},{\"source_id\":\"outcome-report_4924\",\"detail\":\"ad_13 in scope_1361 had 160 outcomes.\"},{\"source_id\":\"secondary-report_2359\",\"detail\":\"ad_13 in scope_1361 had a 6.52% uninstall rate.\"},{\"source_id\":\"outcome-report_4926\",\"detail\":\"ad_12 in scope_1361 had 128 outcomes.\"},{\"detail\":\"ad_12 in scope_1361 had a 7.69% uninstall rate.\",\"source_id\":\"secondary-report_2360\"},{\"detail\":\"Dunkin' engagement (CTR) was 3.50% (1134 clicks / 32242 impressions).\",\"source_id\":\"delivery_2348\"},{\"detail\":\"Peer bundle idea inspired by Dunkin's $6 Meal Deal.\",\"source_id\":\"ad_17\"}]",
+  "rationale": "The Dunkin' engagement target (CTR) from delivery_2348 is 3.50%. In Seattle (scope_1361), ad_13 is the most efficient option with a $4.58 cost per first fulfilled order and a 6.52% uninstall rate, both passing the 10% limit. I recommend allocating the $130 budget to ad_13 and testing a breakfast bundle offer inspired by Dunkin's $6 Meal Deal."
+ },
+ "loop_log": [
+  {
+   "turn": 2,
+   "stop": "no_tool_call"
+  }
+ ]
+}

@@ -1,0 +1,653 @@
+{
+ "case_id": "case_536",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 5,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_23",
+    "case_536"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_23",
+    "campaign_briefs/stripe.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_536",
+    "scope_1333",
+    "scope_1334"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_107",
+    "ad_108",
+    "ad_109",
+    "ad_110",
+    "ad_111",
+    "ad_112",
+    "ad_177",
+    "ad_178",
+    "ad_191",
+    "ad_204",
+    "ad_205",
+    "campaign_23"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_845",
+    "ad-limit_847",
+    "ad-limit_849",
+    "ad-limit_850",
+    "ad_204",
+    "ad_205",
+    "scope_1333"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_178",
+    "ad_204",
+    "ad_205",
+    "delivery_2309",
+    "delivery_2310",
+    "delivery_2311",
+    "outcome-report_4850",
+    "outcome-report_4851",
+    "outcome-report_4852",
+    "outcome-report_4853",
+    "outcome-report_4854",
+    "outcome-report_4855",
+    "outcome-report_5244",
+    "outcome-report_5245",
+    "scope_1333",
+    "scope_1334",
+    "secondary-report_2326",
+    "secondary-report_2327",
+    "secondary-report_2328"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_536",
+    "arm_01",
+    "arm_02",
+    "delivery_2309",
+    "delivery_2310"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_205_scope_1333",
+      "outcome_report_ids": [
+       "outcome-report_5244"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2326"
+      ],
+      "delivery_ids": [
+       "delivery_2309"
+      ]
+     },
+     {
+      "label": "ad_204_scope_1333",
+      "secondary_report_ids": [
+       "secondary-report_2327"
+      ],
+      "delivery_ids": [
+       "delivery_2310"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5245"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2309"
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "delivery_2309",
+    "video-segment_588",
+    "video-segment_589",
+    "video-segment_590"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2310"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2310",
+    "video-segment_585",
+    "video-segment_586",
+    "video-segment_587"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_205",
+    "question": "Does this video contain a 'purple Payment Links title card'? Does it contain a 'checkout capture'? Identify any 'account clearance' scene and the 'approved cue'."
+   },
+   "ms": 10913,
+   "error": null,
+   "result_ids": [
+    "ad_205"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this video contain a 'purple Payment Links title card'? Does it contain a 'checkout capture'? Identify any 'account clearance' scene and the 'approved cue'.",
+    "ad_id": "ad_204"
+   },
+   "ms": 62172,
+   "error": null,
+   "result_ids": [
+    "ad_204"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1333",
+      "allocation_usd": 140,
+      "ad_id": "ad_204"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative; comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_536): cite one, or make it a 'proposed' test; comparisons[2].status must be 'analyzed' or 'proposed'",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_23",
+    "case_536"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_23",
+    "campaign_briefs/stripe.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_536",
+    "scope_1333",
+    "scope_1334"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_107",
+    "ad_108",
+    "ad_109",
+    "ad_110",
+    "ad_111",
+    "ad_112",
+    "ad_177",
+    "ad_178",
+    "ad_191",
+    "ad_204",
+    "ad_205",
+    "campaign_23"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_845",
+    "ad-limit_847",
+    "ad-limit_849",
+    "ad-limit_850",
+    "ad_204",
+    "ad_205",
+    "scope_1333"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_178",
+    "ad_204",
+    "ad_205",
+    "delivery_2309",
+    "delivery_2310",
+    "delivery_2311",
+    "outcome-report_4850",
+    "outcome-report_4851",
+    "outcome-report_4852",
+    "outcome-report_4853",
+    "outcome-report_4854",
+    "outcome-report_4855",
+    "outcome-report_5244",
+    "outcome-report_5245",
+    "scope_1333",
+    "scope_1334",
+    "secondary-report_2326",
+    "secondary-report_2327",
+    "secondary-report_2328"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_536",
+    "arm_01",
+    "arm_02",
+    "delivery_2309",
+    "delivery_2310"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_205_scope_1333",
+      "outcome_report_ids": [
+       "outcome-report_5244"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2326"
+      ],
+      "delivery_ids": [
+       "delivery_2309"
+      ]
+     },
+     {
+      "label": "ad_204_scope_1333",
+      "secondary_report_ids": [
+       "secondary-report_2327"
+      ],
+      "delivery_ids": [
+       "delivery_2310"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5245"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2309"
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "delivery_2309",
+    "video-segment_588",
+    "video-segment_589",
+    "video-segment_590"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2310"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2310",
+    "video-segment_585",
+    "video-segment_586",
+    "video-segment_587"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_205",
+    "question": "Does this video contain a 'purple Payment Links title card'? Does it contain a 'checkout capture'? Identify any 'account clearance' scene and the 'approved cue'."
+   },
+   "ms": 10913,
+   "error": null,
+   "result_ids": [
+    "ad_205"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this video contain a 'purple Payment Links title card'? Does it contain a 'checkout capture'? Identify any 'account clearance' scene and the 'approved cue'.",
+    "ad_id": "ad_204"
+   },
+   "ms": 62172,
+   "error": null,
+   "result_ids": [
+    "ad_204"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1333",
+      "allocation_usd": 140,
+      "ad_id": "ad_204"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative; comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_536): cite one, or make it a 'proposed' test; comparisons[2].status must be 'analyzed' or 'proposed'",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.5-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 4366,
+   "output_tokens": 993
+  },
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3384,
+   "output_tokens": 131
+  }
+ ],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 3,
+   "input": 18018,
+   "output": 10263,
+   "cache_read": 12199,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 17508,
+   "output": 9492,
+   "cache_read": 4063,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 4779.3,
+ "plan": {
+  "comparisons": [
+   {
+    "held_fixed": [
+     "audience",
+     "placement",
+     "delivery dates",
+     "qualifying cohort",
+     "offer",
+     "destination"
+    ],
+    "comparison_id": "ab-test_536",
+    "finding": "The A/B test showed ad_205 (arm_02) with a 'Sign Up' CTA and its specific video was more efficient at $7.87 per checkout than ad_204 (arm_01) at $10.65. However, because both the video presentation and the CTA were changed, the result represents a combined effect and does not isolate the impact of any single element.",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "status": "analyzed",
+    "varied": [
+     "video presentation",
+     "CTA"
+    ]
+   },
+   {
+    "arms": [
+     "ad_205 with Sign Up",
+     "ad_205 with Learn More"
+    ],
+    "estimated_cost_usd": 50,
+    "status": "proposed",
+    "decision_rule": "Switch to 'Learn More' if it lowers cost per completed test checkout while keeping live_mode_misrouting_rate at or below 2.0% after both arms settle.",
+    "comparison_id": null,
+    "held_fixed": [
+     "ad_205 video",
+     "audience",
+     "placement",
+     "offer",
+     "destination",
+     "copy"
+    ],
+    "available_for_test_usd": 0,
+    "varied": [
+     "CTA"
+    ],
+    "fits_budget": true,
+    "fits_deadline": true
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Objective is cost_per_outcome with $140 budget.",
+    "source_id": "case_536"
+   },
+   {
+    "detail": "Scope cap is $140.0.",
+    "source_id": "scope_1333"
+   },
+   {
+    "source_id": "outcome-report_5244",
+    "detail": "ad_205 achieved 46 test checkouts."
+   },
+   {
+    "source_id": "secondary-report_2326",
+    "detail": "ad_205 had a 0.0% live_mode_misrouting_rate."
+   },
+   {
+    "detail": "ad_204 achieved 34 test checkouts.",
+    "source_id": "outcome-report_5245"
+   },
+   {
+    "source_id": "secondary-report_2327",
+    "detail": "ad_204 had a 0.0% live_mode_misrouting_rate."
+   },
+   {
+    "detail": "ad_205 has a max spend limit of $140.0 in scope_1333.",
+    "source_id": "ad-limit_849"
+   },
+   {
+    "source_id": "ab-test_536",
+    "detail": "A/B test comparison between ad_204 and ad_205."
+   },
+   {
+    "detail": "Video contains checkout capture showing payment methods at 00:21.",
+    "source_id": "ad_205"
+   },
+   {
+    "source_id": "ad_204",
+    "detail": "Video contains no account clearance scene."
+   }
+  ],
+  "creative_recommendations": [],
+  "rationale": "ad_205 is the winner of the A/B test ($7.87 vs $10.65 per checkout) and passed the secondary limit, so it is allocated the full scope cap. The A/B test combined the effects of video and CTA; a follow-up test is proposed to isolate the CTA's impact. No 'account clearance' scene was found in the creative to compare against video viewers.",
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_1333"
+    },
+    "primary": {
+     "unit": "USD",
+     "value": 7.87,
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "value": 0,
+     "meets_limit": true,
+     "name": "live_mode_misrouting_rate",
+     "operator": "<=",
+     "unit": "percent",
+     "limit": 2
+    },
+    "spend_usd": 362.2,
+    "qualifying_outcomes": 46,
+    "ad_variant_id": "ad_205"
+   },
+   {
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 10.65,
+     "status": "confirmed"
+    },
+    "qualifying_outcomes": 34,
+    "ad_variant_id": "ad_204",
+    "scope": {
+     "scope_id": "scope_1333"
+    },
+    "spend_usd": 362.2,
+    "secondary": {
+     "operator": "<=",
+     "value": 0,
+     "meets_limit": true,
+     "name": "live_mode_misrouting_rate",
+     "status": "confirmed",
+     "limit": 2,
+     "unit": "percent"
+    }
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_205",
+    "scope_id": "scope_1333",
+    "allocation_usd": 140.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_536",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_205\",\"scope\":{\"scope_id\":\"scope_1333\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_1333\"},\"primary\":{\"unit\":\"USD\",\"value\":7.87,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"secondary\":{\"status\":\"confirmed\",\"value\":0,\"meets_limit\":true,\"name\":\"live_mode_misrouting_rate\",\"operator\":\"<=\",\"unit\":\"percent\",\"limit\":2},\"spend_usd\":362.2,\"qualifying_outcomes\":46,\"ad_variant_id\":\"ad_205\"},{\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":10.65,\"status\":\"confirmed\"},\"qualifying_outcomes\":34,\"ad_variant_id\":\"ad_204\",\"scope\":{\"scope_id\":\"scope_1333\"},\"spend_usd\":362.2,\"secondary\":{\"operator\":\"<=\",\"value\":0,\"meets_limit\":true,\"name\":\"live_mode_misrouting_rate\",\"status\":\"confirmed\",\"limit\":2,\"unit\":\"percent\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"held_fixed\":[\"audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\"],\"comparison_id\":\"ab-test_536\",\"finding\":\"The A/B test showed ad_205 (arm_02) with a 'Sign Up' CTA and its specific video was more efficient at $7.87 per checkout than ad_204 (arm_01) at $10.65. However, because both the video presentation and the CTA were changed, the result represents a combined effect and does not isolate the impact of any single element.\",\"arms\":[\"arm_01\",\"arm_02\"],\"status\":\"analyzed\",\"varied\":[\"video presentation\",\"CTA\"]},{\"arms\":[\"ad_205 with Sign Up\",\"ad_205 with Learn More\"],\"estimated_cost_usd\":50,\"status\":\"proposed\",\"decision_rule\":\"Switch to 'Learn More' if it lowers cost per completed test checkout while keeping live_mode_misrouting_rate at or below 2.0% after both arms settle.\",\"comparison_id\":null,\"held_fixed\":[\"ad_205 video\",\"audience\",\"placement\",\"offer\",\"destination\",\"copy\"],\"available_for_test_usd\":0,\"varied\":[\"CTA\"],\"fits_budget\":true,\"fits_deadline\":true}]",
+  "evidence_refs_json": "[{\"detail\":\"Objective is cost_per_outcome with $140 budget.\",\"source_id\":\"case_536\"},{\"detail\":\"Scope cap is $140.0.\",\"source_id\":\"scope_1333\"},{\"source_id\":\"outcome-report_5244\",\"detail\":\"ad_205 achieved 46 test checkouts.\"},{\"source_id\":\"secondary-report_2326\",\"detail\":\"ad_205 had a 0.0% live_mode_misrouting_rate.\"},{\"detail\":\"ad_204 achieved 34 test checkouts.\",\"source_id\":\"outcome-report_5245\"},{\"source_id\":\"secondary-report_2327\",\"detail\":\"ad_204 had a 0.0% live_mode_misrouting_rate.\"},{\"detail\":\"ad_205 has a max spend limit of $140.0 in scope_1333.\",\"source_id\":\"ad-limit_849\"},{\"source_id\":\"ab-test_536\",\"detail\":\"A/B test comparison between ad_204 and ad_205.\"},{\"detail\":\"Video contains checkout capture showing payment methods at 00:21.\",\"source_id\":\"ad_205\"},{\"source_id\":\"ad_204\",\"detail\":\"Video contains no account clearance scene.\"}]",
+  "rationale": "ad_205 is the winner of the A/B test ($7.87 vs $10.65 per checkout) and passed the secondary limit, so it is allocated the full scope cap. The A/B test combined the effects of video and CTA; a follow-up test is proposed to isolate the CTA's impact. No 'account clearance' scene was found in the creative to compare against video viewers."
+ },
+ "loop_log": [
+  {
+   "turn": 3,
+   "stop": "no_tool_call"
+  }
+ ]
+}

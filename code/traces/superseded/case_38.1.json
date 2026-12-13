@@ -1,0 +1,394 @@
+{
+ "case_id": "case_38",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "case_38"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 38,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "campaign_briefs/red-bull.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_38",
+    "scope_329",
+    "scope_330"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 4,
+   "error": null,
+   "result_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 2,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 7,
+   "error": null,
+   "result_ids": [
+    "ad_67",
+    "ad_68",
+    "delivery_814",
+    "delivery_815",
+    "delivery_816",
+    "outcome-report_1627",
+    "outcome-report_1628",
+    "outcome-report_1629",
+    "outcome-report_1630",
+    "outcome-report_1631",
+    "outcome-report_1632",
+    "scope_329",
+    "scope_330",
+    "secondary-report_883",
+    "secondary-report_884",
+    "secondary-report_885"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 4,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_883"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1628"
+      ],
+      "label": "ad_67_scope_329",
+      "delivery_ids": [
+       "delivery_814"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_815"
+      ],
+      "label": "ad_68_scope_329",
+      "outcome_report_ids": [
+       "outcome-report_1630"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_884"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "case_38"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 38,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "campaign_briefs/red-bull.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_38",
+    "scope_329",
+    "scope_330"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 4,
+   "error": null,
+   "result_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 2,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 7,
+   "error": null,
+   "result_ids": [
+    "ad_67",
+    "ad_68",
+    "delivery_814",
+    "delivery_815",
+    "delivery_816",
+    "outcome-report_1627",
+    "outcome-report_1628",
+    "outcome-report_1629",
+    "outcome-report_1630",
+    "outcome-report_1631",
+    "outcome-report_1632",
+    "scope_329",
+    "scope_330",
+    "secondary-report_883",
+    "secondary-report_884",
+    "secondary-report_885"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 4,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_883"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1628"
+      ],
+      "label": "ad_67_scope_329",
+      "delivery_ids": [
+       "delivery_814"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_815"
+      ],
+      "label": "ad_68_scope_329",
+      "outcome_report_ids": [
+       "outcome-report_1630"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_884"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 5392,
+   "output": 1248,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 3750,
+   "output": 5458,
+   "cache_read": 2032,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 244.0,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_67",
+    "scope_id": "scope_329",
+    "allocation_usd": 145.0
+   }
+  ],
+  "comparisons": [
+   {
+    "held_fixed": [
+     "video (festive-plans-1)",
+     "audience",
+     "placement",
+     "offer"
+    ],
+    "varied": [
+     "ad copy"
+    ],
+    "status": "proposed",
+    "arms": [
+     "holiday messaging",
+     "plans messaging"
+    ]
+   }
+  ],
+  "creative_recommendations": [],
+  "evidence_refs": [
+   {
+    "source_id": "delivery_814",
+    "detail": "ad_67 in scope_329 cost $2.62 per fulfilled order and 8% cancellation rate."
+   },
+   {
+    "detail": "ad_67 outcome report: 384 fulfilled orders.",
+    "source_id": "outcome-report_1628"
+   },
+   {
+    "source_id": "secondary-report_883",
+    "detail": "ad_67 secondary report: 8% stock-related cancellation rate."
+   },
+   {
+    "source_id": "delivery_815",
+    "detail": "ad_68 in scope_329 cost $3.31 per fulfilled order and 6% cancellation rate."
+   },
+   {
+    "detail": "ad_68 outcome report: 304 fulfilled orders.",
+    "source_id": "outcome-report_1630"
+   },
+   {
+    "source_id": "secondary-report_884",
+    "detail": "ad_68 secondary report: 6% stock-related cancellation rate."
+   },
+   {
+    "source_id": "case_38",
+    "detail": "Case budget $145, objective cost_per_outcome, secondary limit 8%."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_329"
+    },
+    "secondary": {
+     "limit": 8,
+     "name": "stock_related_cancellation_rate",
+     "status": "confirmed",
+     "value": 8,
+     "operator": "<=",
+     "unit": "percent",
+     "meets_limit": true
+    },
+    "primary": {
+     "value": 2.62,
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_67"
+   },
+   {
+    "ad_variant_id": "ad_68",
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 3.31
+    },
+    "secondary": {
+     "operator": "<=",
+     "name": "stock_related_cancellation_rate",
+     "meets_limit": true,
+     "limit": 8,
+     "status": "confirmed",
+     "unit": "percent",
+     "value": 6
+    },
+    "scope": {
+     "scope_id": "scope_329"
+    }
+   }
+  ],
+  "rationale": "ad_67 in scope_329 is the most efficient eligible creative, with a cost per fulfilled order of $2.62 and a cancellation rate of 8%, meeting the client's limit. ad_68 in the same scope is also eligible but less efficient at $3.31 per order."
+ },
+ "row": {
+  "case_id": "case_38",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_329\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_329\"},\"secondary\":{\"limit\":8,\"name\":\"stock_related_cancellation_rate\",\"status\":\"confirmed\",\"value\":8,\"operator\":\"<=\",\"unit\":\"percent\",\"meets_limit\":true},\"primary\":{\"value\":2.62,\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_67\"},{\"ad_variant_id\":\"ad_68\",\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.31},\"secondary\":{\"operator\":\"<=\",\"name\":\"stock_related_cancellation_rate\",\"meets_limit\":true,\"limit\":8,\"status\":\"confirmed\",\"unit\":\"percent\",\"value\":6},\"scope\":{\"scope_id\":\"scope_329\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"held_fixed\":[\"video (festive-plans-1)\",\"audience\",\"placement\",\"offer\"],\"varied\":[\"ad copy\"],\"status\":\"proposed\",\"arms\":[\"holiday messaging\",\"plans messaging\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"delivery_814\",\"detail\":\"ad_67 in scope_329 cost $2.62 per fulfilled order and 8% cancellation rate.\"},{\"detail\":\"ad_67 outcome report: 384 fulfilled orders.\",\"source_id\":\"outcome-report_1628\"},{\"source_id\":\"secondary-report_883\",\"detail\":\"ad_67 secondary report: 8% stock-related cancellation rate.\"},{\"source_id\":\"delivery_815\",\"detail\":\"ad_68 in scope_329 cost $3.31 per fulfilled order and 6% cancellation rate.\"},{\"detail\":\"ad_68 outcome report: 304 fulfilled orders.\",\"source_id\":\"outcome-report_1630\"},{\"source_id\":\"secondary-report_884\",\"detail\":\"ad_68 secondary report: 6% stock-related cancellation rate.\"},{\"source_id\":\"case_38\",\"detail\":\"Case budget $145, objective cost_per_outcome, secondary limit 8%.\"}]",
+  "rationale": "ad_67 in scope_329 is the most efficient eligible creative, with a cost per fulfilled order of $2.62 and a cancellation rate of 8%, meeting the client's limit. ad_68 in the same scope is also eligible but less efficient at $3.31 per order."
+ },
+ "loop_log": []
+}

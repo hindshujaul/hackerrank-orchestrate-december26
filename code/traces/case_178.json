@@ -1,0 +1,465 @@
+{
+ "case_id": "case_178",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "case_178"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "campaign_briefs/nvidia.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_178",
+    "scope_744",
+    "scope_745",
+    "scope_746"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_46",
+    "ad_47",
+    "delivery_1452",
+    "delivery_1453",
+    "delivery_1454",
+    "delivery_1455",
+    "delivery_1456",
+    "delivery_1457",
+    "outcome-report_3054",
+    "outcome-report_3055",
+    "outcome-report_3056",
+    "outcome-report_3057",
+    "outcome-report_3058",
+    "outcome-report_3059",
+    "outcome-report_3060",
+    "outcome-report_3061",
+    "outcome-report_3062",
+    "outcome-report_3063",
+    "outcome-report_3064",
+    "outcome-report_3065",
+    "scope_744",
+    "scope_745",
+    "scope_746",
+    "secondary-report_1521",
+    "secondary-report_1522",
+    "secondary-report_1523",
+    "secondary-report_1524",
+    "secondary-report_1525",
+    "secondary-report_1526"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_46_scope_744",
+      "delivery_ids": [
+       "delivery_1452"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1521"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3055"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3057"
+      ],
+      "label": "ad_47_scope_744",
+      "delivery_ids": [
+       "delivery_1453"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1522"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1454",
+       "delivery_1455"
+      ],
+      "label": "scope_745_all",
+      "secondary_report_ids": [
+       "secondary-report_1523",
+       "secondary-report_1524"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3059",
+       "outcome-report_3061"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "case_178"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "campaign_briefs/nvidia.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_178",
+    "scope_744",
+    "scope_745",
+    "scope_746"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_46",
+    "ad_47",
+    "delivery_1452",
+    "delivery_1453",
+    "delivery_1454",
+    "delivery_1455",
+    "delivery_1456",
+    "delivery_1457",
+    "outcome-report_3054",
+    "outcome-report_3055",
+    "outcome-report_3056",
+    "outcome-report_3057",
+    "outcome-report_3058",
+    "outcome-report_3059",
+    "outcome-report_3060",
+    "outcome-report_3061",
+    "outcome-report_3062",
+    "outcome-report_3063",
+    "outcome-report_3064",
+    "outcome-report_3065",
+    "scope_744",
+    "scope_745",
+    "scope_746",
+    "secondary-report_1521",
+    "secondary-report_1522",
+    "secondary-report_1523",
+    "secondary-report_1524",
+    "secondary-report_1525",
+    "secondary-report_1526"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_46_scope_744",
+      "delivery_ids": [
+       "delivery_1452"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1521"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3055"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3057"
+      ],
+      "label": "ad_47_scope_744",
+      "delivery_ids": [
+       "delivery_1453"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1522"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1454",
+       "delivery_1455"
+      ],
+      "label": "scope_745_all",
+      "secondary_report_ids": [
+       "secondary-report_1523",
+       "secondary-report_1524"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3059",
+       "outcome-report_3061"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 14225,
+   "output": 4260,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 7187,
+   "output": 680,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1522.7,
+ "plan": {
+  "rationale": "The breakdown by ad variant within the only eligible, open scope (scope_744) is the deciding factor. Ad 46 is the most efficient, with a cost per outcome of $4.71 compared to $8.90 for ad 47, and it passes the secondary limit for failed guide delivery rate.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_46",
+    "scope_id": "scope_744",
+    "allocation_usd": 120.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 68,
+    "secondary": {
+     "operator": "<=",
+     "meets_limit": true,
+     "value": 4.76,
+     "name": "failed_guide_delivery_rate",
+     "unit": "percent",
+     "limit": 8,
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_46",
+    "scope": {
+     "scope_id": "scope_744"
+    },
+    "spend_usd": 320.44,
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 4.71
+    }
+   },
+   {
+    "ad_variant_id": "ad_47",
+    "spend_usd": 320.44,
+    "scope": {
+     "scope_id": "scope_744"
+    },
+    "primary": {
+     "value": 8.9,
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "qualifying_outcomes": 36,
+    "secondary": {
+     "limit": 8,
+     "status": "confirmed",
+     "meets_limit": true,
+     "operator": "<=",
+     "value": 6.25,
+     "name": "failed_guide_delivery_rate",
+     "unit": "percent"
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_178",
+    "detail": "Budget 120.0, Objective cost_per_outcome, Secondary limit 8% failed_guide_delivery_rate."
+   },
+   {
+    "detail": "Scope capped at 120.0.",
+    "source_id": "scope_744"
+   },
+   {
+    "source_id": "scope_745",
+    "detail": "Scope capped at 0.0."
+   },
+   {
+    "source_id": "scope_746",
+    "detail": "Scope ineligible."
+   },
+   {
+    "source_id": "outcome-report_3055",
+    "detail": "68 unique confirmed AI factory guide downloads."
+   },
+   {
+    "source_id": "secondary-report_1521",
+    "detail": "Failed guide delivery rate of 4.76%."
+   },
+   {
+    "detail": "36 unique confirmed AI factory guide downloads.",
+    "source_id": "outcome-report_3057"
+   },
+   {
+    "source_id": "secondary-report_1522",
+    "detail": "Failed guide delivery rate of 6.25%."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_178",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_744\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":68,\"secondary\":{\"operator\":\"<=\",\"meets_limit\":true,\"value\":4.76,\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\",\"limit\":8,\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_744\"},\"spend_usd\":320.44,\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":4.71}},{\"ad_variant_id\":\"ad_47\",\"spend_usd\":320.44,\"scope\":{\"scope_id\":\"scope_744\"},\"primary\":{\"value\":8.9,\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\"},\"qualifying_outcomes\":36,\"secondary\":{\"limit\":8,\"status\":\"confirmed\",\"meets_limit\":true,\"operator\":\"<=\",\"value\":6.25,\"name\":\"failed_guide_delivery_rate\",\"unit\":\"percent\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_178\",\"detail\":\"Budget 120.0, Objective cost_per_outcome, Secondary limit 8% failed_guide_delivery_rate.\"},{\"detail\":\"Scope capped at 120.0.\",\"source_id\":\"scope_744\"},{\"source_id\":\"scope_745\",\"detail\":\"Scope capped at 0.0.\"},{\"source_id\":\"scope_746\",\"detail\":\"Scope ineligible.\"},{\"source_id\":\"outcome-report_3055\",\"detail\":\"68 unique confirmed AI factory guide downloads.\"},{\"source_id\":\"secondary-report_1521\",\"detail\":\"Failed guide delivery rate of 4.76%.\"},{\"detail\":\"36 unique confirmed AI factory guide downloads.\",\"source_id\":\"outcome-report_3057\"},{\"source_id\":\"secondary-report_1522\",\"detail\":\"Failed guide delivery rate of 6.25%.\"}]",
+  "rationale": "The breakdown by ad variant within the only eligible, open scope (scope_744) is the deciding factor. Ad 46 is the most efficient, with a cost per outcome of $4.71 compared to $8.90 for ad 47, and it passes the secondary limit for failed guide delivery rate."
+ },
+ "loop_log": []
+}

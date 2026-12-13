@@ -1,0 +1,478 @@
+{
+ "case_id": "case_494",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "case_494"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "campaign_briefs/target.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_494",
+    "scope_1318",
+    "scope_1319"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_09",
+    "ad_11",
+    "delivery_2287",
+    "delivery_2288",
+    "delivery_2289",
+    "outcome-report_4802",
+    "outcome-report_4803",
+    "outcome-report_4804",
+    "outcome-report_4805",
+    "outcome-report_4806",
+    "outcome-report_4807",
+    "outcome-report_4808",
+    "scope_1318",
+    "scope_1319",
+    "secondary-report_2308",
+    "secondary-report_2309",
+    "secondary-report_2310"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2287"
+      ],
+      "label": "ad_09_scope_1318",
+      "secondary_report_ids": [
+       "secondary-report_2308"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4803"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2309"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4805"
+      ],
+      "label": "ad_11_scope_1318",
+      "delivery_ids": [
+       "delivery_2288"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_10",
+    "campaign_02",
+    "delivery_2024",
+    "delivery_2290",
+    "delivery_722",
+    "delivery_723",
+    "outcome-report_1045",
+    "outcome-report_1046",
+    "outcome-report_1047",
+    "outcome-report_1048",
+    "outcome-report_4252",
+    "outcome-report_4253",
+    "outcome-report_4809",
+    "outcome-report_4810",
+    "scope_1124",
+    "scope_1317",
+    "scope_259",
+    "scope_260",
+    "secondary-report_584",
+    "secondary-report_585"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What are the key visual and copy elements of this ad that could be adapted for Apple products?",
+    "ad_id": "ad_10"
+   },
+   "ms": 51906,
+   "error": null,
+   "result_ids": [
+    "ad_10"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "case_494"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_02",
+    "campaign_briefs/target.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_494",
+    "scope_1318",
+    "scope_1319"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_09",
+    "ad_11",
+    "delivery_2287",
+    "delivery_2288",
+    "delivery_2289",
+    "outcome-report_4802",
+    "outcome-report_4803",
+    "outcome-report_4804",
+    "outcome-report_4805",
+    "outcome-report_4806",
+    "outcome-report_4807",
+    "outcome-report_4808",
+    "scope_1318",
+    "scope_1319",
+    "secondary-report_2308",
+    "secondary-report_2309",
+    "secondary-report_2310"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2287"
+      ],
+      "label": "ad_09_scope_1318",
+      "secondary_report_ids": [
+       "secondary-report_2308"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4803"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2309"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4805"
+      ],
+      "label": "ad_11_scope_1318",
+      "delivery_ids": [
+       "delivery_2288"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_10",
+    "campaign_02",
+    "delivery_2024",
+    "delivery_2290",
+    "delivery_722",
+    "delivery_723",
+    "outcome-report_1045",
+    "outcome-report_1046",
+    "outcome-report_1047",
+    "outcome-report_1048",
+    "outcome-report_4252",
+    "outcome-report_4253",
+    "outcome-report_4809",
+    "outcome-report_4810",
+    "scope_1124",
+    "scope_1317",
+    "scope_259",
+    "scope_260",
+    "secondary-report_584",
+    "secondary-report_585"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What are the key visual and copy elements of this ad that could be adapted for Apple products?",
+    "ad_id": "ad_10"
+   },
+   "ms": 51906,
+   "error": null,
+   "result_ids": [
+    "ad_10"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 419,
+   "output_tokens": 696
+  }
+ ],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 12713,
+   "output": 4490,
+   "cache_read": 2035,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 857.8,
+ "plan": {
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 320,
+    "ad_variant_id": "ad_09",
+    "spend_usd": 1195.36,
+    "primary": {
+     "value": 320,
+     "status": "confirmed",
+     "name": "max_confirmed_outcomes",
+     "unit": "count"
+    },
+    "scope": {
+     "scope_id": "scope_1318"
+    },
+    "secondary": {
+     "name": "late_gift_fulfillment_rate",
+     "operator": "<=",
+     "limit": 6,
+     "value": 2.7,
+     "unit": "percent",
+     "status": "confirmed",
+     "meets_limit": true
+    }
+   },
+   {
+    "secondary": {
+     "status": "confirmed",
+     "name": "late_gift_fulfillment_rate",
+     "unit": "percent",
+     "meets_limit": true,
+     "operator": "<=",
+     "value": 4,
+     "limit": 6
+    },
+    "ad_variant_id": "ad_11",
+    "spend_usd": 1195.36,
+    "primary": {
+     "value": 256,
+     "name": "max_confirmed_outcomes",
+     "unit": "count",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_1318"
+    },
+    "qualifying_outcomes": 256
+   }
+  ],
+  "rationale": "Ad 09 is funded in scope 1318 for the full budget as it achieved the most confirmed outcomes (320) while meeting the late fulfillment rate limit. Best Buy delivery 2290 can be used as an engagement target, providing 3,072 interaction events. Creative improvements are suggested based on the high-contrast, festive visual elements of the peer ad.",
+  "creative_recommendations": [
+   {
+    "element": "visual presentation",
+    "proposed_change": "Place featured Apple products on a yellow tag-shaped graphic against a festive blue background with embossed holiday patterns to increase visual appeal.",
+    "ad_variant_id": null,
+    "reference": "Smartwatch placed on a yellow tag-like shape; blue background with embossed holiday patterns and yellow ornaments"
+   }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_494",
+    "detail": "Budget: 125.0 USD, Objective: max_confirmed_outcomes, Secondary Limit: <= 6.0% late_gift_fulfillment_rate."
+   },
+   {
+    "detail": "Scope cap: 125.0 USD.",
+    "source_id": "scope_1318"
+   },
+   {
+    "source_id": "outcome-report_4803",
+    "detail": "320 net fulfilled featured Apple units."
+   },
+   {
+    "detail": "Late gift fulfillment rate 2.7%.",
+    "source_id": "secondary-report_2308"
+   },
+   {
+    "detail": "256 net fulfilled featured Apple units.",
+    "source_id": "outcome-report_4805"
+   },
+   {
+    "source_id": "secondary-report_2309",
+    "detail": "Late gift fulfillment rate 4.0%."
+   },
+   {
+    "detail": "Delivery 2290 yielded 3,072 engagement interactions (outcome-report_4809), which can serve as an engagement target for future tests.",
+    "source_id": "delivery_2290"
+   },
+   {
+    "detail": "Peer ad ad_10 used a yellow tag-like shape and festive blue background with embossed patterns.",
+    "source_id": "ad_10"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope_id": "scope_1318",
+    "allocation_usd": 125.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_494",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1318\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":320,\"ad_variant_id\":\"ad_09\",\"spend_usd\":1195.36,\"primary\":{\"value\":320,\"status\":\"confirmed\",\"name\":\"max_confirmed_outcomes\",\"unit\":\"count\"},\"scope\":{\"scope_id\":\"scope_1318\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"operator\":\"<=\",\"limit\":6,\"value\":2.7,\"unit\":\"percent\",\"status\":\"confirmed\",\"meets_limit\":true}},{\"secondary\":{\"status\":\"confirmed\",\"name\":\"late_gift_fulfillment_rate\",\"unit\":\"percent\",\"meets_limit\":true,\"operator\":\"<=\",\"value\":4,\"limit\":6},\"ad_variant_id\":\"ad_11\",\"spend_usd\":1195.36,\"primary\":{\"value\":256,\"name\":\"max_confirmed_outcomes\",\"unit\":\"count\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_1318\"},\"qualifying_outcomes\":256}]",
+  "creative_recommendations_json": "[{\"element\":\"visual presentation\",\"proposed_change\":\"Place featured Apple products on a yellow tag-shaped graphic against a festive blue background with embossed holiday patterns to increase visual appeal.\",\"ad_variant_id\":null,\"reference\":\"Smartwatch placed on a yellow tag-like shape; blue background with embossed holiday patterns and yellow ornaments\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_494\",\"detail\":\"Budget: 125.0 USD, Objective: max_confirmed_outcomes, Secondary Limit: <= 6.0% late_gift_fulfillment_rate.\"},{\"detail\":\"Scope cap: 125.0 USD.\",\"source_id\":\"scope_1318\"},{\"source_id\":\"outcome-report_4803\",\"detail\":\"320 net fulfilled featured Apple units.\"},{\"detail\":\"Late gift fulfillment rate 2.7%.\",\"source_id\":\"secondary-report_2308\"},{\"detail\":\"256 net fulfilled featured Apple units.\",\"source_id\":\"outcome-report_4805\"},{\"source_id\":\"secondary-report_2309\",\"detail\":\"Late gift fulfillment rate 4.0%.\"},{\"detail\":\"Delivery 2290 yielded 3,072 engagement interactions (outcome-report_4809), which can serve as an engagement target for future tests.\",\"source_id\":\"delivery_2290\"},{\"detail\":\"Peer ad ad_10 used a yellow tag-like shape and festive blue background with embossed patterns.\",\"source_id\":\"ad_10\"}]",
+  "rationale": "Ad 09 is funded in scope 1318 for the full budget as it achieved the most confirmed outcomes (320) while meeting the late fulfillment rate limit. Best Buy delivery 2290 can be used as an engagement target, providing 3,072 interaction events. Creative improvements are suggested based on the high-contrast, festive visual elements of the peer ad."
+ },
+ "loop_log": []
+}

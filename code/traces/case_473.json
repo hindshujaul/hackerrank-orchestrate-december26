@@ -1,0 +1,410 @@
+{
+ "case_id": "case_473",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "case_473"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "campaign_briefs/apple.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_473",
+    "scope_951",
+    "scope_952"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "campaign_08"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_370",
+    "ad-limit_371",
+    "ad-limit_372",
+    "ad-limit_373",
+    "ad_37",
+    "ad_38",
+    "scope_951",
+    "scope_952"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_37",
+    "ad_38",
+    "delivery_1769",
+    "delivery_1770",
+    "outcome-report_3717",
+    "outcome-report_3718",
+    "outcome-report_3719",
+    "outcome-report_3720",
+    "scope_951",
+    "scope_952",
+    "secondary-report_1838",
+    "secondary-report_1839"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1838"
+      ],
+      "label": "ad_37_scope_951",
+      "outcome_report_ids": [
+       "outcome-report_3718"
+      ],
+      "delivery_ids": [
+       "delivery_1769"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1839"
+      ],
+      "delivery_ids": [
+       "delivery_1770"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3720"
+      ],
+      "label": "ad_38_scope_952"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "case_473"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_08",
+    "campaign_briefs/apple.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_473",
+    "scope_951",
+    "scope_952"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "campaign_08"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_370",
+    "ad-limit_371",
+    "ad-limit_372",
+    "ad-limit_373",
+    "ad_37",
+    "ad_38",
+    "scope_951",
+    "scope_952"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_37",
+    "ad_38",
+    "delivery_1769",
+    "delivery_1770",
+    "outcome-report_3717",
+    "outcome-report_3718",
+    "outcome-report_3719",
+    "outcome-report_3720",
+    "scope_951",
+    "scope_952",
+    "secondary-report_1838",
+    "secondary-report_1839"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1838"
+      ],
+      "label": "ad_37_scope_951",
+      "outcome_report_ids": [
+       "outcome-report_3718"
+      ],
+      "delivery_ids": [
+       "delivery_1769"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1839"
+      ],
+      "delivery_ids": [
+       "delivery_1770"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3720"
+      ],
+      "label": "ad_38_scope_952"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 5484,
+   "output": 2577,
+   "cache_read": 8141,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 4481,
+   "output": 7076,
+   "cache_read": 2034,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1383.3,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_38",
+    "scope_id": "scope_952",
+    "allocation_usd": 77.0
+   }
+  ],
+  "rationale": "We can use $77.0 in additional spend. In California (scope 951), ad_37 meets the invalid estimate rate limit but is restricted by a $0 spend limit. In New York (scope 952), ad_38 meets the limit and can be funded up to its $77 cap.",
+  "evidence_refs": [
+   {
+    "detail": "Budget $155.0, objective cost_per_outcome, secondary invalid_estimate_rate <= 8.0%",
+    "source_id": "case_473"
+   },
+   {
+    "source_id": "scope_951",
+    "detail": "Scope cap $70.0"
+   },
+   {
+    "detail": "Scope cap null",
+    "source_id": "scope_952"
+   },
+   {
+    "source_id": "ad-limit_371",
+    "detail": "ad_37 in scope_951 limit $0.0"
+   },
+   {
+    "detail": "ad_38 in scope_952 limit $77.0",
+    "source_id": "ad-limit_373"
+   },
+   {
+    "detail": "ad_37 (scope 951) had 98 outcomes",
+    "source_id": "outcome-report_3718"
+   },
+   {
+    "detail": "ad_37 (scope 951) invalid_estimate_rate 4.6%",
+    "source_id": "secondary-report_1838"
+   },
+   {
+    "detail": "ad_38 (scope 952) had 56 outcomes",
+    "source_id": "outcome-report_3720"
+   },
+   {
+    "detail": "ad_38 (scope 952) invalid_estimate_rate 5.26%",
+    "source_id": "secondary-report_1839"
+   }
+  ],
+  "creative_recommendations": [],
+  "decision_metrics": [
+   {
+    "primary": {
+     "status": "confirmed",
+     "value": 8.06,
+     "unit": "USD",
+     "name": "cost_per_outcome"
+    },
+    "spend_usd": 789.53,
+    "scope": {
+     "scope_id": "scope_951"
+    },
+    "secondary": {
+     "meets_limit": true,
+     "value": 4.6,
+     "name": "invalid_estimate_rate",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8,
+     "unit": "percent"
+    },
+    "ad_variant_id": "ad_37",
+    "qualifying_outcomes": 98
+   },
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 14.1,
+     "unit": "USD"
+    },
+    "qualifying_outcomes": 56,
+    "scope": {
+     "scope_id": "scope_952"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "meets_limit": true,
+     "unit": "percent",
+     "operator": "<=",
+     "value": 5.26,
+     "name": "invalid_estimate_rate",
+     "limit": 8
+    },
+    "spend_usd": 789.53,
+    "ad_variant_id": "ad_38"
+   }
+  ],
+  "comparisons": []
+ },
+ "row": {
+  "case_id": "case_473",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_952\"},\"allocation_usd\":77}]",
+  "unallocated_budget_usd": "78",
+  "decision_metrics_json": "[{\"primary\":{\"status\":\"confirmed\",\"value\":8.06,\"unit\":\"USD\",\"name\":\"cost_per_outcome\"},\"spend_usd\":789.53,\"scope\":{\"scope_id\":\"scope_951\"},\"secondary\":{\"meets_limit\":true,\"value\":4.6,\"name\":\"invalid_estimate_rate\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"unit\":\"percent\"},\"ad_variant_id\":\"ad_37\",\"qualifying_outcomes\":98},{\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":14.1,\"unit\":\"USD\"},\"qualifying_outcomes\":56,\"scope\":{\"scope_id\":\"scope_952\"},\"secondary\":{\"status\":\"confirmed\",\"meets_limit\":true,\"unit\":\"percent\",\"operator\":\"<=\",\"value\":5.26,\"name\":\"invalid_estimate_rate\",\"limit\":8},\"spend_usd\":789.53,\"ad_variant_id\":\"ad_38\"}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Budget $155.0, objective cost_per_outcome, secondary invalid_estimate_rate <= 8.0%\",\"source_id\":\"case_473\"},{\"source_id\":\"scope_951\",\"detail\":\"Scope cap $70.0\"},{\"detail\":\"Scope cap null\",\"source_id\":\"scope_952\"},{\"source_id\":\"ad-limit_371\",\"detail\":\"ad_37 in scope_951 limit $0.0\"},{\"detail\":\"ad_38 in scope_952 limit $77.0\",\"source_id\":\"ad-limit_373\"},{\"detail\":\"ad_37 (scope 951) had 98 outcomes\",\"source_id\":\"outcome-report_3718\"},{\"detail\":\"ad_37 (scope 951) invalid_estimate_rate 4.6%\",\"source_id\":\"secondary-report_1838\"},{\"detail\":\"ad_38 (scope 952) had 56 outcomes\",\"source_id\":\"outcome-report_3720\"},{\"detail\":\"ad_38 (scope 952) invalid_estimate_rate 5.26%\",\"source_id\":\"secondary-report_1839\"}]",
+  "rationale": "We can use $77.0 in additional spend. In California (scope 951), ad_37 meets the invalid estimate rate limit but is restricted by a $0 spend limit. In New York (scope 952), ad_38 meets the limit and can be funded up to its $77 cap."
+ },
+ "loop_log": [
+  {
+   "turn": 2,
+   "stop": "no_tool_call"
+  }
+ ]
+}

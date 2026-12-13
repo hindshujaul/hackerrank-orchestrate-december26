@@ -1,0 +1,549 @@
+{
+ "case_id": "case_275",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 4,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_275"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_275",
+    "scope_257",
+    "scope_258"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_75",
+    "ad_76",
+    "delivery_719",
+    "delivery_720",
+    "delivery_721",
+    "outcome-report_1493",
+    "outcome-report_1494",
+    "outcome-report_1495",
+    "outcome-report_1496",
+    "outcome-report_1497",
+    "outcome-report_1498",
+    "scope_257",
+    "scope_258",
+    "secondary-report_816",
+    "secondary-report_817",
+    "secondary-report_818"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_816"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1494"
+      ],
+      "delivery_ids": [
+       "delivery_719"
+      ],
+      "label": "ad_75 in scope_257"
+     },
+     {
+      "delivery_ids": [
+       "delivery_720"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1496"
+      ],
+      "label": "ad_76 in scope_257",
+      "secondary_report_ids": [
+       "secondary-report_817"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_75",
+    "question": "What is shown in the image?"
+   },
+   "ms": 24824,
+   "error": null,
+   "result_ids": [
+    "ad_75"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is shown in the image?",
+    "ad_id": "ad_76"
+   },
+   "ms": 5962,
+   "error": null,
+   "result_ids": [
+    "ad_76"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_77",
+    "question": "What specific offer or detail is mentioned in the ad copy or image that could be a hook?"
+   },
+   "ms": 91559,
+   "error": null,
+   "result_ids": [
+    "ad_77"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What specific offer or detail is mentioned in the ad copy or image that could be a hook?",
+    "ad_id": "ad_78"
+   },
+   "ms": 4227,
+   "error": null,
+   "result_ids": [
+    "ad_78"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_76",
+      "scope_id": "scope_257",
+      "allocation_usd": 130
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_275"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_275",
+    "scope_257",
+    "scope_258"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_75",
+    "ad_76",
+    "delivery_719",
+    "delivery_720",
+    "delivery_721",
+    "outcome-report_1493",
+    "outcome-report_1494",
+    "outcome-report_1495",
+    "outcome-report_1496",
+    "outcome-report_1497",
+    "outcome-report_1498",
+    "scope_257",
+    "scope_258",
+    "secondary-report_816",
+    "secondary-report_817",
+    "secondary-report_818"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_816"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1494"
+      ],
+      "delivery_ids": [
+       "delivery_719"
+      ],
+      "label": "ad_75 in scope_257"
+     },
+     {
+      "delivery_ids": [
+       "delivery_720"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1496"
+      ],
+      "label": "ad_76 in scope_257",
+      "secondary_report_ids": [
+       "secondary-report_817"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_75",
+    "question": "What is shown in the image?"
+   },
+   "ms": 24824,
+   "error": null,
+   "result_ids": [
+    "ad_75"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is shown in the image?",
+    "ad_id": "ad_76"
+   },
+   "ms": 5962,
+   "error": null,
+   "result_ids": [
+    "ad_76"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_77",
+    "question": "What specific offer or detail is mentioned in the ad copy or image that could be a hook?"
+   },
+   "ms": 91559,
+   "error": null,
+   "result_ids": [
+    "ad_77"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What specific offer or detail is mentioned in the ad copy or image that could be a hook?",
+    "ad_id": "ad_78"
+   },
+   "ms": 4227,
+   "error": null,
+   "result_ids": [
+    "ad_78"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_76",
+      "scope_id": "scope_257",
+      "allocation_usd": 130
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 402,
+   "output_tokens": 463
+  },
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 402,
+   "output_tokens": 156
+  },
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 409,
+   "output_tokens": 155
+  },
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 419,
+   "output_tokens": 112
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 6815,
+   "output": 3469,
+   "cache_read": 6104,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 14027,
+   "output": 3924,
+   "cache_read": 2029,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1257.2,
+ "plan": {
+  "comparisons": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_76",
+    "scope_id": "scope_257",
+    "allocation_usd": 130.0
+   }
+  ],
+  "rationale": "Ad 76 is funded in Greater London as it is the only variant that meets the 18% dealer no-show limit and has the lowest cost per outcome ($6.32). Ad 75 is rejected due to a 33.33% no-show rate. The new ad recommendation borrows Ford Pro UK's extended trial hook to better attract small-fleet owners by letting them test the van on their actual routes.",
+  "creative_recommendations": [
+   {
+    "reference": "Ford Pro UK ad_77: 'Experience a 72-hour test drive'",
+    "ad_variant_id": null,
+    "element": "New still-image ad brief for Greater London",
+    "proposed_change": "Image: A lifestyle shot of the Kangoo E-Tech electric parked in a typical London urban business setting (e.g., near a loading bay or storefront) to emphasize its utility in a fleet owner's workday. Copy: 'Run a small fleet in London? See how the Kangoo E-Tech electric handles your actual routes with an extended test drive. Book your session with a participating dealer today.' This borrows the extended trial hook from Ford Pro UK's 72-hour offer to lower the barrier for fleet operators and increase the quality of test drive attendees."
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome, Budget: $155, Cutoff: 2026-04-26, No-show limit: <= 18%",
+    "source_id": "case_275"
+   },
+   {
+    "detail": "Greater London scope cap: $130.00",
+    "source_id": "scope_257"
+   },
+   {
+    "source_id": "outcome-report_1494",
+    "detail": "Ad 75: 12 attended test drives, $120 spend ($10.00 CPA)"
+   },
+   {
+    "source_id": "secondary-report_816",
+    "detail": "Ad 75: 33.33% dealer no-show rate (6/18)"
+   },
+   {
+    "detail": "Ad 76: 19 attended test drives, $120 spend ($6.32 CPA)",
+    "source_id": "outcome-report_1496"
+   },
+   {
+    "source_id": "secondary-report_817",
+    "detail": "Ad 76: 13.64% dealer no-show rate (3/22)"
+   },
+   {
+    "detail": "Ford Pro UK (ad_77) uses a '72-hour test drive' hook to attract business users.",
+    "source_id": "ad_77"
+   },
+   {
+    "detail": "Renault ad_76 uses a real-world setting (buildings, paved surface) and targets small fleets.",
+    "source_id": "ad_76"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_75",
+    "secondary": {
+     "limit": 18,
+     "status": "confirmed",
+     "operator": "<=",
+     "meets_limit": false,
+     "unit": "percent",
+     "value": 33.33,
+     "name": "dealer_no_show_rate"
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 10,
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_257"
+    },
+    "spend_usd": 120,
+    "qualifying_outcomes": 12
+   },
+   {
+    "primary": {
+     "value": 6.32,
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "spend_usd": 120,
+    "ad_variant_id": "ad_76",
+    "secondary": {
+     "name": "dealer_no_show_rate",
+     "unit": "percent",
+     "meets_limit": true,
+     "limit": 18,
+     "value": 13.64,
+     "operator": "<=",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_257"
+    },
+    "qualifying_outcomes": 19
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_275",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_257\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "25",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"secondary\":{\"limit\":18,\"status\":\"confirmed\",\"operator\":\"<=\",\"meets_limit\":false,\"unit\":\"percent\",\"value\":33.33,\"name\":\"dealer_no_show_rate\"},\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":10,\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_257\"},\"spend_usd\":120,\"qualifying_outcomes\":12},{\"primary\":{\"value\":6.32,\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"spend_usd\":120,\"ad_variant_id\":\"ad_76\",\"secondary\":{\"name\":\"dealer_no_show_rate\",\"unit\":\"percent\",\"meets_limit\":true,\"limit\":18,\"value\":13.64,\"operator\":\"<=\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_257\"},\"qualifying_outcomes\":19}]",
+  "creative_recommendations_json": "[{\"reference\":\"Ford Pro UK ad_77: 'Experience a 72-hour test drive'\",\"ad_variant_id\":null,\"element\":\"New still-image ad brief for Greater London\",\"proposed_change\":\"Image: A lifestyle shot of the Kangoo E-Tech electric parked in a typical London urban business setting (e.g., near a loading bay or storefront) to emphasize its utility in a fleet owner's workday. Copy: 'Run a small fleet in London? See how the Kangoo E-Tech electric handles your actual routes with an extended test drive. Book your session with a participating dealer today.' This borrows the extended trial hook from Ford Pro UK's 72-hour offer to lower the barrier for fleet operators and increase the quality of test drive attendees.\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome, Budget: $155, Cutoff: 2026-04-26, No-show limit: <= 18%\",\"source_id\":\"case_275\"},{\"detail\":\"Greater London scope cap: $130.00\",\"source_id\":\"scope_257\"},{\"source_id\":\"outcome-report_1494\",\"detail\":\"Ad 75: 12 attended test drives, $120 spend ($10.00 CPA)\"},{\"source_id\":\"secondary-report_816\",\"detail\":\"Ad 75: 33.33% dealer no-show rate (6/18)\"},{\"detail\":\"Ad 76: 19 attended test drives, $120 spend ($6.32 CPA)\",\"source_id\":\"outcome-report_1496\"},{\"source_id\":\"secondary-report_817\",\"detail\":\"Ad 76: 13.64% dealer no-show rate (3/22)\"},{\"detail\":\"Ford Pro UK (ad_77) uses a '72-hour test drive' hook to attract business users.\",\"source_id\":\"ad_77\"},{\"detail\":\"Renault ad_76 uses a real-world setting (buildings, paved surface) and targets small fleets.\",\"source_id\":\"ad_76\"}]",
+  "rationale": "Ad 76 is funded in Greater London as it is the only variant that meets the 18% dealer no-show limit and has the lowest cost per outcome ($6.32). Ad 75 is rejected due to a 33.33% no-show rate. The new ad recommendation borrows Ford Pro UK's extended trial hook to better attract small-fleet owners by letting them test the van on their actual routes."
+ },
+ "loop_log": []
+}

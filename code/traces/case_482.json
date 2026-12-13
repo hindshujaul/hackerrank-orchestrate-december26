@@ -1,0 +1,406 @@
+{
+ "case_id": "case_482",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "case_482"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "campaign_briefs/chagee.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_482",
+    "scope_574",
+    "scope_575"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_113",
+    "ad_101",
+    "scope_574"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "delivery_1187",
+    "delivery_1188",
+    "delivery_1189",
+    "outcome-report_2480",
+    "outcome-report_2481",
+    "outcome-report_2482",
+    "outcome-report_2483",
+    "outcome-report_2484",
+    "outcome-report_2485",
+    "outcome-report_2486",
+    "outcome-report_2487",
+    "scope_574",
+    "scope_575",
+    "secondary-report_1256",
+    "secondary-report_1257",
+    "secondary-report_1258"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1256"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2484"
+      ],
+      "delivery_ids": [
+       "delivery_1187"
+      ],
+      "label": "ad_102 in scope_574"
+     },
+     {
+      "delivery_ids": [
+       "delivery_1188"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2482"
+      ],
+      "label": "ad_101 in scope_574",
+      "secondary_report_ids": [
+       "secondary-report_1257"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "case_482"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "campaign_briefs/chagee.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_482",
+    "scope_574",
+    "scope_575"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_113",
+    "ad_101",
+    "scope_574"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "delivery_1187",
+    "delivery_1188",
+    "delivery_1189",
+    "outcome-report_2480",
+    "outcome-report_2481",
+    "outcome-report_2482",
+    "outcome-report_2483",
+    "outcome-report_2484",
+    "outcome-report_2485",
+    "outcome-report_2486",
+    "outcome-report_2487",
+    "scope_574",
+    "scope_575",
+    "secondary-report_1256",
+    "secondary-report_1257",
+    "secondary-report_1258"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1256"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2484"
+      ],
+      "delivery_ids": [
+       "delivery_1187"
+      ],
+      "label": "ad_102 in scope_574"
+     },
+     {
+      "delivery_ids": [
+       "delivery_1188"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2482"
+      ],
+      "label": "ad_101 in scope_574",
+      "secondary_report_ids": [
+       "secondary-report_1257"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 11661,
+   "output": 9033,
+   "cache_read": 2036,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 599.7,
+ "plan": {
+  "decision_metrics": [
+   {
+    "spend_usd": 540,
+    "qualifying_outcomes": 48,
+    "primary": {
+     "status": "confirmed",
+     "value": 11.25,
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "ad_variant_id": "ad_101",
+    "scope": {
+     "scope_id": "scope_574"
+    },
+    "secondary": {
+     "operator": "<=",
+     "meets_limit": true,
+     "limit": 8,
+     "value": 5.94,
+     "status": "confirmed",
+     "unit": "percent",
+     "name": "paid_pickup_cancellation_rate"
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_574"
+    },
+    "spend_usd": 454.72,
+    "ad_variant_id": "ad_102",
+    "qualifying_outcomes": 0,
+    "secondary": {
+     "meets_limit": true,
+     "limit": 8,
+     "status": "confirmed",
+     "operator": "<=",
+     "value": 5.56,
+     "unit": "percent",
+     "name": "paid_pickup_cancellation_rate"
+    },
+    "primary": {
+     "unit": "USD",
+     "value": null,
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    }
+   }
+  ],
+  "rationale": "Fund ad_101 in Los Angeles (scope_574) up to its $67 limit, as it is the only ad with confirmed outcomes ($11.25 CPC) passing the 8% cancellation rate limit. Since ad_102 in the same scope has a settled count of zero outcomes, we recommend a follow-up creative test with revised copy.",
+  "comparisons": [
+   {
+    "status": "proposed",
+    "decision_rule": "Switch to descriptive copy if it lowers cost per fulfilled order and cancellation rate stays at or below 8% after both arms settle.",
+    "varied": [
+     "ad copy"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "media",
+     "offer"
+    ],
+    "arms": [
+     "current ad_102",
+     "ad_102 with descriptive copy"
+    ]
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_101",
+    "scope_id": "scope_574",
+    "allocation_usd": 67.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Request for guidance on revising creative for ad_102 and test recommendation.",
+    "source_id": "case_482"
+   },
+   {
+    "detail": "Confirmed 0 qualifying outcomes for ad_102 in scope_574.",
+    "source_id": "outcome-report_2484"
+   },
+   {
+    "source_id": "outcome-report_2482",
+    "detail": "Confirmed 48 qualifying outcomes for ad_101 in scope_574."
+   },
+   {
+    "detail": "Confirmed 5.94% cancellation rate for ad_101 in scope_574.",
+    "source_id": "secondary-report_1257"
+   },
+   {
+    "detail": "Confirmed 5.56% cancellation rate for ad_102 in scope_574.",
+    "source_id": "secondary-report_1256"
+   },
+   {
+    "source_id": "ad-limit_113",
+    "detail": "Ad limit for ad_101 in scope_574 is $67.0."
+   }
+  ],
+  "creative_recommendations": []
+ },
+ "row": {
+  "case_id": "case_482",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_574\"},\"allocation_usd\":67}]",
+  "unallocated_budget_usd": "68",
+  "decision_metrics_json": "[{\"spend_usd\":540,\"qualifying_outcomes\":48,\"primary\":{\"status\":\"confirmed\",\"value\":11.25,\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_574\"},\"secondary\":{\"operator\":\"<=\",\"meets_limit\":true,\"limit\":8,\"value\":5.94,\"status\":\"confirmed\",\"unit\":\"percent\",\"name\":\"paid_pickup_cancellation_rate\"}},{\"scope\":{\"scope_id\":\"scope_574\"},\"spend_usd\":454.72,\"ad_variant_id\":\"ad_102\",\"qualifying_outcomes\":0,\"secondary\":{\"meets_limit\":true,\"limit\":8,\"status\":\"confirmed\",\"operator\":\"<=\",\"value\":5.56,\"unit\":\"percent\",\"name\":\"paid_pickup_cancellation_rate\"},\"primary\":{\"unit\":\"USD\",\"value\":null,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"decision_rule\":\"Switch to descriptive copy if it lowers cost per fulfilled order and cancellation rate stays at or below 8% after both arms settle.\",\"varied\":[\"ad copy\"],\"held_fixed\":[\"audience\",\"placement\",\"media\",\"offer\"],\"arms\":[\"current ad_102\",\"ad_102 with descriptive copy\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Request for guidance on revising creative for ad_102 and test recommendation.\",\"source_id\":\"case_482\"},{\"detail\":\"Confirmed 0 qualifying outcomes for ad_102 in scope_574.\",\"source_id\":\"outcome-report_2484\"},{\"source_id\":\"outcome-report_2482\",\"detail\":\"Confirmed 48 qualifying outcomes for ad_101 in scope_574.\"},{\"detail\":\"Confirmed 5.94% cancellation rate for ad_101 in scope_574.\",\"source_id\":\"secondary-report_1257\"},{\"detail\":\"Confirmed 5.56% cancellation rate for ad_102 in scope_574.\",\"source_id\":\"secondary-report_1256\"},{\"source_id\":\"ad-limit_113\",\"detail\":\"Ad limit for ad_101 in scope_574 is $67.0.\"}]",
+  "rationale": "Fund ad_101 in Los Angeles (scope_574) up to its $67 limit, as it is the only ad with confirmed outcomes ($11.25 CPC) passing the 8% cancellation rate limit. Since ad_102 in the same scope has a settled count of zero outcomes, we recommend a follow-up creative test with revised copy."
+ },
+ "loop_log": []
+}

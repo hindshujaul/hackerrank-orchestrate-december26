@@ -1,0 +1,526 @@
+{
+ "case_id": "case_371",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_371"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 172,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_371",
+    "scope_1261",
+    "scope_1262"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 47,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 2,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 76,
+   "error": null,
+   "result_ids": [
+    "ad_75",
+    "ad_76",
+    "delivery_2208",
+    "delivery_2209",
+    "delivery_2210",
+    "outcome-report_4639",
+    "outcome-report_4640",
+    "outcome-report_4641",
+    "outcome-report_4642",
+    "outcome-report_4643",
+    "outcome-report_4644",
+    "outcome-report_4645",
+    "scope_1261",
+    "scope_1262",
+    "secondary-report_2239",
+    "secondary-report_2240",
+    "secondary-report_2241"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 74,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_77",
+    "ad_78",
+    "campaign_17",
+    "delivery_2211",
+    "delivery_730",
+    "delivery_731",
+    "delivery_732",
+    "delivery_733",
+    "outcome-report_1061",
+    "outcome-report_1062",
+    "outcome-report_1063",
+    "outcome-report_1064",
+    "outcome-report_1065",
+    "outcome-report_1066",
+    "outcome-report_1067",
+    "outcome-report_1068",
+    "outcome-report_4646",
+    "outcome-report_4647",
+    "scope_1260",
+    "scope_267",
+    "scope_268",
+    "scope_269",
+    "scope_270",
+    "secondary-report_592",
+    "secondary-report_593",
+    "secondary-report_594",
+    "secondary-report_595"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4640"
+      ],
+      "label": "ad_75_scope_1261",
+      "delivery_ids": [
+       "delivery_2208"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2239"
+      ]
+     },
+     {
+      "label": "ad_76_scope_1261",
+      "secondary_report_ids": [
+       "secondary-report_2240"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4642"
+      ],
+      "delivery_ids": [
+       "delivery_2209"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the specific offer or detail in this ad?",
+    "ad_id": "ad_77"
+   },
+   "ms": 11277,
+   "error": null,
+   "result_ids": [
+    "ad_77"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_371"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 172,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_371",
+    "scope_1261",
+    "scope_1262"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 47,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 2,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 76,
+   "error": null,
+   "result_ids": [
+    "ad_75",
+    "ad_76",
+    "delivery_2208",
+    "delivery_2209",
+    "delivery_2210",
+    "outcome-report_4639",
+    "outcome-report_4640",
+    "outcome-report_4641",
+    "outcome-report_4642",
+    "outcome-report_4643",
+    "outcome-report_4644",
+    "outcome-report_4645",
+    "scope_1261",
+    "scope_1262",
+    "secondary-report_2239",
+    "secondary-report_2240",
+    "secondary-report_2241"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 74,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_77",
+    "ad_78",
+    "campaign_17",
+    "delivery_2211",
+    "delivery_730",
+    "delivery_731",
+    "delivery_732",
+    "delivery_733",
+    "outcome-report_1061",
+    "outcome-report_1062",
+    "outcome-report_1063",
+    "outcome-report_1064",
+    "outcome-report_1065",
+    "outcome-report_1066",
+    "outcome-report_1067",
+    "outcome-report_1068",
+    "outcome-report_4646",
+    "outcome-report_4647",
+    "scope_1260",
+    "scope_267",
+    "scope_268",
+    "scope_269",
+    "scope_270",
+    "secondary-report_592",
+    "secondary-report_593",
+    "secondary-report_594",
+    "secondary-report_595"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4640"
+      ],
+      "label": "ad_75_scope_1261",
+      "delivery_ids": [
+       "delivery_2208"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2239"
+      ]
+     },
+     {
+      "label": "ad_76_scope_1261",
+      "secondary_report_ids": [
+       "secondary-report_2240"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4642"
+      ],
+      "delivery_ids": [
+       "delivery_2209"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the specific offer or detail in this ad?",
+    "ad_id": "ad_77"
+   },
+   "ms": 11277,
+   "error": null,
+   "result_ids": [
+    "ad_77"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1243,
+   "output_tokens": 204
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 4148,
+   "output": 1738,
+   "cache_read": 2035,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 9326,
+   "output": 3473,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1211.2,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "proposed_change": "Offer a 72-hour test drive to increase conversion, inspired by Ford Pro UK's approach with the Ranger.",
+    "element": "offer",
+    "reference": "Experience a 72-hour test drive in the Ranger Plug-In Hybrid.",
+    "ad_variant_id": "ad_75"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_75",
+    "scope": {
+     "scope_id": "scope_1261"
+    },
+    "secondary": {
+     "meets_limit": true,
+     "value": 14.29,
+     "unit": "percent",
+     "name": "dealer_no_show_rate",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 18
+    },
+    "spend_usd": 600.88,
+    "primary": {
+     "value": 5.01,
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "qualifying_outcomes": 120
+   },
+   {
+    "scope": {
+     "scope_id": "scope_1261"
+    },
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 6.83,
+     "unit": "USD"
+    },
+    "secondary": {
+     "meets_limit": true,
+     "unit": "percent",
+     "status": "confirmed",
+     "limit": 18,
+     "operator": "<=",
+     "value": 14.06,
+     "name": "dealer_no_show_rate"
+    },
+    "spend_usd": 600.88,
+    "ad_variant_id": "ad_76",
+    "qualifying_outcomes": 88
+   }
+  ],
+  "rationale": "Ad 75 is funded in Greater London as it is the most efficient campaign ad meeting the secondary no-show limit. Ford Pro UK's delivery_2211 provides a 3% CTR benchmark for future engagement targets. A 72-hour test drive is proposed based on the Ford Ranger peer creative.",
+  "comparisons": [
+   {
+    "varied": [
+     "test drive duration"
+    ],
+    "held_fixed": [
+     "Greater London audience",
+     "Facebook feed placement",
+     "creative assets"
+    ],
+    "arms": [
+     "standard test drive",
+     "72-hour test drive"
+    ],
+    "status": "proposed",
+    "decision_rule": "Switch if the 72-hour offer lowers cost per attended test drive and the dealer no-show rate remains <= 18%."
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome, Budget: 155 USD, Cutoff: 2026-04-26.",
+    "source_id": "case_371"
+   },
+   {
+    "source_id": "scope_1261",
+    "detail": "Greater London scope cap: 155 USD."
+   },
+   {
+    "source_id": "delivery_2208",
+    "detail": "CPA $5.01 and dealer no-show rate 14.29% (meets 18% limit)."
+   },
+   {
+    "source_id": "outcome-report_4640",
+    "detail": "120 attended eligible test drives."
+   },
+   {
+    "source_id": "secondary-report_2239",
+    "detail": "No-show rate 14.29% confirmed."
+   },
+   {
+    "source_id": "delivery_2209",
+    "detail": "CPA $6.83 and dealer no-show rate 14.06% (meets 18% limit)."
+   },
+   {
+    "detail": "88 attended eligible test drives.",
+    "source_id": "outcome-report_4642"
+   },
+   {
+    "detail": "No-show rate 14.06% confirmed.",
+    "source_id": "secondary-report_2240"
+   },
+   {
+    "detail": "Ford Pro UK benchmark: 3% CTR (270 clicks / 9,000 impressions).",
+    "source_id": "delivery_2211"
+   },
+   {
+    "detail": "Creative idea: \"Experience a 72-hour test drive in the Ranger Plug-In Hybrid.\"",
+    "source_id": "ad_77"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_75",
+    "scope_id": "scope_1261",
+    "allocation_usd": 155.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_371",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1261\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1261\"},\"secondary\":{\"meets_limit\":true,\"value\":14.29,\"unit\":\"percent\",\"name\":\"dealer_no_show_rate\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18},\"spend_usd\":600.88,\"primary\":{\"value\":5.01,\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"qualifying_outcomes\":120},{\"scope\":{\"scope_id\":\"scope_1261\"},\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":6.83,\"unit\":\"USD\"},\"secondary\":{\"meets_limit\":true,\"unit\":\"percent\",\"status\":\"confirmed\",\"limit\":18,\"operator\":\"<=\",\"value\":14.06,\"name\":\"dealer_no_show_rate\"},\"spend_usd\":600.88,\"ad_variant_id\":\"ad_76\",\"qualifying_outcomes\":88}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Offer a 72-hour test drive to increase conversion, inspired by Ford Pro UK's approach with the Ranger.\",\"element\":\"offer\",\"reference\":\"Experience a 72-hour test drive in the Ranger Plug-In Hybrid.\",\"ad_variant_id\":\"ad_75\"}]",
+  "comparisons_json": "[{\"varied\":[\"test drive duration\"],\"held_fixed\":[\"Greater London audience\",\"Facebook feed placement\",\"creative assets\"],\"arms\":[\"standard test drive\",\"72-hour test drive\"],\"status\":\"proposed\",\"decision_rule\":\"Switch if the 72-hour offer lowers cost per attended test drive and the dealer no-show rate remains <= 18%.\"}]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome, Budget: 155 USD, Cutoff: 2026-04-26.\",\"source_id\":\"case_371\"},{\"source_id\":\"scope_1261\",\"detail\":\"Greater London scope cap: 155 USD.\"},{\"source_id\":\"delivery_2208\",\"detail\":\"CPA $5.01 and dealer no-show rate 14.29% (meets 18% limit).\"},{\"source_id\":\"outcome-report_4640\",\"detail\":\"120 attended eligible test drives.\"},{\"source_id\":\"secondary-report_2239\",\"detail\":\"No-show rate 14.29% confirmed.\"},{\"source_id\":\"delivery_2209\",\"detail\":\"CPA $6.83 and dealer no-show rate 14.06% (meets 18% limit).\"},{\"detail\":\"88 attended eligible test drives.\",\"source_id\":\"outcome-report_4642\"},{\"detail\":\"No-show rate 14.06% confirmed.\",\"source_id\":\"secondary-report_2240\"},{\"detail\":\"Ford Pro UK benchmark: 3% CTR (270 clicks / 9,000 impressions).\",\"source_id\":\"delivery_2211\"},{\"detail\":\"Creative idea: \\\"Experience a 72-hour test drive in the Ranger Plug-In Hybrid.\\\"\",\"source_id\":\"ad_77\"}]",
+  "rationale": "Ad 75 is funded in Greater London as it is the most efficient campaign ad meeting the secondary no-show limit. Ford Pro UK's delivery_2211 provides a 3% CTR benchmark for future engagement targets. A 72-hour test drive is proposed based on the Ford Ranger peer creative."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,398 @@
+{
+ "case_id": "case_94",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "case_94"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "campaign_briefs/amul.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_94",
+    "scope_689",
+    "scope_690",
+    "scope_691",
+    "scope_692"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_71",
+    "ad_72",
+    "delivery_1370",
+    "delivery_1371",
+    "delivery_1372",
+    "delivery_1373",
+    "outcome-report_2884",
+    "outcome-report_2885",
+    "outcome-report_2886",
+    "outcome-report_2887",
+    "outcome-report_2888",
+    "outcome-report_2889",
+    "outcome-report_2890",
+    "outcome-report_2891",
+    "scope_689",
+    "scope_690",
+    "scope_691",
+    "scope_692",
+    "secondary-report_1439",
+    "secondary-report_1440",
+    "secondary-report_1441",
+    "secondary-report_1442"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1371"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2887"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1440"
+      ],
+      "label": "scope_690_ad_72"
+     },
+     {
+      "delivery_ids": [
+       "delivery_1373"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1442"
+      ],
+      "label": "scope_692_ad_71",
+      "outcome_report_ids": [
+       "outcome-report_2891"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 150,
+      "ad_id": "ad_71",
+      "scope_id": "scope_692"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "case_94"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "campaign_briefs/amul.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_94",
+    "scope_689",
+    "scope_690",
+    "scope_691",
+    "scope_692"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_71",
+    "ad_72",
+    "delivery_1370",
+    "delivery_1371",
+    "delivery_1372",
+    "delivery_1373",
+    "outcome-report_2884",
+    "outcome-report_2885",
+    "outcome-report_2886",
+    "outcome-report_2887",
+    "outcome-report_2888",
+    "outcome-report_2889",
+    "outcome-report_2890",
+    "outcome-report_2891",
+    "scope_689",
+    "scope_690",
+    "scope_691",
+    "scope_692",
+    "secondary-report_1439",
+    "secondary-report_1440",
+    "secondary-report_1441",
+    "secondary-report_1442"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1371"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2887"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1440"
+      ],
+      "label": "scope_690_ad_72"
+     },
+     {
+      "delivery_ids": [
+       "delivery_1373"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1442"
+      ],
+      "label": "scope_692_ad_71",
+      "outcome_report_ids": [
+       "outcome-report_2891"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 150,
+      "ad_id": "ad_71",
+      "scope_id": "scope_692"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 3,
+   "input": 12450,
+   "output": 2399,
+   "cache_read": 8108,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 138.1,
+ "plan": {
+  "rationale": "Nashik scope 692 is funded with the full $150 budget using ad_71 because it delivers the lowest cost per verified in-store purchase ($7.04) while comfortably meeting the invalid campaign code rate limit of 7.84%. Parbhani scope 690 is rejected due to a higher cost per outcome ($12.32). Region breakdown determines efficiency between the two eligible desktop scopes.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_71",
+    "scope_id": "scope_692",
+    "allocation_usd": 150.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Scope 692 (Nashik desktop web) with ad_71 achieved a cost per verified eligible in-store purchase of $7.04 and an invalid campaign code rate of 7.84%.",
+    "source_id": "delivery_1373"
+   },
+   {
+    "detail": "Scope 690 (Parbhani desktop web) with ad_72 achieved a cost per verified eligible in-store purchase of $12.32 and an invalid campaign code rate of 8.14%.",
+    "source_id": "delivery_1371"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_71",
+    "secondary": {
+     "name": "invalid_campaign_code_rate",
+     "unit": "percent",
+     "limit": 10,
+     "status": "confirmed",
+     "value": 7.84,
+     "meets_limit": true,
+     "operator": "<="
+    },
+    "scope": {
+     "scope_id": "scope_692"
+    },
+    "primary": {
+     "value": 7.04,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    }
+   },
+   {
+    "primary": {
+     "value": 12.32,
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "limit": 10,
+     "meets_limit": true,
+     "operator": "<=",
+     "status": "confirmed",
+     "value": 8.14,
+     "name": "invalid_campaign_code_rate",
+     "unit": "percent"
+    },
+    "ad_variant_id": "ad_72",
+    "scope": {
+     "scope_id": "scope_690"
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": []
+ },
+ "row": {
+  "case_id": "case_94",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_692\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_71\",\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\",\"limit\":10,\"status\":\"confirmed\",\"value\":7.84,\"meets_limit\":true,\"operator\":\"<=\"},\"scope\":{\"scope_id\":\"scope_692\"},\"primary\":{\"value\":7.04,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"}},{\"primary\":{\"value\":12.32,\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"limit\":10,\"meets_limit\":true,\"operator\":\"<=\",\"status\":\"confirmed\",\"value\":8.14,\"name\":\"invalid_campaign_code_rate\",\"unit\":\"percent\"},\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_690\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Scope 692 (Nashik desktop web) with ad_71 achieved a cost per verified eligible in-store purchase of $7.04 and an invalid campaign code rate of 7.84%.\",\"source_id\":\"delivery_1373\"},{\"detail\":\"Scope 690 (Parbhani desktop web) with ad_72 achieved a cost per verified eligible in-store purchase of $12.32 and an invalid campaign code rate of 8.14%.\",\"source_id\":\"delivery_1371\"}]",
+  "rationale": "Nashik scope 692 is funded with the full $150 budget using ad_71 because it delivers the lowest cost per verified in-store purchase ($7.04) while comfortably meeting the invalid campaign code rate limit of 7.84%. Parbhani scope 690 is rejected due to a higher cost per outcome ($12.32). Region breakdown determines efficiency between the two eligible desktop scopes."
+ },
+ "loop_log": []
+}

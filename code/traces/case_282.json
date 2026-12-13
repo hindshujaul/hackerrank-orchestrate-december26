@@ -1,0 +1,407 @@
+{
+ "case_id": "case_282",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "case_282"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "campaign_briefs/dailyobjects.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_282",
+    "scope_471",
+    "scope_472"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "campaign_07"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_746",
+    "ad-limit_748",
+    "ad_33",
+    "ad_34",
+    "scope_471"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_33",
+    "ad_34",
+    "delivery_1031",
+    "delivery_1032",
+    "delivery_1033",
+    "outcome-report_2129",
+    "outcome-report_2130",
+    "outcome-report_2131",
+    "outcome-report_2132",
+    "outcome-report_2134",
+    "outcome-report_2135",
+    "scope_471",
+    "scope_472",
+    "secondary-report_1100",
+    "secondary-report_1101",
+    "secondary-report_1102"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1100"
+      ],
+      "label": "ad_33",
+      "outcome_report_ids": [
+       "outcome-report_2130"
+      ],
+      "delivery_ids": [
+       "delivery_1031"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_1032"
+      ],
+      "label": "ad_34",
+      "secondary_report_ids": [
+       "secondary-report_1101"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2132"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "case_282"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "campaign_briefs/dailyobjects.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_282",
+    "scope_471",
+    "scope_472"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "campaign_07"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_746",
+    "ad-limit_748",
+    "ad_33",
+    "ad_34",
+    "scope_471"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_33",
+    "ad_34",
+    "delivery_1031",
+    "delivery_1032",
+    "delivery_1033",
+    "outcome-report_2129",
+    "outcome-report_2130",
+    "outcome-report_2131",
+    "outcome-report_2132",
+    "outcome-report_2134",
+    "outcome-report_2135",
+    "scope_471",
+    "scope_472",
+    "secondary-report_1100",
+    "secondary-report_1101",
+    "secondary-report_1102"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1100"
+      ],
+      "label": "ad_33",
+      "outcome_report_ids": [
+       "outcome-report_2130"
+      ],
+      "delivery_ids": [
+       "delivery_1031"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_1032"
+      ],
+      "label": "ad_34",
+      "secondary_report_ids": [
+       "secondary-report_1101"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2132"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 7024,
+   "output": 2761,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 7421,
+   "output": 3386,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1021.9,
+ "plan": {
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_471"
+    },
+    "primary": {
+     "value": 68.75,
+     "unit": "USD",
+     "status": "projected",
+     "name": "net_value"
+    },
+    "ad_variant_id": "ad_34",
+    "secondary": {
+     "status": "confirmed",
+     "unit": "percent",
+     "value": 7.25,
+     "name": "eligible_case_return_rate",
+     "meets_limit": true,
+     "limit": 10,
+     "operator": "<="
+    },
+    "spend_usd": 904.12,
+    "qualifying_outcomes": 154
+   },
+   {
+    "qualifying_outcomes": 196,
+    "spend_usd": 904.12,
+    "ad_variant_id": "ad_33",
+    "primary": {
+     "name": "net_value",
+     "value": 21.2,
+     "status": "projected",
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_471"
+    },
+    "secondary": {
+     "unit": "percent",
+     "value": 7.63,
+     "name": "eligible_case_return_rate",
+     "status": "confirmed",
+     "meets_limit": true,
+     "limit": 10,
+     "operator": "<="
+    }
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Budget $150.0, as_of 2026-05-15, incentive cost $0.65.",
+    "source_id": "case_282"
+   },
+   {
+    "source_id": "scope_471",
+    "detail": "Max spend $150.0."
+   },
+   {
+    "detail": "Ad 34 reservation: $9.40 contribution per order, $150 cap.",
+    "source_id": "ad-limit_748"
+   },
+   {
+    "detail": "Ad 33 reservation: $6.00 contribution per order, $150 cap.",
+    "source_id": "ad-limit_746"
+   },
+   {
+    "detail": "Ad 34 historical spend $904.12.",
+    "source_id": "delivery_1032"
+   },
+   {
+    "detail": "Ad 33 historical spend $904.12.",
+    "source_id": "delivery_1031"
+   },
+   {
+    "detail": "Ad 34 has 154 qualifying outcomes.",
+    "source_id": "outcome-report_2132"
+   },
+   {
+    "detail": "Ad 33 has 196 qualifying outcomes.",
+    "source_id": "outcome-report_2130"
+   },
+   {
+    "detail": "Ad 34 return rate 7.25%.",
+    "source_id": "secondary-report_1101"
+   },
+   {
+    "source_id": "secondary-report_1100",
+    "detail": "Ad 33 return rate 7.63%."
+   }
+  ],
+  "rationale": "Ad 34 is funded because it provides a higher projected net contribution ($68.75) than Ad 33 ($21.20) while both pass the 10% return rate limit. The allocation is capped by the budget, scope, and reservation limit of $150.0.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_34",
+    "scope_id": "scope_471",
+    "allocation_usd": 150.0
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": []
+ },
+ "row": {
+  "case_id": "case_282",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_471\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_471\"},\"primary\":{\"value\":68.75,\"unit\":\"USD\",\"status\":\"projected\",\"name\":\"net_value\"},\"ad_variant_id\":\"ad_34\",\"secondary\":{\"status\":\"confirmed\",\"unit\":\"percent\",\"value\":7.25,\"name\":\"eligible_case_return_rate\",\"meets_limit\":true,\"limit\":10,\"operator\":\"<=\"},\"spend_usd\":904.12,\"qualifying_outcomes\":154},{\"qualifying_outcomes\":196,\"spend_usd\":904.12,\"ad_variant_id\":\"ad_33\",\"primary\":{\"name\":\"net_value\",\"value\":21.2,\"status\":\"projected\",\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_471\"},\"secondary\":{\"unit\":\"percent\",\"value\":7.63,\"name\":\"eligible_case_return_rate\",\"status\":\"confirmed\",\"meets_limit\":true,\"limit\":10,\"operator\":\"<=\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Budget $150.0, as_of 2026-05-15, incentive cost $0.65.\",\"source_id\":\"case_282\"},{\"source_id\":\"scope_471\",\"detail\":\"Max spend $150.0.\"},{\"detail\":\"Ad 34 reservation: $9.40 contribution per order, $150 cap.\",\"source_id\":\"ad-limit_748\"},{\"detail\":\"Ad 33 reservation: $6.00 contribution per order, $150 cap.\",\"source_id\":\"ad-limit_746\"},{\"detail\":\"Ad 34 historical spend $904.12.\",\"source_id\":\"delivery_1032\"},{\"detail\":\"Ad 33 historical spend $904.12.\",\"source_id\":\"delivery_1031\"},{\"detail\":\"Ad 34 has 154 qualifying outcomes.\",\"source_id\":\"outcome-report_2132\"},{\"detail\":\"Ad 33 has 196 qualifying outcomes.\",\"source_id\":\"outcome-report_2130\"},{\"detail\":\"Ad 34 return rate 7.25%.\",\"source_id\":\"secondary-report_1101\"},{\"source_id\":\"secondary-report_1100\",\"detail\":\"Ad 33 return rate 7.63%.\"}]",
+  "rationale": "Ad 34 is funded because it provides a higher projected net contribution ($68.75) than Ad 33 ($21.20) while both pass the 10% return rate limit. The allocation is capped by the budget, scope, and reservation limit of $150.0."
+ },
+ "loop_log": []
+}

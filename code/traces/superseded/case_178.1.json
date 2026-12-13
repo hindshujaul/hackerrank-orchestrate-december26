@@ -1,0 +1,509 @@
+{
+ "case_id": "case_178",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "case_178"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "campaign_briefs/nvidia.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_178",
+    "scope_744",
+    "scope_745",
+    "scope_746"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_46",
+    "ad_47",
+    "delivery_1452",
+    "delivery_1453",
+    "delivery_1454",
+    "delivery_1455",
+    "delivery_1456",
+    "delivery_1457",
+    "outcome-report_3054",
+    "outcome-report_3055",
+    "outcome-report_3056",
+    "outcome-report_3057",
+    "outcome-report_3058",
+    "outcome-report_3059",
+    "outcome-report_3060",
+    "outcome-report_3061",
+    "outcome-report_3062",
+    "outcome-report_3063",
+    "outcome-report_3064",
+    "outcome-report_3065",
+    "scope_744",
+    "scope_745",
+    "scope_746",
+    "secondary-report_1521",
+    "secondary-report_1522",
+    "secondary-report_1523",
+    "secondary-report_1524",
+    "secondary-report_1525",
+    "secondary-report_1526"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_3055"
+      ],
+      "label": "ad_46_scope_744",
+      "delivery_ids": [
+       "delivery_1452"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1521"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_1453"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3057"
+      ],
+      "label": "ad_47_scope_744",
+      "secondary_report_ids": [
+       "secondary-report_1522"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3059"
+      ],
+      "delivery_ids": [
+       "delivery_1454"
+      ],
+      "label": "ad_46_scope_745",
+      "secondary_report_ids": [
+       "secondary-report_1523"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3061"
+      ],
+      "label": "ad_47_scope_745",
+      "secondary_report_ids": [
+       "secondary-report_1524"
+      ],
+      "delivery_ids": [
+       "delivery_1455"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_46",
+      "scope_id": "scope_744",
+      "allocation_usd": 120
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "funded ad_46@scope_744 has no decision_metrics entry",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "case_178"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "campaign_briefs/nvidia.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_178",
+    "scope_744",
+    "scope_745",
+    "scope_746"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_46",
+    "ad_47",
+    "delivery_1452",
+    "delivery_1453",
+    "delivery_1454",
+    "delivery_1455",
+    "delivery_1456",
+    "delivery_1457",
+    "outcome-report_3054",
+    "outcome-report_3055",
+    "outcome-report_3056",
+    "outcome-report_3057",
+    "outcome-report_3058",
+    "outcome-report_3059",
+    "outcome-report_3060",
+    "outcome-report_3061",
+    "outcome-report_3062",
+    "outcome-report_3063",
+    "outcome-report_3064",
+    "outcome-report_3065",
+    "scope_744",
+    "scope_745",
+    "scope_746",
+    "secondary-report_1521",
+    "secondary-report_1522",
+    "secondary-report_1523",
+    "secondary-report_1524",
+    "secondary-report_1525",
+    "secondary-report_1526"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_3055"
+      ],
+      "label": "ad_46_scope_744",
+      "delivery_ids": [
+       "delivery_1452"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1521"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_1453"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3057"
+      ],
+      "label": "ad_47_scope_744",
+      "secondary_report_ids": [
+       "secondary-report_1522"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3059"
+      ],
+      "delivery_ids": [
+       "delivery_1454"
+      ],
+      "label": "ad_46_scope_745",
+      "secondary_report_ids": [
+       "secondary-report_1523"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3061"
+      ],
+      "label": "ad_47_scope_745",
+      "secondary_report_ids": [
+       "secondary-report_1524"
+      ],
+      "delivery_ids": [
+       "delivery_1455"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_46",
+      "scope_id": "scope_744",
+      "allocation_usd": 120
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "funded ad_46@scope_744 has no decision_metrics entry",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 10330,
+   "output": 2700,
+   "cache_read": 4056,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 9644,
+   "output": 1045,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 58.7,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_46",
+    "scope_id": "scope_744",
+    "allocation_usd": 120.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_178",
+    "detail": "Case ID case_178 requests cost per unique confirmed AI factory guide download with failed guide delivery rate <= 8%."
+   },
+   {
+    "detail": "Scope scope_744 is eligible with max spend $120.0.",
+    "source_id": "scope_744"
+   },
+   {
+    "source_id": "scope_745",
+    "detail": "Scope scope_745 is closed with max spend $0.0."
+   },
+   {
+    "detail": "Delivery delivery_1452 (ad_46 in scope_744) achieved cost per outcome $4.71 and failed delivery rate 4.76%.",
+    "source_id": "delivery_1452"
+   },
+   {
+    "detail": "Delivery delivery_1453 (ad_47 in scope_744) achieved cost per outcome $8.90 and failed delivery rate 6.25%.",
+    "source_id": "delivery_1453"
+   },
+   {
+    "source_id": "outcome-report_3055",
+    "detail": "Outcome report outcome-report_3055 confirmed 68 unique confirmed AI factory guide downloads for ad_46 in scope_744."
+   },
+   {
+    "detail": "Secondary report secondary-report_1521 confirmed 4.76% failed guide delivery rate for ad_46 in scope_744.",
+    "source_id": "secondary-report_1521"
+   },
+   {
+    "detail": "Outcome report outcome-report_3057 confirmed 36 unique confirmed AI factory guide downloads for ad_47 in scope_744.",
+    "source_id": "outcome-report_3057"
+   },
+   {
+    "detail": "Secondary report secondary-report_1522 confirmed 6.25% failed guide delivery rate for ad_47 in scope_744.",
+    "source_id": "secondary-report_1522"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "meets_limit": true,
+     "value": 4.76,
+     "limit": 8,
+     "status": "confirmed",
+     "operator": "<=",
+     "unit": "percent",
+     "name": "failed_guide_delivery_rate"
+    },
+    "scope": {
+     "scope_id": "scope_744"
+    },
+    "ad_variant_id": "ad_46",
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 4.71,
+     "name": "cost_per_outcome"
+    }
+   },
+   {
+    "secondary": {
+     "limit": 8,
+     "operator": "<=",
+     "value": 6.25,
+     "unit": "percent",
+     "status": "confirmed",
+     "name": "failed_guide_delivery_rate",
+     "meets_limit": true
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 8.9,
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_744"
+    },
+    "ad_variant_id": "ad_47"
+   }
+  ],
+  "comparisons": [],
+  "rationale": "Funding is allocated entirely to ad_46 in scope_744 because it delivered the lowest confirmed cost per unique confirmed AI factory guide download ($4.71) while successfully meeting the failed guide delivery rate limit of 4.76% (<= 8%). Ad_47 in the same scope had a higher cost per outcome ($8.90), and other scopes were either capped at $0 or ineligible.",
+  "creative_recommendations": []
+ },
+ "row": {
+  "case_id": "case_178",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_744\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"meets_limit\":true,\"value\":4.76,\"limit\":8,\"status\":\"confirmed\",\"operator\":\"<=\",\"unit\":\"percent\",\"name\":\"failed_guide_delivery_rate\"},\"scope\":{\"scope_id\":\"scope_744\"},\"ad_variant_id\":\"ad_46\",\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":4.71,\"name\":\"cost_per_outcome\"}},{\"secondary\":{\"limit\":8,\"operator\":\"<=\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"name\":\"failed_guide_delivery_rate\",\"meets_limit\":true},\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.9,\"status\":\"confirmed\",\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_744\"},\"ad_variant_id\":\"ad_47\"}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_178\",\"detail\":\"Case ID case_178 requests cost per unique confirmed AI factory guide download with failed guide delivery rate <= 8%.\"},{\"detail\":\"Scope scope_744 is eligible with max spend $120.0.\",\"source_id\":\"scope_744\"},{\"source_id\":\"scope_745\",\"detail\":\"Scope scope_745 is closed with max spend $0.0.\"},{\"detail\":\"Delivery delivery_1452 (ad_46 in scope_744) achieved cost per outcome $4.71 and failed delivery rate 4.76%.\",\"source_id\":\"delivery_1452\"},{\"detail\":\"Delivery delivery_1453 (ad_47 in scope_744) achieved cost per outcome $8.90 and failed delivery rate 6.25%.\",\"source_id\":\"delivery_1453\"},{\"source_id\":\"outcome-report_3055\",\"detail\":\"Outcome report outcome-report_3055 confirmed 68 unique confirmed AI factory guide downloads for ad_46 in scope_744.\"},{\"detail\":\"Secondary report secondary-report_1521 confirmed 4.76% failed guide delivery rate for ad_46 in scope_744.\",\"source_id\":\"secondary-report_1521\"},{\"detail\":\"Outcome report outcome-report_3057 confirmed 36 unique confirmed AI factory guide downloads for ad_47 in scope_744.\",\"source_id\":\"outcome-report_3057\"},{\"detail\":\"Secondary report secondary-report_1522 confirmed 6.25% failed guide delivery rate for ad_47 in scope_744.\",\"source_id\":\"secondary-report_1522\"}]",
+  "rationale": "Funding is allocated entirely to ad_46 in scope_744 because it delivered the lowest confirmed cost per unique confirmed AI factory guide download ($4.71) while successfully meeting the failed guide delivery rate limit of 4.76% (<= 8%). Ad_47 in the same scope had a higher cost per outcome ($8.90), and other scopes were either capped at $0 or ineligible."
+ },
+ "loop_log": []
+}

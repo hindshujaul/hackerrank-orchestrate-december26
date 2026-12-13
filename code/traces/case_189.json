@@ -1,0 +1,382 @@
+{
+ "case_id": "case_189",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "case_189"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "campaign_briefs/github.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_189",
+    "scope_415",
+    "scope_416"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "delivery_946",
+    "delivery_947",
+    "delivery_948",
+    "outcome-report_1930",
+    "outcome-report_1931",
+    "outcome-report_1932",
+    "outcome-report_1933",
+    "outcome-report_1934",
+    "outcome-report_1935",
+    "outcome-report_1936",
+    "scope_415",
+    "scope_416",
+    "secondary-report_1015",
+    "secondary-report_1016",
+    "secondary-report_1017",
+    "secondary-report_2516",
+    "secondary-report_2517",
+    "secondary-report_2518"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2516"
+      ],
+      "delivery_ids": [
+       "delivery_946"
+      ],
+      "label": "ad_139_scope_415",
+      "outcome_report_ids": [
+       "outcome-report_1934"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2517"
+      ],
+      "delivery_ids": [
+       "delivery_947"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1933"
+      ],
+      "label": "ad_140_scope_415"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "case_189"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "campaign_briefs/github.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_189",
+    "scope_415",
+    "scope_416"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "delivery_946",
+    "delivery_947",
+    "delivery_948",
+    "outcome-report_1930",
+    "outcome-report_1931",
+    "outcome-report_1932",
+    "outcome-report_1933",
+    "outcome-report_1934",
+    "outcome-report_1935",
+    "outcome-report_1936",
+    "scope_415",
+    "scope_416",
+    "secondary-report_1015",
+    "secondary-report_1016",
+    "secondary-report_1017",
+    "secondary-report_2516",
+    "secondary-report_2517",
+    "secondary-report_2518"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2516"
+      ],
+      "delivery_ids": [
+       "delivery_946"
+      ],
+      "label": "ad_139_scope_415",
+      "outcome_report_ids": [
+       "outcome-report_1934"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2517"
+      ],
+      "delivery_ids": [
+       "delivery_947"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1933"
+      ],
+      "label": "ad_140_scope_415"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 13178,
+   "output": 4681,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 308.5,
+ "plan": {
+  "comparisons": [],
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 84,
+    "ad_variant_id": "ad_139",
+    "spend_usd": 559.38,
+    "secondary": {
+     "meets_limit": true,
+     "operator": ">=",
+     "status": "confirmed",
+     "value": 83.33,
+     "unit": "percent",
+     "limit": 82,
+     "name": "correct_practice_org_share_of_workflow_starts"
+    },
+    "scope": {
+     "scope_id": "scope_415"
+    },
+    "primary": {
+     "status": "confirmed",
+     "value": 6.66,
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    }
+   },
+   {
+    "qualifying_outcomes": 108,
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 5.18
+    },
+    "scope": {
+     "scope_id": "scope_415"
+    },
+    "ad_variant_id": "ad_140",
+    "secondary": {
+     "value": null,
+     "name": "correct_practice_org_share_of_workflow_starts",
+     "operator": ">=",
+     "limit": 82,
+     "meets_limit": null,
+     "unit": "percent",
+     "status": "pending"
+    },
+    "spend_usd": 559.38
+   }
+  ],
+  "creative_recommendations": [],
+  "rationale": "Ad 140 had a lower cost per outcome but is deferred because its latest secondary metric audit (secondary-report_2517) is pending. Ad 139 is the best settled alternative, meeting the secondary limit of 82% with a confirmed rate of 83.33%.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_139",
+    "scope_id": "scope_415",
+    "allocation_usd": 130.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Objective: lowest cost per verified first completion; Budget: $130; Cutoff: 2026-11-13.",
+    "source_id": "case_189"
+   },
+   {
+    "detail": "Eligible Northeast scope with $130 max spend.",
+    "source_id": "scope_415"
+   },
+   {
+    "source_id": "outcome-report_1934",
+    "detail": "Ad 139 had 84 verified completions."
+   },
+   {
+    "detail": "Ad 139 practice org share was 83.33%, passing the 82% limit.",
+    "source_id": "secondary-report_2516"
+   },
+   {
+    "source_id": "outcome-report_1933",
+    "detail": "Ad 140 had 108 verified completions."
+   },
+   {
+    "source_id": "secondary-report_2517",
+    "detail": "Ad 140 latest secondary audit is pending."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_189",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_415\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":84,\"ad_variant_id\":\"ad_139\",\"spend_usd\":559.38,\"secondary\":{\"meets_limit\":true,\"operator\":\">=\",\"status\":\"confirmed\",\"value\":83.33,\"unit\":\"percent\",\"limit\":82,\"name\":\"correct_practice_org_share_of_workflow_starts\"},\"scope\":{\"scope_id\":\"scope_415\"},\"primary\":{\"status\":\"confirmed\",\"value\":6.66,\"name\":\"cost_per_outcome\",\"unit\":\"USD\"}},{\"qualifying_outcomes\":108,\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":5.18},\"scope\":{\"scope_id\":\"scope_415\"},\"ad_variant_id\":\"ad_140\",\"secondary\":{\"value\":null,\"name\":\"correct_practice_org_share_of_workflow_starts\",\"operator\":\">=\",\"limit\":82,\"meets_limit\":null,\"unit\":\"percent\",\"status\":\"pending\"},\"spend_usd\":559.38}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: lowest cost per verified first completion; Budget: $130; Cutoff: 2026-11-13.\",\"source_id\":\"case_189\"},{\"detail\":\"Eligible Northeast scope with $130 max spend.\",\"source_id\":\"scope_415\"},{\"source_id\":\"outcome-report_1934\",\"detail\":\"Ad 139 had 84 verified completions.\"},{\"detail\":\"Ad 139 practice org share was 83.33%, passing the 82% limit.\",\"source_id\":\"secondary-report_2516\"},{\"source_id\":\"outcome-report_1933\",\"detail\":\"Ad 140 had 108 verified completions.\"},{\"source_id\":\"secondary-report_2517\",\"detail\":\"Ad 140 latest secondary audit is pending.\"}]",
+  "rationale": "Ad 140 had a lower cost per outcome but is deferred because its latest secondary metric audit (secondary-report_2517) is pending. Ad 139 is the best settled alternative, meeting the secondary limit of 82% with a confirmed rate of 83.33%."
+ },
+ "loop_log": []
+}

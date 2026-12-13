@@ -1,0 +1,461 @@
+{
+ "case_id": "case_184",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_184"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_184",
+    "scope_196",
+    "scope_197"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "delivery_628",
+    "delivery_629",
+    "delivery_630",
+    "outcome-report_1311",
+    "outcome-report_1312",
+    "outcome-report_1313",
+    "outcome-report_1314",
+    "outcome-report_1315",
+    "outcome-report_1316",
+    "scope_196",
+    "scope_197",
+    "secondary-report_721",
+    "secondary-report_722",
+    "secondary-report_723"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_184",
+    "arm_01",
+    "arm_02",
+    "delivery_628",
+    "delivery_629"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_75 (Arm A)",
+      "outcome_report_ids": [
+       "outcome-report_1312"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_721"
+      ],
+      "delivery_ids": [
+       "delivery_628"
+      ]
+     },
+     {
+      "label": "ad_169 (Arm B)",
+      "secondary_report_ids": [
+       "secondary-report_722"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1314"
+      ],
+      "delivery_ids": [
+       "delivery_629"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 155,
+      "ad_id": "ad_169",
+      "scope_id": "scope_196"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_184"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_184",
+    "scope_196",
+    "scope_197"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "delivery_628",
+    "delivery_629",
+    "delivery_630",
+    "outcome-report_1311",
+    "outcome-report_1312",
+    "outcome-report_1313",
+    "outcome-report_1314",
+    "outcome-report_1315",
+    "outcome-report_1316",
+    "scope_196",
+    "scope_197",
+    "secondary-report_721",
+    "secondary-report_722",
+    "secondary-report_723"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_184",
+    "arm_01",
+    "arm_02",
+    "delivery_628",
+    "delivery_629"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_75 (Arm A)",
+      "outcome_report_ids": [
+       "outcome-report_1312"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_721"
+      ],
+      "delivery_ids": [
+       "delivery_628"
+      ]
+     },
+     {
+      "label": "ad_169 (Arm B)",
+      "secondary_report_ids": [
+       "secondary-report_722"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1314"
+      ],
+      "delivery_ids": [
+       "delivery_629"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 155,
+      "ad_id": "ad_169",
+      "scope_id": "scope_196"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 13551,
+   "output": 4557,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 4892,
+   "output": 4972,
+   "cache_read": 2035,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1478.0,
+ "plan": {
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_196"
+    },
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 10.2
+    },
+    "ad_variant_id": "ad_75",
+    "spend_usd": 734.34,
+    "qualifying_outcomes": 72,
+    "secondary": {
+     "meets_limit": true,
+     "name": "dealer_no_show_rate",
+     "value": 16.67,
+     "operator": "<=",
+     "limit": 18,
+     "unit": "percent",
+     "status": "confirmed"
+    }
+   },
+   {
+    "qualifying_outcomes": 156,
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 4.71,
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_196"
+    },
+    "secondary": {
+     "meets_limit": true,
+     "unit": "percent",
+     "limit": 18,
+     "operator": "<=",
+     "name": "dealer_no_show_rate",
+     "value": 17.36,
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_169",
+    "spend_usd": 734.34
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_184",
+    "detail": "Objective: cost_per_outcome; Budget: $155; Cutoff: 2026-04-25"
+   },
+   {
+    "source_id": "scope_196",
+    "detail": "Greater London scope cap: $155"
+   },
+   {
+    "detail": "Ad 75 outcomes: 72; spend: $734.34",
+    "source_id": "outcome-report_1312"
+   },
+   {
+    "source_id": "secondary-report_721",
+    "detail": "Ad 75 dealer no-show rate: 16.67%"
+   },
+   {
+    "source_id": "outcome-report_1314",
+    "detail": "Ad 169 outcomes: 156; spend: $734.34"
+   },
+   {
+    "source_id": "secondary-report_722",
+    "detail": "Ad 169 dealer no-show rate: 17.36%"
+   },
+   {
+    "detail": "Test isolated adding an opening line and changing CTA from 'Learn More' to 'See Details'",
+    "source_id": "ab-test_184"
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_169",
+    "proposed_change": "Repeat the combination of the direct opening line (\"Ask a participating dealer to book a Kangoo E-Tech electric test drive.\") and the \"See Details\" CTA in other eligible markets.",
+    "element": "caption and CTA"
+   }
+  ],
+  "rationale": "Ad 169 is the top performer in the only eligible scope, delivering a cost per outcome of $4.71 while passing the no-show limit. The improvement is credited to the combined addition of a direct opening line and the 'See Details' CTA.",
+  "comparisons": [
+   {
+    "status": "analyzed",
+    "comparison_id": "ab-test_184",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "opening line of caption",
+     "CTA text"
+    ],
+    "held_fixed": [
+     "audience eligibility",
+     "platform",
+     "placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "total arm spend"
+    ],
+    "finding": "The treatment (Arm B) significantly reduced cost per attended test drive from $10.20 to $4.71 while maintaining a dealer no-show rate below the 18% limit (17.36% vs 16.67%). Both arms passed the secondary limit."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_169",
+    "scope_id": "scope_196",
+    "allocation_usd": 155.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_184",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_169\",\"scope\":{\"scope_id\":\"scope_196\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_196\"},\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":10.2},\"ad_variant_id\":\"ad_75\",\"spend_usd\":734.34,\"qualifying_outcomes\":72,\"secondary\":{\"meets_limit\":true,\"name\":\"dealer_no_show_rate\",\"value\":16.67,\"operator\":\"<=\",\"limit\":18,\"unit\":\"percent\",\"status\":\"confirmed\"}},{\"qualifying_outcomes\":156,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.71,\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_196\"},\"secondary\":{\"meets_limit\":true,\"unit\":\"percent\",\"limit\":18,\"operator\":\"<=\",\"name\":\"dealer_no_show_rate\",\"value\":17.36,\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_169\",\"spend_usd\":734.34}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_169\",\"proposed_change\":\"Repeat the combination of the direct opening line (\\\"Ask a participating dealer to book a Kangoo E-Tech electric test drive.\\\") and the \\\"See Details\\\" CTA in other eligible markets.\",\"element\":\"caption and CTA\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_184\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"opening line of caption\",\"CTA text\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"total arm spend\"],\"finding\":\"The treatment (Arm B) significantly reduced cost per attended test drive from $10.20 to $4.71 while maintaining a dealer no-show rate below the 18% limit (17.36% vs 16.67%). Both arms passed the secondary limit.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_184\",\"detail\":\"Objective: cost_per_outcome; Budget: $155; Cutoff: 2026-04-25\"},{\"source_id\":\"scope_196\",\"detail\":\"Greater London scope cap: $155\"},{\"detail\":\"Ad 75 outcomes: 72; spend: $734.34\",\"source_id\":\"outcome-report_1312\"},{\"source_id\":\"secondary-report_721\",\"detail\":\"Ad 75 dealer no-show rate: 16.67%\"},{\"source_id\":\"outcome-report_1314\",\"detail\":\"Ad 169 outcomes: 156; spend: $734.34\"},{\"source_id\":\"secondary-report_722\",\"detail\":\"Ad 169 dealer no-show rate: 17.36%\"},{\"detail\":\"Test isolated adding an opening line and changing CTA from 'Learn More' to 'See Details'\",\"source_id\":\"ab-test_184\"}]",
+  "rationale": "Ad 169 is the top performer in the only eligible scope, delivering a cost per outcome of $4.71 while passing the no-show limit. The improvement is credited to the combined addition of a direct opening line and the 'See Details' CTA."
+ },
+ "loop_log": []
+}

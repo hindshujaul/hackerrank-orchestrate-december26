@@ -1,0 +1,543 @@
+{
+ "case_id": "case_409",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "case_409"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "campaign_briefs/ikea.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_409",
+    "scope_1281",
+    "scope_1282"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_893",
+    "ad-limit_895",
+    "ad-limit_897",
+    "ad-limit_898",
+    "ad_212",
+    "ad_213",
+    "scope_1281"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_02",
+    "ad_212",
+    "ad_213",
+    "delivery_2238",
+    "delivery_2239",
+    "delivery_2240",
+    "outcome-report_4702",
+    "outcome-report_4703",
+    "outcome-report_4704",
+    "outcome-report_4705",
+    "outcome-report_4706",
+    "outcome-report_4707",
+    "outcome-report_5260",
+    "outcome-report_5261",
+    "scope_1281",
+    "scope_1282",
+    "secondary-report_2266",
+    "secondary-report_2267",
+    "secondary-report_2268"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_409",
+    "arm_01",
+    "arm_02",
+    "delivery_2238",
+    "delivery_2239"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2238"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2266"
+      ],
+      "label": "ad_213",
+      "outcome_report_ids": [
+       "outcome-report_5260"
+      ]
+     },
+     {
+      "label": "ad_212",
+      "secondary_report_ids": [
+       "secondary-report_2267"
+      ],
+      "delivery_ids": [
+       "delivery_2239"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5261"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_212",
+    "question": "Does the image show a tilted dresser with open drawers?"
+   },
+   "ms": 2073,
+   "error": null,
+   "result_ids": [
+    "ad_212"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the image show a tilted dresser with open drawers?",
+    "ad_id": "ad_213"
+   },
+   "ms": 3557,
+   "error": null,
+   "result_ids": [
+    "ad_213"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative (ad_212), inspect_creative (ad_213); decision_metrics for ad_213 in scope_1281: add qualifying_outcomes (null if unknown); decision_metrics for ad_213 in scope_1281: spend_usd 120 but its 1 visible deliveries spent 689.43; decision_metrics for ad_212 in scope_1281: add qualifying_outcomes (null if unknown); decision_metrics for ad_212 in scope_1281: spend_usd 0 but its 1 visible deliveries spent 689.43",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "case_409"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_01",
+    "campaign_briefs/ikea.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_409",
+    "scope_1281",
+    "scope_1282"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_893",
+    "ad-limit_895",
+    "ad-limit_897",
+    "ad-limit_898",
+    "ad_212",
+    "ad_213",
+    "scope_1281"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_02",
+    "ad_212",
+    "ad_213",
+    "delivery_2238",
+    "delivery_2239",
+    "delivery_2240",
+    "outcome-report_4702",
+    "outcome-report_4703",
+    "outcome-report_4704",
+    "outcome-report_4705",
+    "outcome-report_4706",
+    "outcome-report_4707",
+    "outcome-report_5260",
+    "outcome-report_5261",
+    "scope_1281",
+    "scope_1282",
+    "secondary-report_2266",
+    "secondary-report_2267",
+    "secondary-report_2268"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_409",
+    "arm_01",
+    "arm_02",
+    "delivery_2238",
+    "delivery_2239"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2238"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2266"
+      ],
+      "label": "ad_213",
+      "outcome_report_ids": [
+       "outcome-report_5260"
+      ]
+     },
+     {
+      "label": "ad_212",
+      "secondary_report_ids": [
+       "secondary-report_2267"
+      ],
+      "delivery_ids": [
+       "delivery_2239"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5261"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_212",
+    "question": "Does the image show a tilted dresser with open drawers?"
+   },
+   "ms": 2073,
+   "error": null,
+   "result_ids": [
+    "ad_212"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the image show a tilted dresser with open drawers?",
+    "ad_id": "ad_213"
+   },
+   "ms": 3557,
+   "error": null,
+   "result_ids": [
+    "ad_213"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative (ad_212), inspect_creative (ad_213); decision_metrics for ad_213 in scope_1281: add qualifying_outcomes (null if unknown); decision_metrics for ad_213 in scope_1281: spend_usd 120 but its 1 visible deliveries spent 689.43; decision_metrics for ad_212 in scope_1281: add qualifying_outcomes (null if unknown); decision_metrics for ad_212 in scope_1281: spend_usd 0 but its 1 visible deliveries spent 689.43",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1237,
+   "output_tokens": 400
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1237,
+   "output_tokens": 57
+  }
+ ],
+ "usage": {
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 11294,
+   "output": 5434,
+   "cache_read": 6098,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 13647,
+   "output": 1573,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 51.8,
+ "plan": {
+  "comparisons": [
+   {
+    "varied": [
+     "ad image and ad copy content"
+    ],
+    "comparison_id": "ab-test_409",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "finding": "Ad 213 (upright dresser) achieved a lower cost per fulfilled kit request ($14.07) compared to Ad 212 (tilted dresser) ($19.15), with both variants maintaining eligibility rejection rates well below the 12% limit (8.82% and 9.8%, respectively).",
+    "held_fixed": [
+     "audience",
+     "placement",
+     "delivery dates",
+     "qualifying cohort",
+     "offer",
+     "destination"
+    ],
+    "status": "analyzed"
+   },
+   {
+    "varied": [
+     "ad copy content"
+    ],
+    "decision_rule": "Switch to the new copy if it lowers the cost per fulfilled kit request while keeping the eligibility rejection rate at or below 12%.",
+    "held_fixed": [
+     "ad_213 image",
+     "placement",
+     "audience",
+     "offer",
+     "destination",
+     "CTA"
+    ],
+    "arms": [
+     "ad_213 copy",
+     "ad_143 copy"
+    ],
+    "status": "proposed"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_213",
+    "scope_id": "scope_1281",
+    "allocation_usd": 120.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "outcome-report_5260",
+    "detail": "Ad 213 performed best ($14.07 CPO) and passed the secondary limit (8.82%)."
+   },
+   {
+    "detail": "Ad 213 passed the secondary rejection rate limit.",
+    "source_id": "secondary-report_2266"
+   },
+   {
+    "detail": "Ad 212 was tested (ab-test_409) but performed worse ($19.15 CPO).",
+    "source_id": "outcome-report_5261"
+   },
+   {
+    "source_id": "secondary-report_2267",
+    "detail": "Ad 212 passed the secondary rejection rate limit (9.8%)."
+   },
+   {
+    "source_id": "ad-limit_897",
+    "detail": "Ad 213 is compliant with the trafficking note against demonstration visuals."
+   },
+   {
+    "detail": "Case 409 parameters and budget.",
+    "source_id": "case_409"
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "proposed_change": "Test the current Ad 213 copy against Ad 143 copy, which includes additional details about owning an eligible IKEA dresser to improve engagement.",
+    "ad_variant_id": "ad_213",
+    "element": "ad copy",
+    "reference": "ad_143 copy includes: 'Own an eligible IKEA dresser and need a replacement wall anchor?'"
+   }
+  ],
+  "rationale": "Ad 213 achieved the lowest cost per eligible kit request ($14.07) while remaining well within the secondary eligibility rejection rate limit (8.82% <= 12%). Ad 213 is compliant with the trafficking note against using demonstration-only tilt visuals, whereas Ad 212 was not. The full remaining case budget of $120 is allocated to Ad 213. A follow-up test will evaluate whether adding more specific dresser-model copy (from Ad 143) improves performance against the currently successful Ad 213.",
+  "decision_metrics": [
+   {
+    "spend_usd": 689.43,
+    "ad_variant_id": "ad_213",
+    "qualifying_outcomes": 49,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 14.07,
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "secondary": {
+     "meets_limit": true,
+     "unit": "percent",
+     "name": "kit_eligibility_rejection_rate",
+     "limit": 12,
+     "status": "confirmed",
+     "operator": "<=",
+     "value": 8.82
+    },
+    "scope": {
+     "scope_id": "scope_1281"
+    }
+   },
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 19.15
+    },
+    "secondary": {
+     "name": "kit_eligibility_rejection_rate",
+     "status": "confirmed",
+     "limit": 12,
+     "unit": "percent",
+     "value": 9.8,
+     "operator": "<=",
+     "meets_limit": true
+    },
+    "ad_variant_id": "ad_212",
+    "qualifying_outcomes": 36,
+    "scope": {
+     "scope_id": "scope_1281"
+    },
+    "spend_usd": 689.43
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_409",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_213\",\"scope\":{\"scope_id\":\"scope_1281\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"spend_usd\":689.43,\"ad_variant_id\":\"ad_213\",\"qualifying_outcomes\":49,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":14.07,\"status\":\"confirmed\",\"unit\":\"USD\"},\"secondary\":{\"meets_limit\":true,\"unit\":\"percent\",\"name\":\"kit_eligibility_rejection_rate\",\"limit\":12,\"status\":\"confirmed\",\"operator\":\"<=\",\"value\":8.82},\"scope\":{\"scope_id\":\"scope_1281\"}},{\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":19.15},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"status\":\"confirmed\",\"limit\":12,\"unit\":\"percent\",\"value\":9.8,\"operator\":\"<=\",\"meets_limit\":true},\"ad_variant_id\":\"ad_212\",\"qualifying_outcomes\":36,\"scope\":{\"scope_id\":\"scope_1281\"},\"spend_usd\":689.43}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Test the current Ad 213 copy against Ad 143 copy, which includes additional details about owning an eligible IKEA dresser to improve engagement.\",\"ad_variant_id\":\"ad_213\",\"element\":\"ad copy\",\"reference\":\"ad_143 copy includes: 'Own an eligible IKEA dresser and need a replacement wall anchor?'\"}]",
+  "comparisons_json": "[{\"varied\":[\"ad image and ad copy content\"],\"comparison_id\":\"ab-test_409\",\"arms\":[\"arm_01\",\"arm_02\"],\"finding\":\"Ad 213 (upright dresser) achieved a lower cost per fulfilled kit request ($14.07) compared to Ad 212 (tilted dresser) ($19.15), with both variants maintaining eligibility rejection rates well below the 12% limit (8.82% and 9.8%, respectively).\",\"held_fixed\":[\"audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\"],\"status\":\"analyzed\"},{\"varied\":[\"ad copy content\"],\"decision_rule\":\"Switch to the new copy if it lowers the cost per fulfilled kit request while keeping the eligibility rejection rate at or below 12%.\",\"held_fixed\":[\"ad_213 image\",\"placement\",\"audience\",\"offer\",\"destination\",\"CTA\"],\"arms\":[\"ad_213 copy\",\"ad_143 copy\"],\"status\":\"proposed\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"outcome-report_5260\",\"detail\":\"Ad 213 performed best ($14.07 CPO) and passed the secondary limit (8.82%).\"},{\"detail\":\"Ad 213 passed the secondary rejection rate limit.\",\"source_id\":\"secondary-report_2266\"},{\"detail\":\"Ad 212 was tested (ab-test_409) but performed worse ($19.15 CPO).\",\"source_id\":\"outcome-report_5261\"},{\"source_id\":\"secondary-report_2267\",\"detail\":\"Ad 212 passed the secondary rejection rate limit (9.8%).\"},{\"source_id\":\"ad-limit_897\",\"detail\":\"Ad 213 is compliant with the trafficking note against demonstration visuals.\"},{\"detail\":\"Case 409 parameters and budget.\",\"source_id\":\"case_409\"}]",
+  "rationale": "Ad 213 achieved the lowest cost per eligible kit request ($14.07) while remaining well within the secondary eligibility rejection rate limit (8.82% <= 12%). Ad 213 is compliant with the trafficking note against using demonstration-only tilt visuals, whereas Ad 212 was not. The full remaining case budget of $120 is allocated to Ad 213. A follow-up test will evaluate whether adding more specific dresser-model copy (from Ad 143) improves performance against the currently successful Ad 213."
+ },
+ "loop_log": []
+}

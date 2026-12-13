@@ -1,0 +1,637 @@
+{
+ "case_id": "case_257",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 7,
+ "repairs": 2,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_14",
+    "case_257"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 78,
+   "error": null,
+   "result_ids": [
+    "campaign_14",
+    "campaign_briefs/draftkings.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_257",
+    "scope_1192",
+    "scope_1193"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 10,
+   "error": null,
+   "result_ids": [
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66",
+    "campaign_14"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 2,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 29,
+   "error": null,
+   "result_ids": [
+    "ad_164",
+    "ad_63",
+    "ad_64",
+    "delivery_2116",
+    "delivery_2117",
+    "delivery_2118",
+    "outcome-report_4444",
+    "outcome-report_4445",
+    "outcome-report_4446",
+    "outcome-report_4447",
+    "outcome-report_4448",
+    "outcome-report_4449",
+    "scope_1192",
+    "scope_1193",
+    "secondary-report_2164",
+    "secondary-report_2165",
+    "secondary-report_2166"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 80,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_63_scope_1192",
+      "outcome_report_ids": [
+       "outcome-report_4445"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2164"
+      ],
+      "delivery_ids": [
+       "delivery_2116"
+      ]
+     },
+     {
+      "label": "ad_64_scope_1192",
+      "secondary_report_ids": [
+       "secondary-report_2165"
+      ],
+      "delivery_ids": [
+       "delivery_2117"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4447"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_63",
+    "question": "What does the ad show and say about Battle Royale and the first session?"
+   },
+   "ms": 17747,
+   "error": null,
+   "result_ids": [
+    "ad_63"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_64",
+    "question": "What does the ad show and say about Battle Royale and the first session?"
+   },
+   "ms": 2187,
+   "error": null,
+   "result_ids": [
+    "ad_64"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_164",
+    "question": "What does ad_164 show and say about Battle Royale and first-session explainer?"
+   },
+   "ms": 39041,
+   "error": null,
+   "result_ids": [
+    "ad_164"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1192",
+      "allocation_usd": 140,
+      "ad_id": "ad_164"
+     },
+     {
+      "scope_id": "scope_1192",
+      "allocation_usd": 140,
+      "ad_id": "ad_63"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1192",
+      "allocation_usd": 140,
+      "ad_id": "ad_164"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1192",
+      "ad_id": "ad_63",
+      "allocation_usd": 140
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "funded ad_63@scope_1192 has no decision_metrics entry; comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (none for this case): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "decision_metrics for ad_63 in scope_1192: spend_usd 140 but its 1 visible deliveries spent 604.38; decision_metrics for ad_64 in scope_1192: spend_usd 0 but its 1 visible deliveries spent 604.38",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_14",
+    "case_257"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 78,
+   "error": null,
+   "result_ids": [
+    "campaign_14",
+    "campaign_briefs/draftkings.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_257",
+    "scope_1192",
+    "scope_1193"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 10,
+   "error": null,
+   "result_ids": [
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66",
+    "campaign_14"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 2,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 29,
+   "error": null,
+   "result_ids": [
+    "ad_164",
+    "ad_63",
+    "ad_64",
+    "delivery_2116",
+    "delivery_2117",
+    "delivery_2118",
+    "outcome-report_4444",
+    "outcome-report_4445",
+    "outcome-report_4446",
+    "outcome-report_4447",
+    "outcome-report_4448",
+    "outcome-report_4449",
+    "scope_1192",
+    "scope_1193",
+    "secondary-report_2164",
+    "secondary-report_2165",
+    "secondary-report_2166"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 80,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_63_scope_1192",
+      "outcome_report_ids": [
+       "outcome-report_4445"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2164"
+      ],
+      "delivery_ids": [
+       "delivery_2116"
+      ]
+     },
+     {
+      "label": "ad_64_scope_1192",
+      "secondary_report_ids": [
+       "secondary-report_2165"
+      ],
+      "delivery_ids": [
+       "delivery_2117"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4447"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_63",
+    "question": "What does the ad show and say about Battle Royale and the first session?"
+   },
+   "ms": 17747,
+   "error": null,
+   "result_ids": [
+    "ad_63"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_64",
+    "question": "What does the ad show and say about Battle Royale and the first session?"
+   },
+   "ms": 2187,
+   "error": null,
+   "result_ids": [
+    "ad_64"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_164",
+    "question": "What does ad_164 show and say about Battle Royale and first-session explainer?"
+   },
+   "ms": 39041,
+   "error": null,
+   "result_ids": [
+    "ad_164"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1192",
+      "allocation_usd": 140,
+      "ad_id": "ad_164"
+     },
+     {
+      "scope_id": "scope_1192",
+      "allocation_usd": 140,
+      "ad_id": "ad_63"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1192",
+      "allocation_usd": 140,
+      "ad_id": "ad_164"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1192",
+      "ad_id": "ad_63",
+      "allocation_usd": 140
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "funded ad_63@scope_1192 has no decision_metrics entry; comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (none for this case): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "decision_metrics for ad_63 in scope_1192: spend_usd 140 but its 1 visible deliveries spent 604.38; decision_metrics for ad_64 in scope_1192: spend_usd 0 but its 1 visible deliveries spent 604.38",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1246,
+   "output_tokens": 1104
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1246,
+   "output_tokens": 189
+  },
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 425,
+   "output_tokens": 723
+  }
+ ],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 6,
+   "input": 24181,
+   "output": 7205,
+   "cache_read": 30369,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 13145,
+   "output": 1145,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 223.6,
+ "plan": {
+  "rationale": "Fund ad_63 in scope_1192 with the full $140.0 USD budget, achieving a confirmed cost per eligible first app open of $7.75 and an install eligibility rejection rate of 1.67%. Explaining the first session more plainly (tested via ad_64) does not improve verified opens or cost per outcome while resulting in a higher rejection rate (2.27%), so keeping the Battle Royale explainer visible is optimal.",
+  "creative_recommendations": [
+   {
+    "proposed_change": "Keep the Battle Royale explainer visible; explaining the first session more plainly does not improve verified opens as demonstrated by the similar performance of ad_64.",
+    "element": "Battle Royale visual and copy",
+    "ad_variant_id": "ad_63",
+    "reference": "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format."
+   }
+  ],
+  "comparisons": [
+   {
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer",
+     "US market"
+    ],
+    "status": "proposed",
+    "varied": [
+     "ad copy and creative focus"
+    ],
+    "decision_rule": "Switch to first-session explainer if it lowers cost per eligible first app open while keeping install eligibility rejection rate below 5.0%.",
+    "arms": [
+     "current creative (ad_63)",
+     "first-session explainer (ad_64)"
+    ]
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 7.75
+    },
+    "ad_variant_id": "ad_63",
+    "qualifying_outcomes": 78,
+    "secondary": {
+     "status": "confirmed",
+     "value": 1.67,
+     "meets_limit": true,
+     "unit": "percent",
+     "name": "install_eligibility_rejection_rate",
+     "operator": "<=",
+     "limit": 5
+    },
+    "spend_usd": 604.38,
+    "scope": {
+     "scope_id": "scope_1192"
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_1192"
+    },
+    "secondary": {
+     "operator": "<=",
+     "limit": 5,
+     "unit": "percent",
+     "status": "confirmed",
+     "name": "install_eligibility_rejection_rate",
+     "value": 2.27,
+     "meets_limit": true
+    },
+    "primary": {
+     "value": 7.75,
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "spend_usd": 604.38,
+    "ad_variant_id": "ad_64",
+    "qualifying_outcomes": 78
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_63",
+    "scope_id": "scope_1192",
+    "allocation_usd": 140.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Case request for campaign_14 with $140 budget and cost_per_outcome objective in scope_1192.",
+    "source_id": "case_257"
+   },
+   {
+    "source_id": "scope_1192",
+    "detail": "Eligible scope scope_1192 with max_spend_usd 140.0."
+   },
+   {
+    "detail": "Delivery 2116 for ad_63 in scope_1192.",
+    "source_id": "delivery_2116"
+   },
+   {
+    "source_id": "outcome-report_4445",
+    "detail": "Outcome report 4445 confirming 78 outcomes for ad_63."
+   },
+   {
+    "source_id": "secondary-report_2164",
+    "detail": "Secondary report 2164 confirming 1.67% install eligibility rejection rate for ad_63."
+   },
+   {
+    "detail": "Delivery 2117 for ad_64 in scope_1192.",
+    "source_id": "delivery_2117"
+   },
+   {
+    "detail": "Outcome report 4447 confirming 78 outcomes for ad_64.",
+    "source_id": "outcome-report_4447"
+   },
+   {
+    "source_id": "secondary-report_2165",
+    "detail": "Secondary report 2165 confirming 2.27% install eligibility rejection rate for ad_64."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_257",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1192\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":7.75},\"ad_variant_id\":\"ad_63\",\"qualifying_outcomes\":78,\"secondary\":{\"status\":\"confirmed\",\"value\":1.67,\"meets_limit\":true,\"unit\":\"percent\",\"name\":\"install_eligibility_rejection_rate\",\"operator\":\"<=\",\"limit\":5},\"spend_usd\":604.38,\"scope\":{\"scope_id\":\"scope_1192\"}},{\"scope\":{\"scope_id\":\"scope_1192\"},\"secondary\":{\"operator\":\"<=\",\"limit\":5,\"unit\":\"percent\",\"status\":\"confirmed\",\"name\":\"install_eligibility_rejection_rate\",\"value\":2.27,\"meets_limit\":true},\"primary\":{\"value\":7.75,\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\"},\"spend_usd\":604.38,\"ad_variant_id\":\"ad_64\",\"qualifying_outcomes\":78}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Keep the Battle Royale explainer visible; explaining the first session more plainly does not improve verified opens as demonstrated by the similar performance of ad_64.\",\"element\":\"Battle Royale visual and copy\",\"ad_variant_id\":\"ad_63\",\"reference\":\"Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\"}]",
+  "comparisons_json": "[{\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"US market\"],\"status\":\"proposed\",\"varied\":[\"ad copy and creative focus\"],\"decision_rule\":\"Switch to first-session explainer if it lowers cost per eligible first app open while keeping install eligibility rejection rate below 5.0%.\",\"arms\":[\"current creative (ad_63)\",\"first-session explainer (ad_64)\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Case request for campaign_14 with $140 budget and cost_per_outcome objective in scope_1192.\",\"source_id\":\"case_257\"},{\"source_id\":\"scope_1192\",\"detail\":\"Eligible scope scope_1192 with max_spend_usd 140.0.\"},{\"detail\":\"Delivery 2116 for ad_63 in scope_1192.\",\"source_id\":\"delivery_2116\"},{\"source_id\":\"outcome-report_4445\",\"detail\":\"Outcome report 4445 confirming 78 outcomes for ad_63.\"},{\"source_id\":\"secondary-report_2164\",\"detail\":\"Secondary report 2164 confirming 1.67% install eligibility rejection rate for ad_63.\"},{\"detail\":\"Delivery 2117 for ad_64 in scope_1192.\",\"source_id\":\"delivery_2117\"},{\"detail\":\"Outcome report 4447 confirming 78 outcomes for ad_64.\",\"source_id\":\"outcome-report_4447\"},{\"source_id\":\"secondary-report_2165\",\"detail\":\"Secondary report 2165 confirming 2.27% install eligibility rejection rate for ad_64.\"}]",
+  "rationale": "Fund ad_63 in scope_1192 with the full $140.0 USD budget, achieving a confirmed cost per eligible first app open of $7.75 and an install eligibility rejection rate of 1.67%. Explaining the first session more plainly (tested via ad_64) does not improve verified opens or cost per outcome while resulting in a higher rejection rate (2.27%), so keeping the Battle Royale explainer visible is optimal."
+ },
+ "loop_log": []
+}

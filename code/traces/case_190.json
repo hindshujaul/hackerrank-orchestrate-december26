@@ -1,0 +1,476 @@
+{
+ "case_id": "case_190",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "case_190"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "campaign_briefs/chagee.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_190",
+    "scope_1158",
+    "scope_1159",
+    "scope_1160"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "delivery_2068",
+    "delivery_2069",
+    "delivery_2070",
+    "delivery_2071",
+    "outcome-report_4345",
+    "outcome-report_4346",
+    "outcome-report_4347",
+    "outcome-report_4348",
+    "outcome-report_4349",
+    "outcome-report_4350",
+    "outcome-report_4351",
+    "outcome-report_4352",
+    "scope_1158",
+    "scope_1159",
+    "scope_1160",
+    "secondary-report_2122",
+    "secondary-report_2123",
+    "secondary-report_2124"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_102_scope_1159",
+      "secondary_report_ids": [
+       "secondary-report_2122"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4346"
+      ],
+      "delivery_ids": [
+       "delivery_2068"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2069"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2123"
+      ],
+      "label": "ad_101_scope_1159",
+      "outcome_report_ids": [
+       "outcome-report_4348"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_105",
+    "campaign_22",
+    "delivery_740",
+    "delivery_741",
+    "outcome-report_1081",
+    "outcome-report_1082",
+    "outcome-report_1083",
+    "outcome-report_1084",
+    "scope_277",
+    "scope_278",
+    "secondary-report_602",
+    "secondary-report_603"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What are the most prominent visual elements in this ad?",
+    "ad_id": "ad_105"
+   },
+   "ms": 48447,
+   "error": null,
+   "result_ids": [
+    "ad_105"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "case_190"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "campaign_briefs/chagee.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_190",
+    "scope_1158",
+    "scope_1159",
+    "scope_1160"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "delivery_2068",
+    "delivery_2069",
+    "delivery_2070",
+    "delivery_2071",
+    "outcome-report_4345",
+    "outcome-report_4346",
+    "outcome-report_4347",
+    "outcome-report_4348",
+    "outcome-report_4349",
+    "outcome-report_4350",
+    "outcome-report_4351",
+    "outcome-report_4352",
+    "scope_1158",
+    "scope_1159",
+    "scope_1160",
+    "secondary-report_2122",
+    "secondary-report_2123",
+    "secondary-report_2124"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_102_scope_1159",
+      "secondary_report_ids": [
+       "secondary-report_2122"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4346"
+      ],
+      "delivery_ids": [
+       "delivery_2068"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2069"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2123"
+      ],
+      "label": "ad_101_scope_1159",
+      "outcome_report_ids": [
+       "outcome-report_4348"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_105",
+    "campaign_22",
+    "delivery_740",
+    "delivery_741",
+    "outcome-report_1081",
+    "outcome-report_1082",
+    "outcome-report_1083",
+    "outcome-report_1084",
+    "scope_277",
+    "scope_278",
+    "secondary-report_602",
+    "secondary-report_603"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What are the most prominent visual elements in this ad?",
+    "ad_id": "ad_105"
+   },
+   "ms": 48447,
+   "error": null,
+   "result_ids": [
+    "ad_105"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 405,
+   "output_tokens": 893
+  }
+ ],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 15357,
+   "output": 5046,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1341.4,
+ "plan": {
+  "rationale": "Ad 102 is funded in scope 1159 as it has the lowest cost per outcome ($4.33) while meeting the 8% cancellation rate limit (4.35%). All budget is allocated to this variant. An engagement target of 0.4% is suggested based on the peer's next_step_started rate.",
+  "creative_recommendations": [
+   {
+    "reference": "stack of chocolate sandwich cookies at left",
+    "ad_variant_id": "ad_102",
+    "proposed_change": "Add indulgent food props, such as a stack of chocolate cookies, to enhance the dessert theme.",
+    "element": "visual props"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_102",
+    "scope_id": "scope_1159",
+    "allocation_usd": 135.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_190",
+    "detail": "Budget 135.0 USD, objective cost_per_outcome, secondary limit 8.0% paid_pickup_cancellation_rate."
+   },
+   {
+    "source_id": "scope_1159",
+    "detail": "Scope cap 135.0 USD."
+   },
+   {
+    "detail": "152 fulfilled paid featured tiramisu drink orders.",
+    "source_id": "outcome-report_4346"
+   },
+   {
+    "detail": "Paid pickup cancellation rate 4.35% (10/230).",
+    "source_id": "secondary-report_2122"
+   },
+   {
+    "source_id": "outcome-report_4348",
+    "detail": "120 fulfilled paid featured tiramisu drink orders."
+   },
+   {
+    "source_id": "secondary-report_2123",
+    "detail": "Paid pickup cancellation rate 5.56% (24/432)."
+   },
+   {
+    "detail": "Peer engagement rate (next_step_started/impressions) was 0.4% (944/238,717).",
+    "source_id": "outcome-report_1081"
+   },
+   {
+    "source_id": "outcome-report_1083",
+    "detail": "Peer engagement rate (next_step_started/impressions) was 0.4% (944/238,717)."
+   },
+   {
+    "source_id": "ad_105",
+    "detail": "Peer ad ad_105 featured a stack of chocolate sandwich cookies at left."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_1159"
+    },
+    "qualifying_outcomes": 152,
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 4.33,
+     "status": "confirmed"
+    },
+    "secondary": {
+     "value": 4.35,
+     "status": "confirmed",
+     "meets_limit": true,
+     "unit": "percent",
+     "name": "paid_pickup_cancellation_rate",
+     "limit": 8,
+     "operator": "<="
+    },
+    "spend_usd": 657.76,
+    "ad_variant_id": "ad_102"
+   },
+   {
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 5.48
+    },
+    "scope": {
+     "scope_id": "scope_1159"
+    },
+    "qualifying_outcomes": 120,
+    "spend_usd": 657.76,
+    "secondary": {
+     "value": 5.56,
+     "meets_limit": true,
+     "name": "paid_pickup_cancellation_rate",
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 8
+    },
+    "ad_variant_id": "ad_101"
+   }
+  ],
+  "comparisons": []
+ },
+ "row": {
+  "case_id": "case_190",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_1159\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_1159\"},\"qualifying_outcomes\":152,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":4.33,\"status\":\"confirmed\"},\"secondary\":{\"value\":4.35,\"status\":\"confirmed\",\"meets_limit\":true,\"unit\":\"percent\",\"name\":\"paid_pickup_cancellation_rate\",\"limit\":8,\"operator\":\"<=\"},\"spend_usd\":657.76,\"ad_variant_id\":\"ad_102\"},{\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":5.48},\"scope\":{\"scope_id\":\"scope_1159\"},\"qualifying_outcomes\":120,\"spend_usd\":657.76,\"secondary\":{\"value\":5.56,\"meets_limit\":true,\"name\":\"paid_pickup_cancellation_rate\",\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8},\"ad_variant_id\":\"ad_101\"}]",
+  "creative_recommendations_json": "[{\"reference\":\"stack of chocolate sandwich cookies at left\",\"ad_variant_id\":\"ad_102\",\"proposed_change\":\"Add indulgent food props, such as a stack of chocolate cookies, to enhance the dessert theme.\",\"element\":\"visual props\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_190\",\"detail\":\"Budget 135.0 USD, objective cost_per_outcome, secondary limit 8.0% paid_pickup_cancellation_rate.\"},{\"source_id\":\"scope_1159\",\"detail\":\"Scope cap 135.0 USD.\"},{\"detail\":\"152 fulfilled paid featured tiramisu drink orders.\",\"source_id\":\"outcome-report_4346\"},{\"detail\":\"Paid pickup cancellation rate 4.35% (10/230).\",\"source_id\":\"secondary-report_2122\"},{\"source_id\":\"outcome-report_4348\",\"detail\":\"120 fulfilled paid featured tiramisu drink orders.\"},{\"source_id\":\"secondary-report_2123\",\"detail\":\"Paid pickup cancellation rate 5.56% (24/432).\"},{\"detail\":\"Peer engagement rate (next_step_started/impressions) was 0.4% (944/238,717).\",\"source_id\":\"outcome-report_1081\"},{\"source_id\":\"outcome-report_1083\",\"detail\":\"Peer engagement rate (next_step_started/impressions) was 0.4% (944/238,717).\"},{\"source_id\":\"ad_105\",\"detail\":\"Peer ad ad_105 featured a stack of chocolate sandwich cookies at left.\"}]",
+  "rationale": "Ad 102 is funded in scope 1159 as it has the lowest cost per outcome ($4.33) while meeting the 8% cancellation rate limit (4.35%). All budget is allocated to this variant. An engagement target of 0.4% is suggested based on the peer's next_step_started rate."
+ },
+ "loop_log": []
+}

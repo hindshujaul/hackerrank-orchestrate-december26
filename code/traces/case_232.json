@@ -1,0 +1,400 @@
+{
+ "case_id": "case_232",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "case_232"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "campaign_briefs/chagee.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_232",
+    "scope_440",
+    "scope_441"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_93",
+    "ad_101",
+    "scope_440"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "delivery_983",
+    "delivery_984",
+    "delivery_985",
+    "outcome-report_2015",
+    "outcome-report_2016",
+    "outcome-report_2017",
+    "outcome-report_2018",
+    "outcome-report_2020",
+    "outcome-report_2021",
+    "outcome-report_2022",
+    "scope_440",
+    "scope_441",
+    "secondary-report_1052",
+    "secondary-report_1053",
+    "secondary-report_1054"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_101_scope_440",
+      "outcome_report_ids": [
+       "outcome-report_2017"
+      ],
+      "value_per_outcome_usd": null,
+      "delivery_ids": [
+       "delivery_984"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1053"
+      ]
+     },
+     {
+      "label": "ad_102_scope_440",
+      "secondary_report_ids": [
+       "secondary-report_1052"
+      ],
+      "delivery_ids": [
+       "delivery_983"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2018"
+      ],
+      "value_per_outcome_usd": null
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 0
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "case_232"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "campaign_briefs/chagee.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_232",
+    "scope_440",
+    "scope_441"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_93",
+    "ad_101",
+    "scope_440"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "delivery_983",
+    "delivery_984",
+    "delivery_985",
+    "outcome-report_2015",
+    "outcome-report_2016",
+    "outcome-report_2017",
+    "outcome-report_2018",
+    "outcome-report_2020",
+    "outcome-report_2021",
+    "outcome-report_2022",
+    "scope_440",
+    "scope_441",
+    "secondary-report_1052",
+    "secondary-report_1053",
+    "secondary-report_1054"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_101_scope_440",
+      "outcome_report_ids": [
+       "outcome-report_2017"
+      ],
+      "value_per_outcome_usd": null,
+      "delivery_ids": [
+       "delivery_984"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1053"
+      ]
+     },
+     {
+      "label": "ad_102_scope_440",
+      "secondary_report_ids": [
+       "secondary-report_1052"
+      ],
+      "delivery_ids": [
+       "delivery_983"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2018"
+      ],
+      "value_per_outcome_usd": null
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 0
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 7546,
+   "output": 13412,
+   "cache_read": 6106,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 7928,
+   "output": 2091,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1331.7,
+ "plan": {
+  "rationale": "No funding is allocated because the only eligible scope (scope_440) has already exceeded its $135.00 spend cap. A follow-up creative test for ad_102 cannot be recommended yet as its qualifying outcomes are pending and will not settle until 2026-07-25.",
+  "comparisons": [],
+  "decision_metrics": [
+   {
+    "spend_usd": 480.52,
+    "scope": {
+     "scope_id": "scope_440"
+    },
+    "ad_variant_id": "ad_101",
+    "qualifying_outcomes": 48,
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 10.01,
+     "unit": "USD"
+    },
+    "secondary": {
+     "value": 5.94,
+     "operator": "<=",
+     "name": "paid_pickup_cancellation_rate",
+     "status": "confirmed",
+     "limit": 8,
+     "meets_limit": true,
+     "unit": "percent"
+    }
+   },
+   {
+    "secondary": {
+     "status": "confirmed",
+     "limit": 8,
+     "unit": "percent",
+     "meets_limit": true,
+     "value": 5.56,
+     "name": "paid_pickup_cancellation_rate",
+     "operator": "<="
+    },
+    "scope": {
+     "scope_id": "scope_440"
+    },
+    "spend_usd": 404.64,
+    "ad_variant_id": "ad_102",
+    "primary": {
+     "unit": "USD",
+     "status": "pending",
+     "value": null,
+     "name": "cost_per_outcome"
+    },
+    "qualifying_outcomes": 0
+   }
+  ],
+  "creative_recommendations": [],
+  "allocations": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_232",
+    "detail": "Objective: cost_per_outcome; Budget: $135.00; Secondary limit: <= 8.0%."
+   },
+   {
+    "detail": "Scope cap: $135.00.",
+    "source_id": "scope_440"
+   },
+   {
+    "source_id": "outcome-report_2017",
+    "detail": "ad_101 had 48 confirmed outcomes."
+   },
+   {
+    "source_id": "secondary-report_1053",
+    "detail": "ad_101 had a 5.94% cancellation rate."
+   },
+   {
+    "detail": "ad_101 has a spend limit of $67.00 in scope_440.",
+    "source_id": "ad-limit_93"
+   },
+   {
+    "detail": "ad_102 outcomes are pending and settle on 2026-07-25.",
+    "source_id": "outcome-report_2018"
+   },
+   {
+    "source_id": "secondary-report_1052",
+    "detail": "ad_102 had a 5.56% cancellation rate."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_232",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": "135",
+  "decision_metrics_json": "[{\"spend_usd\":480.52,\"scope\":{\"scope_id\":\"scope_440\"},\"ad_variant_id\":\"ad_101\",\"qualifying_outcomes\":48,\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":10.01,\"unit\":\"USD\"},\"secondary\":{\"value\":5.94,\"operator\":\"<=\",\"name\":\"paid_pickup_cancellation_rate\",\"status\":\"confirmed\",\"limit\":8,\"meets_limit\":true,\"unit\":\"percent\"}},{\"secondary\":{\"status\":\"confirmed\",\"limit\":8,\"unit\":\"percent\",\"meets_limit\":true,\"value\":5.56,\"name\":\"paid_pickup_cancellation_rate\",\"operator\":\"<=\"},\"scope\":{\"scope_id\":\"scope_440\"},\"spend_usd\":404.64,\"ad_variant_id\":\"ad_102\",\"primary\":{\"unit\":\"USD\",\"status\":\"pending\",\"value\":null,\"name\":\"cost_per_outcome\"},\"qualifying_outcomes\":0}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_232\",\"detail\":\"Objective: cost_per_outcome; Budget: $135.00; Secondary limit: <= 8.0%.\"},{\"detail\":\"Scope cap: $135.00.\",\"source_id\":\"scope_440\"},{\"source_id\":\"outcome-report_2017\",\"detail\":\"ad_101 had 48 confirmed outcomes.\"},{\"source_id\":\"secondary-report_1053\",\"detail\":\"ad_101 had a 5.94% cancellation rate.\"},{\"detail\":\"ad_101 has a spend limit of $67.00 in scope_440.\",\"source_id\":\"ad-limit_93\"},{\"detail\":\"ad_102 outcomes are pending and settle on 2026-07-25.\",\"source_id\":\"outcome-report_2018\"},{\"source_id\":\"secondary-report_1052\",\"detail\":\"ad_102 had a 5.56% cancellation rate.\"}]",
+  "rationale": "No funding is allocated because the only eligible scope (scope_440) has already exceeded its $135.00 spend cap. A follow-up creative test for ad_102 cannot be recommended yet as its qualifying outcomes are pending and will not settle until 2026-07-25."
+ },
+ "loop_log": [
+  {
+   "turn": 2,
+   "stop": "no_tool_call"
+  }
+ ]
+}

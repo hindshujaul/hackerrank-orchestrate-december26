@@ -1,0 +1,441 @@
+{
+ "case_id": "case_302",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "case_302"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "campaign_briefs/jbl.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_302",
+    "scope_229",
+    "scope_230"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_117",
+    "ad_118",
+    "ad_119",
+    "ad_120",
+    "ad_121",
+    "ad_122",
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "campaign_25"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_117",
+    "ad_118",
+    "ad_181",
+    "delivery_678",
+    "delivery_679",
+    "delivery_680",
+    "outcome-report_1411",
+    "outcome-report_1412",
+    "outcome-report_1413",
+    "outcome-report_1414",
+    "outcome-report_1415",
+    "outcome-report_1416",
+    "scope_229",
+    "scope_230",
+    "secondary-report_773",
+    "secondary-report_774",
+    "secondary-report_776"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_302",
+    "arm_01",
+    "arm_02",
+    "delivery_678",
+    "delivery_679"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_773"
+      ],
+      "label": "ad_117_scope_229",
+      "outcome_report_ids": [
+       "outcome-report_1412"
+      ],
+      "delivery_ids": [
+       "delivery_678"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1414"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_774"
+      ],
+      "label": "ad_181_scope_229",
+      "delivery_ids": [
+       "delivery_679"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "case_302"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "campaign_briefs/jbl.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_302",
+    "scope_229",
+    "scope_230"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_117",
+    "ad_118",
+    "ad_119",
+    "ad_120",
+    "ad_121",
+    "ad_122",
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "campaign_25"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_117",
+    "ad_118",
+    "ad_181",
+    "delivery_678",
+    "delivery_679",
+    "delivery_680",
+    "outcome-report_1411",
+    "outcome-report_1412",
+    "outcome-report_1413",
+    "outcome-report_1414",
+    "outcome-report_1415",
+    "outcome-report_1416",
+    "scope_229",
+    "scope_230",
+    "secondary-report_773",
+    "secondary-report_774",
+    "secondary-report_776"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_302",
+    "arm_01",
+    "arm_02",
+    "delivery_678",
+    "delivery_679"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_773"
+      ],
+      "label": "ad_117_scope_229",
+      "outcome_report_ids": [
+       "outcome-report_1412"
+      ],
+      "delivery_ids": [
+       "delivery_678"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1414"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_774"
+      ],
+      "label": "ad_181_scope_229",
+      "delivery_ids": [
+       "delivery_679"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 3,
+   "input": 11457,
+   "output": 6206,
+   "cache_read": 10177,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 909.0,
+ "plan": {
+  "rationale": "Ad 117 is funded as the only variant with confirmed evidence passing the return rate limit. The proposed edit in Ad 181 cannot be applied before the next flight because its return rate is pending until 2026-07-21, which is after the 2026-07-20 decision deadline.",
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 84,
+    "secondary": {
+     "status": "confirmed",
+     "operator": "<=",
+     "name": "eligible_soundgear_clips_return_rate",
+     "limit": 10,
+     "unit": "percent",
+     "value": 9.32,
+     "meets_limit": true
+    },
+    "scope": {
+     "scope_id": "scope_229"
+    },
+    "ad_variant_id": "ad_117",
+    "spend_usd": 896.07,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 10.67,
+     "unit": "USD",
+     "status": "confirmed"
+    }
+   },
+   {
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 6.1,
+     "name": "cost_per_outcome"
+    },
+    "qualifying_outcomes": 147,
+    "scope": {
+     "scope_id": "scope_229"
+    },
+    "ad_variant_id": "ad_181",
+    "secondary": {
+     "name": "eligible_soundgear_clips_return_rate",
+     "unit": "percent",
+     "operator": "<=",
+     "status": "pending",
+     "limit": 10
+    },
+    "spend_usd": 896.07
+   }
+  ],
+  "comparisons": [
+   {
+    "comparison_id": "ab-test_302",
+    "varied": [
+     "opening line of caption"
+    ],
+    "held_fixed": [
+     "audience eligibility",
+     "platform",
+     "placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label",
+     "total arm spend"
+    ],
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "status": "analyzed",
+    "finding": "Adding the opening line in Arm B (ad_181) reduced the cost per retained order to $6.10 compared to $10.67 for the control (ad_117), but its return rate is still pending."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_117",
+    "scope_id": "scope_229",
+    "allocation_usd": 150.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_302",
+    "detail": "Objective: cost_per_outcome, Budget: $150, Cutoff: 2026-07-17"
+   },
+   {
+    "source_id": "scope_229",
+    "detail": "California scope cap: $150.00"
+   },
+   {
+    "detail": "Control arm outcome count: 84",
+    "source_id": "outcome-report_1412"
+   },
+   {
+    "detail": "Control arm return rate: 9.32% (confirmed)",
+    "source_id": "secondary-report_773"
+   },
+   {
+    "detail": "Treatment arm outcome count: 147",
+    "source_id": "outcome-report_1414"
+   },
+   {
+    "source_id": "secondary-report_774",
+    "detail": "Treatment arm return rate: pending (settles 2026-07-21)"
+   },
+   {
+    "source_id": "ab-test_302",
+    "detail": "A/B test compared caption opening lines; Arm B (ad_181) reduced CPA to $6.10."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "element": "caption opening",
+    "ad_variant_id": "ad_117",
+    "reference": null,
+    "proposed_change": "Add the opening line: \"See how the clip sits around your ear before choosing a pair.\""
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_302",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_229\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":84,\"secondary\":{\"status\":\"confirmed\",\"operator\":\"<=\",\"name\":\"eligible_soundgear_clips_return_rate\",\"limit\":10,\"unit\":\"percent\",\"value\":9.32,\"meets_limit\":true},\"scope\":{\"scope_id\":\"scope_229\"},\"ad_variant_id\":\"ad_117\",\"spend_usd\":896.07,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.67,\"unit\":\"USD\",\"status\":\"confirmed\"}},{\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":6.1,\"name\":\"cost_per_outcome\"},\"qualifying_outcomes\":147,\"scope\":{\"scope_id\":\"scope_229\"},\"ad_variant_id\":\"ad_181\",\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"unit\":\"percent\",\"operator\":\"<=\",\"status\":\"pending\",\"limit\":10},\"spend_usd\":896.07}]",
+  "creative_recommendations_json": "[{\"element\":\"caption opening\",\"ad_variant_id\":\"ad_117\",\"reference\":null,\"proposed_change\":\"Add the opening line: \\\"See how the clip sits around your ear before choosing a pair.\\\"\"}]",
+  "comparisons_json": "[{\"comparison_id\":\"ab-test_302\",\"varied\":[\"opening line of caption\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"arms\":[\"arm_01\",\"arm_02\"],\"status\":\"analyzed\",\"finding\":\"Adding the opening line in Arm B (ad_181) reduced the cost per retained order to $6.10 compared to $10.67 for the control (ad_117), but its return rate is still pending.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_302\",\"detail\":\"Objective: cost_per_outcome, Budget: $150, Cutoff: 2026-07-17\"},{\"source_id\":\"scope_229\",\"detail\":\"California scope cap: $150.00\"},{\"detail\":\"Control arm outcome count: 84\",\"source_id\":\"outcome-report_1412\"},{\"detail\":\"Control arm return rate: 9.32% (confirmed)\",\"source_id\":\"secondary-report_773\"},{\"detail\":\"Treatment arm outcome count: 147\",\"source_id\":\"outcome-report_1414\"},{\"source_id\":\"secondary-report_774\",\"detail\":\"Treatment arm return rate: pending (settles 2026-07-21)\"},{\"source_id\":\"ab-test_302\",\"detail\":\"A/B test compared caption opening lines; Arm B (ad_181) reduced CPA to $6.10.\"}]",
+  "rationale": "Ad 117 is funded as the only variant with confirmed evidence passing the return rate limit. The proposed edit in Ad 181 cannot be applied before the next flight because its return rate is pending until 2026-07-21, which is after the 2026-07-20 decision deadline."
+ },
+ "loop_log": []
+}

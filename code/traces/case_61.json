@@ -1,0 +1,457 @@
+{
+ "case_id": "case_61",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_14",
+    "case_61"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 152,
+   "error": null,
+   "result_ids": [
+    "campaign_14",
+    "campaign_briefs/draftkings.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_61",
+    "scope_1087",
+    "scope_1088"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 32,
+   "error": null,
+   "result_ids": [
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66",
+    "campaign_14"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 3,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 57,
+   "error": null,
+   "result_ids": [
+    "ad_164",
+    "ad_63",
+    "ad_64",
+    "delivery_1968",
+    "delivery_1969",
+    "delivery_1970",
+    "outcome-report_4135",
+    "outcome-report_4136",
+    "outcome-report_4137",
+    "outcome-report_4138",
+    "outcome-report_4139",
+    "outcome-report_4140",
+    "scope_1087",
+    "scope_1088",
+    "secondary-report_2035",
+    "secondary-report_2036",
+    "secondary-report_2037"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 82,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_63_scope_1087",
+      "secondary_report_ids": [
+       "secondary-report_2035"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4136"
+      ],
+      "delivery_ids": [
+       "delivery_1968"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2036"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4138"
+      ],
+      "delivery_ids": [
+       "delivery_1969"
+      ],
+      "label": "ad_64_scope_1087"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_64",
+    "question": "What does the text say about the first session, and what is the image?"
+   },
+   "ms": 51454,
+   "error": null,
+   "result_ids": [
+    "ad_64"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_64",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_14",
+    "case_61"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 152,
+   "error": null,
+   "result_ids": [
+    "campaign_14",
+    "campaign_briefs/draftkings.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_61",
+    "scope_1087",
+    "scope_1088"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 32,
+   "error": null,
+   "result_ids": [
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66",
+    "campaign_14"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 3,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 57,
+   "error": null,
+   "result_ids": [
+    "ad_164",
+    "ad_63",
+    "ad_64",
+    "delivery_1968",
+    "delivery_1969",
+    "delivery_1970",
+    "outcome-report_4135",
+    "outcome-report_4136",
+    "outcome-report_4137",
+    "outcome-report_4138",
+    "outcome-report_4139",
+    "outcome-report_4140",
+    "scope_1087",
+    "scope_1088",
+    "secondary-report_2035",
+    "secondary-report_2036",
+    "secondary-report_2037"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 82,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_63_scope_1087",
+      "secondary_report_ids": [
+       "secondary-report_2035"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4136"
+      ],
+      "delivery_ids": [
+       "delivery_1968"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2036"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4138"
+      ],
+      "delivery_ids": [
+       "delivery_1969"
+      ],
+      "label": "ad_64_scope_1087"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_64",
+    "question": "What does the text say about the first session, and what is the image?"
+   },
+   "ms": 51454,
+   "error": null,
+   "result_ids": [
+    "ad_64"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_64",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 405,
+   "output_tokens": 1007
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 8036,
+   "output": 2967,
+   "cache_read": 4069,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 14305,
+   "output": 5123,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1306.2,
+ "plan": {
+  "rationale": "Ad 64 is funded because it is the only candidate that meets the placement review requirements for the football-season image and first-app-session explainer while passing the secondary rejection rate limit. Ad 63 is rejected despite similar performance because it uses the Battle Royale creative.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_64",
+    "scope_id": "scope_1087",
+    "allocation_usd": 140.0
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "element": "creative components",
+    "ad_variant_id": "ad_64",
+    "proposed_change": "Keep the football-season image and the first-app-session explainer copy to satisfy placement approval requirements.",
+    "reference": "Ad copy ('...see what the first session looks like.') and image media/draftkings/football-season-app-1321092556798997.jpg"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_64",
+    "scope": {
+     "scope_id": "scope_1087"
+    },
+    "qualifying_outcomes": 78,
+    "primary": {
+     "unit": "USD",
+     "value": 8.14,
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "name": "install_eligibility_rejection_rate",
+     "limit": 5,
+     "status": "confirmed",
+     "operator": "<=",
+     "value": 2.27,
+     "meets_limit": true,
+     "unit": "percent"
+    },
+    "spend_usd": 635.16
+   },
+   {
+    "spend_usd": 635.16,
+    "secondary": {
+     "name": "install_eligibility_rejection_rate",
+     "value": 1.67,
+     "limit": 5,
+     "status": "confirmed",
+     "meets_limit": true,
+     "operator": "<=",
+     "unit": "percent"
+    },
+    "ad_variant_id": "ad_63",
+    "qualifying_outcomes": 78,
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 8.14
+    },
+    "scope": {
+     "scope_id": "scope_1087"
+    }
+   }
+  ],
+  "comparisons": [
+   {
+    "held_fixed": [
+     "football-season image",
+     "scope_1087 audience",
+     "CTA",
+     "placement"
+    ],
+    "varied": [
+     "copy clarity regarding the first app session"
+    ],
+    "status": "proposed",
+    "decision_rule": "Switch if the plain explanation lowers cost per eligible first app open and the install eligibility rejection rate remains at or below 5% after both arms settle.",
+    "arms": [
+     "current first-session copy",
+     "plainly explained first-session copy"
+    ]
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_61",
+    "detail": "Objective: cost_per_outcome, Budget: $140, Cutoff: 2026-09-17."
+   },
+   {
+    "source_id": "scope_1087",
+    "detail": "Scope 1087 eligible with max spend of $140.0."
+   },
+   {
+    "detail": "Ad 64 delivered 78 eligible first app opens at a cost of $8.14 each.",
+    "source_id": "outcome-report_4138"
+   },
+   {
+    "source_id": "secondary-report_2036",
+    "detail": "Ad 64 had an install eligibility rejection rate of 2.27% (6/264)."
+   },
+   {
+    "detail": "Ad 63 delivered 78 eligible first app opens at a cost of $8.14 each.",
+    "source_id": "outcome-report_4136"
+   },
+   {
+    "detail": "Ad 63 had an install eligibility rejection rate of 1.67% (6/360).",
+    "source_id": "secondary-report_2035"
+   },
+   {
+    "source_id": "ad_64",
+    "detail": "Placement approval requires football-season creative and first-app-session explainer; ad_64 uses image media/draftkings/football-season-app-1321092556798997.jpg and session-explaining copy."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_61",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1087\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1087\"},\"qualifying_outcomes\":78,\"primary\":{\"unit\":\"USD\",\"value\":8.14,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"limit\":5,\"status\":\"confirmed\",\"operator\":\"<=\",\"value\":2.27,\"meets_limit\":true,\"unit\":\"percent\"},\"spend_usd\":635.16},{\"spend_usd\":635.16,\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":1.67,\"limit\":5,\"status\":\"confirmed\",\"meets_limit\":true,\"operator\":\"<=\",\"unit\":\"percent\"},\"ad_variant_id\":\"ad_63\",\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":8.14},\"scope\":{\"scope_id\":\"scope_1087\"}}]",
+  "creative_recommendations_json": "[{\"element\":\"creative components\",\"ad_variant_id\":\"ad_64\",\"proposed_change\":\"Keep the football-season image and the first-app-session explainer copy to satisfy placement approval requirements.\",\"reference\":\"Ad copy ('...see what the first session looks like.') and image media/draftkings/football-season-app-1321092556798997.jpg\"}]",
+  "comparisons_json": "[{\"held_fixed\":[\"football-season image\",\"scope_1087 audience\",\"CTA\",\"placement\"],\"varied\":[\"copy clarity regarding the first app session\"],\"status\":\"proposed\",\"decision_rule\":\"Switch if the plain explanation lowers cost per eligible first app open and the install eligibility rejection rate remains at or below 5% after both arms settle.\",\"arms\":[\"current first-session copy\",\"plainly explained first-session copy\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_61\",\"detail\":\"Objective: cost_per_outcome, Budget: $140, Cutoff: 2026-09-17.\"},{\"source_id\":\"scope_1087\",\"detail\":\"Scope 1087 eligible with max spend of $140.0.\"},{\"detail\":\"Ad 64 delivered 78 eligible first app opens at a cost of $8.14 each.\",\"source_id\":\"outcome-report_4138\"},{\"source_id\":\"secondary-report_2036\",\"detail\":\"Ad 64 had an install eligibility rejection rate of 2.27% (6/264).\"},{\"detail\":\"Ad 63 delivered 78 eligible first app opens at a cost of $8.14 each.\",\"source_id\":\"outcome-report_4136\"},{\"detail\":\"Ad 63 had an install eligibility rejection rate of 1.67% (6/360).\",\"source_id\":\"secondary-report_2035\"},{\"source_id\":\"ad_64\",\"detail\":\"Placement approval requires football-season creative and first-app-session explainer; ad_64 uses image media/draftkings/football-season-app-1321092556798997.jpg and session-explaining copy.\"}]",
+  "rationale": "Ad 64 is funded because it is the only candidate that meets the placement review requirements for the football-season image and first-app-session explainer while passing the secondary rejection rate limit. Ad 63 is rejected despite similar performance because it uses the Battle Royale creative."
+ },
+ "loop_log": []
+}

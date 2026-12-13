@@ -1,0 +1,489 @@
+{
+ "case_id": "case_165",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_29",
+    "case_165"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_29",
+    "campaign_briefs/cursor.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_165",
+    "scope_1388",
+    "scope_1389"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_135",
+    "ad_136",
+    "ad_137",
+    "ad_138",
+    "ad_185",
+    "ad_186",
+    "ad_206",
+    "ad_207",
+    "campaign_29"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_501",
+    "ad-limit_502",
+    "ad-limit_503",
+    "ad-limit_504",
+    "ad_135",
+    "ad_136",
+    "scope_1388",
+    "scope_1389"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_135",
+    "ad_136",
+    "delivery_2385",
+    "delivery_2386",
+    "outcome-report_5005",
+    "outcome-report_5006",
+    "outcome-report_5007",
+    "outcome-report_5008",
+    "scope_1388",
+    "scope_1389",
+    "secondary-report_2396",
+    "secondary-report_2397"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2385"
+      ],
+      "label": "ad_135 in scope_1388",
+      "secondary_report_ids": [
+       "secondary-report_2396"
+      ],
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_5006"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2386"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2397"
+      ],
+      "label": "ad_136 in scope_1389",
+      "outcome_report_ids": [
+       "outcome-report_5008"
+      ],
+      "value_per_outcome_usd": null
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the video show a passing test result before a demo preview of the agent change?",
+    "ad_id": "ad_136"
+   },
+   "ms": 74090,
+   "error": null,
+   "result_ids": [
+    "ad_136"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_29",
+    "case_165"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_29",
+    "campaign_briefs/cursor.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_165",
+    "scope_1388",
+    "scope_1389"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_135",
+    "ad_136",
+    "ad_137",
+    "ad_138",
+    "ad_185",
+    "ad_186",
+    "ad_206",
+    "ad_207",
+    "campaign_29"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_501",
+    "ad-limit_502",
+    "ad-limit_503",
+    "ad-limit_504",
+    "ad_135",
+    "ad_136",
+    "scope_1388",
+    "scope_1389"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_135",
+    "ad_136",
+    "delivery_2385",
+    "delivery_2386",
+    "outcome-report_5005",
+    "outcome-report_5006",
+    "outcome-report_5007",
+    "outcome-report_5008",
+    "scope_1388",
+    "scope_1389",
+    "secondary-report_2396",
+    "secondary-report_2397"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2385"
+      ],
+      "label": "ad_135 in scope_1388",
+      "secondary_report_ids": [
+       "secondary-report_2396"
+      ],
+      "value_per_outcome_usd": null,
+      "outcome_report_ids": [
+       "outcome-report_5006"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2386"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2397"
+      ],
+      "label": "ad_136 in scope_1389",
+      "outcome_report_ids": [
+       "outcome-report_5008"
+      ],
+      "value_per_outcome_usd": null
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the video show a passing test result before a demo preview of the agent change?",
+    "ad_id": "ad_136"
+   },
+   "ms": 74090,
+   "error": null,
+   "result_ids": [
+    "ad_136"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3376,
+   "output_tokens": 574
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 4,
+   "input": 15378,
+   "output": 15537,
+   "cache_read": 16274,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 2772.2,
+ "plan": {
+  "rationale": "The remaining $125 budget is fully allocated to ad_135 ($72) and ad_136 ($53), respecting their individual ad limits and the shared $125 cap. Both ads meet the secondary limit of 12% test failure rate. A proposed A/B test will evaluate if showing a passing test result before the demo preview improves performance.",
+  "evidence_refs": [
+   {
+    "detail": "Budget of $125 and objective of cost_per_outcome.",
+    "source_id": "case_165"
+   },
+   {
+    "source_id": "scope_1388",
+    "detail": "Max spend $125.0."
+   },
+   {
+    "source_id": "scope_1389",
+    "detail": "Max spend $125.0."
+   },
+   {
+    "detail": "96 reviews for ad_135.",
+    "source_id": "outcome-report_5006"
+   },
+   {
+    "source_id": "secondary-report_2396",
+    "detail": "9.09% failure rate for ad_135."
+   },
+   {
+    "source_id": "outcome-report_5008",
+    "detail": "60 reviews for ad_136."
+   },
+   {
+    "detail": "10.47% failure rate for ad_136.",
+    "source_id": "secondary-report_2397"
+   },
+   {
+    "source_id": "ad-limit_502",
+    "detail": "Ad limit of $72 for ad_135 in scope_1388."
+   },
+   {
+    "source_id": "ad-limit_503",
+    "detail": "Ad limit of $53 for ad_136 in scope_1389."
+   },
+   {
+    "source_id": "ad_136",
+    "detail": "Video for ad_136 does not show a passing test result or demo preview."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "proposed_change": "Show a passing test result before a demo preview of the agent change.",
+    "reference": "00:01–00:25",
+    "ad_variant_id": "ad_136",
+    "element": "visual sequence"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_135",
+    "scope_id": "scope_1388",
+    "allocation_usd": 72.0
+   },
+   {
+    "ad_variant_id": "ad_136",
+    "scope_id": "scope_1389",
+    "allocation_usd": 53.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "spend_usd": 438.06,
+    "ad_variant_id": "ad_135",
+    "qualifying_outcomes": 96,
+    "secondary": {
+     "value": 9.09,
+     "name": "first_exercise_test_failure_rate",
+     "unit": "percent",
+     "operator": "<=",
+     "status": "confirmed",
+     "limit": 12,
+     "meets_limit": true
+    },
+    "primary": {
+     "value": 4.56,
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_1388"
+    }
+   },
+   {
+    "spend_usd": 438.06,
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 7.3
+    },
+    "ad_variant_id": "ad_136",
+    "secondary": {
+     "unit": "percent",
+     "name": "first_exercise_test_failure_rate",
+     "operator": "<=",
+     "limit": 12,
+     "meets_limit": true,
+     "status": "confirmed",
+     "value": 10.47
+    },
+    "scope": {
+     "scope_id": "scope_1389"
+    },
+    "qualifying_outcomes": 60
+   }
+  ],
+  "comparisons": [
+   {
+    "varied": [
+     "visual sequence"
+    ],
+    "held_fixed": [
+     "West Coast audience",
+     "copy",
+     "CTA",
+     "offer",
+     "placement"
+    ],
+    "arms": [
+     "current video",
+     "passing test result before demo preview"
+    ],
+    "status": "proposed",
+    "decision_rule": "Switch if the edit lowers cost per outcome and first_exercise_test_failure_rate stays at or below 12% after both arms settle."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_165",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1388\"},\"allocation_usd\":72},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1389\"},\"allocation_usd\":53}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"spend_usd\":438.06,\"ad_variant_id\":\"ad_135\",\"qualifying_outcomes\":96,\"secondary\":{\"value\":9.09,\"name\":\"first_exercise_test_failure_rate\",\"unit\":\"percent\",\"operator\":\"<=\",\"status\":\"confirmed\",\"limit\":12,\"meets_limit\":true},\"primary\":{\"value\":4.56,\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_1388\"}},{\"spend_usd\":438.06,\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.3},\"ad_variant_id\":\"ad_136\",\"secondary\":{\"unit\":\"percent\",\"name\":\"first_exercise_test_failure_rate\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true,\"status\":\"confirmed\",\"value\":10.47},\"scope\":{\"scope_id\":\"scope_1389\"},\"qualifying_outcomes\":60}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Show a passing test result before a demo preview of the agent change.\",\"reference\":\"00:01–00:25\",\"ad_variant_id\":\"ad_136\",\"element\":\"visual sequence\"}]",
+  "comparisons_json": "[{\"varied\":[\"visual sequence\"],\"held_fixed\":[\"West Coast audience\",\"copy\",\"CTA\",\"offer\",\"placement\"],\"arms\":[\"current video\",\"passing test result before demo preview\"],\"status\":\"proposed\",\"decision_rule\":\"Switch if the edit lowers cost per outcome and first_exercise_test_failure_rate stays at or below 12% after both arms settle.\"}]",
+  "evidence_refs_json": "[{\"detail\":\"Budget of $125 and objective of cost_per_outcome.\",\"source_id\":\"case_165\"},{\"source_id\":\"scope_1388\",\"detail\":\"Max spend $125.0.\"},{\"source_id\":\"scope_1389\",\"detail\":\"Max spend $125.0.\"},{\"detail\":\"96 reviews for ad_135.\",\"source_id\":\"outcome-report_5006\"},{\"source_id\":\"secondary-report_2396\",\"detail\":\"9.09% failure rate for ad_135.\"},{\"source_id\":\"outcome-report_5008\",\"detail\":\"60 reviews for ad_136.\"},{\"detail\":\"10.47% failure rate for ad_136.\",\"source_id\":\"secondary-report_2397\"},{\"source_id\":\"ad-limit_502\",\"detail\":\"Ad limit of $72 for ad_135 in scope_1388.\"},{\"source_id\":\"ad-limit_503\",\"detail\":\"Ad limit of $53 for ad_136 in scope_1389.\"},{\"source_id\":\"ad_136\",\"detail\":\"Video for ad_136 does not show a passing test result or demo preview.\"}]",
+  "rationale": "The remaining $125 budget is fully allocated to ad_135 ($72) and ad_136 ($53), respecting their individual ad limits and the shared $125 cap. Both ads meet the secondary limit of 12% test failure rate. A proposed A/B test will evaluate if showing a passing test result before the demo preview improves performance."
+ },
+ "loop_log": [
+  {
+   "turn": 3,
+   "stop": "no_tool_call"
+  }
+ ]
+}

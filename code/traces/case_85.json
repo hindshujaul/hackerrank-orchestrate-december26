@@ -1,0 +1,492 @@
+{
+ "case_id": "case_85",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 5,
+ "repairs": 2,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "case_85"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 152,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "campaign_briefs/puma.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_85",
+    "scope_213",
+    "scope_214"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 30,
+   "error": null,
+   "result_ids": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 3,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 91,
+   "error": null,
+   "result_ids": [
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "delivery_654",
+    "delivery_655",
+    "delivery_656",
+    "outcome-report_1363",
+    "outcome-report_1364",
+    "outcome-report_1365",
+    "outcome-report_1366",
+    "outcome-report_1367",
+    "outcome-report_1368",
+    "scope_213",
+    "scope_214",
+    "secondary-report_748",
+    "secondary-report_749",
+    "secondary-report_751"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 36,
+   "error": null,
+   "result_ids": [
+    "ab-test_85",
+    "arm_01",
+    "arm_02",
+    "delivery_654",
+    "delivery_655"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1364"
+      ],
+      "label": "ad_97_scope_213",
+      "secondary_report_ids": [
+       "secondary-report_748"
+      ],
+      "delivery_ids": [
+       "delivery_654"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_749"
+      ],
+      "label": "ad_174_scope_213",
+      "outcome_report_ids": [
+       "outcome-report_1366"
+      ],
+      "delivery_ids": [
+       "delivery_655"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the exact ad copy?",
+    "ad_id": "ad_174"
+   },
+   "ms": 19619,
+   "error": null,
+   "result_ids": [
+    "ad_174"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_174",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "case_85"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 152,
+   "error": null,
+   "result_ids": [
+    "campaign_21",
+    "campaign_briefs/puma.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_85",
+    "scope_213",
+    "scope_214"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 30,
+   "error": null,
+   "result_ids": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 3,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 91,
+   "error": null,
+   "result_ids": [
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "delivery_654",
+    "delivery_655",
+    "delivery_656",
+    "outcome-report_1363",
+    "outcome-report_1364",
+    "outcome-report_1365",
+    "outcome-report_1366",
+    "outcome-report_1367",
+    "outcome-report_1368",
+    "scope_213",
+    "scope_214",
+    "secondary-report_748",
+    "secondary-report_749",
+    "secondary-report_751"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 36,
+   "error": null,
+   "result_ids": [
+    "ab-test_85",
+    "arm_01",
+    "arm_02",
+    "delivery_654",
+    "delivery_655"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1364"
+      ],
+      "label": "ad_97_scope_213",
+      "secondary_report_ids": [
+       "secondary-report_748"
+      ],
+      "delivery_ids": [
+       "delivery_654"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_749"
+      ],
+      "label": "ad_174_scope_213",
+      "outcome_report_ids": [
+       "outcome-report_1366"
+      ],
+      "delivery_ids": [
+       "delivery_655"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the exact ad copy?",
+    "ad_id": "ad_174"
+   },
+   "ms": 19619,
+   "error": null,
+   "result_ids": [
+    "ad_174"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_174",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 412,
+   "output_tokens": 98
+  }
+ ],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 3,
+   "input": 11331,
+   "output": 8512,
+   "cache_read": 10171,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 11279,
+   "output": 1810,
+   "cache_read": 4067,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1838.1,
+ "plan": {
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_97",
+    "scope": {
+     "scope_id": "scope_213"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "unit": "percent",
+     "limit": 10,
+     "operator": "<=",
+     "name": "seven_day_uninstall_rate",
+     "value": 9.47,
+     "meets_limit": true
+    },
+    "spend_usd": 476.84,
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 5.68
+    },
+    "qualifying_outcomes": 84
+   },
+   {
+    "scope": {
+     "scope_id": "scope_213"
+    },
+    "ad_variant_id": "ad_174",
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 3.24
+    },
+    "secondary": {
+     "status": "pending",
+     "limit": 10,
+     "operator": "<=",
+     "name": "seven_day_uninstall_rate",
+     "unit": "percent",
+     "value": null
+    },
+    "spend_usd": 476.84,
+    "qualifying_outcomes": 147
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_97",
+    "scope_id": "scope_213",
+    "allocation_usd": 130.0
+   }
+  ],
+  "comparisons": [
+   {
+    "status": "analyzed",
+    "finding": "Arm B (ad_174) lowered the cost per fulfilled first app order to $3.24 compared to Arm A (ad_97) at $5.68. However, Arm B's seven-day uninstall rate is pending (settles 2026-10-22), while Arm A passed the 10% limit (9.47% confirmed).",
+    "comparison_id": "ab-test_85",
+    "varied": [
+     "opening line of the caption"
+    ],
+    "held_fixed": [
+     "audience eligibility",
+     "platform",
+     "placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label",
+     "total arm spend"
+    ],
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ]
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "element": "caption opening",
+    "reference": "Check the PUMA app for products you can order during the drop.",
+    "ad_variant_id": "ad_174",
+    "proposed_change": "Do not apply the new opening line 'Check the PUMA app for products you can order during the drop.' before the next flight; wait for the seven-day uninstall rate to settle and confirm it is ≤ 10%."
+   }
+  ],
+  "rationale": "ad_97 is funded as it is the only candidate with confirmed compliance with the secondary uninstall rate limit. The proposed creative edit in ad_174 cannot be applied before the next flight because its secondary metric settles on 2026-10-22, which is after the 2026-10-21 decision deadline.",
+  "evidence_refs": [
+   {
+    "detail": "Objective cost_per_outcome, budget $130, cutoff 2026-10-17, decision deadline 2026-10-21.",
+    "source_id": "case_85"
+   },
+   {
+    "source_id": "scope_213",
+    "detail": "Colorado scope cap $130.0."
+   },
+   {
+    "detail": "ad_97: 84 fulfilled first app orders.",
+    "source_id": "outcome-report_1364"
+   },
+   {
+    "source_id": "secondary-report_748",
+    "detail": "ad_97: 9.47% seven-day uninstall rate (confirmed)."
+   },
+   {
+    "source_id": "outcome-report_1366",
+    "detail": "ad_174: 147 fulfilled first app orders."
+   },
+   {
+    "detail": "ad_174: seven-day uninstall rate is pending and settles on 2026-10-22.",
+    "source_id": "secondary-report_749"
+   },
+   {
+    "source_id": "ab-test_85",
+    "detail": "A/B test isolated the caption opening line."
+   },
+   {
+    "source_id": "ad_174",
+    "detail": "Exact caption opening: 'Check the PUMA app for products you can order during the drop.'"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_85",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_213\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_213\"},\"secondary\":{\"status\":\"confirmed\",\"unit\":\"percent\",\"limit\":10,\"operator\":\"<=\",\"name\":\"seven_day_uninstall_rate\",\"value\":9.47,\"meets_limit\":true},\"spend_usd\":476.84,\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":5.68},\"qualifying_outcomes\":84},{\"scope\":{\"scope_id\":\"scope_213\"},\"ad_variant_id\":\"ad_174\",\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.24},\"secondary\":{\"status\":\"pending\",\"limit\":10,\"operator\":\"<=\",\"name\":\"seven_day_uninstall_rate\",\"unit\":\"percent\",\"value\":null},\"spend_usd\":476.84,\"qualifying_outcomes\":147}]",
+  "creative_recommendations_json": "[{\"element\":\"caption opening\",\"reference\":\"Check the PUMA app for products you can order during the drop.\",\"ad_variant_id\":\"ad_174\",\"proposed_change\":\"Do not apply the new opening line 'Check the PUMA app for products you can order during the drop.' before the next flight; wait for the seven-day uninstall rate to settle and confirm it is ≤ 10%.\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"finding\":\"Arm B (ad_174) lowered the cost per fulfilled first app order to $3.24 compared to Arm A (ad_97) at $5.68. However, Arm B's seven-day uninstall rate is pending (settles 2026-10-22), while Arm A passed the 10% limit (9.47% confirmed).\",\"comparison_id\":\"ab-test_85\",\"varied\":[\"opening line of the caption\"],\"held_fixed\":[\"audience eligibility\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"arms\":[\"arm_01\",\"arm_02\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Objective cost_per_outcome, budget $130, cutoff 2026-10-17, decision deadline 2026-10-21.\",\"source_id\":\"case_85\"},{\"source_id\":\"scope_213\",\"detail\":\"Colorado scope cap $130.0.\"},{\"detail\":\"ad_97: 84 fulfilled first app orders.\",\"source_id\":\"outcome-report_1364\"},{\"source_id\":\"secondary-report_748\",\"detail\":\"ad_97: 9.47% seven-day uninstall rate (confirmed).\"},{\"source_id\":\"outcome-report_1366\",\"detail\":\"ad_174: 147 fulfilled first app orders.\"},{\"detail\":\"ad_174: seven-day uninstall rate is pending and settles on 2026-10-22.\",\"source_id\":\"secondary-report_749\"},{\"source_id\":\"ab-test_85\",\"detail\":\"A/B test isolated the caption opening line.\"},{\"source_id\":\"ad_174\",\"detail\":\"Exact caption opening: 'Check the PUMA app for products you can order during the drop.'\"}]",
+  "rationale": "ad_97 is funded as it is the only candidate with confirmed compliance with the secondary uninstall rate limit. The proposed creative edit in ad_174 cannot be applied before the next flight because its secondary metric settles on 2026-10-22, which is after the 2026-10-21 decision deadline."
+ },
+ "loop_log": []
+}

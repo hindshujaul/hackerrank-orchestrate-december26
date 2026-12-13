@@ -1,0 +1,496 @@
+{
+ "case_id": "case_160",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_04",
+    "case_160"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_04",
+    "campaign_briefs/cadbury.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_160",
+    "scope_1144",
+    "scope_1145"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_147",
+    "ad_148",
+    "ad_18",
+    "ad_19",
+    "ad_20",
+    "ad_21",
+    "ad_22",
+    "ad_23",
+    "campaign_04"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_21",
+    "ad_23",
+    "delivery_2047",
+    "delivery_2048",
+    "delivery_2049",
+    "outcome-report_4300",
+    "outcome-report_4301",
+    "outcome-report_4302",
+    "outcome-report_4303",
+    "outcome-report_4304",
+    "outcome-report_4305",
+    "outcome-report_4306",
+    "scope_1144",
+    "scope_1145",
+    "secondary-report_2104",
+    "secondary-report_2105",
+    "secondary-report_2106"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "value_per_outcome_usd": null,
+      "label": "ad_21_scope_1144",
+      "secondary_report_ids": [
+       "secondary-report_2104"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4301"
+      ],
+      "delivery_ids": [
+       "delivery_2047"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_4303"
+      ],
+      "delivery_ids": [
+       "delivery_2048"
+      ],
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_2105"
+      ],
+      "label": "ad_23_scope_1144"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_20",
+    "campaign_04",
+    "delivery_2050",
+    "delivery_2096",
+    "delivery_726",
+    "delivery_727",
+    "outcome-report_1053",
+    "outcome-report_1054",
+    "outcome-report_1055",
+    "outcome-report_1056",
+    "outcome-report_4307",
+    "outcome-report_4308",
+    "outcome-report_4403",
+    "outcome-report_4404",
+    "scope_1143",
+    "scope_1176",
+    "scope_263",
+    "scope_264",
+    "secondary-report_588",
+    "secondary-report_589"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_20",
+    "question": "What is the main visual element or offer shown in this ad?"
+   },
+   "ms": 30413,
+   "error": null,
+   "result_ids": [
+    "ad_20"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_04",
+    "case_160"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_04",
+    "campaign_briefs/cadbury.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_160",
+    "scope_1144",
+    "scope_1145"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_147",
+    "ad_148",
+    "ad_18",
+    "ad_19",
+    "ad_20",
+    "ad_21",
+    "ad_22",
+    "ad_23",
+    "campaign_04"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_21",
+    "ad_23",
+    "delivery_2047",
+    "delivery_2048",
+    "delivery_2049",
+    "outcome-report_4300",
+    "outcome-report_4301",
+    "outcome-report_4302",
+    "outcome-report_4303",
+    "outcome-report_4304",
+    "outcome-report_4305",
+    "outcome-report_4306",
+    "scope_1144",
+    "scope_1145",
+    "secondary-report_2104",
+    "secondary-report_2105",
+    "secondary-report_2106"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "value_per_outcome_usd": null,
+      "label": "ad_21_scope_1144",
+      "secondary_report_ids": [
+       "secondary-report_2104"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4301"
+      ],
+      "delivery_ids": [
+       "delivery_2047"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_4303"
+      ],
+      "delivery_ids": [
+       "delivery_2048"
+      ],
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_2105"
+      ],
+      "label": "ad_23_scope_1144"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_20",
+    "campaign_04",
+    "delivery_2050",
+    "delivery_2096",
+    "delivery_726",
+    "delivery_727",
+    "outcome-report_1053",
+    "outcome-report_1054",
+    "outcome-report_1055",
+    "outcome-report_1056",
+    "outcome-report_4307",
+    "outcome-report_4308",
+    "outcome-report_4403",
+    "outcome-report_4404",
+    "scope_1143",
+    "scope_1176",
+    "scope_263",
+    "scope_264",
+    "secondary-report_588",
+    "secondary-report_589"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_20",
+    "question": "What is the main visual element or offer shown in this ad?"
+   },
+   "ms": 30413,
+   "error": null,
+   "result_ids": [
+    "ad_20"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 412,
+   "output_tokens": 677
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 13176,
+   "output": 7908,
+   "cache_read": 2034,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 7904,
+   "output": 752,
+   "cache_read": 2034,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 938.8,
+ "plan": {
+  "decision_metrics": [
+   {
+    "secondary": {
+     "value": 4,
+     "operator": "<=",
+     "meets_limit": true,
+     "name": "rejected_eligible_area_claim_rate",
+     "unit": "percent",
+     "limit": 8,
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_1144"
+    },
+    "ad_variant_id": "ad_21",
+    "spend_usd": 1135.4,
+    "qualifying_outcomes": 140,
+    "primary": {
+     "value": 8.11,
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed"
+    }
+   },
+   {
+    "ad_variant_id": "ad_23",
+    "qualifying_outcomes": 100,
+    "scope": {
+     "scope_id": "scope_1144"
+    },
+    "spend_usd": 1135.4,
+    "primary": {
+     "status": "confirmed",
+     "value": 11.35,
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "secondary": {
+     "operator": "<=",
+     "value": 5.77,
+     "name": "rejected_eligible_area_claim_rate",
+     "unit": "percent",
+     "limit": 8,
+     "status": "confirmed",
+     "meets_limit": true
+    }
+   }
+  ],
+  "rationale": "Lindt's delivery_2050 shows an interaction rate of 3.49%, providing an engagement target. Ad_21 is the best performing confirmed ad in scope_1144 that meets the secondary limit, thus receiving the full $135 budget. The creative recommendation to add wrapped gift imagery is based on the Lindt ad_20 visuals.",
+  "evidence_refs": [
+   {
+    "source_id": "case_160",
+    "detail": "Request context, budget $135, and objective."
+   },
+   {
+    "detail": "Eligible scope with a $135.0 max spend cap.",
+    "source_id": "scope_1144"
+   },
+   {
+    "detail": "ad_21 confirmed outcomes for cost calculation.",
+    "source_id": "outcome-report_4301"
+   },
+   {
+    "detail": "ad_21 secondary rate of 4.0% passed the 8.0% limit.",
+    "source_id": "secondary-report_2104"
+   },
+   {
+    "detail": "ad_23 confirmed outcomes for cost calculation.",
+    "source_id": "outcome-report_4303"
+   },
+   {
+    "detail": "ad_23 secondary rate of 5.77% passed the 8.0% limit.",
+    "source_id": "secondary-report_2105"
+   },
+   {
+    "source_id": "delivery_2050",
+    "detail": "Lindt engagement: 2025 interactions from 58023 impressions (3.49% rate)."
+   },
+   {
+    "source_id": "ad_20",
+    "detail": "Peer creative detail: wrapped gift boxes in red, green, and gold."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "proposed_change": "Incorporate imagery of beautifully wrapped Christmas gifts to reinforce the gift-sending theme.",
+    "reference": "wrapped gift boxes in red, green, and gold",
+    "element": "visuals",
+    "ad_variant_id": "ad_147"
+   }
+  ],
+  "comparisons": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_21",
+    "scope_id": "scope_1144",
+    "allocation_usd": 135.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_160",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_1144\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"value\":4,\"operator\":\"<=\",\"meets_limit\":true,\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"limit\":8,\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_1144\"},\"ad_variant_id\":\"ad_21\",\"spend_usd\":1135.4,\"qualifying_outcomes\":140,\"primary\":{\"value\":8.11,\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\"}},{\"ad_variant_id\":\"ad_23\",\"qualifying_outcomes\":100,\"scope\":{\"scope_id\":\"scope_1144\"},\"spend_usd\":1135.4,\"primary\":{\"status\":\"confirmed\",\"value\":11.35,\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"secondary\":{\"operator\":\"<=\",\"value\":5.77,\"name\":\"rejected_eligible_area_claim_rate\",\"unit\":\"percent\",\"limit\":8,\"status\":\"confirmed\",\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Incorporate imagery of beautifully wrapped Christmas gifts to reinforce the gift-sending theme.\",\"reference\":\"wrapped gift boxes in red, green, and gold\",\"element\":\"visuals\",\"ad_variant_id\":\"ad_147\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_160\",\"detail\":\"Request context, budget $135, and objective.\"},{\"detail\":\"Eligible scope with a $135.0 max spend cap.\",\"source_id\":\"scope_1144\"},{\"detail\":\"ad_21 confirmed outcomes for cost calculation.\",\"source_id\":\"outcome-report_4301\"},{\"detail\":\"ad_21 secondary rate of 4.0% passed the 8.0% limit.\",\"source_id\":\"secondary-report_2104\"},{\"detail\":\"ad_23 confirmed outcomes for cost calculation.\",\"source_id\":\"outcome-report_4303\"},{\"detail\":\"ad_23 secondary rate of 5.77% passed the 8.0% limit.\",\"source_id\":\"secondary-report_2105\"},{\"source_id\":\"delivery_2050\",\"detail\":\"Lindt engagement: 2025 interactions from 58023 impressions (3.49% rate).\"},{\"source_id\":\"ad_20\",\"detail\":\"Peer creative detail: wrapped gift boxes in red, green, and gold.\"}]",
+  "rationale": "Lindt's delivery_2050 shows an interaction rate of 3.49%, providing an engagement target. Ad_21 is the best performing confirmed ad in scope_1144 that meets the secondary limit, thus receiving the full $135 budget. The creative recommendation to add wrapped gift imagery is based on the Lindt ad_20 visuals."
+ },
+ "loop_log": [
+  {
+   "turn": 2,
+   "stop": "no_tool_call"
+  }
+ ]
+}

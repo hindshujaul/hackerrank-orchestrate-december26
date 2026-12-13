@@ -1,0 +1,397 @@
+{
+ "case_id": "case_60",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "case_60"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "campaign_briefs/amul.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_60",
+    "scope_342",
+    "scope_343",
+    "scope_344"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_71",
+    "ad_72",
+    "delivery_834",
+    "delivery_835",
+    "delivery_836",
+    "outcome-report_1672",
+    "outcome-report_1673",
+    "outcome-report_1674",
+    "outcome-report_1675",
+    "outcome-report_1676",
+    "outcome-report_1677",
+    "scope_342",
+    "scope_343",
+    "scope_344",
+    "secondary-report_903",
+    "secondary-report_904",
+    "secondary-report_905"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1675"
+      ],
+      "delivery_ids": [
+       "delivery_835"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_904"
+      ],
+      "label": "ad_71 in scope_343"
+     },
+     {
+      "delivery_ids": [
+       "delivery_834"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1673"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_903"
+      ],
+      "label": "ad_72 in scope_342"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "case_60"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_16",
+    "campaign_briefs/amul.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_60",
+    "scope_342",
+    "scope_343",
+    "scope_344"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_71",
+    "ad_72",
+    "delivery_834",
+    "delivery_835",
+    "delivery_836",
+    "outcome-report_1672",
+    "outcome-report_1673",
+    "outcome-report_1674",
+    "outcome-report_1675",
+    "outcome-report_1676",
+    "outcome-report_1677",
+    "scope_342",
+    "scope_343",
+    "scope_344",
+    "secondary-report_903",
+    "secondary-report_904",
+    "secondary-report_905"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1675"
+      ],
+      "delivery_ids": [
+       "delivery_835"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_904"
+      ],
+      "label": "ad_71 in scope_343"
+     },
+     {
+      "delivery_ids": [
+       "delivery_834"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1673"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_903"
+      ],
+      "label": "ad_72 in scope_342"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 8153,
+   "output": 3636,
+   "cache_read": 4069,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 288.7,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_71",
+    "scope_id": "scope_343",
+    "allocation_usd": 150.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_60",
+    "detail": "Objective: cost_per_outcome; Budget: 150 USD; Cutoff: 2026-05-23"
+   },
+   {
+    "detail": "Scope cap: 150 USD",
+    "source_id": "scope_343"
+   },
+   {
+    "source_id": "scope_342",
+    "detail": "Scope eligible; no cap provided"
+   },
+   {
+    "detail": "Cost per outcome $9.34; 40 outcomes; $373.48 spend",
+    "source_id": "outcome-report_1675"
+   },
+   {
+    "detail": "Invalid campaign-code rate 8% (32/400) passes 10% limit",
+    "source_id": "secondary-report_904"
+   },
+   {
+    "source_id": "outcome-report_1673",
+    "detail": "Cost per outcome $6.22; 60 outcomes; $373.48 spend"
+   },
+   {
+    "detail": "Invalid campaign-code rate 11% (44/400) fails 10% limit",
+    "source_id": "secondary-report_903"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 9.34,
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_343"
+    },
+    "spend_usd": 373.48,
+    "secondary": {
+     "limit": 10,
+     "unit": "percent",
+     "status": "confirmed",
+     "name": "invalid_campaign_code_rate",
+     "meets_limit": true,
+     "operator": "<=",
+     "value": 8
+    },
+    "qualifying_outcomes": 40,
+    "ad_variant_id": "ad_71"
+   },
+   {
+    "secondary": {
+     "status": "confirmed",
+     "unit": "percent",
+     "meets_limit": false,
+     "operator": "<=",
+     "name": "invalid_campaign_code_rate",
+     "limit": 10,
+     "value": 11
+    },
+    "scope": {
+     "scope_id": "scope_342"
+    },
+    "qualifying_outcomes": 60,
+    "ad_variant_id": "ad_72",
+    "spend_usd": 373.48,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.22,
+     "status": "confirmed",
+     "unit": "USD"
+    }
+   }
+  ],
+  "comparisons": [
+   {
+    "held_fixed": [
+     "Nashik audience",
+     "placement",
+     "offer"
+    ],
+    "arms": [
+     "ad_71 (current)",
+     "ad_74 (alternative)"
+    ],
+    "status": "proposed",
+    "varied": [
+     "ad copy"
+    ],
+    "decision_rule": "Switch to ad_74 if it lowers cost per verified eligible in-store purchase while maintaining an invalid campaign-code rate of 10% or less."
+   }
+  ],
+  "rationale": "Ad 71 in scope 343 is funded as the only candidate that meets the secondary limit of a 10% invalid campaign-code rate. Ad 72 in scope 342 is rejected despite a lower cost per outcome because its 11% invalid campaign-code rate exceeds the limit.",
+  "creative_recommendations": []
+ },
+ "row": {
+  "case_id": "case_60",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_343\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":9.34,\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_343\"},\"spend_usd\":373.48,\"secondary\":{\"limit\":10,\"unit\":\"percent\",\"status\":\"confirmed\",\"name\":\"invalid_campaign_code_rate\",\"meets_limit\":true,\"operator\":\"<=\",\"value\":8},\"qualifying_outcomes\":40,\"ad_variant_id\":\"ad_71\"},{\"secondary\":{\"status\":\"confirmed\",\"unit\":\"percent\",\"meets_limit\":false,\"operator\":\"<=\",\"name\":\"invalid_campaign_code_rate\",\"limit\":10,\"value\":11},\"scope\":{\"scope_id\":\"scope_342\"},\"qualifying_outcomes\":60,\"ad_variant_id\":\"ad_72\",\"spend_usd\":373.48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.22,\"status\":\"confirmed\",\"unit\":\"USD\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"held_fixed\":[\"Nashik audience\",\"placement\",\"offer\"],\"arms\":[\"ad_71 (current)\",\"ad_74 (alternative)\"],\"status\":\"proposed\",\"varied\":[\"ad copy\"],\"decision_rule\":\"Switch to ad_74 if it lowers cost per verified eligible in-store purchase while maintaining an invalid campaign-code rate of 10% or less.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_60\",\"detail\":\"Objective: cost_per_outcome; Budget: 150 USD; Cutoff: 2026-05-23\"},{\"detail\":\"Scope cap: 150 USD\",\"source_id\":\"scope_343\"},{\"source_id\":\"scope_342\",\"detail\":\"Scope eligible; no cap provided\"},{\"detail\":\"Cost per outcome $9.34; 40 outcomes; $373.48 spend\",\"source_id\":\"outcome-report_1675\"},{\"detail\":\"Invalid campaign-code rate 8% (32/400) passes 10% limit\",\"source_id\":\"secondary-report_904\"},{\"source_id\":\"outcome-report_1673\",\"detail\":\"Cost per outcome $6.22; 60 outcomes; $373.48 spend\"},{\"detail\":\"Invalid campaign-code rate 11% (44/400) fails 10% limit\",\"source_id\":\"secondary-report_903\"}]",
+  "rationale": "Ad 71 in scope 343 is funded as the only candidate that meets the secondary limit of a 10% invalid campaign-code rate. Ad 72 in scope 342 is rejected despite a lower cost per outcome because its 11% invalid campaign-code rate exceeds the limit."
+ },
+ "loop_log": []
+}

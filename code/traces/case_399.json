@@ -1,0 +1,492 @@
+{
+ "case_id": "case_399",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "case_399"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "campaign_briefs/bose.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_399",
+    "scope_233",
+    "scope_234"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_182",
+    "delivery_684",
+    "delivery_685",
+    "delivery_686",
+    "outcome-report_1423",
+    "outcome-report_1424",
+    "outcome-report_1425",
+    "outcome-report_1426",
+    "outcome-report_1427",
+    "outcome-report_1428",
+    "scope_233",
+    "scope_234",
+    "secondary-report_780",
+    "secondary-report_781",
+    "secondary-report_783"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_399",
+    "arm_01",
+    "arm_02",
+    "delivery_684",
+    "delivery_685"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_780"
+      ],
+      "value_per_outcome_usd": 42,
+      "label": "ad_123_control",
+      "delivery_ids": [
+       "delivery_684"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1424"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_781"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1426"
+      ],
+      "value_per_outcome_usd": 42,
+      "label": "ad_182_treatment",
+      "delivery_ids": [
+       "delivery_685"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_233",
+      "ad_id": "ad_123",
+      "allocation_usd": 155
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: query_performance; creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty; comparisons[0].arms must list the recorded arm ids of ab-test_399 exactly (arm_01, arm_02), not [\"arm_01 (control)\", \"arm_02 (treatment)\"]",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the opening line of the ad copy?",
+    "ad_id": "ad_182"
+   },
+   "ms": 17307,
+   "error": null,
+   "result_ids": [
+    "ad_182"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "case_399"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "campaign_briefs/bose.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_399",
+    "scope_233",
+    "scope_234"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_182",
+    "delivery_684",
+    "delivery_685",
+    "delivery_686",
+    "outcome-report_1423",
+    "outcome-report_1424",
+    "outcome-report_1425",
+    "outcome-report_1426",
+    "outcome-report_1427",
+    "outcome-report_1428",
+    "scope_233",
+    "scope_234",
+    "secondary-report_780",
+    "secondary-report_781",
+    "secondary-report_783"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_399",
+    "arm_01",
+    "arm_02",
+    "delivery_684",
+    "delivery_685"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_780"
+      ],
+      "value_per_outcome_usd": 42,
+      "label": "ad_123_control",
+      "delivery_ids": [
+       "delivery_684"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1424"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_781"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1426"
+      ],
+      "value_per_outcome_usd": 42,
+      "label": "ad_182_treatment",
+      "delivery_ids": [
+       "delivery_685"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_233",
+      "ad_id": "ad_123",
+      "allocation_usd": 155
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: query_performance; creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty; comparisons[0].arms must list the recorded arm ids of ab-test_399 exactly (arm_01, arm_02), not [\"arm_01 (control)\", \"arm_02 (treatment)\"]",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the opening line of the ad copy?",
+    "ad_id": "ad_182"
+   },
+   "ms": 17307,
+   "error": null,
+   "result_ids": [
+    "ad_182"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 409,
+   "output_tokens": 36
+  }
+ ],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 9849,
+   "output": 2215,
+   "cache_read": 6082,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 11169,
+   "output": 1569,
+   "cache_read": 6093,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 90.0,
+ "plan": {
+  "comparisons": [
+   {
+    "varied": [
+     "opening line in ad copy"
+    ],
+    "finding": "Arm A (ad_123) passed the secondary limit (6.61% <= 8%). Arm B (ad_182) shows higher net value but has a pending secondary rate that won't settle before the decision deadline.",
+    "status": "analyzed",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "held_fixed": [
+     "audience eligibility",
+     "platform/placement",
+     "delivery dates",
+     "media asset",
+     "offer",
+     "original body copy",
+     "CTA label",
+     "total arm spend"
+    ],
+    "comparison_id": "ab-test_399"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Scope 233 is the only eligible scope in New York and is capped at $155.0.",
+    "source_id": "case_399"
+   },
+   {
+    "source_id": "secondary-report_780",
+    "detail": "Ad 123 (control) met the secondary limit of 8% return rate with 6.61% confirmed."
+   },
+   {
+    "source_id": "secondary-report_781",
+    "detail": "Ad 182 (treatment) secondary return rate status is pending and settles on 2026-06-24, after the decision deadline of 2026-06-23."
+   },
+   {
+    "source_id": "ad_182",
+    "detail": "Ad 182 inspect_creative copy inspection confirming the opening line."
+   }
+  ],
+  "rationale": "Ad 123 (control) is funded as it is the best confirmed ad meeting the secondary limit. Ad 182 (treatment) shows a higher net value but cannot be funded because its secondary metric is pending and won't settle before the decision deadline. The creative edit can be applied once the return rate is confirmed to be <= 8%.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope_id": "scope_233",
+    "allocation_usd": 155.0
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_182",
+    "reference": "Check availability for the Coastal Collection open earbuds first.",
+    "element": "ad copy",
+    "proposed_change": "Apply the opening line 'Check availability for the Coastal Collection open earbuds first.' if pending secondary results confirm a return rate <= 8%."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "operator": "<=",
+     "unit": "percent",
+     "limit": 8,
+     "status": "confirmed",
+     "value": 6.61,
+     "meets_limit": true,
+     "name": "coastal_collection_return_rate"
+    },
+    "qualifying_outcomes": 65,
+    "scope": {
+     "scope_id": "scope_233"
+    },
+    "spend_usd": 373.4,
+    "primary": {
+     "value": 2356.6,
+     "unit": "USD",
+     "name": "net_value",
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_123"
+   },
+   {
+    "secondary": {
+     "name": "coastal_collection_return_rate",
+     "operator": "<=",
+     "unit": "percent",
+     "limit": 8,
+     "status": "pending"
+    },
+    "ad_variant_id": "ad_182",
+    "scope": {
+     "scope_id": "scope_233"
+    },
+    "qualifying_outcomes": 110,
+    "spend_usd": 373.4,
+    "primary": {
+     "name": "net_value",
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 4246.6
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_399",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_233\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"operator\":\"<=\",\"unit\":\"percent\",\"limit\":8,\"status\":\"confirmed\",\"value\":6.61,\"meets_limit\":true,\"name\":\"coastal_collection_return_rate\"},\"qualifying_outcomes\":65,\"scope\":{\"scope_id\":\"scope_233\"},\"spend_usd\":373.4,\"primary\":{\"value\":2356.6,\"unit\":\"USD\",\"name\":\"net_value\",\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_123\"},{\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"operator\":\"<=\",\"unit\":\"percent\",\"limit\":8,\"status\":\"pending\"},\"ad_variant_id\":\"ad_182\",\"scope\":{\"scope_id\":\"scope_233\"},\"qualifying_outcomes\":110,\"spend_usd\":373.4,\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":4246.6}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_182\",\"reference\":\"Check availability for the Coastal Collection open earbuds first.\",\"element\":\"ad copy\",\"proposed_change\":\"Apply the opening line 'Check availability for the Coastal Collection open earbuds first.' if pending secondary results confirm a return rate <= 8%.\"}]",
+  "comparisons_json": "[{\"varied\":[\"opening line in ad copy\"],\"finding\":\"Arm A (ad_123) passed the secondary limit (6.61% <= 8%). Arm B (ad_182) shows higher net value but has a pending secondary rate that won't settle before the decision deadline.\",\"status\":\"analyzed\",\"arms\":[\"arm_01\",\"arm_02\"],\"held_fixed\":[\"audience eligibility\",\"platform/placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"comparison_id\":\"ab-test_399\"}]",
+  "evidence_refs_json": "[{\"detail\":\"Scope 233 is the only eligible scope in New York and is capped at $155.0.\",\"source_id\":\"case_399\"},{\"source_id\":\"secondary-report_780\",\"detail\":\"Ad 123 (control) met the secondary limit of 8% return rate with 6.61% confirmed.\"},{\"source_id\":\"secondary-report_781\",\"detail\":\"Ad 182 (treatment) secondary return rate status is pending and settles on 2026-06-24, after the decision deadline of 2026-06-23.\"},{\"source_id\":\"ad_182\",\"detail\":\"Ad 182 inspect_creative copy inspection confirming the opening line.\"}]",
+  "rationale": "Ad 123 (control) is funded as it is the best confirmed ad meeting the secondary limit. Ad 182 (treatment) shows a higher net value but cannot be funded because its secondary metric is pending and won't settle before the decision deadline. The creative edit can be applied once the return rate is confirmed to be <= 8%."
+ },
+ "loop_log": []
+}

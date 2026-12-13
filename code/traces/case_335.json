@@ -1,0 +1,485 @@
+{
+ "case_id": "case_335",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 5,
+ "repairs": 2,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "case_335"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "campaign_briefs/dailyobjects.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_335",
+    "scope_852",
+    "scope_853"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "campaign_07"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_282",
+    "ad-limit_283",
+    "ad-limit_284",
+    "ad-limit_285",
+    "ad_33",
+    "ad_34",
+    "scope_852",
+    "scope_853"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_33",
+    "ad_34",
+    "delivery_1619",
+    "delivery_1620",
+    "outcome-report_3405",
+    "outcome-report_3406",
+    "outcome-report_3407",
+    "outcome-report_3408",
+    "scope_852",
+    "scope_853",
+    "secondary-report_1688",
+    "secondary-report_1689"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_33_scope_852",
+      "secondary_report_ids": [
+       "secondary-report_1688"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3406"
+      ],
+      "delivery_ids": [
+       "delivery_1619"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_1620"
+      ],
+      "label": "ad_34_scope_853",
+      "outcome_report_ids": [
+       "outcome-report_3408"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1689"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_853",
+      "allocation_usd": 75,
+      "ad_id": "ad_34"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "{'scope_id': 'scope_853'} is not a scope of case_335; funded ad_34@{'scope_id': 'scope_853'} has no decision_metrics entry",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "funded ad_34@scope_853 has no decision_metrics entry",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "case_335"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_07",
+    "campaign_briefs/dailyobjects.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_335",
+    "scope_852",
+    "scope_853"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "campaign_07"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_282",
+    "ad-limit_283",
+    "ad-limit_284",
+    "ad-limit_285",
+    "ad_33",
+    "ad_34",
+    "scope_852",
+    "scope_853"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_33",
+    "ad_34",
+    "delivery_1619",
+    "delivery_1620",
+    "outcome-report_3405",
+    "outcome-report_3406",
+    "outcome-report_3407",
+    "outcome-report_3408",
+    "scope_852",
+    "scope_853",
+    "secondary-report_1688",
+    "secondary-report_1689"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_33_scope_852",
+      "secondary_report_ids": [
+       "secondary-report_1688"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3406"
+      ],
+      "delivery_ids": [
+       "delivery_1619"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_1620"
+      ],
+      "label": "ad_34_scope_853",
+      "outcome_report_ids": [
+       "outcome-report_3408"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1689"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_853",
+      "allocation_usd": 75,
+      "ad_id": "ad_34"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "{'scope_id': 'scope_853'} is not a scope of case_335; funded ad_34@{'scope_id': 'scope_853'} has no decision_metrics entry",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "funded ad_34@scope_853 has no decision_metrics entry",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.6-flash": {
+   "calls": 1,
+   "input": 6808,
+   "output": 1411,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 4,
+   "input": 21263,
+   "output": 4910,
+   "cache_read": 14200,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 70.1,
+ "plan": {
+  "decision_metrics": [
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 4.46
+    },
+    "secondary": {
+     "value": 5.71,
+     "status": "confirmed",
+     "name": "eligible_case_return_rate",
+     "meets_limit": true,
+     "unit": "percent",
+     "limit": 10,
+     "operator": "<="
+    },
+    "scope": {
+     "scope_id": "scope_852"
+    },
+    "qualifying_outcomes": 119,
+    "ad_variant_id": "ad_33",
+    "spend_usd": 530.74
+   },
+   {
+    "primary": {
+     "unit": "USD",
+     "value": 6.89,
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "secondary": {
+     "meets_limit": true,
+     "unit": "percent",
+     "operator": "<=",
+     "value": 7.14,
+     "name": "eligible_case_return_rate",
+     "status": "confirmed",
+     "limit": 10
+    },
+    "scope": {
+     "scope_id": "scope_853"
+    },
+    "ad_variant_id": "ad_34",
+    "spend_usd": 530.74,
+    "qualifying_outcomes": 77
+   }
+  ],
+  "rationale": "We allocate USD 75.0 to ad_34 in scope_853 (Delhi NCR), which is capped at USD 75.0 by ad-limit_285 while meeting the return rate limit. Scope_852 (Mumbai) is closed due to ad-limit_283 setting max spend to 0.0 for ad_33. The remaining USD 75.0 of the budget stays unallocated due to these caps.",
+  "comparisons": [],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_34",
+    "scope_id": "scope_853",
+    "allocation_usd": 75.0
+   }
+  ],
+  "creative_recommendations": [],
+  "evidence_refs": [
+   {
+    "detail": "Request case_335 for campaign_07 with budget USD 150.0 as of 2026-05-14.",
+    "source_id": "case_335"
+   },
+   {
+    "detail": "Eligible scope scope_852 in Mumbai with max spend USD 150.0.",
+    "source_id": "scope_852"
+   },
+   {
+    "source_id": "scope_853",
+    "detail": "Eligible scope scope_853 in Delhi NCR with max spend USD 150.0."
+   },
+   {
+    "source_id": "ad-limit_283",
+    "detail": "Ad limit ad-limit_283 sets max spend to 0.0 for ad_33 in scope_852 as of 2026-05-13."
+   },
+   {
+    "detail": "Ad limit ad-limit_285 sets max spend to 75.0 for ad_34 in scope_853 as of 2026-05-13.",
+    "source_id": "ad-limit_285"
+   },
+   {
+    "detail": "Delivery delivery_1619 for ad_33 in scope_852.",
+    "source_id": "delivery_1619"
+   },
+   {
+    "source_id": "delivery_1620",
+    "detail": "Delivery delivery_1620 for ad_34 in scope_853."
+   },
+   {
+    "source_id": "outcome-report_3406",
+    "detail": "Outcome report outcome-report_3406 confirmed 119 retained eligible orders for ad_33."
+   },
+   {
+    "source_id": "outcome-report_3408",
+    "detail": "Outcome report outcome-report_3408 confirmed 77 retained eligible orders for ad_34."
+   },
+   {
+    "detail": "Secondary report secondary-report_1688 confirmed return rate 5.71 percent for ad_33.",
+    "source_id": "secondary-report_1688"
+   },
+   {
+    "source_id": "secondary-report_1689",
+    "detail": "Secondary report secondary-report_1689 confirmed return rate 7.14 percent for ad_34."
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_335",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_853\"},\"allocation_usd\":75}]",
+  "unallocated_budget_usd": "75",
+  "decision_metrics_json": "[{\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":4.46},\"secondary\":{\"value\":5.71,\"status\":\"confirmed\",\"name\":\"eligible_case_return_rate\",\"meets_limit\":true,\"unit\":\"percent\",\"limit\":10,\"operator\":\"<=\"},\"scope\":{\"scope_id\":\"scope_852\"},\"qualifying_outcomes\":119,\"ad_variant_id\":\"ad_33\",\"spend_usd\":530.74},{\"primary\":{\"unit\":\"USD\",\"value\":6.89,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"secondary\":{\"meets_limit\":true,\"unit\":\"percent\",\"operator\":\"<=\",\"value\":7.14,\"name\":\"eligible_case_return_rate\",\"status\":\"confirmed\",\"limit\":10},\"scope\":{\"scope_id\":\"scope_853\"},\"ad_variant_id\":\"ad_34\",\"spend_usd\":530.74,\"qualifying_outcomes\":77}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Request case_335 for campaign_07 with budget USD 150.0 as of 2026-05-14.\",\"source_id\":\"case_335\"},{\"detail\":\"Eligible scope scope_852 in Mumbai with max spend USD 150.0.\",\"source_id\":\"scope_852\"},{\"source_id\":\"scope_853\",\"detail\":\"Eligible scope scope_853 in Delhi NCR with max spend USD 150.0.\"},{\"source_id\":\"ad-limit_283\",\"detail\":\"Ad limit ad-limit_283 sets max spend to 0.0 for ad_33 in scope_852 as of 2026-05-13.\"},{\"detail\":\"Ad limit ad-limit_285 sets max spend to 75.0 for ad_34 in scope_853 as of 2026-05-13.\",\"source_id\":\"ad-limit_285\"},{\"detail\":\"Delivery delivery_1619 for ad_33 in scope_852.\",\"source_id\":\"delivery_1619\"},{\"source_id\":\"delivery_1620\",\"detail\":\"Delivery delivery_1620 for ad_34 in scope_853.\"},{\"source_id\":\"outcome-report_3406\",\"detail\":\"Outcome report outcome-report_3406 confirmed 119 retained eligible orders for ad_33.\"},{\"source_id\":\"outcome-report_3408\",\"detail\":\"Outcome report outcome-report_3408 confirmed 77 retained eligible orders for ad_34.\"},{\"detail\":\"Secondary report secondary-report_1688 confirmed return rate 5.71 percent for ad_33.\",\"source_id\":\"secondary-report_1688\"},{\"source_id\":\"secondary-report_1689\",\"detail\":\"Secondary report secondary-report_1689 confirmed return rate 7.14 percent for ad_34.\"}]",
+  "rationale": "We allocate USD 75.0 to ad_34 in scope_853 (Delhi NCR), which is capped at USD 75.0 by ad-limit_285 while meeting the return rate limit. Scope_852 (Mumbai) is closed due to ad-limit_283 setting max spend to 0.0 for ad_33. The remaining USD 75.0 of the budget stays unallocated due to these caps."
+ },
+ "loop_log": []
+}

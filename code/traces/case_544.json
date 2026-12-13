@@ -1,0 +1,409 @@
+{
+ "case_id": "case_544",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "case_544"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "campaign_briefs/jbl.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_544",
+    "scope_1006",
+    "scope_1007"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_117",
+    "ad_118",
+    "ad_119",
+    "ad_120",
+    "ad_121",
+    "ad_122",
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "campaign_25"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_418",
+    "ad-limit_419",
+    "ad-limit_420",
+    "ad-limit_421",
+    "ad_117",
+    "ad_118",
+    "scope_1006",
+    "scope_1007"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_117",
+    "ad_118",
+    "delivery_1847",
+    "delivery_1848",
+    "outcome-report_3881",
+    "outcome-report_3882",
+    "outcome-report_3883",
+    "outcome-report_3884",
+    "scope_1006",
+    "scope_1007",
+    "secondary-report_1916",
+    "secondary-report_1917"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_117_scope_1006",
+      "outcome_report_ids": [
+       "outcome-report_3882"
+      ],
+      "value_per_outcome_usd": null,
+      "delivery_ids": [
+       "delivery_1847"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1916"
+      ]
+     },
+     {
+      "label": "ad_118_scope_1007",
+      "secondary_report_ids": [
+       "secondary-report_1917"
+      ],
+      "value_per_outcome_usd": null,
+      "delivery_ids": [
+       "delivery_1848"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3884"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "case_544"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "campaign_briefs/jbl.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_544",
+    "scope_1006",
+    "scope_1007"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_117",
+    "ad_118",
+    "ad_119",
+    "ad_120",
+    "ad_121",
+    "ad_122",
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "campaign_25"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_418",
+    "ad-limit_419",
+    "ad-limit_420",
+    "ad-limit_421",
+    "ad_117",
+    "ad_118",
+    "scope_1006",
+    "scope_1007"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_117",
+    "ad_118",
+    "delivery_1847",
+    "delivery_1848",
+    "outcome-report_3881",
+    "outcome-report_3882",
+    "outcome-report_3883",
+    "outcome-report_3884",
+    "scope_1006",
+    "scope_1007",
+    "secondary-report_1916",
+    "secondary-report_1917"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_117_scope_1006",
+      "outcome_report_ids": [
+       "outcome-report_3882"
+      ],
+      "value_per_outcome_usd": null,
+      "delivery_ids": [
+       "delivery_1847"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1916"
+      ]
+     },
+     {
+      "label": "ad_118_scope_1007",
+      "secondary_report_ids": [
+       "secondary-report_1917"
+      ],
+      "value_per_outcome_usd": null,
+      "delivery_ids": [
+       "delivery_1848"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3884"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 3,
+   "input": 14736,
+   "output": 6576,
+   "cache_read": 6105,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 687.4,
+ "plan": {
+  "rationale": "ad_117 in scope_1006 is the most efficient ad with a $4.69 cost per retained order and a 7.41% return rate, which meets the <=10% limit. I am allocating the full $150 budget to it, as it is within the $150 ad limit for that scope.",
+  "evidence_refs": [
+   {
+    "detail": "Request for additional spend on retained Soundgear Clips orders.",
+    "source_id": "case_544"
+   },
+   {
+    "source_id": "scope_1006",
+    "detail": "Eligible scope for California."
+   },
+   {
+    "source_id": "scope_1007",
+    "detail": "Eligible scope for Florida."
+   },
+   {
+    "detail": "Ad limit of $150.0 for ad_117 in scope_1006.",
+    "source_id": "ad-limit_419"
+   },
+   {
+    "detail": "Ad limit of $75.0 for ad_118 in scope_1007.",
+    "source_id": "ad-limit_421"
+   },
+   {
+    "detail": "ad_117 had 147 retained orders.",
+    "source_id": "outcome-report_3882"
+   },
+   {
+    "source_id": "secondary-report_1916",
+    "detail": "ad_117 had a 7.41% return rate."
+   },
+   {
+    "source_id": "outcome-report_3884",
+    "detail": "ad_118 had 105 retained orders."
+   },
+   {
+    "detail": "ad_118 had a 4.76% return rate.",
+    "source_id": "secondary-report_1917"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_117",
+    "scope_id": "scope_1006",
+    "allocation_usd": 150.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_117",
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 4.69
+    },
+    "spend_usd": 689.5,
+    "secondary": {
+     "operator": "<=",
+     "value": 7.41,
+     "unit": "percent",
+     "status": "confirmed",
+     "meets_limit": true,
+     "limit": 10,
+     "name": "eligible_soundgear_clips_return_rate"
+    },
+    "scope": {
+     "scope_id": "scope_1006"
+    },
+    "qualifying_outcomes": 147
+   },
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 6.57
+    },
+    "qualifying_outcomes": 105,
+    "spend_usd": 689.5,
+    "scope": {
+     "scope_id": "scope_1007"
+    },
+    "ad_variant_id": "ad_118",
+    "secondary": {
+     "meets_limit": true,
+     "value": 4.76,
+     "name": "eligible_soundgear_clips_return_rate",
+     "limit": 10,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<="
+    }
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": []
+ },
+ "row": {
+  "case_id": "case_544",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1006\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_117\",\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":4.69},\"spend_usd\":689.5,\"secondary\":{\"operator\":\"<=\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"meets_limit\":true,\"limit\":10,\"name\":\"eligible_soundgear_clips_return_rate\"},\"scope\":{\"scope_id\":\"scope_1006\"},\"qualifying_outcomes\":147},{\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":6.57},\"qualifying_outcomes\":105,\"spend_usd\":689.5,\"scope\":{\"scope_id\":\"scope_1007\"},\"ad_variant_id\":\"ad_118\",\"secondary\":{\"meets_limit\":true,\"value\":4.76,\"name\":\"eligible_soundgear_clips_return_rate\",\"limit\":10,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Request for additional spend on retained Soundgear Clips orders.\",\"source_id\":\"case_544\"},{\"source_id\":\"scope_1006\",\"detail\":\"Eligible scope for California.\"},{\"source_id\":\"scope_1007\",\"detail\":\"Eligible scope for Florida.\"},{\"detail\":\"Ad limit of $150.0 for ad_117 in scope_1006.\",\"source_id\":\"ad-limit_419\"},{\"detail\":\"Ad limit of $75.0 for ad_118 in scope_1007.\",\"source_id\":\"ad-limit_421\"},{\"detail\":\"ad_117 had 147 retained orders.\",\"source_id\":\"outcome-report_3882\"},{\"source_id\":\"secondary-report_1916\",\"detail\":\"ad_117 had a 7.41% return rate.\"},{\"source_id\":\"outcome-report_3884\",\"detail\":\"ad_118 had 105 retained orders.\"},{\"detail\":\"ad_118 had a 4.76% return rate.\",\"source_id\":\"secondary-report_1917\"}]",
+  "rationale": "ad_117 in scope_1006 is the most efficient ad with a $4.69 cost per retained order and a 7.41% return rate, which meets the <=10% limit. I am allocating the full $150 budget to it, as it is within the $150 ad limit for that scope."
+ },
+ "loop_log": [
+  {
+   "turn": 2,
+   "stop": "no_tool_call"
+  }
+ ]
+}

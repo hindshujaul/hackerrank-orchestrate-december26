@@ -1,0 +1,448 @@
+{
+ "case_id": "case_491",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 4,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "case_491"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "campaign_briefs/linkedin.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_491",
+    "scope_963",
+    "scope_964",
+    "scope_965"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "campaign_28"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "delivery_1781",
+    "delivery_1782",
+    "delivery_1783",
+    "delivery_1784",
+    "delivery_1785",
+    "delivery_1786",
+    "outcome-report_3741",
+    "outcome-report_3742",
+    "outcome-report_3743",
+    "outcome-report_3744",
+    "outcome-report_3745",
+    "outcome-report_3746",
+    "outcome-report_3747",
+    "outcome-report_3748",
+    "outcome-report_3749",
+    "outcome-report_3750",
+    "outcome-report_3751",
+    "outcome-report_3752",
+    "scope_963",
+    "scope_964",
+    "scope_965",
+    "secondary-report_1850",
+    "secondary-report_1851",
+    "secondary-report_1852",
+    "secondary-report_1853",
+    "secondary-report_1854",
+    "secondary-report_1855"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_3746"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1852"
+      ],
+      "delivery_ids": [
+       "delivery_1783"
+      ],
+      "label": "ad_131_scope_964"
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3748"
+      ],
+      "label": "ad_132_scope_964",
+      "secondary_report_ids": [
+       "secondary-report_1853"
+      ],
+      "delivery_ids": [
+       "delivery_1784"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 120,
+      "ad_id": "ad_132",
+      "scope_id": "scope_964"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "case_491"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_28",
+    "campaign_briefs/linkedin.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_491",
+    "scope_963",
+    "scope_964",
+    "scope_965"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "campaign_28"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_131",
+    "ad_132",
+    "delivery_1781",
+    "delivery_1782",
+    "delivery_1783",
+    "delivery_1784",
+    "delivery_1785",
+    "delivery_1786",
+    "outcome-report_3741",
+    "outcome-report_3742",
+    "outcome-report_3743",
+    "outcome-report_3744",
+    "outcome-report_3745",
+    "outcome-report_3746",
+    "outcome-report_3747",
+    "outcome-report_3748",
+    "outcome-report_3749",
+    "outcome-report_3750",
+    "outcome-report_3751",
+    "outcome-report_3752",
+    "scope_963",
+    "scope_964",
+    "scope_965",
+    "secondary-report_1850",
+    "secondary-report_1851",
+    "secondary-report_1852",
+    "secondary-report_1853",
+    "secondary-report_1854",
+    "secondary-report_1855"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_3746"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1852"
+      ],
+      "delivery_ids": [
+       "delivery_1783"
+      ],
+      "label": "ad_131_scope_964"
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_3748"
+      ],
+      "label": "ad_132_scope_964",
+      "secondary_report_ids": [
+       "secondary-report_1853"
+      ],
+      "delivery_ids": [
+       "delivery_1784"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 120,
+      "ad_id": "ad_132",
+      "scope_id": "scope_964"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 13728,
+   "output": 2410,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 11224,
+   "output": 4519,
+   "cache_read": 4067,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1270.7,
+ "plan": {
+  "evidence_refs": [
+   {
+    "source_id": "case_491",
+    "detail": "Objective is cost per verified first sandbox campaign published with a $120 budget."
+   },
+   {
+    "source_id": "scope_964",
+    "detail": "Eligible scope with a $120 max spend cap."
+   },
+   {
+    "detail": "Ineligible scope (Texas, mobile, iOS).",
+    "source_id": "scope_963"
+   },
+   {
+    "detail": "Ineligible scope (New York, desktop, web).",
+    "source_id": "scope_965"
+   },
+   {
+    "source_id": "outcome-report_3748",
+    "detail": "ad_132 in scope 964 produced 182 verified first sandbox campaigns published."
+   },
+   {
+    "detail": "ad_132 in scope 964 had a 7.14% failure rate, passing the 10% limit.",
+    "source_id": "secondary-report_1853"
+   },
+   {
+    "detail": "ad_131 in scope 964 produced 91 verified first sandbox campaigns published.",
+    "source_id": "outcome-report_3746"
+   },
+   {
+    "source_id": "secondary-report_1852",
+    "detail": "ad_131 in scope 964 had a 7.85% failure rate, passing the 10% limit."
+   }
+  ],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_132",
+    "scope": {
+     "scope_id": "scope_964"
+    },
+    "qualifying_outcomes": 182,
+    "primary": {
+     "value": 3.56,
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "value": 7.14,
+     "limit": 10,
+     "status": "confirmed",
+     "operator": "<=",
+     "meets_limit": true,
+     "name": "first_sandbox_publish_failure_rate",
+     "unit": "percent"
+    },
+    "spend_usd": 648.76
+   },
+   {
+    "scope": {
+     "scope_id": "scope_964"
+    },
+    "spend_usd": 648.76,
+    "qualifying_outcomes": 91,
+    "secondary": {
+     "limit": 10,
+     "value": 7.85,
+     "status": "confirmed",
+     "unit": "percent",
+     "name": "first_sandbox_publish_failure_rate",
+     "operator": "<=",
+     "meets_limit": true
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 7.13
+    },
+    "ad_variant_id": "ad_131"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_132",
+    "scope_id": "scope_964",
+    "allocation_usd": 120.0
+   }
+  ],
+  "rationale": "The next spend should be allocated to ad_132 in scope_964, which is the most efficient qualified delivery with a $3.56 cost per outcome. The location and device breakdown matters because only the Texas desktop/web scope (scope_964) is eligible for funding, while the mobile (scope_963) and New York (scope_965) scopes are ineligible.",
+  "comparisons": [],
+  "creative_recommendations": []
+ },
+ "row": {
+  "case_id": "case_491",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_964\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_964\"},\"qualifying_outcomes\":182,\"primary\":{\"value\":3.56,\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"secondary\":{\"value\":7.14,\"limit\":10,\"status\":\"confirmed\",\"operator\":\"<=\",\"meets_limit\":true,\"name\":\"first_sandbox_publish_failure_rate\",\"unit\":\"percent\"},\"spend_usd\":648.76},{\"scope\":{\"scope_id\":\"scope_964\"},\"spend_usd\":648.76,\"qualifying_outcomes\":91,\"secondary\":{\"limit\":10,\"value\":7.85,\"status\":\"confirmed\",\"unit\":\"percent\",\"name\":\"first_sandbox_publish_failure_rate\",\"operator\":\"<=\",\"meets_limit\":true},\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":7.13},\"ad_variant_id\":\"ad_131\"}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_491\",\"detail\":\"Objective is cost per verified first sandbox campaign published with a $120 budget.\"},{\"source_id\":\"scope_964\",\"detail\":\"Eligible scope with a $120 max spend cap.\"},{\"detail\":\"Ineligible scope (Texas, mobile, iOS).\",\"source_id\":\"scope_963\"},{\"detail\":\"Ineligible scope (New York, desktop, web).\",\"source_id\":\"scope_965\"},{\"source_id\":\"outcome-report_3748\",\"detail\":\"ad_132 in scope 964 produced 182 verified first sandbox campaigns published.\"},{\"detail\":\"ad_132 in scope 964 had a 7.14% failure rate, passing the 10% limit.\",\"source_id\":\"secondary-report_1853\"},{\"detail\":\"ad_131 in scope 964 produced 91 verified first sandbox campaigns published.\",\"source_id\":\"outcome-report_3746\"},{\"source_id\":\"secondary-report_1852\",\"detail\":\"ad_131 in scope 964 had a 7.85% failure rate, passing the 10% limit.\"}]",
+  "rationale": "The next spend should be allocated to ad_132 in scope_964, which is the most efficient qualified delivery with a $3.56 cost per outcome. The location and device breakdown matters because only the Texas desktop/web scope (scope_964) is eligible for funding, while the mobile (scope_963) and New York (scope_965) scopes are ineligible."
+ },
+ "loop_log": [
+  {
+   "turn": 3,
+   "stop": "no_tool_call"
+  }
+ ]
+}

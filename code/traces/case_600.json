@@ -1,0 +1,528 @@
+{
+ "case_id": "case_600",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_14",
+    "case_600"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_14",
+    "campaign_briefs/draftkings.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_600",
+    "scope_1445",
+    "scope_1446"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66",
+    "campaign_14"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_609",
+    "ad-limit_610",
+    "ad-limit_611",
+    "ad-limit_612",
+    "ad_63",
+    "ad_64",
+    "scope_1445",
+    "scope_1446"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_164",
+    "ad_63",
+    "ad_64",
+    "delivery_2456",
+    "delivery_2457",
+    "delivery_2458",
+    "outcome-report_5147",
+    "outcome-report_5148",
+    "outcome-report_5149",
+    "outcome-report_5150",
+    "outcome-report_5151",
+    "outcome-report_5152",
+    "scope_1445",
+    "scope_1446",
+    "secondary-report_2467",
+    "secondary-report_2468",
+    "secondary-report_2469"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2467"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5148"
+      ],
+      "label": "ad_63 in scope_1445",
+      "delivery_ids": [
+       "delivery_2456"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2457"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5150"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2468"
+      ],
+      "label": "ad_64 in scope_1446"
+     },
+     {
+      "delivery_ids": [
+       "delivery_2458"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2469"
+      ],
+      "label": "ad_164 in scope_1445",
+      "outcome_report_ids": [
+       "outcome-report_5152"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1445",
+      "ad_id": "ad_63",
+      "allocation_usd": 50
+     },
+     {
+      "ad_id": "ad_64",
+      "scope_id": "scope_1446",
+      "allocation_usd": 80
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_14",
+    "case_600"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_14",
+    "campaign_briefs/draftkings.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_600",
+    "scope_1445",
+    "scope_1446"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66",
+    "campaign_14"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_609",
+    "ad-limit_610",
+    "ad-limit_611",
+    "ad-limit_612",
+    "ad_63",
+    "ad_64",
+    "scope_1445",
+    "scope_1446"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_164",
+    "ad_63",
+    "ad_64",
+    "delivery_2456",
+    "delivery_2457",
+    "delivery_2458",
+    "outcome-report_5147",
+    "outcome-report_5148",
+    "outcome-report_5149",
+    "outcome-report_5150",
+    "outcome-report_5151",
+    "outcome-report_5152",
+    "scope_1445",
+    "scope_1446",
+    "secondary-report_2467",
+    "secondary-report_2468",
+    "secondary-report_2469"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2467"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5148"
+      ],
+      "label": "ad_63 in scope_1445",
+      "delivery_ids": [
+       "delivery_2456"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2457"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_5150"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2468"
+      ],
+      "label": "ad_64 in scope_1446"
+     },
+     {
+      "delivery_ids": [
+       "delivery_2458"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2469"
+      ],
+      "label": "ad_164 in scope_1445",
+      "outcome_report_ids": [
+       "outcome-report_5152"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1445",
+      "ad_id": "ad_63",
+      "allocation_usd": 50
+     },
+     {
+      "ad_id": "ad_64",
+      "scope_id": "scope_1446",
+      "allocation_usd": 80
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 4284,
+   "output": 2707,
+   "cache_read": 2036,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 11890,
+   "output": 5461,
+   "cache_read": 2035,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 516.0,
+ "plan": {
+  "comparisons": [
+   {
+    "arms": [
+     "ad_63 (feature focus)",
+     "ad_64 (session focus)"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "CTA"
+    ],
+    "status": "proposed",
+    "varied": [
+     "copy explaining the first session plainly vs. focusing on the Battle Royale feature"
+    ],
+    "decision_rule": "Switch to ad_64 if it achieves a lower cost per eligible first app open while maintaining an install eligibility rejection rate <= 5% in a head-to-head test."
+   }
+  ],
+  "rationale": "ad_63 and ad_64 are the best performing ads in their respective scopes that meet the 5% rejection rate limit. Both are limited by current spend clearances ($50 and $80), leaving $10 unallocated. The proposed creative test comparing session-focused vs feature-focused copy addresses the client's question and should not affect today's rollout spend.",
+  "allocations": [
+   {
+    "ad_variant_id": "ad_63",
+    "scope_id": "scope_1445",
+    "allocation_usd": 50.0
+   },
+   {
+    "ad_variant_id": "ad_64",
+    "scope_id": "scope_1446",
+    "allocation_usd": 80.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 3.03,
+     "status": "confirmed"
+    },
+    "ad_variant_id": "ad_63",
+    "secondary": {
+     "operator": "<=",
+     "name": "install_eligibility_rejection_rate",
+     "unit": "percent",
+     "limit": 5,
+     "value": 2.8,
+     "status": "confirmed",
+     "meets_limit": true
+    },
+    "scope": {
+     "scope_id": "scope_1445"
+    },
+    "qualifying_outcomes": 325,
+    "spend_usd": 983.58
+   },
+   {
+    "ad_variant_id": "ad_164",
+    "secondary": {
+     "operator": "<=",
+     "status": "confirmed",
+     "value": 9.57,
+     "meets_limit": false,
+     "limit": 5,
+     "name": "install_eligibility_rejection_rate",
+     "unit": "percent"
+    },
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 2.29
+    },
+    "scope": {
+     "scope_id": "scope_1445"
+    },
+    "qualifying_outcomes": 429,
+    "spend_usd": 983.58
+   },
+   {
+    "ad_variant_id": "ad_64",
+    "secondary": {
+     "operator": "<=",
+     "limit": 5,
+     "value": 2.65,
+     "status": "confirmed",
+     "meets_limit": true,
+     "name": "install_eligibility_rejection_rate",
+     "unit": "percent"
+    },
+    "scope": {
+     "scope_id": "scope_1446"
+    },
+    "qualifying_outcomes": 234,
+    "primary": {
+     "value": 4.2,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "spend_usd": 983.58
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_600",
+    "detail": "Objective: cost_per_outcome, Budget: $140, Secondary Limit: <= 5% rejection rate."
+   },
+   {
+    "detail": "Scope cap: $140.0.",
+    "source_id": "scope_1445"
+   },
+   {
+    "source_id": "scope_1446",
+    "detail": "Eligible scope."
+   },
+   {
+    "detail": "ad_63: 325 eligible attributed first app opens.",
+    "source_id": "outcome-report_5148"
+   },
+   {
+    "detail": "ad_63: 2.8% rejection rate (21/749).",
+    "source_id": "secondary-report_2467"
+   },
+   {
+    "detail": "ad_164: 429 eligible attributed first app opens.",
+    "source_id": "outcome-report_5152"
+   },
+   {
+    "source_id": "secondary-report_2469",
+    "detail": "ad_164: 9.57% rejection rate (45/470)."
+   },
+   {
+    "source_id": "outcome-report_5150",
+    "detail": "ad_64: 234 eligible attributed first app opens."
+   },
+   {
+    "source_id": "secondary-report_2468",
+    "detail": "ad_64: 2.65% rejection rate (18/678)."
+   },
+   {
+    "source_id": "ad-limit_610",
+    "detail": "ad_63 in scope_1445 capped at $50."
+   },
+   {
+    "detail": "ad_64 in scope_1446 capped at $80.",
+    "source_id": "ad-limit_611"
+   }
+  ],
+  "creative_recommendations": []
+ },
+ "row": {
+  "case_id": "case_600",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1445\"},\"allocation_usd\":50},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1446\"},\"allocation_usd\":80}]",
+  "unallocated_budget_usd": "10",
+  "decision_metrics_json": "[{\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":3.03,\"status\":\"confirmed\"},\"ad_variant_id\":\"ad_63\",\"secondary\":{\"operator\":\"<=\",\"name\":\"install_eligibility_rejection_rate\",\"unit\":\"percent\",\"limit\":5,\"value\":2.8,\"status\":\"confirmed\",\"meets_limit\":true},\"scope\":{\"scope_id\":\"scope_1445\"},\"qualifying_outcomes\":325,\"spend_usd\":983.58},{\"ad_variant_id\":\"ad_164\",\"secondary\":{\"operator\":\"<=\",\"status\":\"confirmed\",\"value\":9.57,\"meets_limit\":false,\"limit\":5,\"name\":\"install_eligibility_rejection_rate\",\"unit\":\"percent\"},\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":2.29},\"scope\":{\"scope_id\":\"scope_1445\"},\"qualifying_outcomes\":429,\"spend_usd\":983.58},{\"ad_variant_id\":\"ad_64\",\"secondary\":{\"operator\":\"<=\",\"limit\":5,\"value\":2.65,\"status\":\"confirmed\",\"meets_limit\":true,\"name\":\"install_eligibility_rejection_rate\",\"unit\":\"percent\"},\"scope\":{\"scope_id\":\"scope_1446\"},\"qualifying_outcomes\":234,\"primary\":{\"value\":4.2,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"spend_usd\":983.58}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"arms\":[\"ad_63 (feature focus)\",\"ad_64 (session focus)\"],\"held_fixed\":[\"audience\",\"placement\",\"CTA\"],\"status\":\"proposed\",\"varied\":[\"copy explaining the first session plainly vs. focusing on the Battle Royale feature\"],\"decision_rule\":\"Switch to ad_64 if it achieves a lower cost per eligible first app open while maintaining an install eligibility rejection rate <= 5% in a head-to-head test.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_600\",\"detail\":\"Objective: cost_per_outcome, Budget: $140, Secondary Limit: <= 5% rejection rate.\"},{\"detail\":\"Scope cap: $140.0.\",\"source_id\":\"scope_1445\"},{\"source_id\":\"scope_1446\",\"detail\":\"Eligible scope.\"},{\"detail\":\"ad_63: 325 eligible attributed first app opens.\",\"source_id\":\"outcome-report_5148\"},{\"detail\":\"ad_63: 2.8% rejection rate (21/749).\",\"source_id\":\"secondary-report_2467\"},{\"detail\":\"ad_164: 429 eligible attributed first app opens.\",\"source_id\":\"outcome-report_5152\"},{\"source_id\":\"secondary-report_2469\",\"detail\":\"ad_164: 9.57% rejection rate (45/470).\"},{\"source_id\":\"outcome-report_5150\",\"detail\":\"ad_64: 234 eligible attributed first app opens.\"},{\"source_id\":\"secondary-report_2468\",\"detail\":\"ad_64: 2.65% rejection rate (18/678).\"},{\"source_id\":\"ad-limit_610\",\"detail\":\"ad_63 in scope_1445 capped at $50.\"},{\"detail\":\"ad_64 in scope_1446 capped at $80.\",\"source_id\":\"ad-limit_611\"}]",
+  "rationale": "ad_63 and ad_64 are the best performing ads in their respective scopes that meet the 5% rejection rate limit. Both are limited by current spend clearances ($50 and $80), leaving $10 unallocated. The proposed creative test comparing session-focused vs feature-focused copy addresses the client's question and should not affect today's rollout spend."
+ },
+ "loop_log": []
+}

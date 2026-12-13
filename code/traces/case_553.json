@@ -1,0 +1,374 @@
+{
+ "case_id": "case_553",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "case_553"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "campaign_briefs/github.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_553",
+    "scope_615",
+    "scope_616"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "delivery_1251",
+    "delivery_1252",
+    "delivery_1253",
+    "outcome-report_2623",
+    "outcome-report_2624",
+    "outcome-report_2625",
+    "outcome-report_2626",
+    "outcome-report_2627",
+    "outcome-report_2628",
+    "scope_615",
+    "scope_616",
+    "secondary-report_1320",
+    "secondary-report_1321",
+    "secondary-report_1322"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_2624"
+      ],
+      "delivery_ids": [
+       "delivery_1251"
+      ],
+      "label": "ad_139_scope_615",
+      "secondary_report_ids": [
+       "secondary-report_1320"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1321"
+      ],
+      "label": "ad_140_scope_615",
+      "delivery_ids": [
+       "delivery_1252"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2626"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "case_553"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "campaign_briefs/github.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_553",
+    "scope_615",
+    "scope_616"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "delivery_1251",
+    "delivery_1252",
+    "delivery_1253",
+    "outcome-report_2623",
+    "outcome-report_2624",
+    "outcome-report_2625",
+    "outcome-report_2626",
+    "outcome-report_2627",
+    "outcome-report_2628",
+    "scope_615",
+    "scope_616",
+    "secondary-report_1320",
+    "secondary-report_1321",
+    "secondary-report_1322"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_2624"
+      ],
+      "delivery_ids": [
+       "delivery_1251"
+      ],
+      "label": "ad_139_scope_615",
+      "secondary_report_ids": [
+       "secondary-report_1320"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1321"
+      ],
+      "label": "ad_140_scope_615",
+      "delivery_ids": [
+       "delivery_1252"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2626"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 12314,
+   "output": 2930,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 207.9,
+ "plan": {
+  "creative_recommendations": [],
+  "rationale": "Ad 139 is funded in scope 615 because it achieved the lowest cost per first verified assigned workflow ($4.60 vs $6.03 for ad 140) while staying within the 12% workflow verification failure rate limit.",
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_615"
+    },
+    "secondary": {
+     "operator": "<=",
+     "value": 12,
+     "name": "workflow_verification_failure_rate",
+     "unit": "percent",
+     "meets_limit": true,
+     "limit": 12,
+     "status": "confirmed"
+    },
+    "qualifying_outcomes": 84,
+    "primary": {
+     "value": 4.6,
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "spend_usd": 386.16,
+    "ad_variant_id": "ad_139"
+   },
+   {
+    "qualifying_outcomes": 64,
+    "scope": {
+     "scope_id": "scope_615"
+    },
+    "spend_usd": 386.16,
+    "primary": {
+     "status": "confirmed",
+     "value": 6.03,
+     "unit": "USD",
+     "name": "cost_per_outcome"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "value": 10,
+     "operator": "<=",
+     "meets_limit": true,
+     "name": "workflow_verification_failure_rate",
+     "unit": "percent",
+     "limit": 12
+    },
+    "ad_variant_id": "ad_140"
+   }
+  ],
+  "comparisons": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_553",
+    "detail": "Objective: cost_per_outcome, Budget: $130, Cutoff: 2026-11-15"
+   },
+   {
+    "detail": "Scope cap: $130.00",
+    "source_id": "scope_615"
+   },
+   {
+    "detail": "Ad 139: 84 first verified workflows at $4.60 each.",
+    "source_id": "outcome-report_2624"
+   },
+   {
+    "detail": "Ad 139: workflow verification failure rate was 12% (45/375).",
+    "source_id": "secondary-report_1320"
+   },
+   {
+    "source_id": "outcome-report_2626",
+    "detail": "Ad 140: 64 first verified workflows at $6.03 each."
+   },
+   {
+    "detail": "Ad 140: workflow verification failure rate was 10% (39/390).",
+    "source_id": "secondary-report_1321"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_139",
+    "scope_id": "scope_615",
+    "allocation_usd": 130.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_553",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_615\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_615\"},\"secondary\":{\"operator\":\"<=\",\"value\":12,\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"meets_limit\":true,\"limit\":12,\"status\":\"confirmed\"},\"qualifying_outcomes\":84,\"primary\":{\"value\":4.6,\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\"},\"spend_usd\":386.16,\"ad_variant_id\":\"ad_139\"},{\"qualifying_outcomes\":64,\"scope\":{\"scope_id\":\"scope_615\"},\"spend_usd\":386.16,\"primary\":{\"status\":\"confirmed\",\"value\":6.03,\"unit\":\"USD\",\"name\":\"cost_per_outcome\"},\"secondary\":{\"status\":\"confirmed\",\"value\":10,\"operator\":\"<=\",\"meets_limit\":true,\"name\":\"workflow_verification_failure_rate\",\"unit\":\"percent\",\"limit\":12},\"ad_variant_id\":\"ad_140\"}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_553\",\"detail\":\"Objective: cost_per_outcome, Budget: $130, Cutoff: 2026-11-15\"},{\"detail\":\"Scope cap: $130.00\",\"source_id\":\"scope_615\"},{\"detail\":\"Ad 139: 84 first verified workflows at $4.60 each.\",\"source_id\":\"outcome-report_2624\"},{\"detail\":\"Ad 139: workflow verification failure rate was 12% (45/375).\",\"source_id\":\"secondary-report_1320\"},{\"source_id\":\"outcome-report_2626\",\"detail\":\"Ad 140: 64 first verified workflows at $6.03 each.\"},{\"detail\":\"Ad 140: workflow verification failure rate was 10% (39/390).\",\"source_id\":\"secondary-report_1321\"}]",
+  "rationale": "Ad 139 is funded in scope 615 because it achieved the lowest cost per first verified assigned workflow ($4.60 vs $6.03 for ad 140) while staying within the 12% workflow verification failure rate limit."
+ },
+ "loop_log": []
+}

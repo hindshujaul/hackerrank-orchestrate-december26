@@ -1,0 +1,881 @@
+{
+ "case_id": "case_214",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_214"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_214",
+    "scope_777",
+    "scope_778",
+    "scope_779"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 13,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 26,
+   "error": null,
+   "result_ids": [
+    "ad_85",
+    "ad_86",
+    "delivery_1505",
+    "delivery_1506",
+    "delivery_1507",
+    "delivery_1508",
+    "delivery_1509",
+    "delivery_1510",
+    "outcome-report_3165",
+    "outcome-report_3166",
+    "outcome-report_3167",
+    "outcome-report_3168",
+    "outcome-report_3169",
+    "outcome-report_3170",
+    "outcome-report_3171",
+    "outcome-report_3172",
+    "outcome-report_3173",
+    "outcome-report_3174",
+    "outcome-report_3175",
+    "outcome-report_3176",
+    "scope_777",
+    "scope_778",
+    "scope_779",
+    "secondary-report_1574",
+    "secondary-report_1575",
+    "secondary-report_1576",
+    "secondary-report_1577",
+    "secondary-report_1578",
+    "secondary-report_1579"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 8,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_85_scope_778",
+      "delivery_ids": [
+       "delivery_1507"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3170"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1576"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1577"
+      ],
+      "delivery_ids": [
+       "delivery_1508"
+      ],
+      "label": "ad_86_scope_778",
+      "outcome_report_ids": [
+       "outcome-report_3172"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1574"
+      ],
+      "delivery_ids": [
+       "delivery_1505"
+      ],
+      "label": "ad_85_scope_777",
+      "outcome_report_ids": [
+       "outcome-report_3166"
+      ]
+     },
+     {
+      "label": "ad_86_scope_777",
+      "outcome_report_ids": [
+       "outcome-report_3168"
+      ],
+      "delivery_ids": [
+       "delivery_1506"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1575"
+      ]
+     },
+     {
+      "label": "ad_85_scope_779",
+      "delivery_ids": [
+       "delivery_1509"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1578"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3174"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_1510"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1579"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3176"
+      ],
+      "label": "ad_86_scope_779"
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_86",
+      "scope_id": "scope_778",
+      "allocation_usd": 120
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_85",
+    "question": "What is depicted in the image? Describe the product, text overlay, and branding."
+   },
+   "ms": 2355,
+   "error": null,
+   "result_ids": [
+    "ad_85"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is depicted in the image? Describe the product, text overlay, and branding.",
+    "ad_id": "ad_86"
+   },
+   "ms": 61634,
+   "error": null,
+   "result_ids": [
+    "ad_86"
+   ]
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_88",
+    "ad_91",
+    "campaign_19",
+    "delivery_1984",
+    "delivery_2187",
+    "delivery_734",
+    "delivery_735",
+    "delivery_736",
+    "delivery_737",
+    "outcome-report_1069",
+    "outcome-report_1070",
+    "outcome-report_1071",
+    "outcome-report_1072",
+    "outcome-report_1073",
+    "outcome-report_1074",
+    "outcome-report_1075",
+    "outcome-report_1076",
+    "outcome-report_4169",
+    "outcome-report_4170",
+    "outcome-report_4594",
+    "outcome-report_4595",
+    "scope_1096",
+    "scope_1242",
+    "scope_271",
+    "scope_272",
+    "scope_273",
+    "scope_274",
+    "secondary-report_596",
+    "secondary-report_597",
+    "secondary-report_598",
+    "secondary-report_599"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (none for this case): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "case_214"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_19",
+    "campaign_briefs/flipkart.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_214",
+    "scope_777",
+    "scope_778",
+    "scope_779"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 13,
+   "error": null,
+   "result_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 26,
+   "error": null,
+   "result_ids": [
+    "ad_85",
+    "ad_86",
+    "delivery_1505",
+    "delivery_1506",
+    "delivery_1507",
+    "delivery_1508",
+    "delivery_1509",
+    "delivery_1510",
+    "outcome-report_3165",
+    "outcome-report_3166",
+    "outcome-report_3167",
+    "outcome-report_3168",
+    "outcome-report_3169",
+    "outcome-report_3170",
+    "outcome-report_3171",
+    "outcome-report_3172",
+    "outcome-report_3173",
+    "outcome-report_3174",
+    "outcome-report_3175",
+    "outcome-report_3176",
+    "scope_777",
+    "scope_778",
+    "scope_779",
+    "secondary-report_1574",
+    "secondary-report_1575",
+    "secondary-report_1576",
+    "secondary-report_1577",
+    "secondary-report_1578",
+    "secondary-report_1579"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 8,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_85_scope_778",
+      "delivery_ids": [
+       "delivery_1507"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3170"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1576"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1577"
+      ],
+      "delivery_ids": [
+       "delivery_1508"
+      ],
+      "label": "ad_86_scope_778",
+      "outcome_report_ids": [
+       "outcome-report_3172"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1574"
+      ],
+      "delivery_ids": [
+       "delivery_1505"
+      ],
+      "label": "ad_85_scope_777",
+      "outcome_report_ids": [
+       "outcome-report_3166"
+      ]
+     },
+     {
+      "label": "ad_86_scope_777",
+      "outcome_report_ids": [
+       "outcome-report_3168"
+      ],
+      "delivery_ids": [
+       "delivery_1506"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1575"
+      ]
+     },
+     {
+      "label": "ad_85_scope_779",
+      "delivery_ids": [
+       "delivery_1509"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1578"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3174"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_1510"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1579"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3176"
+      ],
+      "label": "ad_86_scope_779"
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_86",
+      "scope_id": "scope_778",
+      "allocation_usd": 120
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_85",
+    "question": "What is depicted in the image? Describe the product, text overlay, and branding."
+   },
+   "ms": 2355,
+   "error": null,
+   "result_ids": [
+    "ad_85"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is depicted in the image? Describe the product, text overlay, and branding.",
+    "ad_id": "ad_86"
+   },
+   "ms": 61634,
+   "error": null,
+   "result_ids": [
+    "ad_86"
+   ]
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_88",
+    "ad_91",
+    "campaign_19",
+    "delivery_1984",
+    "delivery_2187",
+    "delivery_734",
+    "delivery_735",
+    "delivery_736",
+    "delivery_737",
+    "outcome-report_1069",
+    "outcome-report_1070",
+    "outcome-report_1071",
+    "outcome-report_1072",
+    "outcome-report_1073",
+    "outcome-report_1074",
+    "outcome-report_1075",
+    "outcome-report_1076",
+    "outcome-report_4169",
+    "outcome-report_4170",
+    "outcome-report_4594",
+    "outcome-report_4595",
+    "scope_1096",
+    "scope_1242",
+    "scope_271",
+    "scope_272",
+    "scope_273",
+    "scope_274",
+    "secondary-report_596",
+    "secondary-report_597",
+    "secondary-report_598",
+    "secondary-report_599"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (none for this case): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.6-flash",
+   "purpose": "inspect_creative",
+   "input_tokens": 1240,
+   "output_tokens": 158
+  },
+  {
+   "model": "gemini-3.7-flash",
+   "purpose": "inspect_creative",
+   "input_tokens": 1258,
+   "output_tokens": 183
+  }
+ ],
+ "usage": {
+  "gemini-3.7-flash": {
+   "calls": 1,
+   "input": 7601,
+   "output": 2149,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.6-flash": {
+   "calls": 1,
+   "input": 13874,
+   "output": 6999,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 14453,
+   "output": 2119,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 166.6,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "reference": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+    "proposed_change": "Use home/wellness product creative ('Start with something for your home') for Android audiences where it achieved $4.16 CPO.",
+    "ad_variant_id": "ad_86",
+    "element": "ad creative and copy"
+   }
+  ],
+  "comparisons": [
+   {
+    "varied": [
+     "ad creative image",
+     "ad copy text"
+    ],
+    "arms": [
+     "ad_85",
+     "ad_86"
+    ],
+    "status": "proposed",
+    "decision_rule": "Switch if cost per outcome or failure rate changes upon further scaled testing.",
+    "comparison_id": null,
+    "held_fixed": [
+     "audience",
+     "scope_id",
+     "platform",
+     "channel",
+     "spend_usd"
+    ]
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_86",
+    "scope_id": "scope_778",
+    "allocation_usd": 120.0
+   }
+  ],
+  "rationale": "In the only eligible scope scope_778 (Hyderabad, Android), ad_86 achieved the most efficient cost per outcome at $4.16 per qualifying order (230 outcomes on $956.30 spend), while meeting the secondary limit with a 7.73% delivery failure rate (<= 10.0%). By contrast, ad_85 in scope_778 cost $9.56 per outcome. Performance evidence reveals that OS breakdown matters significantly: ad_86 strongly outperforms ad_85 on Android ($4.16 in scope_778, $5.83 in scope_779), whereas ad_85 performs better on iOS ($5.03 vs $8.69 in scope_777). Therefore, the full $120.0 budget is allocated to ad_86 in scope_778.",
+  "evidence_refs": [
+   {
+    "detail": "Case parameters: budget USD 120.0, objective cost_per_outcome, secondary_limit 10.0% first_order_delivery_failure_rate.",
+    "source_id": "case_214"
+   },
+   {
+    "detail": "Flipkart campaign brief targeting new app shoppers in Hyderabad and Pune.",
+    "source_id": "campaign_briefs/flipkart.md"
+   },
+   {
+    "detail": "Ineligible scope for Hyderabad iOS app acquisition.",
+    "source_id": "scope_777"
+   },
+   {
+    "source_id": "scope_778",
+    "detail": "Eligible scope for Hyderabad Android app acquisition with max spend cap USD 120.0."
+   },
+   {
+    "detail": "Ineligible scope for Pune Android facebook feed.",
+    "source_id": "scope_779"
+   },
+   {
+    "detail": "delivery_1507 for ad_85 in scope_778 spent $956.30.",
+    "source_id": "delivery_1507"
+   },
+   {
+    "source_id": "outcome-report_3170",
+    "detail": "Outcome report for delivery_1507 showing 100 first paid delivered eligible app orders."
+   },
+   {
+    "source_id": "secondary-report_1576",
+    "detail": "Secondary report for delivery_1507 showing 40 failures out of 580 (6.90% delivery failure rate)."
+   },
+   {
+    "source_id": "delivery_1508",
+    "detail": "delivery_1508 for ad_86 in scope_778 spent $956.30."
+   },
+   {
+    "detail": "Outcome report for delivery_1508 showing 230 first paid delivered eligible app orders.",
+    "source_id": "outcome-report_3172"
+   },
+   {
+    "detail": "Secondary report for delivery_1508 showing 150 failures out of 1940 (7.73% delivery failure rate).",
+    "source_id": "secondary-report_1577"
+   },
+   {
+    "detail": "delivery_1505 for ad_85 in scope_777 spent $956.30 with 190 outcomes ($5.03 CPO).",
+    "source_id": "delivery_1505"
+   },
+   {
+    "detail": "Secondary report for delivery_1505 showing 7.38% delivery failure rate.",
+    "source_id": "secondary-report_1574"
+   },
+   {
+    "source_id": "delivery_1506",
+    "detail": "delivery_1506 for ad_86 in scope_777 spent $956.30 with 110 outcomes ($8.69 CPO)."
+   },
+   {
+    "source_id": "secondary-report_1575",
+    "detail": "Secondary report for delivery_1506 showing 7.32% delivery failure rate."
+   },
+   {
+    "source_id": "delivery_1509",
+    "detail": "delivery_1509 for ad_85 in scope_779 spent $2549.90 with 220 outcomes ($11.59 CPO)."
+   },
+   {
+    "source_id": "secondary-report_1578",
+    "detail": "Secondary report for delivery_1509 showing 7.53% delivery failure rate."
+   },
+   {
+    "source_id": "delivery_1510",
+    "detail": "delivery_1510 for ad_86 in scope_779 spent $1806.20 with 310 outcomes ($5.83 CPO)."
+   },
+   {
+    "detail": "Secondary report for delivery_1510 showing 8.11% delivery failure rate.",
+    "source_id": "secondary-report_1579"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "primary": {
+     "value": 4.16,
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "qualifying_outcomes": 230,
+    "spend_usd": 956.3,
+    "secondary": {
+     "status": "confirmed",
+     "name": "first_order_delivery_failure_rate",
+     "operator": "<=",
+     "unit": "percent",
+     "value": 7.73,
+     "meets_limit": true,
+     "limit": 10
+    },
+    "scope": {
+     "scope_id": "scope_778"
+    },
+    "ad_variant_id": "ad_86"
+   },
+   {
+    "scope": {
+     "scope_id": "scope_778"
+    },
+    "spend_usd": 956.3,
+    "secondary": {
+     "meets_limit": true,
+     "operator": "<=",
+     "status": "confirmed",
+     "unit": "percent",
+     "value": 6.9,
+     "limit": 10,
+     "name": "first_order_delivery_failure_rate"
+    },
+    "ad_variant_id": "ad_85",
+    "qualifying_outcomes": 100,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 9.56,
+     "status": "confirmed",
+     "unit": "USD"
+    }
+   },
+   {
+    "ad_variant_id": "ad_86",
+    "spend_usd": 956.3,
+    "secondary": {
+     "name": "first_order_delivery_failure_rate",
+     "meets_limit": true,
+     "operator": "<=",
+     "unit": "percent",
+     "value": 7.32,
+     "status": "confirmed",
+     "limit": 10
+    },
+    "primary": {
+     "value": 8.69,
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "qualifying_outcomes": 110,
+    "scope": {
+     "scope_id": "scope_777"
+    }
+   },
+   {
+    "ad_variant_id": "ad_85",
+    "qualifying_outcomes": 190,
+    "scope": {
+     "scope_id": "scope_777"
+    },
+    "spend_usd": 956.3,
+    "secondary": {
+     "limit": 10,
+     "value": 7.38,
+     "unit": "percent",
+     "status": "confirmed",
+     "operator": "<=",
+     "name": "first_order_delivery_failure_rate",
+     "meets_limit": true
+    },
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 5.03,
+     "unit": "USD"
+    }
+   },
+   {
+    "ad_variant_id": "ad_86",
+    "scope": {
+     "scope_id": "scope_779"
+    },
+    "qualifying_outcomes": 310,
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 5.83,
+     "unit": "USD"
+    },
+    "spend_usd": 1806.2,
+    "secondary": {
+     "status": "confirmed",
+     "limit": 10,
+     "meets_limit": true,
+     "value": 8.11,
+     "name": "first_order_delivery_failure_rate",
+     "operator": "<=",
+     "unit": "percent"
+    }
+   },
+   {
+    "spend_usd": 2549.9,
+    "secondary": {
+     "unit": "percent",
+     "status": "confirmed",
+     "name": "first_order_delivery_failure_rate",
+     "meets_limit": true,
+     "value": 7.53,
+     "limit": 10,
+     "operator": "<="
+    },
+    "qualifying_outcomes": 220,
+    "ad_variant_id": "ad_85",
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 11.59,
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_779"
+    }
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_214",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_778\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"value\":4.16,\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"qualifying_outcomes\":230,\"spend_usd\":956.3,\"secondary\":{\"status\":\"confirmed\",\"name\":\"first_order_delivery_failure_rate\",\"operator\":\"<=\",\"unit\":\"percent\",\"value\":7.73,\"meets_limit\":true,\"limit\":10},\"scope\":{\"scope_id\":\"scope_778\"},\"ad_variant_id\":\"ad_86\"},{\"scope\":{\"scope_id\":\"scope_778\"},\"spend_usd\":956.3,\"secondary\":{\"meets_limit\":true,\"operator\":\"<=\",\"status\":\"confirmed\",\"unit\":\"percent\",\"value\":6.9,\"limit\":10,\"name\":\"first_order_delivery_failure_rate\"},\"ad_variant_id\":\"ad_85\",\"qualifying_outcomes\":100,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.56,\"status\":\"confirmed\",\"unit\":\"USD\"}},{\"ad_variant_id\":\"ad_86\",\"spend_usd\":956.3,\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"meets_limit\":true,\"operator\":\"<=\",\"unit\":\"percent\",\"value\":7.32,\"status\":\"confirmed\",\"limit\":10},\"primary\":{\"value\":8.69,\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"qualifying_outcomes\":110,\"scope\":{\"scope_id\":\"scope_777\"}},{\"ad_variant_id\":\"ad_85\",\"qualifying_outcomes\":190,\"scope\":{\"scope_id\":\"scope_777\"},\"spend_usd\":956.3,\"secondary\":{\"limit\":10,\"value\":7.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"name\":\"first_order_delivery_failure_rate\",\"meets_limit\":true},\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":5.03,\"unit\":\"USD\"}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_779\"},\"qualifying_outcomes\":310,\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":5.83,\"unit\":\"USD\"},\"spend_usd\":1806.2,\"secondary\":{\"status\":\"confirmed\",\"limit\":10,\"meets_limit\":true,\"value\":8.11,\"name\":\"first_order_delivery_failure_rate\",\"operator\":\"<=\",\"unit\":\"percent\"}},{\"spend_usd\":2549.9,\"secondary\":{\"unit\":\"percent\",\"status\":\"confirmed\",\"name\":\"first_order_delivery_failure_rate\",\"meets_limit\":true,\"value\":7.53,\"limit\":10,\"operator\":\"<=\"},\"qualifying_outcomes\":220,\"ad_variant_id\":\"ad_85\",\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":11.59,\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_779\"}}]",
+  "creative_recommendations_json": "[{\"reference\":\"media/flipkart/pet-accessory-first-order-4829636330599991.jpg\",\"proposed_change\":\"Use home/wellness product creative ('Start with something for your home') for Android audiences where it achieved $4.16 CPO.\",\"ad_variant_id\":\"ad_86\",\"element\":\"ad creative and copy\"}]",
+  "comparisons_json": "[{\"varied\":[\"ad creative image\",\"ad copy text\"],\"arms\":[\"ad_85\",\"ad_86\"],\"status\":\"proposed\",\"decision_rule\":\"Switch if cost per outcome or failure rate changes upon further scaled testing.\",\"comparison_id\":null,\"held_fixed\":[\"audience\",\"scope_id\",\"platform\",\"channel\",\"spend_usd\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Case parameters: budget USD 120.0, objective cost_per_outcome, secondary_limit 10.0% first_order_delivery_failure_rate.\",\"source_id\":\"case_214\"},{\"detail\":\"Flipkart campaign brief targeting new app shoppers in Hyderabad and Pune.\",\"source_id\":\"campaign_briefs/flipkart.md\"},{\"detail\":\"Ineligible scope for Hyderabad iOS app acquisition.\",\"source_id\":\"scope_777\"},{\"source_id\":\"scope_778\",\"detail\":\"Eligible scope for Hyderabad Android app acquisition with max spend cap USD 120.0.\"},{\"detail\":\"Ineligible scope for Pune Android facebook feed.\",\"source_id\":\"scope_779\"},{\"detail\":\"delivery_1507 for ad_85 in scope_778 spent $956.30.\",\"source_id\":\"delivery_1507\"},{\"source_id\":\"outcome-report_3170\",\"detail\":\"Outcome report for delivery_1507 showing 100 first paid delivered eligible app orders.\"},{\"source_id\":\"secondary-report_1576\",\"detail\":\"Secondary report for delivery_1507 showing 40 failures out of 580 (6.90% delivery failure rate).\"},{\"source_id\":\"delivery_1508\",\"detail\":\"delivery_1508 for ad_86 in scope_778 spent $956.30.\"},{\"detail\":\"Outcome report for delivery_1508 showing 230 first paid delivered eligible app orders.\",\"source_id\":\"outcome-report_3172\"},{\"detail\":\"Secondary report for delivery_1508 showing 150 failures out of 1940 (7.73% delivery failure rate).\",\"source_id\":\"secondary-report_1577\"},{\"detail\":\"delivery_1505 for ad_85 in scope_777 spent $956.30 with 190 outcomes ($5.03 CPO).\",\"source_id\":\"delivery_1505\"},{\"detail\":\"Secondary report for delivery_1505 showing 7.38% delivery failure rate.\",\"source_id\":\"secondary-report_1574\"},{\"source_id\":\"delivery_1506\",\"detail\":\"delivery_1506 for ad_86 in scope_777 spent $956.30 with 110 outcomes ($8.69 CPO).\"},{\"source_id\":\"secondary-report_1575\",\"detail\":\"Secondary report for delivery_1506 showing 7.32% delivery failure rate.\"},{\"source_id\":\"delivery_1509\",\"detail\":\"delivery_1509 for ad_85 in scope_779 spent $2549.90 with 220 outcomes ($11.59 CPO).\"},{\"source_id\":\"secondary-report_1578\",\"detail\":\"Secondary report for delivery_1509 showing 7.53% delivery failure rate.\"},{\"source_id\":\"delivery_1510\",\"detail\":\"delivery_1510 for ad_86 in scope_779 spent $1806.20 with 310 outcomes ($5.83 CPO).\"},{\"detail\":\"Secondary report for delivery_1510 showing 8.11% delivery failure rate.\",\"source_id\":\"secondary-report_1579\"}]",
+  "rationale": "In the only eligible scope scope_778 (Hyderabad, Android), ad_86 achieved the most efficient cost per outcome at $4.16 per qualifying order (230 outcomes on $956.30 spend), while meeting the secondary limit with a 7.73% delivery failure rate (<= 10.0%). By contrast, ad_85 in scope_778 cost $9.56 per outcome. Performance evidence reveals that OS breakdown matters significantly: ad_86 strongly outperforms ad_85 on Android ($4.16 in scope_778, $5.83 in scope_779), whereas ad_85 performs better on iOS ($5.03 vs $8.69 in scope_777). Therefore, the full $120.0 budget is allocated to ad_86 in scope_778."
+ },
+ "loop_log": []
+}

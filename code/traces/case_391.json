@@ -1,0 +1,586 @@
+{
+ "case_id": "case_391",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "case_391"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "campaign_briefs/amazon.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_391",
+    "scope_1275",
+    "scope_1276"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "campaign_18"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_935",
+    "ad-limit_937",
+    "ad-limit_939",
+    "ad-limit_940",
+    "ad_220",
+    "ad_221",
+    "scope_1275"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_220",
+    "ad_221",
+    "ad_83",
+    "delivery_2229",
+    "delivery_2230",
+    "delivery_2231",
+    "outcome-report_4684",
+    "outcome-report_4685",
+    "outcome-report_4686",
+    "outcome-report_4687",
+    "outcome-report_4688",
+    "outcome-report_4689",
+    "outcome-report_5274",
+    "outcome-report_5275",
+    "scope_1275",
+    "scope_1276",
+    "secondary-report_2257",
+    "secondary-report_2258",
+    "secondary-report_2259"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_391",
+    "arm_01",
+    "arm_02",
+    "delivery_2229",
+    "delivery_2230"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2229"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2257"
+      ],
+      "label": "ad_221_arm01",
+      "outcome_report_ids": [
+       "outcome-report_5274"
+      ],
+      "value_per_outcome_usd": null
+     },
+     {
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_2258"
+      ],
+      "delivery_ids": [
+       "delivery_2230"
+      ],
+      "label": "ad_220_arm02",
+      "outcome_report_ids": [
+       "outcome-report_5275"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_220",
+    "question": "What is shown in the video?"
+   },
+   "ms": 8846,
+   "error": null,
+   "result_ids": [
+    "ad_220"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is shown in the video?",
+    "ad_id": "ad_221"
+   },
+   "ms": 5849,
+   "error": null,
+   "result_ids": [
+    "ad_221"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2229"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2229",
+    "video-segment_615",
+    "video-segment_616",
+    "video-segment_617"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2230"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2230",
+    "video-segment_618",
+    "video-segment_619",
+    "video-segment_620"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0].arms must list the recorded arm ids of ab-test_391 exactly (arm_01, arm_02), not [\"ad_221\", \"ad_220\"]; comparisons[1] (proposed) is missing arms, two arms",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "case_391"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_18",
+    "campaign_briefs/amazon.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_391",
+    "scope_1275",
+    "scope_1276"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "campaign_18"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_935",
+    "ad-limit_937",
+    "ad-limit_939",
+    "ad-limit_940",
+    "ad_220",
+    "ad_221",
+    "scope_1275"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_220",
+    "ad_221",
+    "ad_83",
+    "delivery_2229",
+    "delivery_2230",
+    "delivery_2231",
+    "outcome-report_4684",
+    "outcome-report_4685",
+    "outcome-report_4686",
+    "outcome-report_4687",
+    "outcome-report_4688",
+    "outcome-report_4689",
+    "outcome-report_5274",
+    "outcome-report_5275",
+    "scope_1275",
+    "scope_1276",
+    "secondary-report_2257",
+    "secondary-report_2258",
+    "secondary-report_2259"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_391",
+    "arm_01",
+    "arm_02",
+    "delivery_2229",
+    "delivery_2230"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2229"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2257"
+      ],
+      "label": "ad_221_arm01",
+      "outcome_report_ids": [
+       "outcome-report_5274"
+      ],
+      "value_per_outcome_usd": null
+     },
+     {
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_2258"
+      ],
+      "delivery_ids": [
+       "delivery_2230"
+      ],
+      "label": "ad_220_arm02",
+      "outcome_report_ids": [
+       "outcome-report_5275"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_220",
+    "question": "What is shown in the video?"
+   },
+   "ms": 8846,
+   "error": null,
+   "result_ids": [
+    "ad_220"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is shown in the video?",
+    "ad_id": "ad_221"
+   },
+   "ms": 5849,
+   "error": null,
+   "result_ids": [
+    "ad_221"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2229"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2229",
+    "video-segment_615",
+    "video-segment_616",
+    "video-segment_617"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2230"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2230",
+    "video-segment_618",
+    "video-segment_619",
+    "video-segment_620"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0].arms must list the recorded arm ids of ab-test_391 exactly (arm_01, arm_02), not [\"ad_221\", \"ad_220\"]; comparisons[1] (proposed) is missing arms, two arms",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1474,
+   "output_tokens": 256
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1474,
+   "output_tokens": 1273
+  }
+ ],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 13150,
+   "output": 2018,
+   "cache_read": 6087,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 10549,
+   "output": 1524,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 74.8,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "proposed_change": "Test replacing the doorstep delivery scene (00:00) with a shot focusing directly on the grocery items in the app interface.",
+    "reference": "00:00-00:03",
+    "element": "opening_scene",
+    "ad_variant_id": "ad_220"
+   }
+  ],
+  "comparisons": [
+   {
+    "comparison_id": "ab-test_391",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "varied": [
+     "creative_content"
+    ],
+    "finding": "Ad 220 (arm_02) was more efficient with a cost per outcome of $6.04, compared to $8.10 for Ad 221 (arm_01). Both passed the substitution rate limit (7.41% and 6.38% respectively). Ad 220 is recommended.",
+    "held_fixed": [
+     "audience",
+     "placement",
+     "delivery_dates",
+     "offer",
+     "destination"
+    ],
+    "status": "analyzed"
+   },
+   {
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer",
+     "destination",
+     "CTA"
+    ],
+    "varied": [
+     "opening_scene"
+    ],
+    "comparison_id": null,
+    "decision_rule": "Switch if the new opening scene lowers cost per fulfilled first order and substitution rate remains <= 10%.",
+    "status": "proposed",
+    "arms": [
+     "current opening",
+     "app-focused opening"
+    ]
+   }
+  ],
+  "rationale": "Ad 220 outperformed Ad 221 on cost per outcome while remaining under the substitution rate limit. It is the approved choice for the Atlanta tablet placement, utilizing the full cap of 160 USD as permitted by the campaign budget and scope limits. A follow-up test on the creative opening is proposed to further optimize the primary objective.",
+  "evidence_refs": [
+   {
+    "detail": "Ad 220 (arm_02), used in delivery_2230, cost $6.04 per outcome with 7.41% substitution rate, both confirmed.",
+    "source_id": "outcome-report_5275"
+   },
+   {
+    "source_id": "outcome-report_5274",
+    "detail": "Ad 221 (arm_01), used in delivery_2229, cost $8.10 per outcome with 6.38% substitution rate, both confirmed."
+   },
+   {
+    "source_id": "case_391",
+    "detail": "Scope 1275 cap is 160 USD."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_220",
+    "scope_id": "scope_1275",
+    "allocation_usd": 160.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 110,
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 6.04,
+     "status": "confirmed"
+    },
+    "spend_usd": 664.08,
+    "ad_variant_id": "ad_220",
+    "scope": {
+     "scope_id": "scope_1275"
+    },
+    "secondary": {
+     "unit": "percent",
+     "name": "substitution_rate",
+     "value": 7.41,
+     "operator": "<=",
+     "limit": 10,
+     "meets_limit": true,
+     "status": "confirmed"
+    }
+   },
+   {
+    "primary": {
+     "value": 8.1,
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "spend_usd": 664.08,
+    "secondary": {
+     "status": "confirmed",
+     "operator": "<=",
+     "limit": 10,
+     "name": "substitution_rate",
+     "value": 6.38,
+     "unit": "percent",
+     "meets_limit": true
+    },
+    "scope": {
+     "scope_id": "scope_1275"
+    },
+    "qualifying_outcomes": 82,
+    "ad_variant_id": "ad_221"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_391",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_220\",\"scope\":{\"scope_id\":\"scope_1275\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":110,\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":6.04,\"status\":\"confirmed\"},\"spend_usd\":664.08,\"ad_variant_id\":\"ad_220\",\"scope\":{\"scope_id\":\"scope_1275\"},\"secondary\":{\"unit\":\"percent\",\"name\":\"substitution_rate\",\"value\":7.41,\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true,\"status\":\"confirmed\"}},{\"primary\":{\"value\":8.1,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"spend_usd\":664.08,\"secondary\":{\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"name\":\"substitution_rate\",\"value\":6.38,\"unit\":\"percent\",\"meets_limit\":true},\"scope\":{\"scope_id\":\"scope_1275\"},\"qualifying_outcomes\":82,\"ad_variant_id\":\"ad_221\"}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Test replacing the doorstep delivery scene (00:00) with a shot focusing directly on the grocery items in the app interface.\",\"reference\":\"00:00-00:03\",\"element\":\"opening_scene\",\"ad_variant_id\":\"ad_220\"}]",
+  "comparisons_json": "[{\"comparison_id\":\"ab-test_391\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"creative_content\"],\"finding\":\"Ad 220 (arm_02) was more efficient with a cost per outcome of $6.04, compared to $8.10 for Ad 221 (arm_01). Both passed the substitution rate limit (7.41% and 6.38% respectively). Ad 220 is recommended.\",\"held_fixed\":[\"audience\",\"placement\",\"delivery_dates\",\"offer\",\"destination\"],\"status\":\"analyzed\"},{\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\"],\"varied\":[\"opening_scene\"],\"comparison_id\":null,\"decision_rule\":\"Switch if the new opening scene lowers cost per fulfilled first order and substitution rate remains <= 10%.\",\"status\":\"proposed\",\"arms\":[\"current opening\",\"app-focused opening\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Ad 220 (arm_02), used in delivery_2230, cost $6.04 per outcome with 7.41% substitution rate, both confirmed.\",\"source_id\":\"outcome-report_5275\"},{\"source_id\":\"outcome-report_5274\",\"detail\":\"Ad 221 (arm_01), used in delivery_2229, cost $8.10 per outcome with 6.38% substitution rate, both confirmed.\"},{\"source_id\":\"case_391\",\"detail\":\"Scope 1275 cap is 160 USD.\"}]",
+  "rationale": "Ad 220 outperformed Ad 221 on cost per outcome while remaining under the substitution rate limit. It is the approved choice for the Atlanta tablet placement, utilizing the full cap of 160 USD as permitted by the campaign budget and scope limits. A follow-up test on the creative opening is proposed to further optimize the primary objective."
+ },
+ "loop_log": []
+}

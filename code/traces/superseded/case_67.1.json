@@ -1,0 +1,409 @@
+{
+ "case_id": "case_67",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "case_67"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "campaign_briefs/bose.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_67",
+    "scope_349",
+    "scope_350"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "delivery_843",
+    "delivery_844",
+    "delivery_845",
+    "outcome-report_1692",
+    "outcome-report_1693",
+    "outcome-report_1694",
+    "outcome-report_1695",
+    "outcome-report_1696",
+    "outcome-report_1697",
+    "outcome-report_1698",
+    "scope_349",
+    "scope_350",
+    "secondary-report_912",
+    "secondary-report_913",
+    "secondary-report_914"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1696"
+      ],
+      "delivery_ids": [
+       "delivery_843"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_912"
+      ],
+      "label": "ad_123 in scope_349",
+      "value_per_outcome_usd": 42
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_913"
+      ],
+      "delivery_ids": [
+       "delivery_844"
+      ],
+      "value_per_outcome_usd": 42,
+      "outcome_report_ids": [
+       "outcome-report_1695"
+      ],
+      "label": "ad_124 in scope_349"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 155,
+      "ad_id": "ad_124",
+      "scope_id": "scope_349"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "case_67"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_26",
+    "campaign_briefs/bose.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_67",
+    "scope_349",
+    "scope_350"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "campaign_26"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_123",
+    "ad_124",
+    "delivery_843",
+    "delivery_844",
+    "delivery_845",
+    "outcome-report_1692",
+    "outcome-report_1693",
+    "outcome-report_1694",
+    "outcome-report_1695",
+    "outcome-report_1696",
+    "outcome-report_1697",
+    "outcome-report_1698",
+    "scope_349",
+    "scope_350",
+    "secondary-report_912",
+    "secondary-report_913",
+    "secondary-report_914"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_1696"
+      ],
+      "delivery_ids": [
+       "delivery_843"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_912"
+      ],
+      "label": "ad_123 in scope_349",
+      "value_per_outcome_usd": 42
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_913"
+      ],
+      "delivery_ids": [
+       "delivery_844"
+      ],
+      "value_per_outcome_usd": 42,
+      "outcome_report_ids": [
+       "outcome-report_1695"
+      ],
+      "label": "ad_124 in scope_349"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 155,
+      "ad_id": "ad_124",
+      "scope_id": "scope_349"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 9373,
+   "output": 8169,
+   "cache_read": 2034,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 6023,
+   "output": 1416,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 425.5,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_124",
+    "scope_id": "scope_349",
+    "allocation_usd": 155.0
+   }
+  ],
+  "creative_recommendations": [],
+  "evidence_refs": [
+   {
+    "source_id": "case_67",
+    "detail": "Net value objective, $155 budget, 8% return rate limit."
+   },
+   {
+    "detail": "Scope cap $155.",
+    "source_id": "scope_349"
+   },
+   {
+    "detail": "Final retained outcomes (80) are lower than orders placed (488) because the signed review excludes returns, unfulfilled orders, and incorrect SKUs.",
+    "source_id": "outcome-report_1696"
+   },
+   {
+    "source_id": "secondary-report_912",
+    "detail": "Return rate 5.74% over 488 orders."
+   },
+   {
+    "source_id": "outcome-report_1695",
+    "detail": "Retained outcomes: 112."
+   },
+   {
+    "detail": "Return rate 6.32% over 190 orders.",
+    "source_id": "secondary-report_913"
+   }
+  ],
+  "comparisons": [],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_349"
+    },
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "net_value",
+     "value": 2401.92
+    },
+    "ad_variant_id": "ad_123",
+    "secondary": {
+     "status": "confirmed",
+     "operator": "<=",
+     "meets_limit": true,
+     "limit": 8,
+     "name": "coastal_collection_return_rate",
+     "unit": "percent",
+     "value": 5.74
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_349"
+    },
+    "primary": {
+     "name": "net_value",
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 3745.92
+    },
+    "ad_variant_id": "ad_124",
+    "secondary": {
+     "limit": 8,
+     "value": 6.32,
+     "operator": "<=",
+     "status": "confirmed",
+     "meets_limit": true,
+     "unit": "percent",
+     "name": "coastal_collection_return_rate"
+    }
+   }
+  ],
+  "rationale": "The discrepancy for ad_123 exists because the final results exclude orders that were returned, unfulfilled, or tied to different SKUs. Ad_124 is funded in scope_349 as it delivered a higher net value while remaining under the 8% return rate limit."
+ },
+ "row": {
+  "case_id": "case_67",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_349\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_349\"},\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"net_value\",\"value\":2401.92},\"ad_variant_id\":\"ad_123\",\"secondary\":{\"status\":\"confirmed\",\"operator\":\"<=\",\"meets_limit\":true,\"limit\":8,\"name\":\"coastal_collection_return_rate\",\"unit\":\"percent\",\"value\":5.74}},{\"scope\":{\"scope_id\":\"scope_349\"},\"primary\":{\"name\":\"net_value\",\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":3745.92},\"ad_variant_id\":\"ad_124\",\"secondary\":{\"limit\":8,\"value\":6.32,\"operator\":\"<=\",\"status\":\"confirmed\",\"meets_limit\":true,\"unit\":\"percent\",\"name\":\"coastal_collection_return_rate\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_67\",\"detail\":\"Net value objective, $155 budget, 8% return rate limit.\"},{\"detail\":\"Scope cap $155.\",\"source_id\":\"scope_349\"},{\"detail\":\"Final retained outcomes (80) are lower than orders placed (488) because the signed review excludes returns, unfulfilled orders, and incorrect SKUs.\",\"source_id\":\"outcome-report_1696\"},{\"source_id\":\"secondary-report_912\",\"detail\":\"Return rate 5.74% over 488 orders.\"},{\"source_id\":\"outcome-report_1695\",\"detail\":\"Retained outcomes: 112.\"},{\"detail\":\"Return rate 6.32% over 190 orders.\",\"source_id\":\"secondary-report_913\"}]",
+  "rationale": "The discrepancy for ad_123 exists because the final results exclude orders that were returned, unfulfilled, or tied to different SKUs. Ad_124 is funded in scope_349 as it delivered a higher net value while remaining under the 8% return rate limit."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,485 @@
+{
+ "case_id": "case_162",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 5,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_162"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 71,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_162",
+    "scope_1146",
+    "scope_1147"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 18,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 14,
+   "error": null,
+   "result_ids": [
+    "ad-limit_685",
+    "ad-limit_686",
+    "ad-limit_688",
+    "ad-limit_689",
+    "ad_75",
+    "ad_76",
+    "scope_1146"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 25,
+   "error": null,
+   "result_ids": [
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "delivery_2051",
+    "delivery_2052",
+    "delivery_2053",
+    "outcome-report_4309",
+    "outcome-report_4310",
+    "outcome-report_4311",
+    "outcome-report_4312",
+    "outcome-report_4313",
+    "outcome-report_4314",
+    "scope_1146",
+    "scope_1147",
+    "secondary-report_2107",
+    "secondary-report_2108",
+    "secondary-report_2109"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 66,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4310"
+      ],
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_2107"
+      ],
+      "label": "ad_75",
+      "delivery_ids": [
+       "delivery_2051"
+      ]
+     },
+     {
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_2108"
+      ],
+      "delivery_ids": [
+       "delivery_2052"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4312"
+      ],
+      "label": "ad_76"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_75",
+      "scope_id": "scope_1146",
+      "allocation_usd": 155
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the exact caption and CTA shown in the image?",
+    "ad_id": "ad_75"
+   },
+   "ms": 3936,
+   "error": null,
+   "result_ids": [
+    "ad_75"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "case_162"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 71,
+   "error": null,
+   "result_ids": [
+    "campaign_17",
+    "campaign_briefs/renault.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_162",
+    "scope_1146",
+    "scope_1147"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 18,
+   "error": null,
+   "result_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 14,
+   "error": null,
+   "result_ids": [
+    "ad-limit_685",
+    "ad-limit_686",
+    "ad-limit_688",
+    "ad-limit_689",
+    "ad_75",
+    "ad_76",
+    "scope_1146"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 25,
+   "error": null,
+   "result_ids": [
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "delivery_2051",
+    "delivery_2052",
+    "delivery_2053",
+    "outcome-report_4309",
+    "outcome-report_4310",
+    "outcome-report_4311",
+    "outcome-report_4312",
+    "outcome-report_4313",
+    "outcome-report_4314",
+    "scope_1146",
+    "scope_1147",
+    "secondary-report_2107",
+    "secondary-report_2108",
+    "secondary-report_2109"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 66,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4310"
+      ],
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_2107"
+      ],
+      "label": "ad_75",
+      "delivery_ids": [
+       "delivery_2051"
+      ]
+     },
+     {
+      "value_per_outcome_usd": null,
+      "secondary_report_ids": [
+       "secondary-report_2108"
+      ],
+      "delivery_ids": [
+       "delivery_2052"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4312"
+      ],
+      "label": "ad_76"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "ad_id": "ad_75",
+      "scope_id": "scope_1146",
+      "allocation_usd": 155
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the exact caption and CTA shown in the image?",
+    "ad_id": "ad_75"
+   },
+   "ms": 3936,
+   "error": null,
+   "result_ids": [
+    "ad_75"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1249,
+   "output_tokens": 514
+  }
+ ],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 4,
+   "input": 14481,
+   "output": 4349,
+   "cache_read": 18257,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 10150,
+   "output": 128,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 98.4,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "reference": "RENAULT KANGOO VAN visible at the top left of the image",
+    "proposed_change": "Retain Learn More CTA and caption asking how the exact electric trim fits a route for the consideration page placement.",
+    "element": "caption and CTA",
+    "ad_variant_id": "ad_75"
+   }
+  ],
+  "comparisons": [],
+  "decision_metrics": [
+   {
+    "ad_variant_id": "ad_75",
+    "scope": {
+     "scope_id": "scope_1146"
+    },
+    "secondary": {
+     "limit": 18,
+     "name": "dealer_no_show_rate",
+     "meets_limit": true,
+     "operator": "<=",
+     "status": "confirmed",
+     "unit": "percent",
+     "value": 14
+    },
+    "qualifying_outcomes": 72,
+    "primary": {
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 6.33,
+     "status": "confirmed"
+    },
+    "spend_usd": 455.64
+   },
+   {
+    "spend_usd": 455.64,
+    "qualifying_outcomes": 72,
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.33,
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "ad_variant_id": "ad_76",
+    "secondary": {
+     "meets_limit": true,
+     "unit": "percent",
+     "operator": "<=",
+     "limit": 18,
+     "name": "dealer_no_show_rate",
+     "status": "confirmed",
+     "value": 14.29
+    },
+    "scope": {
+     "scope_id": "scope_1146"
+    }
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_162",
+    "detail": "Campaign request for Greater London consideration slot with objective cost_per_outcome."
+   },
+   {
+    "detail": "Eligible scope in Greater London with max spend cap USD 155.0.",
+    "source_id": "scope_1146"
+   },
+   {
+    "detail": "Delivery for ad_75 with cost per outcome USD 6.33 and dealer no show rate 14.0%.",
+    "source_id": "delivery_2051"
+   },
+   {
+    "detail": "Ad limit for ad_75 matching the consideration page requirement with Learn More CTA and route fit caption.",
+    "source_id": "ad-limit_686"
+   },
+   {
+    "detail": "Inspected creative for ad_75 showing RENAULT KANGOO VAN at top left.",
+    "source_id": "ad_75"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_75",
+    "scope_id": "scope_1146",
+    "allocation_usd": 155.0
+   }
+  ],
+  "rationale": "Fund ad_75 in Greater London (scope_1146) up to the USD 155.0 budget cap because it matches the consideration page destination conditions (Learn More CTA and route-fit caption) and meets the secondary dealer no-show rate limit of 18% with a confirmed rate of 14% and USD 6.33 cost per outcome."
+ },
+ "row": {
+  "case_id": "case_162",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1146\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1146\"},\"secondary\":{\"limit\":18,\"name\":\"dealer_no_show_rate\",\"meets_limit\":true,\"operator\":\"<=\",\"status\":\"confirmed\",\"unit\":\"percent\",\"value\":14},\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":6.33,\"status\":\"confirmed\"},\"spend_usd\":455.64},{\"spend_usd\":455.64,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.33,\"status\":\"confirmed\",\"unit\":\"USD\"},\"ad_variant_id\":\"ad_76\",\"secondary\":{\"meets_limit\":true,\"unit\":\"percent\",\"operator\":\"<=\",\"limit\":18,\"name\":\"dealer_no_show_rate\",\"status\":\"confirmed\",\"value\":14.29},\"scope\":{\"scope_id\":\"scope_1146\"}}]",
+  "creative_recommendations_json": "[{\"reference\":\"RENAULT KANGOO VAN visible at the top left of the image\",\"proposed_change\":\"Retain Learn More CTA and caption asking how the exact electric trim fits a route for the consideration page placement.\",\"element\":\"caption and CTA\",\"ad_variant_id\":\"ad_75\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_162\",\"detail\":\"Campaign request for Greater London consideration slot with objective cost_per_outcome.\"},{\"detail\":\"Eligible scope in Greater London with max spend cap USD 155.0.\",\"source_id\":\"scope_1146\"},{\"detail\":\"Delivery for ad_75 with cost per outcome USD 6.33 and dealer no show rate 14.0%.\",\"source_id\":\"delivery_2051\"},{\"detail\":\"Ad limit for ad_75 matching the consideration page requirement with Learn More CTA and route fit caption.\",\"source_id\":\"ad-limit_686\"},{\"detail\":\"Inspected creative for ad_75 showing RENAULT KANGOO VAN at top left.\",\"source_id\":\"ad_75\"}]",
+  "rationale": "Fund ad_75 in Greater London (scope_1146) up to the USD 155.0 budget cap because it matches the consideration page destination conditions (Learn More CTA and route-fit caption) and meets the secondary dealer no-show rate limit of 18% with a confirmed rate of 14% and USD 6.33 cost per outcome."
+ },
+ "loop_log": []
+}

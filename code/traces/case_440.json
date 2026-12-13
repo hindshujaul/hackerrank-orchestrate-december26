@@ -1,0 +1,421 @@
+{
+ "case_id": "case_440",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "case_440"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "campaign_briefs/att.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_440",
+    "scope_556",
+    "scope_557"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_710",
+    "ad-limit_711",
+    "ad-limit_712",
+    "ad_28",
+    "ad_29",
+    "scope_556"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_28",
+    "ad_29",
+    "delivery_1160",
+    "delivery_1161",
+    "delivery_1162",
+    "outcome-report_2423",
+    "outcome-report_2424",
+    "outcome-report_2425",
+    "outcome-report_2426",
+    "outcome-report_2428",
+    "outcome-report_2429",
+    "scope_556",
+    "scope_557",
+    "secondary-report_1229",
+    "secondary-report_1230",
+    "secondary-report_1231"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_28_scope_556",
+      "delivery_ids": [
+       "delivery_1160"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2424"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1229"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_2426"
+      ],
+      "delivery_ids": [
+       "delivery_1161"
+      ],
+      "label": "ad_29_scope_556",
+      "secondary_report_ids": [
+       "secondary-report_1230"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "decision_metrics for ad_29 in scope_556: spend_usd 138 but its 1 visible deliveries spent 447.08; decision_metrics for ad_29 in scope_556: qualifying_outcomes 19 is not a reported count; its visible four_distinct_lines_active_and_ports_complete reports give 64. spend_usd and qualifying_outcomes hold reported values; a projection goes in primary.value with status projected; decision_metrics for ad_28 in scope_556: spend_usd 65 but its 1 visible deliveries spent 447.08; decision_metrics for ad_28 in scope_556: qualifying_outcomes 12 is not a reported count; its visible four_distinct_lines_active_and_ports_complete reports give 88. spend_usd and qualifying_outcomes hold reported values; a projection goes in primary.value with status projected",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "case_440"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_06",
+    "campaign_briefs/att.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_440",
+    "scope_556",
+    "scope_557"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "campaign_06"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_710",
+    "ad-limit_711",
+    "ad-limit_712",
+    "ad_28",
+    "ad_29",
+    "scope_556"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_28",
+    "ad_29",
+    "delivery_1160",
+    "delivery_1161",
+    "delivery_1162",
+    "outcome-report_2423",
+    "outcome-report_2424",
+    "outcome-report_2425",
+    "outcome-report_2426",
+    "outcome-report_2428",
+    "outcome-report_2429",
+    "scope_556",
+    "scope_557",
+    "secondary-report_1229",
+    "secondary-report_1230",
+    "secondary-report_1231"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_28_scope_556",
+      "delivery_ids": [
+       "delivery_1160"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2424"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1229"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_2426"
+      ],
+      "delivery_ids": [
+       "delivery_1161"
+      ],
+      "label": "ad_29_scope_556",
+      "secondary_report_ids": [
+       "secondary-report_1230"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "decision_metrics for ad_29 in scope_556: spend_usd 138 but its 1 visible deliveries spent 447.08; decision_metrics for ad_29 in scope_556: qualifying_outcomes 19 is not a reported count; its visible four_distinct_lines_active_and_ports_complete reports give 64. spend_usd and qualifying_outcomes hold reported values; a projection goes in primary.value with status projected; decision_metrics for ad_28 in scope_556: spend_usd 65 but its 1 visible deliveries spent 447.08; decision_metrics for ad_28 in scope_556: qualifying_outcomes 12 is not a reported count; its visible four_distinct_lines_active_and_ports_complete reports give 88. spend_usd and qualifying_outcomes hold reported values; a projection goes in primary.value with status projected",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 11693,
+   "output": 6818,
+   "cache_read": 2036,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 1,
+   "input": 7968,
+   "output": 1692,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 2710.7,
+ "plan": {
+  "comparisons": [],
+  "decision_metrics": [
+   {
+    "spend_usd": 447.08,
+    "ad_variant_id": "ad_29",
+    "primary": {
+     "name": "max_confirmed_outcomes",
+     "unit": "count",
+     "status": "projected",
+     "value": 19
+    },
+    "scope": {
+     "scope_id": "scope_556"
+    },
+    "qualifying_outcomes": 64,
+    "secondary": {
+     "limit": 10,
+     "name": "number_transfer_failure_rate",
+     "operator": "<=",
+     "meets_limit": true,
+     "value": 7.46,
+     "status": "confirmed",
+     "unit": "percent"
+    }
+   },
+   {
+    "qualifying_outcomes": 88,
+    "ad_variant_id": "ad_28",
+    "spend_usd": 447.08,
+    "primary": {
+     "unit": "count",
+     "name": "max_confirmed_outcomes",
+     "value": 12,
+     "status": "projected"
+    },
+    "secondary": {
+     "limit": 10,
+     "name": "number_transfer_failure_rate",
+     "status": "confirmed",
+     "operator": "<=",
+     "value": 7.69,
+     "unit": "percent",
+     "meets_limit": true
+    },
+    "scope": {
+     "scope_id": "scope_556"
+    }
+   }
+  ],
+  "rationale": "Ad_29 is selected as it yields a higher projected household count (19) compared to Ad_28 (12) when applying the quoted budget to historical performance. Both variants pass the 10% number transfer failure rate limit.",
+  "creative_recommendations": [],
+  "evidence_refs": [
+   {
+    "detail": "Request for max outcomes in DFW with secondary limit <= 10% and specific projection logic.",
+    "source_id": "case_440"
+   },
+   {
+    "detail": "Eligible scope for Dallas-Fort Worth.",
+    "source_id": "scope_556"
+   },
+   {
+    "detail": "Signed indivisible booking for ad_29: $138.",
+    "source_id": "ad-limit_712"
+   },
+   {
+    "detail": "Signed indivisible booking for ad_28: $65.",
+    "source_id": "ad-limit_710"
+   },
+   {
+    "source_id": "delivery_1161",
+    "detail": "ad_29 historical: $447.08 spend and 64 outcomes."
+   },
+   {
+    "source_id": "secondary-report_1230",
+    "detail": "ad_29 secondary rate: 7.46%."
+   },
+   {
+    "detail": "ad_28 historical: $447.08 spend and 88 outcomes.",
+    "source_id": "delivery_1160"
+   },
+   {
+    "source_id": "secondary-report_1229",
+    "detail": "ad_28 secondary rate: 7.69%."
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_29",
+    "scope_id": "scope_556",
+    "allocation_usd": 138.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_440",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_556\"},\"allocation_usd\":138}]",
+  "unallocated_budget_usd": "7",
+  "decision_metrics_json": "[{\"spend_usd\":447.08,\"ad_variant_id\":\"ad_29\",\"primary\":{\"name\":\"max_confirmed_outcomes\",\"unit\":\"count\",\"status\":\"projected\",\"value\":19},\"scope\":{\"scope_id\":\"scope_556\"},\"qualifying_outcomes\":64,\"secondary\":{\"limit\":10,\"name\":\"number_transfer_failure_rate\",\"operator\":\"<=\",\"meets_limit\":true,\"value\":7.46,\"status\":\"confirmed\",\"unit\":\"percent\"}},{\"qualifying_outcomes\":88,\"ad_variant_id\":\"ad_28\",\"spend_usd\":447.08,\"primary\":{\"unit\":\"count\",\"name\":\"max_confirmed_outcomes\",\"value\":12,\"status\":\"projected\"},\"secondary\":{\"limit\":10,\"name\":\"number_transfer_failure_rate\",\"status\":\"confirmed\",\"operator\":\"<=\",\"value\":7.69,\"unit\":\"percent\",\"meets_limit\":true},\"scope\":{\"scope_id\":\"scope_556\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Request for max outcomes in DFW with secondary limit <= 10% and specific projection logic.\",\"source_id\":\"case_440\"},{\"detail\":\"Eligible scope for Dallas-Fort Worth.\",\"source_id\":\"scope_556\"},{\"detail\":\"Signed indivisible booking for ad_29: $138.\",\"source_id\":\"ad-limit_712\"},{\"detail\":\"Signed indivisible booking for ad_28: $65.\",\"source_id\":\"ad-limit_710\"},{\"source_id\":\"delivery_1161\",\"detail\":\"ad_29 historical: $447.08 spend and 64 outcomes.\"},{\"source_id\":\"secondary-report_1230\",\"detail\":\"ad_29 secondary rate: 7.46%.\"},{\"detail\":\"ad_28 historical: $447.08 spend and 88 outcomes.\",\"source_id\":\"delivery_1160\"},{\"source_id\":\"secondary-report_1229\",\"detail\":\"ad_28 secondary rate: 7.69%.\"}]",
+  "rationale": "Ad_29 is selected as it yields a higher projected household count (19) compared to Ad_28 (12) when applying the quoted budget to historical performance. Both variants pass the 10% number transfer failure rate limit."
+ },
+ "loop_log": []
+}

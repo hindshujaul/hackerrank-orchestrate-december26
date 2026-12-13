@@ -1,0 +1,602 @@
+{
+ "case_id": "case_71",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 5,
+ "repairs": 2,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "case_71"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "campaign_briefs/jbl.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_71",
+    "scope_1094",
+    "scope_1095"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_117",
+    "ad_118",
+    "ad_119",
+    "ad_120",
+    "ad_121",
+    "ad_122",
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "campaign_25"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_815",
+    "ad-limit_817",
+    "ad-limit_819",
+    "ad-limit_820",
+    "ad_200",
+    "ad_201",
+    "scope_1094"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "delivery_1978",
+    "delivery_1979",
+    "delivery_1980",
+    "outcome-report_4156",
+    "outcome-report_4157",
+    "outcome-report_4158",
+    "outcome-report_4159",
+    "outcome-report_4160",
+    "outcome-report_4161",
+    "outcome-report_5234",
+    "outcome-report_5235",
+    "scope_1094",
+    "scope_1095",
+    "secondary-report_2044",
+    "secondary-report_2045",
+    "secondary-report_2046"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_71",
+    "arm_01",
+    "arm_02",
+    "delivery_1978",
+    "delivery_1979"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2044"
+      ],
+      "delivery_ids": [
+       "delivery_1978"
+      ],
+      "label": "ad_200_scope_1094",
+      "outcome_report_ids": [
+       "outcome-report_5234"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_5235"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2045"
+      ],
+      "delivery_ids": [
+       "delivery_1979"
+      ],
+      "label": "ad_201_scope_1094"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_200",
+    "question": "Does this video show a side-on view of the earbud or a forward-facing view of someone running?"
+   },
+   "ms": 48503,
+   "error": null,
+   "result_ids": [
+    "ad_200"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this video show a side-on view of the earbud or a forward-facing view of someone running?",
+    "ad_id": "ad_201"
+   },
+   "ms": 1064,
+   "error": null,
+   "result_ids": [
+    "ad_201"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1094",
+      "allocation_usd": 150,
+      "ad_id": "ad_201"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_71): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0].arms must list the recorded arm ids of ab-test_71 exactly (arm_01, arm_02), not [\"arm_01 (ad_200)\", \"arm_02 (ad_201)\"]",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "case_71"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_25",
+    "campaign_briefs/jbl.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_71",
+    "scope_1094",
+    "scope_1095"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_117",
+    "ad_118",
+    "ad_119",
+    "ad_120",
+    "ad_121",
+    "ad_122",
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "campaign_25"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_815",
+    "ad-limit_817",
+    "ad-limit_819",
+    "ad-limit_820",
+    "ad_200",
+    "ad_201",
+    "scope_1094"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "delivery_1978",
+    "delivery_1979",
+    "delivery_1980",
+    "outcome-report_4156",
+    "outcome-report_4157",
+    "outcome-report_4158",
+    "outcome-report_4159",
+    "outcome-report_4160",
+    "outcome-report_4161",
+    "outcome-report_5234",
+    "outcome-report_5235",
+    "scope_1094",
+    "scope_1095",
+    "secondary-report_2044",
+    "secondary-report_2045",
+    "secondary-report_2046"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_71",
+    "arm_01",
+    "arm_02",
+    "delivery_1978",
+    "delivery_1979"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_2044"
+      ],
+      "delivery_ids": [
+       "delivery_1978"
+      ],
+      "label": "ad_200_scope_1094",
+      "outcome_report_ids": [
+       "outcome-report_5234"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_5235"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2045"
+      ],
+      "delivery_ids": [
+       "delivery_1979"
+      ],
+      "label": "ad_201_scope_1094"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_200",
+    "question": "Does this video show a side-on view of the earbud or a forward-facing view of someone running?"
+   },
+   "ms": 48503,
+   "error": null,
+   "result_ids": [
+    "ad_200"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does this video show a side-on view of the earbud or a forward-facing view of someone running?",
+    "ad_id": "ad_201"
+   },
+   "ms": 1064,
+   "error": null,
+   "result_ids": [
+    "ad_201"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1094",
+      "allocation_usd": 150,
+      "ad_id": "ad_201"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (ab-test_71): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0].arms must list the recorded arm ids of ab-test_71 exactly (arm_01, arm_02), not [\"arm_01 (ad_200)\", \"arm_02 (ad_201)\"]",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3375,
+   "output_tokens": 200
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 14882,
+   "output": 3828,
+   "cache_read": 4071,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 3,
+   "input": 20393,
+   "output": 10900,
+   "cache_read": 8134,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 2825.5,
+ "plan": {
+  "comparisons": [
+   {
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "status": "analyzed",
+    "comparison_id": "ab-test_71",
+    "finding": "Arm 02 (ad_201) was more efficient with a cost per retained order of $9.94 compared to $13.45 for Arm 01 (ad_200). Both arms passed the secondary limit with return rates of 6.35% and 6.67% respectively.",
+    "held_fixed": [
+     "audience",
+     "placement",
+     "delivery dates",
+     "qualifying cohort",
+     "offer",
+     "destination"
+    ],
+    "varied": [
+     "presentation"
+    ]
+   },
+   {
+    "status": "proposed",
+    "arms": [
+     "current opening",
+     "side-on opening"
+    ],
+    "fits_budget": false,
+    "decision_rule": "Switch if the edit lowers cost per retained order and return rate remains at or below 10% after results settle.",
+    "estimated_cost_usd": 50,
+    "varied": [
+     "opening scene"
+    ],
+    "available_for_test_usd": 0,
+    "held_fixed": [
+     "audience",
+     "placement",
+     "copy (training caption)",
+     "CTA",
+     "offer",
+     "destination"
+    ]
+   }
+  ],
+  "rationale": "Ad 201 won the trial with a lower cost per retained order ($9.94 vs $13.45) and passed the return rate limit. It satisfies the latest inventory requirements by featuring the training caption and forward-facing running footage at 00:02.25.",
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_1094"
+    },
+    "qualifying_outcomes": 51,
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 13.45
+    },
+    "ad_variant_id": "ad_200",
+    "spend_usd": 685.71,
+    "secondary": {
+     "value": 6.67,
+     "operator": "<=",
+     "meets_limit": true,
+     "limit": 10,
+     "unit": "percent",
+     "name": "eligible_soundgear_clips_return_rate",
+     "status": "confirmed"
+    }
+   },
+   {
+    "secondary": {
+     "meets_limit": true,
+     "operator": "<=",
+     "limit": 10,
+     "status": "confirmed",
+     "name": "eligible_soundgear_clips_return_rate",
+     "value": 6.35,
+     "unit": "percent"
+    },
+    "scope": {
+     "scope_id": "scope_1094"
+    },
+    "qualifying_outcomes": 69,
+    "spend_usd": 685.71,
+    "primary": {
+     "value": 9.94,
+     "unit": "USD",
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "ad_variant_id": "ad_201"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_201",
+    "scope_id": "scope_1094",
+    "allocation_usd": 150.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_71",
+    "detail": "Objective: lowest cost_per_outcome. Budget: 150.0. Cutoff: 2026-07-16."
+   },
+   {
+    "source_id": "scope_1094",
+    "detail": "Scope cap: 150.0."
+   },
+   {
+    "source_id": "outcome-report_5235",
+    "detail": "CPO $9.94, 69 outcomes, 6.35% return rate."
+   },
+   {
+    "detail": "CPO $13.45, 51 outcomes, 6.67% return rate.",
+    "source_id": "outcome-report_5234"
+   },
+   {
+    "source_id": "secondary-report_2045",
+    "detail": "Return rate 6.35% <= 10% limit."
+   },
+   {
+    "source_id": "secondary-report_2044",
+    "detail": "Return rate 6.67% <= 10% limit."
+   },
+   {
+    "source_id": "ad-limit_820",
+    "detail": "Ad limit max spend 150.0."
+   },
+   {
+    "detail": "Trial established Arm 02 (ad_201) as the winner based on CPO. Elements varied were the presentation.",
+    "source_id": "ab-test_71"
+   },
+   {
+    "detail": "Ad 201 contains training caption 'See how JBL Soundgear Clips sit on the ear during an everyday workout.' and forward-facing running footage at 00:02.25, satisfying the latest inventory note.",
+    "source_id": "ad_201"
+   },
+   {
+    "source_id": "ad_201",
+    "detail": "Side-on view of earbud visible at 00:33.71."
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "reference": "00:33.71",
+    "proposed_change": "Start the video with the side-on view of the earbud to immediately showcase the fit, before transitioning to the running footage.",
+    "ad_variant_id": "ad_201",
+    "element": "opening scene"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_71",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_201\",\"scope\":{\"scope_id\":\"scope_1094\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_1094\"},\"qualifying_outcomes\":51,\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":13.45},\"ad_variant_id\":\"ad_200\",\"spend_usd\":685.71,\"secondary\":{\"value\":6.67,\"operator\":\"<=\",\"meets_limit\":true,\"limit\":10,\"unit\":\"percent\",\"name\":\"eligible_soundgear_clips_return_rate\",\"status\":\"confirmed\"}},{\"secondary\":{\"meets_limit\":true,\"operator\":\"<=\",\"limit\":10,\"status\":\"confirmed\",\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":6.35,\"unit\":\"percent\"},\"scope\":{\"scope_id\":\"scope_1094\"},\"qualifying_outcomes\":69,\"spend_usd\":685.71,\"primary\":{\"value\":9.94,\"unit\":\"USD\",\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"ad_variant_id\":\"ad_201\"}]",
+  "creative_recommendations_json": "[{\"reference\":\"00:33.71\",\"proposed_change\":\"Start the video with the side-on view of the earbud to immediately showcase the fit, before transitioning to the running footage.\",\"ad_variant_id\":\"ad_201\",\"element\":\"opening scene\"}]",
+  "comparisons_json": "[{\"arms\":[\"arm_01\",\"arm_02\"],\"status\":\"analyzed\",\"comparison_id\":\"ab-test_71\",\"finding\":\"Arm 02 (ad_201) was more efficient with a cost per retained order of $9.94 compared to $13.45 for Arm 01 (ad_200). Both arms passed the secondary limit with return rates of 6.35% and 6.67% respectively.\",\"held_fixed\":[\"audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\"],\"varied\":[\"presentation\"]},{\"status\":\"proposed\",\"arms\":[\"current opening\",\"side-on opening\"],\"fits_budget\":false,\"decision_rule\":\"Switch if the edit lowers cost per retained order and return rate remains at or below 10% after results settle.\",\"estimated_cost_usd\":50,\"varied\":[\"opening scene\"],\"available_for_test_usd\":0,\"held_fixed\":[\"audience\",\"placement\",\"copy (training caption)\",\"CTA\",\"offer\",\"destination\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_71\",\"detail\":\"Objective: lowest cost_per_outcome. Budget: 150.0. Cutoff: 2026-07-16.\"},{\"source_id\":\"scope_1094\",\"detail\":\"Scope cap: 150.0.\"},{\"source_id\":\"outcome-report_5235\",\"detail\":\"CPO $9.94, 69 outcomes, 6.35% return rate.\"},{\"detail\":\"CPO $13.45, 51 outcomes, 6.67% return rate.\",\"source_id\":\"outcome-report_5234\"},{\"source_id\":\"secondary-report_2045\",\"detail\":\"Return rate 6.35% <= 10% limit.\"},{\"source_id\":\"secondary-report_2044\",\"detail\":\"Return rate 6.67% <= 10% limit.\"},{\"source_id\":\"ad-limit_820\",\"detail\":\"Ad limit max spend 150.0.\"},{\"detail\":\"Trial established Arm 02 (ad_201) as the winner based on CPO. Elements varied were the presentation.\",\"source_id\":\"ab-test_71\"},{\"detail\":\"Ad 201 contains training caption 'See how JBL Soundgear Clips sit on the ear during an everyday workout.' and forward-facing running footage at 00:02.25, satisfying the latest inventory note.\",\"source_id\":\"ad_201\"},{\"source_id\":\"ad_201\",\"detail\":\"Side-on view of earbud visible at 00:33.71.\"}]",
+  "rationale": "Ad 201 won the trial with a lower cost per retained order ($9.94 vs $13.45) and passed the return rate limit. It satisfies the latest inventory requirements by featuring the training caption and forward-facing running footage at 00:02.25."
+ },
+ "loop_log": []
+}

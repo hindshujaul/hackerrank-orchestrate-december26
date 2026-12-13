@@ -1,0 +1,411 @@
+{
+ "case_id": "case_571",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 2,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_04",
+    "case_571"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_04",
+    "campaign_briefs/cadbury.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_571",
+    "scope_628",
+    "scope_629"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_147",
+    "ad_148",
+    "ad_18",
+    "ad_19",
+    "ad_20",
+    "ad_21",
+    "ad_22",
+    "ad_23",
+    "campaign_04"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_123",
+    "ad_23",
+    "scope_628"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_21",
+    "ad_23",
+    "delivery_1272",
+    "delivery_1273",
+    "delivery_1274",
+    "outcome-report_2670",
+    "outcome-report_2671",
+    "outcome-report_2672",
+    "outcome-report_2673",
+    "outcome-report_2674",
+    "outcome-report_2675",
+    "outcome-report_2676",
+    "outcome-report_2677",
+    "scope_628",
+    "scope_629",
+    "secondary-report_1341",
+    "secondary-report_1342",
+    "secondary-report_1343"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1273"
+      ],
+      "label": "ad_23_scope_628",
+      "secondary_report_ids": [
+       "secondary-report_1342"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2672"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_2674"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1341"
+      ],
+      "label": "ad_21_scope_628",
+      "delivery_ids": [
+       "delivery_1272"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_04",
+    "case_571"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_04",
+    "campaign_briefs/cadbury.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_571",
+    "scope_628",
+    "scope_629"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_147",
+    "ad_148",
+    "ad_18",
+    "ad_19",
+    "ad_20",
+    "ad_21",
+    "ad_22",
+    "ad_23",
+    "campaign_04"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_123",
+    "ad_23",
+    "scope_628"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_21",
+    "ad_23",
+    "delivery_1272",
+    "delivery_1273",
+    "delivery_1274",
+    "outcome-report_2670",
+    "outcome-report_2671",
+    "outcome-report_2672",
+    "outcome-report_2673",
+    "outcome-report_2674",
+    "outcome-report_2675",
+    "outcome-report_2676",
+    "outcome-report_2677",
+    "scope_628",
+    "scope_629",
+    "secondary-report_1341",
+    "secondary-report_1342",
+    "secondary-report_1343"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1273"
+      ],
+      "label": "ad_23_scope_628",
+      "secondary_report_ids": [
+       "secondary-report_1342"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_2672"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_2674"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1341"
+      ],
+      "label": "ad_21_scope_628",
+      "delivery_ids": [
+       "delivery_1272"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 11252,
+   "output": 9052,
+   "cache_read": 2036,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1248.7,
+ "plan": {
+  "comparisons": [
+   {
+    "status": "proposed",
+    "held_fixed": [
+     "scope_628",
+     "audience",
+     "placement"
+    ],
+    "arms": [
+     "current ad_21",
+     "ad_21 with descriptive creative"
+    ],
+    "decision_rule": "Switch if the new creative achieves a lower cost per outcome and the rejected_eligible_area_claim_rate stays at or below 8% after both arms settle.",
+    "varied": [
+     "creative"
+    ]
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_23",
+    "scope_id": "scope_628",
+    "allocation_usd": 67.0
+   }
+  ],
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_628"
+    },
+    "ad_variant_id": "ad_23",
+    "secondary": {
+     "operator": "<=",
+     "value": 6.06,
+     "name": "rejected_eligible_area_claim_rate",
+     "status": "confirmed",
+     "unit": "percent",
+     "limit": 8,
+     "meets_limit": true
+    },
+    "qualifying_outcomes": 60,
+    "spend_usd": 528,
+    "primary": {
+     "value": 8.8,
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD"
+    }
+   },
+   {
+    "spend_usd": 444.6,
+    "scope": {
+     "scope_id": "scope_628"
+    },
+    "ad_variant_id": "ad_21",
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": null,
+     "unit": "USD"
+    },
+    "qualifying_outcomes": 0,
+    "secondary": {
+     "operator": "<=",
+     "unit": "percent",
+     "limit": 8,
+     "status": "confirmed",
+     "value": 5.97,
+     "meets_limit": true,
+     "name": "rejected_eligible_area_claim_rate"
+    }
+   }
+  ],
+  "rationale": "We can commit to funding ad_23 in scope_628 up to its $67.0 limit, as it is the only ad currently delivering confirmed claims while meeting the 8% secondary limit. Since ad_21 in scope_628 has a settled count of zero confirmed claims, we recommend a follow-up creative test comparing its current version to a more descriptive creative inspired by ad_23. ad_23 is capped by its $67.0 ad limit.",
+  "creative_recommendations": [
+   {
+    "proposed_change": "Replace the 6s video and vague copy with more descriptive creative (e.g., using the 10s 'Shushing Santa' video and explicit instructions to scan the poster) to drive higher claim volume.",
+    "ad_id": "ad_21",
+    "element": "creative"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_571",
+    "detail": "Case request and objective."
+   },
+   {
+    "source_id": "ad-limit_123",
+    "detail": "Eligible scope for ad_23 with an ad limit of $67.0."
+   },
+   {
+    "source_id": "outcome-report_2672",
+    "detail": "60 confirmed claims for ad_23 in scope 628."
+   },
+   {
+    "detail": "6.06% rejected rate for ad_23 in scope 628.",
+    "source_id": "secondary-report_1342"
+   },
+   {
+    "source_id": "outcome-report_2674",
+    "detail": "0 confirmed claims for ad_21 in scope 628."
+   },
+   {
+    "detail": "5.97% rejected rate for ad_21 in scope 628.",
+    "source_id": "secondary-report_1341"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_571",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_628\"},\"allocation_usd\":67}]",
+  "unallocated_budget_usd": "68",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_628\"},\"ad_variant_id\":\"ad_23\",\"secondary\":{\"operator\":\"<=\",\"value\":6.06,\"name\":\"rejected_eligible_area_claim_rate\",\"status\":\"confirmed\",\"unit\":\"percent\",\"limit\":8,\"meets_limit\":true},\"qualifying_outcomes\":60,\"spend_usd\":528,\"primary\":{\"value\":8.8,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\"}},{\"spend_usd\":444.6,\"scope\":{\"scope_id\":\"scope_628\"},\"ad_variant_id\":\"ad_21\",\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":null,\"unit\":\"USD\"},\"qualifying_outcomes\":0,\"secondary\":{\"operator\":\"<=\",\"unit\":\"percent\",\"limit\":8,\"status\":\"confirmed\",\"value\":5.97,\"meets_limit\":true,\"name\":\"rejected_eligible_area_claim_rate\"}}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Replace the 6s video and vague copy with more descriptive creative (e.g., using the 10s 'Shushing Santa' video and explicit instructions to scan the poster) to drive higher claim volume.\",\"ad_id\":\"ad_21\",\"element\":\"creative\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"held_fixed\":[\"scope_628\",\"audience\",\"placement\"],\"arms\":[\"current ad_21\",\"ad_21 with descriptive creative\"],\"decision_rule\":\"Switch if the new creative achieves a lower cost per outcome and the rejected_eligible_area_claim_rate stays at or below 8% after both arms settle.\",\"varied\":[\"creative\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_571\",\"detail\":\"Case request and objective.\"},{\"source_id\":\"ad-limit_123\",\"detail\":\"Eligible scope for ad_23 with an ad limit of $67.0.\"},{\"source_id\":\"outcome-report_2672\",\"detail\":\"60 confirmed claims for ad_23 in scope 628.\"},{\"detail\":\"6.06% rejected rate for ad_23 in scope 628.\",\"source_id\":\"secondary-report_1342\"},{\"source_id\":\"outcome-report_2674\",\"detail\":\"0 confirmed claims for ad_21 in scope 628.\"},{\"detail\":\"5.97% rejected rate for ad_21 in scope 628.\",\"source_id\":\"secondary-report_1341\"}]",
+  "rationale": "We can commit to funding ad_23 in scope_628 up to its $67.0 limit, as it is the only ad currently delivering confirmed claims while meeting the 8% secondary limit. Since ad_21 in scope_628 has a settled count of zero confirmed claims, we recommend a follow-up creative test comparing its current version to a more descriptive creative inspired by ad_23. ad_23 is capped by its $67.0 ad limit."
+ },
+ "loop_log": []
+}

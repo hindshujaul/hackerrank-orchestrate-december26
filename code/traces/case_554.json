@@ -1,0 +1,406 @@
+{
+ "case_id": "case_554",
+ "provider": "gemini",
+ "model": "gemma-4-26b-a4b-it",
+ "turns": 4,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "case_554"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "campaign_briefs/lovable.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_554",
+    "scope_617",
+    "scope_618"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "campaign_24"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "delivery_1254",
+    "delivery_1255",
+    "delivery_1256",
+    "outcome-report_2629",
+    "outcome-report_2630",
+    "outcome-report_2631",
+    "outcome-report_2632",
+    "outcome-report_2633",
+    "outcome-report_2634",
+    "outcome-report_2635",
+    "scope_617",
+    "scope_618",
+    "secondary-report_1323",
+    "secondary-report_1324",
+    "secondary-report_1325"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_2633"
+      ],
+      "delivery_ids": [
+       "delivery_1254"
+      ],
+      "label": "ad_113_scope_617",
+      "secondary_report_ids": [
+       "secondary-report_1323"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1324"
+      ],
+      "delivery_ids": [
+       "delivery_1255"
+      ],
+      "label": "ad_114_scope_617",
+      "outcome_report_ids": [
+       "outcome-report_2632"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: compute_metrics, list_case_scopes",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "case_554"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_24",
+    "campaign_briefs/lovable.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_554",
+    "scope_617",
+    "scope_618"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "campaign_24"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_113",
+    "ad_114",
+    "delivery_1254",
+    "delivery_1255",
+    "delivery_1256",
+    "outcome-report_2629",
+    "outcome-report_2630",
+    "outcome-report_2631",
+    "outcome-report_2632",
+    "outcome-report_2633",
+    "outcome-report_2634",
+    "outcome-report_2635",
+    "scope_617",
+    "scope_618",
+    "secondary-report_1323",
+    "secondary-report_1324",
+    "secondary-report_1325"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_2633"
+      ],
+      "delivery_ids": [
+       "delivery_1254"
+      ],
+      "label": "ad_113_scope_617",
+      "secondary_report_ids": [
+       "secondary-report_1323"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_1324"
+      ],
+      "delivery_ids": [
+       "delivery_1255"
+      ],
+      "label": "ad_114_scope_617",
+      "outcome_report_ids": [
+       "outcome-report_2632"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: compute_metrics, list_case_scopes",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 8440,
+   "output": 2980,
+   "cache_read": 4068,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 2,
+   "input": 12923,
+   "output": 5842,
+   "cache_read": 2033,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 883.8,
+ "plan": {
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome; Budget: $145; Cutoff: 2026-02-06.",
+    "source_id": "case_554"
+   },
+   {
+    "source_id": "scope_617",
+    "detail": "Eligible scope for US Northeast."
+   },
+   {
+    "source_id": "outcome-report_2633",
+    "detail": "Verified project count for ad 113; excludes drafts without URLs, duplicates, or failed workflows."
+   },
+   {
+    "source_id": "secondary-report_1323",
+    "detail": "7.29% failure rate for ad 113."
+   },
+   {
+    "detail": "Verified project count for ad 114.",
+    "source_id": "outcome-report_2632"
+   },
+   {
+    "detail": "7.0% failure rate for ad 114.",
+    "source_id": "secondary-report_1324"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_114",
+    "scope_id": "scope_617",
+    "allocation_usd": 145.0
+   }
+  ],
+  "creative_recommendations": [],
+  "rationale": "The discrepancy between starter projects and final results is due to the signed review process (outcome-report_2633) which excludes duplicates, projects without URLs, or those with failed workflows. The next $145 should be allocated to ad 114 in scope 617, as it achieves the lowest cost per verified project ($4.79) while maintaining a verification failure rate (7.0%) below the 10% limit.",
+  "comparisons": [],
+  "decision_metrics": [
+   {
+    "spend_usd": 689.76,
+    "primary": {
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD",
+     "value": 4.79
+    },
+    "scope": {
+     "scope_id": "scope_617"
+    },
+    "ad_variant_id": "ad_114",
+    "secondary": {
+     "meets_limit": true,
+     "status": "confirmed",
+     "unit": "percent",
+     "value": 7,
+     "operator": "<=",
+     "limit": 10,
+     "name": "post_publish_verification_failure_rate"
+    },
+    "qualifying_outcomes": 144
+   },
+   {
+    "spend_usd": 689.76,
+    "primary": {
+     "unit": "USD",
+     "value": 7.18,
+     "status": "confirmed",
+     "name": "cost_per_outcome"
+    },
+    "secondary": {
+     "unit": "percent",
+     "meets_limit": true,
+     "operator": "<=",
+     "name": "post_publish_verification_failure_rate",
+     "limit": 10,
+     "value": 7.29,
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_617"
+    },
+    "qualifying_outcomes": 96,
+    "ad_variant_id": "ad_113"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_554",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_617\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"spend_usd\":689.76,\"primary\":{\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\",\"value\":4.79},\"scope\":{\"scope_id\":\"scope_617\"},\"ad_variant_id\":\"ad_114\",\"secondary\":{\"meets_limit\":true,\"status\":\"confirmed\",\"unit\":\"percent\",\"value\":7,\"operator\":\"<=\",\"limit\":10,\"name\":\"post_publish_verification_failure_rate\"},\"qualifying_outcomes\":144},{\"spend_usd\":689.76,\"primary\":{\"unit\":\"USD\",\"value\":7.18,\"status\":\"confirmed\",\"name\":\"cost_per_outcome\"},\"secondary\":{\"unit\":\"percent\",\"meets_limit\":true,\"operator\":\"<=\",\"name\":\"post_publish_verification_failure_rate\",\"limit\":10,\"value\":7.29,\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_617\"},\"qualifying_outcomes\":96,\"ad_variant_id\":\"ad_113\"}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome; Budget: $145; Cutoff: 2026-02-06.\",\"source_id\":\"case_554\"},{\"source_id\":\"scope_617\",\"detail\":\"Eligible scope for US Northeast.\"},{\"source_id\":\"outcome-report_2633\",\"detail\":\"Verified project count for ad 113; excludes drafts without URLs, duplicates, or failed workflows.\"},{\"source_id\":\"secondary-report_1323\",\"detail\":\"7.29% failure rate for ad 113.\"},{\"detail\":\"Verified project count for ad 114.\",\"source_id\":\"outcome-report_2632\"},{\"detail\":\"7.0% failure rate for ad 114.\",\"source_id\":\"secondary-report_1324\"}]",
+  "rationale": "The discrepancy between starter projects and final results is due to the signed review process (outcome-report_2633) which excludes duplicates, projects without URLs, or those with failed workflows. The next $145 should be allocated to ad 114 in scope 617, as it achieves the lowest cost per verified project ($4.79) while maintaining a verification failure rate (7.0%) below the 10% limit."
+ },
+ "loop_log": [
+  {
+   "turn": 3,
+   "stop": "no_tool_call"
+  }
+ ]
+}

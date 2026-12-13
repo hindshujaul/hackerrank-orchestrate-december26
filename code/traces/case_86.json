@@ -1,0 +1,560 @@
+{
+ "case_id": "case_86",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_86"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_86",
+    "scope_1106",
+    "scope_1107"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_863",
+    "ad-limit_865",
+    "ad-limit_867",
+    "ad-limit_868",
+    "ad_208",
+    "ad_209",
+    "scope_1106"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_130",
+    "ad_208",
+    "ad_209",
+    "delivery_1995",
+    "delivery_1996",
+    "delivery_1997",
+    "outcome-report_4191",
+    "outcome-report_4192",
+    "outcome-report_4193",
+    "outcome-report_4194",
+    "outcome-report_4195",
+    "outcome-report_4196",
+    "outcome-report_5250",
+    "outcome-report_5251",
+    "scope_1106",
+    "scope_1107",
+    "secondary-report_2059",
+    "secondary-report_2060",
+    "secondary-report_2061"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_86",
+    "arm_01",
+    "arm_02",
+    "delivery_1995",
+    "delivery_1996"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5251"
+      ],
+      "delivery_ids": [
+       "delivery_1996"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2060"
+      ],
+      "label": "arm_01"
+     },
+     {
+      "delivery_ids": [
+       "delivery_1995"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2059"
+      ],
+      "label": "arm_02",
+      "outcome_report_ids": [
+       "outcome-report_5250"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "start_s": 0,
+    "question": "Does the opening of this video show a train rider visibly holding a Hershey's Creme Bar?",
+    "end_s": 2,
+    "ad_id": "ad_208"
+   },
+   "ms": 22327,
+   "error": null,
+   "result_ids": [
+    "ad_208"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "end_s": 2,
+    "start_s": 0,
+    "ad_id": "ad_209",
+    "question": "Does the opening of this video show a train rider visibly holding a Hershey's Creme Bar?"
+   },
+   "ms": 7505,
+   "error": null,
+   "result_ids": [
+    "ad_209"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_208, inspect_creative_ad_209; comparisons[0].arms must list the recorded arm ids of ab-test_86 exactly (arm_01, arm_02), not [\"arm_01 (ad_209)\", \"arm_02 (ad_208)\"]",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "case_86"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_27",
+    "campaign_briefs/hersheys.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_86",
+    "scope_1106",
+    "scope_1107"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_863",
+    "ad-limit_865",
+    "ad-limit_867",
+    "ad-limit_868",
+    "ad_208",
+    "ad_209",
+    "scope_1106"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_130",
+    "ad_208",
+    "ad_209",
+    "delivery_1995",
+    "delivery_1996",
+    "delivery_1997",
+    "outcome-report_4191",
+    "outcome-report_4192",
+    "outcome-report_4193",
+    "outcome-report_4194",
+    "outcome-report_4195",
+    "outcome-report_4196",
+    "outcome-report_5250",
+    "outcome-report_5251",
+    "scope_1106",
+    "scope_1107",
+    "secondary-report_2059",
+    "secondary-report_2060",
+    "secondary-report_2061"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_86",
+    "arm_01",
+    "arm_02",
+    "delivery_1995",
+    "delivery_1996"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5251"
+      ],
+      "delivery_ids": [
+       "delivery_1996"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2060"
+      ],
+      "label": "arm_01"
+     },
+     {
+      "delivery_ids": [
+       "delivery_1995"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2059"
+      ],
+      "label": "arm_02",
+      "outcome_report_ids": [
+       "outcome-report_5250"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "start_s": 0,
+    "question": "Does the opening of this video show a train rider visibly holding a Hershey's Creme Bar?",
+    "end_s": 2,
+    "ad_id": "ad_208"
+   },
+   "ms": 22327,
+   "error": null,
+   "result_ids": [
+    "ad_208"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "end_s": 2,
+    "start_s": 0,
+    "ad_id": "ad_209",
+    "question": "Does the opening of this video show a train rider visibly holding a Hershey's Creme Bar?"
+   },
+   "ms": 7505,
+   "error": null,
+   "result_ids": [
+    "ad_209"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: inspect_creative_ad_208, inspect_creative_ad_209; comparisons[0].arms must list the recorded arm ids of ab-test_86 exactly (arm_01, arm_02), not [\"arm_01 (ad_209)\", \"arm_02 (ad_208)\"]",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 1221,
+   "output_tokens": 122
+  },
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 1221,
+   "output_tokens": 110
+  }
+ ],
+ "usage": {
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 5181,
+   "output": 1940,
+   "cache_read": 2037,
+   "cache_write": 0
+  },
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 16164,
+   "output": 4797,
+   "cache_read": 2033,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 2114.9,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_208",
+    "scope_id": "scope_1106",
+    "allocation_usd": 160.0
+   }
+  ],
+  "rationale": "Ad 208 is funded because it is the most efficient creative that meets the secondary limit and matches the approved 'commuter-story' placement requirement (train rider shown at 00:00.75). It outperformed Ad 209 in both cost per outcome and substitution rate.",
+  "decision_metrics": [
+   {
+    "secondary": {
+     "limit": 10,
+     "value": 6.52,
+     "unit": "percent",
+     "status": "confirmed",
+     "meets_limit": true,
+     "operator": "<=",
+     "name": "featured_bar_substitution_rate"
+    },
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "value": 7.84
+    },
+    "spend_usd": 791.44,
+    "ad_variant_id": "ad_208",
+    "scope": {
+     "scope_id": "scope_1106"
+    },
+    "qualifying_outcomes": 101
+   },
+   {
+    "primary": {
+     "status": "confirmed",
+     "name": "cost_per_outcome",
+     "value": 10.55,
+     "unit": "USD"
+    },
+    "secondary": {
+     "name": "featured_bar_substitution_rate",
+     "meets_limit": true,
+     "status": "confirmed",
+     "limit": 10,
+     "value": 7.41,
+     "operator": "<=",
+     "unit": "percent"
+    },
+    "spend_usd": 791.44,
+    "qualifying_outcomes": 75,
+    "scope": {
+     "scope_id": "scope_1106"
+    },
+    "ad_variant_id": "ad_209"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_86",
+    "detail": "Objective: cost_per_outcome; Budget: $160; Cutoff: 2026-05-07."
+   },
+   {
+    "source_id": "scope_1106",
+    "detail": "Eligible scope with $160 cap."
+   },
+   {
+    "source_id": "outcome-report_5250",
+    "detail": "Ad 208 achieved 101 retained orders."
+   },
+   {
+    "source_id": "secondary-report_2059",
+    "detail": "Ad 208 substitution rate was 6.52%."
+   },
+   {
+    "detail": "Ad 209 achieved 75 retained orders.",
+    "source_id": "outcome-report_5251"
+   },
+   {
+    "detail": "Ad 209 substitution rate was 7.41%.",
+    "source_id": "secondary-report_2060"
+   },
+   {
+    "detail": "Commuter-story placement requires a train rider visibly holding the bar.",
+    "source_id": "ad-limit_867"
+   },
+   {
+    "detail": "Ad 208 shows a person on a train holding a Hershey's bar at 00:00.75.",
+    "source_id": "ad_208"
+   },
+   {
+    "detail": "Ad 209 does not show a train rider.",
+    "source_id": "ad_209"
+   },
+   {
+    "source_id": "ab-test_86",
+    "detail": "Comparison between arm_01 (ad_209) and arm_02 (ad_208)."
+   }
+  ],
+  "comparisons": [
+   {
+    "finding": "The 15s commuter-story video (Arm 02) was more efficient than the 6s pack shot (Arm 01), with a cost per retained order of $7.84 vs $10.55 and a lower substitution rate (6.52% vs 7.41%). Both arms passed the 10% substitution limit.",
+    "status": "analyzed",
+    "comparison_id": "ab-test_86",
+    "arms": [
+     "arm_01",
+     "arm_02"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "delivery dates",
+     "offer",
+     "destination"
+    ],
+    "varied": [
+     "15s commuter-story video versus 6s isolated pack shot"
+    ]
+   },
+   {
+    "decision_rule": "Switch if flavor-specific copy lowers cost per retained order and the substitution rate remains <= 10% after settlement.",
+    "arms": [
+     "generic copy",
+     "flavor-specific copy"
+    ],
+    "held_fixed": [
+     "commuter-story video",
+     "Northeast audience",
+     "YouTube in-feed placement",
+     "Shop Now CTA"
+    ],
+    "varied": [
+     "ad copy phrasing"
+    ],
+    "status": "proposed"
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "ad_variant_id": "ad_208",
+    "proposed_change": "Keep the commuter-story opening as it matches the approved placement context and outperformed the alternative.",
+    "element": "video opening",
+    "reference": "00:00.75"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_86",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_208\",\"scope\":{\"scope_id\":\"scope_1106\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"limit\":10,\"value\":6.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"meets_limit\":true,\"operator\":\"<=\",\"name\":\"featured_bar_substitution_rate\"},\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"value\":7.84},\"spend_usd\":791.44,\"ad_variant_id\":\"ad_208\",\"scope\":{\"scope_id\":\"scope_1106\"},\"qualifying_outcomes\":101},{\"primary\":{\"status\":\"confirmed\",\"name\":\"cost_per_outcome\",\"value\":10.55,\"unit\":\"USD\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"meets_limit\":true,\"status\":\"confirmed\",\"limit\":10,\"value\":7.41,\"operator\":\"<=\",\"unit\":\"percent\"},\"spend_usd\":791.44,\"qualifying_outcomes\":75,\"scope\":{\"scope_id\":\"scope_1106\"},\"ad_variant_id\":\"ad_209\"}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_208\",\"proposed_change\":\"Keep the commuter-story opening as it matches the approved placement context and outperformed the alternative.\",\"element\":\"video opening\",\"reference\":\"00:00.75\"}]",
+  "comparisons_json": "[{\"finding\":\"The 15s commuter-story video (Arm 02) was more efficient than the 6s pack shot (Arm 01), with a cost per retained order of $7.84 vs $10.55 and a lower substitution rate (6.52% vs 7.41%). Both arms passed the 10% substitution limit.\",\"status\":\"analyzed\",\"comparison_id\":\"ab-test_86\",\"arms\":[\"arm_01\",\"arm_02\"],\"held_fixed\":[\"audience\",\"placement\",\"delivery dates\",\"offer\",\"destination\"],\"varied\":[\"15s commuter-story video versus 6s isolated pack shot\"]},{\"decision_rule\":\"Switch if flavor-specific copy lowers cost per retained order and the substitution rate remains <= 10% after settlement.\",\"arms\":[\"generic copy\",\"flavor-specific copy\"],\"held_fixed\":[\"commuter-story video\",\"Northeast audience\",\"YouTube in-feed placement\",\"Shop Now CTA\"],\"varied\":[\"ad copy phrasing\"],\"status\":\"proposed\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_86\",\"detail\":\"Objective: cost_per_outcome; Budget: $160; Cutoff: 2026-05-07.\"},{\"source_id\":\"scope_1106\",\"detail\":\"Eligible scope with $160 cap.\"},{\"source_id\":\"outcome-report_5250\",\"detail\":\"Ad 208 achieved 101 retained orders.\"},{\"source_id\":\"secondary-report_2059\",\"detail\":\"Ad 208 substitution rate was 6.52%.\"},{\"detail\":\"Ad 209 achieved 75 retained orders.\",\"source_id\":\"outcome-report_5251\"},{\"detail\":\"Ad 209 substitution rate was 7.41%.\",\"source_id\":\"secondary-report_2060\"},{\"detail\":\"Commuter-story placement requires a train rider visibly holding the bar.\",\"source_id\":\"ad-limit_867\"},{\"detail\":\"Ad 208 shows a person on a train holding a Hershey's bar at 00:00.75.\",\"source_id\":\"ad_208\"},{\"detail\":\"Ad 209 does not show a train rider.\",\"source_id\":\"ad_209\"},{\"source_id\":\"ab-test_86\",\"detail\":\"Comparison between arm_01 (ad_209) and arm_02 (ad_208).\"}]",
+  "rationale": "Ad 208 is funded because it is the most efficient creative that meets the secondary limit and matches the approved 'commuter-story' placement requirement (train rider shown at 00:00.75). It outperformed Ad 209 in both cost per outcome and substitution rate."
+ },
+ "loop_log": []
+}

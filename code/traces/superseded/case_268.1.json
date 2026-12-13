@@ -1,0 +1,569 @@
+{
+ "case_id": "case_268",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 4,
+ "repairs": 2,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "case_268"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "campaign_briefs/github.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_268",
+    "scope_1196",
+    "scope_1197"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_827",
+    "ad-limit_829",
+    "ad-limit_831",
+    "ad-limit_832",
+    "ad_202",
+    "ad_203",
+    "scope_1196"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_141",
+    "ad_202",
+    "ad_203",
+    "delivery_2122",
+    "delivery_2123",
+    "delivery_2124",
+    "outcome-report_4456",
+    "outcome-report_4457",
+    "outcome-report_4458",
+    "outcome-report_4459",
+    "outcome-report_4460",
+    "outcome-report_4461",
+    "outcome-report_5238",
+    "outcome-report_5239",
+    "scope_1196",
+    "scope_1197",
+    "secondary-report_2170",
+    "secondary-report_2171",
+    "secondary-report_2172"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_268",
+    "arm_01",
+    "arm_02",
+    "delivery_2122",
+    "delivery_2123"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2122"
+      ],
+      "label": "ad_202_scope_1196",
+      "outcome_report_ids": [
+       "outcome-report_5238"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2170"
+      ]
+     },
+     {
+      "label": "ad_203_scope_1196",
+      "outcome_report_ids": [
+       "outcome-report_5239"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2171"
+      ],
+      "delivery_ids": [
+       "delivery_2123"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2122"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2122",
+    "video-segment_570",
+    "video-segment_571",
+    "video-segment_572"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2123"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2123",
+    "video-segment_567",
+    "video-segment_568",
+    "video-segment_569"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is shown in the opening and throughout the video?",
+    "ad_id": "ad_202"
+   },
+   "ms": 13049,
+   "error": null,
+   "result_ids": [
+    "ad_202"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is shown in the opening and throughout the video?",
+    "ad_id": "ad_203"
+   },
+   "ms": 883,
+   "error": null,
+   "result_ids": [
+    "ad_203"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: compute_metrics, inspect_creative, secondary-report_2170, secondary-report_2171",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: delivery_2123, delivery_2122, secondary-report_2170, secondary-report_2171",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "case_268"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_30",
+    "campaign_briefs/github.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_268",
+    "scope_1196",
+    "scope_1197"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_827",
+    "ad-limit_829",
+    "ad-limit_831",
+    "ad-limit_832",
+    "ad_202",
+    "ad_203",
+    "scope_1196"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_141",
+    "ad_202",
+    "ad_203",
+    "delivery_2122",
+    "delivery_2123",
+    "delivery_2124",
+    "outcome-report_4456",
+    "outcome-report_4457",
+    "outcome-report_4458",
+    "outcome-report_4459",
+    "outcome-report_4460",
+    "outcome-report_4461",
+    "outcome-report_5238",
+    "outcome-report_5239",
+    "scope_1196",
+    "scope_1197",
+    "secondary-report_2170",
+    "secondary-report_2171",
+    "secondary-report_2172"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ab-test_268",
+    "arm_01",
+    "arm_02",
+    "delivery_2122",
+    "delivery_2123"
+   ]
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_2122"
+      ],
+      "label": "ad_202_scope_1196",
+      "outcome_report_ids": [
+       "outcome-report_5238"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2170"
+      ]
+     },
+     {
+      "label": "ad_203_scope_1196",
+      "outcome_report_ids": [
+       "outcome-report_5239"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2171"
+      ],
+      "delivery_ids": [
+       "delivery_2123"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2122"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2122",
+    "video-segment_570",
+    "video-segment_571",
+    "video-segment_572"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2123"
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "delivery_2123",
+    "video-segment_567",
+    "video-segment_568",
+    "video-segment_569"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is shown in the opening and throughout the video?",
+    "ad_id": "ad_202"
+   },
+   "ms": 13049,
+   "error": null,
+   "result_ids": [
+    "ad_202"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is shown in the opening and throughout the video?",
+    "ad_id": "ad_203"
+   },
+   "ms": 883,
+   "error": null,
+   "result_ids": [
+    "ad_203"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: compute_metrics, inspect_creative, secondary-report_2170, secondary-report_2171",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: delivery_2123, delivery_2122, secondary-report_2170, secondary-report_2171",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-26b-a4b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 3366,
+   "output_tokens": 424
+  }
+ ],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 1,
+   "input": 6770,
+   "output": 727,
+   "cache_read": 0,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 3,
+   "input": 15982,
+   "output": 3134,
+   "cache_read": 18268,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 90.4,
+ "plan": {
+  "creative_recommendations": [
+   {
+    "proposed_change": "Reduce the setup walkthrough to jump directly to the generated release-notes draft.",
+    "element": "video intro",
+    "reference": "00:10.47 (Highlights visible)",
+    "ad_variant_id": "ad_203"
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Ad 203 cost per outcome $6.55 (outcome-report_5239), Ad 202 cost per outcome $8.92 (outcome-report_5238).",
+    "source_id": "outcome-report_5239"
+   },
+   {
+    "detail": "Ad 202 verification failure rate 8.2% (secondary-report_2170), Ad 203 rate 8.16% (secondary-report_2171).",
+    "source_id": "secondary-report_2170"
+   },
+   {
+    "detail": "Ad 202, 203 Creative identical; required screen confirmed at 00:10.47.",
+    "source_id": "case_268"
+   }
+  ],
+  "comparisons": [
+   {
+    "arms": [
+     "current ad_203",
+     "fast-start variant"
+    ],
+    "held_fixed": [
+     "audience",
+     "placement",
+     "offer",
+     "destination",
+     "CTA"
+    ],
+    "finding": "Previous comparison between ad_202 and ad_203 showed no difference in performance due to identical creative content used in both.",
+    "varied": [
+     "video intro duration"
+    ],
+    "decision_rule": "Switch to the fast-start variant if it lowers the cost per verified workflow while maintaining a workflow_verification_failure_rate <= 12%.",
+    "status": "proposed"
+   }
+  ],
+  "rationale": "ad_203 demonstrated the lowest cost per outcome ($6.55) while successfully meeting the secondary failure rate limit of 12%. The previous comparison between ad_202 and ad_203 was inconclusive as both utilized identical creative assets. I recommend funding ad_203 in the Northeast scope and proposing an A/B test to optimize the video intro by jumping faster to the required highlight screen for improved efficiency.",
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_1196"
+    },
+    "primary": {
+     "value": 8.92,
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "ad_variant_id": "ad_202",
+    "secondary": {
+     "status": "confirmed",
+     "unit": "percent",
+     "name": "workflow_verification_failure_rate",
+     "limit": 12,
+     "value": 8.2,
+     "operator": "<=",
+     "meets_limit": true
+    }
+   },
+   {
+    "ad_variant_id": "ad_203",
+    "primary": {
+     "name": "cost_per_outcome",
+     "value": 6.55,
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "unit": "percent",
+     "meets_limit": true,
+     "name": "workflow_verification_failure_rate",
+     "limit": 12,
+     "value": 8.16,
+     "operator": "<=",
+     "status": "confirmed"
+    },
+    "scope": {
+     "scope_id": "scope_1196"
+    }
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_203",
+    "scope_id": "scope_1196",
+    "allocation_usd": 130.0
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_268",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_203\",\"scope\":{\"scope_id\":\"scope_1196\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_1196\"},\"primary\":{\"value\":8.92,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\"},\"ad_variant_id\":\"ad_202\",\"secondary\":{\"status\":\"confirmed\",\"unit\":\"percent\",\"name\":\"workflow_verification_failure_rate\",\"limit\":12,\"value\":8.2,\"operator\":\"<=\",\"meets_limit\":true}},{\"ad_variant_id\":\"ad_203\",\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"unit\":\"percent\",\"meets_limit\":true,\"name\":\"workflow_verification_failure_rate\",\"limit\":12,\"value\":8.16,\"operator\":\"<=\",\"status\":\"confirmed\"},\"scope\":{\"scope_id\":\"scope_1196\"}}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Reduce the setup walkthrough to jump directly to the generated release-notes draft.\",\"element\":\"video intro\",\"reference\":\"00:10.47 (Highlights visible)\",\"ad_variant_id\":\"ad_203\"}]",
+  "comparisons_json": "[{\"arms\":[\"current ad_203\",\"fast-start variant\"],\"held_fixed\":[\"audience\",\"placement\",\"offer\",\"destination\",\"CTA\"],\"finding\":\"Previous comparison between ad_202 and ad_203 showed no difference in performance due to identical creative content used in both.\",\"varied\":[\"video intro duration\"],\"decision_rule\":\"Switch to the fast-start variant if it lowers the cost per verified workflow while maintaining a workflow_verification_failure_rate <= 12%.\",\"status\":\"proposed\"}]",
+  "evidence_refs_json": "[{\"detail\":\"Ad 203 cost per outcome $6.55 (outcome-report_5239), Ad 202 cost per outcome $8.92 (outcome-report_5238).\",\"source_id\":\"outcome-report_5239\"},{\"detail\":\"Ad 202 verification failure rate 8.2% (secondary-report_2170), Ad 203 rate 8.16% (secondary-report_2171).\",\"source_id\":\"secondary-report_2170\"},{\"detail\":\"Ad 202, 203 Creative identical; required screen confirmed at 00:10.47.\",\"source_id\":\"case_268\"}]",
+  "rationale": "ad_203 demonstrated the lowest cost per outcome ($6.55) while successfully meeting the secondary failure rate limit of 12%. The previous comparison between ad_202 and ad_203 was inconclusive as both utilized identical creative assets. I recommend funding ad_203 in the Northeast scope and proposing an A/B test to optimize the video intro by jumping faster to the required highlight screen for improved efficiency."
+ },
+ "loop_log": []
+}

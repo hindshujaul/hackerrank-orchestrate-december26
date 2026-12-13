@@ -1,0 +1,506 @@
+{
+ "case_id": "case_401",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 5,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "case_401"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "campaign_briefs/nvidia.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_401",
+    "scope_1423",
+    "scope_1424"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_569",
+    "ad-limit_570",
+    "ad-limit_571",
+    "ad-limit_572",
+    "ad_46",
+    "ad_47",
+    "scope_1423",
+    "scope_1424"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_46",
+    "ad_47",
+    "delivery_2428",
+    "delivery_2429",
+    "outcome-report_5091",
+    "outcome-report_5092",
+    "outcome-report_5093",
+    "outcome-report_5094",
+    "scope_1423",
+    "scope_1424",
+    "secondary-report_2439",
+    "secondary-report_2440"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5092"
+      ],
+      "label": "ad_46_scope_1423",
+      "secondary_report_ids": [
+       "secondary-report_2439"
+      ],
+      "delivery_ids": [
+       "delivery_2428"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2429"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2440"
+      ],
+      "label": "ad_47_scope_1424",
+      "outcome_report_ids": [
+       "outcome-report_5094"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 70,
+      "ad_id": "ad_46",
+      "scope_id": "scope_1423"
+     },
+     {
+      "allocation_usd": 50,
+      "scope_id": "scope_1424",
+      "ad_id": "ad_47"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the exact text of the ad copy?",
+    "ad_id": "ad_47"
+   },
+   "ms": 5499,
+   "error": null,
+   "result_ids": [
+    "ad_47"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "case_401"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_10",
+    "campaign_briefs/nvidia.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_401",
+    "scope_1423",
+    "scope_1424"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_569",
+    "ad-limit_570",
+    "ad-limit_571",
+    "ad-limit_572",
+    "ad_46",
+    "ad_47",
+    "scope_1423",
+    "scope_1424"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_46",
+    "ad_47",
+    "delivery_2428",
+    "delivery_2429",
+    "outcome-report_5091",
+    "outcome-report_5092",
+    "outcome-report_5093",
+    "outcome-report_5094",
+    "scope_1423",
+    "scope_1424",
+    "secondary-report_2439",
+    "secondary-report_2440"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_5092"
+      ],
+      "label": "ad_46_scope_1423",
+      "secondary_report_ids": [
+       "secondary-report_2439"
+      ],
+      "delivery_ids": [
+       "delivery_2428"
+      ]
+     },
+     {
+      "delivery_ids": [
+       "delivery_2429"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2440"
+      ],
+      "label": "ad_47_scope_1424",
+      "outcome_report_ids": [
+       "outcome-report_5094"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 70,
+      "ad_id": "ad_46",
+      "scope_id": "scope_1423"
+     },
+     {
+      "allocation_usd": 50,
+      "scope_id": "scope_1424",
+      "ad_id": "ad_47"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "creative_recommendations give a reference (timestamp, frame or copy detail) but this run never called inspect_creative or get_video_segments: call one for that ad and cite what it returns, or leave reference empty",
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "What is the exact text of the ad copy?",
+    "ad_id": "ad_47"
+   },
+   "ms": 5499,
+   "error": null,
+   "result_ids": [
+    "ad_47"
+   ]
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.5-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 1231,
+   "output_tokens": 508
+  }
+ ],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 3,
+   "input": 12815,
+   "output": 2075,
+   "cache_read": 12164,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 2,
+   "input": 11283,
+   "output": 1689,
+   "cache_read": 4059,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 102.3,
+ "plan": {
+  "rationale": "Funded the top-performing ads within the $120 budget and applicable ad limits. ad_46 (scope_1423) and ad_47 (scope_1424) both pass the secondary metric limit. The allocation respects the shared cap of $120. A test is proposed to refine the ad copy for better audience targeting.",
+  "decision_metrics": [
+   {
+    "scope": {
+     "scope_id": "scope_1423"
+    },
+    "ad_variant_id": "ad_46",
+    "qualifying_outcomes": 96,
+    "primary": {
+     "value": 4.52,
+     "name": "cost_per_outcome",
+     "unit": "USD",
+     "status": "confirmed"
+    },
+    "spend_usd": 434.04,
+    "secondary": {
+     "status": "confirmed",
+     "unit": "percent",
+     "name": "failed_guide_delivery_rate",
+     "meets_limit": true,
+     "value": 3.03,
+     "limit": 8,
+     "operator": "<="
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_1424"
+    },
+    "primary": {
+     "value": 6.03,
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    },
+    "secondary": {
+     "status": "confirmed",
+     "unit": "percent",
+     "name": "failed_guide_delivery_rate",
+     "operator": "<=",
+     "limit": 8,
+     "value": 5.26,
+     "meets_limit": true
+    },
+    "spend_usd": 434.04,
+    "ad_variant_id": "ad_47",
+    "qualifying_outcomes": 72
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "proposed_change": "Add explicit mention of data center planners to the opening line.",
+    "reference": "'Sizing your next AI deployment?'",
+    "element": "ad copy",
+    "ad_variant_id": "ad_47"
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_46",
+    "scope_id": "scope_1423",
+    "allocation_usd": 70.0
+   },
+   {
+    "ad_variant_id": "ad_47",
+    "scope_id": "scope_1424",
+    "allocation_usd": 50.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "case_401",
+    "detail": "$120 shared cap effective on 2026-08-18 for ad_46 and ad_47."
+   },
+   {
+    "source_id": "ad-limit_570",
+    "detail": "ad-limit_570 for ad_46 in scope_1423."
+   },
+   {
+    "detail": "ad-limit_571 for ad_47 in scope_1424.",
+    "source_id": "ad-limit_571"
+   },
+   {
+    "source_id": "outcome-report_5092",
+    "detail": "Confirmed cost per outcome and secondary rate for ad_46 via outcome-report_5092 and secondary-report_2439."
+   },
+   {
+    "detail": "Confirmed cost per outcome and secondary rate for ad_47 via outcome-report_5094 and secondary-report_2440.",
+    "source_id": "outcome-report_5094"
+   },
+   {
+    "detail": "Exact copy line from ad_47 inspection.",
+    "source_id": "ad_47"
+   }
+  ],
+  "comparisons": [
+   {
+    "arms": [
+     "original copy",
+     "explicit audience copy"
+    ],
+    "varied": [
+     "copy mentioning data center planners explicitly"
+    ],
+    "status": "proposed",
+    "decision_rule": "Switch if the explicit audience copy lowers cost per guide download and keeps failed guide delivery rate at or below 8%.",
+    "held_fixed": [
+     "CTA",
+     "image",
+     "placement",
+     "audience"
+    ]
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_401",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1423\"},\"allocation_usd\":70},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1424\"},\"allocation_usd\":50}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"scope\":{\"scope_id\":\"scope_1423\"},\"ad_variant_id\":\"ad_46\",\"qualifying_outcomes\":96,\"primary\":{\"value\":4.52,\"name\":\"cost_per_outcome\",\"unit\":\"USD\",\"status\":\"confirmed\"},\"spend_usd\":434.04,\"secondary\":{\"status\":\"confirmed\",\"unit\":\"percent\",\"name\":\"failed_guide_delivery_rate\",\"meets_limit\":true,\"value\":3.03,\"limit\":8,\"operator\":\"<=\"}},{\"scope\":{\"scope_id\":\"scope_1424\"},\"primary\":{\"value\":6.03,\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"},\"secondary\":{\"status\":\"confirmed\",\"unit\":\"percent\",\"name\":\"failed_guide_delivery_rate\",\"operator\":\"<=\",\"limit\":8,\"value\":5.26,\"meets_limit\":true},\"spend_usd\":434.04,\"ad_variant_id\":\"ad_47\",\"qualifying_outcomes\":72}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Add explicit mention of data center planners to the opening line.\",\"reference\":\"'Sizing your next AI deployment?'\",\"element\":\"ad copy\",\"ad_variant_id\":\"ad_47\"}]",
+  "comparisons_json": "[{\"arms\":[\"original copy\",\"explicit audience copy\"],\"varied\":[\"copy mentioning data center planners explicitly\"],\"status\":\"proposed\",\"decision_rule\":\"Switch if the explicit audience copy lowers cost per guide download and keeps failed guide delivery rate at or below 8%.\",\"held_fixed\":[\"CTA\",\"image\",\"placement\",\"audience\"]}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_401\",\"detail\":\"$120 shared cap effective on 2026-08-18 for ad_46 and ad_47.\"},{\"source_id\":\"ad-limit_570\",\"detail\":\"ad-limit_570 for ad_46 in scope_1423.\"},{\"detail\":\"ad-limit_571 for ad_47 in scope_1424.\",\"source_id\":\"ad-limit_571\"},{\"source_id\":\"outcome-report_5092\",\"detail\":\"Confirmed cost per outcome and secondary rate for ad_46 via outcome-report_5092 and secondary-report_2439.\"},{\"detail\":\"Confirmed cost per outcome and secondary rate for ad_47 via outcome-report_5094 and secondary-report_2440.\",\"source_id\":\"outcome-report_5094\"},{\"detail\":\"Exact copy line from ad_47 inspection.\",\"source_id\":\"ad_47\"}]",
+  "rationale": "Funded the top-performing ads within the $120 budget and applicable ad limits. ad_46 (scope_1423) and ad_47 (scope_1424) both pass the secondary metric limit. The allocation respects the shared cap of $120. A test is proposed to refine the ad copy for better audience targeting."
+ },
+ "loop_log": []
+}

@@ -1,0 +1,425 @@
+{
+ "case_id": "case_370",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "case_370"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "campaign_briefs/samsung.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_370",
+    "scope_883",
+    "scope_884"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_308",
+    "ad-limit_309",
+    "ad-limit_310",
+    "ad-limit_311",
+    "ad_41",
+    "ad_42",
+    "scope_883",
+    "scope_884"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_41",
+    "ad_42",
+    "delivery_1668",
+    "delivery_1669",
+    "outcome-report_3506",
+    "outcome-report_3507",
+    "outcome-report_3508",
+    "outcome-report_3509",
+    "scope_883",
+    "scope_884",
+    "secondary-report_1737",
+    "secondary-report_1738"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1668"
+      ],
+      "label": "Ad 41 in Scope 883",
+      "secondary_report_ids": [
+       "secondary-report_1737"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3507"
+      ]
+     },
+     {
+      "label": "Ad 42 in Scope 884",
+      "outcome_report_ids": [
+       "outcome-report_3509"
+      ],
+      "delivery_ids": [
+       "delivery_1669"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1738"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (none for this case): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "case_370"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_09",
+    "campaign_briefs/samsung.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_370",
+    "scope_883",
+    "scope_884"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_308",
+    "ad-limit_309",
+    "ad-limit_310",
+    "ad-limit_311",
+    "ad_41",
+    "ad_42",
+    "scope_883",
+    "scope_884"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_41",
+    "ad_42",
+    "delivery_1668",
+    "delivery_1669",
+    "outcome-report_3506",
+    "outcome-report_3507",
+    "outcome-report_3508",
+    "outcome-report_3509",
+    "scope_883",
+    "scope_884",
+    "secondary-report_1737",
+    "secondary-report_1738"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "delivery_ids": [
+       "delivery_1668"
+      ],
+      "label": "Ad 41 in Scope 883",
+      "secondary_report_ids": [
+       "secondary-report_1737"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_3507"
+      ]
+     },
+     {
+      "label": "Ad 42 in Scope 884",
+      "outcome_report_ids": [
+       "outcome-report_3509"
+      ],
+      "delivery_ids": [
+       "delivery_1669"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1738"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": "comparisons[0] is 'analyzed' but None is not a completed A/B test from get_ab_tests (none for this case): cite one, or make it a 'proposed' test",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 3,
+   "input": 20593,
+   "output": 6482,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 767.4,
+ "plan": {
+  "rationale": "Ad 41 is more efficient but is currently capped at $0 in scope_883. Ad 42 passes the secondary limit in scope_884 and is funded up to its $80 cap. $80 remains unallocated due to these constraints.",
+  "decision_metrics": [
+   {
+    "qualifying_outcomes": 168,
+    "scope": {
+     "scope_id": "scope_883"
+    },
+    "ad_variant_id": "ad_41",
+    "secondary": {
+     "unit": "percent",
+     "operator": "<=",
+     "status": "confirmed",
+     "name": "eligible_fold8_return_rate",
+     "limit": 10,
+     "meets_limit": true,
+     "value": 7.94
+    },
+    "spend_usd": 679.84,
+    "primary": {
+     "unit": "USD",
+     "value": 4.05,
+     "name": "cost_per_outcome",
+     "status": "confirmed"
+    }
+   },
+   {
+    "ad_variant_id": "ad_42",
+    "spend_usd": 679.84,
+    "secondary": {
+     "meets_limit": true,
+     "status": "confirmed",
+     "name": "eligible_fold8_return_rate",
+     "limit": 10,
+     "value": 4.88,
+     "unit": "percent",
+     "operator": "<="
+    },
+    "qualifying_outcomes": 120,
+    "scope": {
+     "scope_id": "scope_884"
+    },
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 5.67
+    }
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_42",
+    "scope_id": "scope_884",
+    "allocation_usd": 80.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome, Budget: 160.0, Cutoff: 2026-03-25.",
+    "source_id": "case_370"
+   },
+   {
+    "source_id": "scope_883",
+    "detail": "Scope 883 is eligible."
+   },
+   {
+    "source_id": "scope_884",
+    "detail": "Scope 884 is eligible."
+   },
+   {
+    "detail": "Ad 41 in scope_883 had 168 retained orders and a 7.94% return rate.",
+    "source_id": "outcome-report_3507"
+   },
+   {
+    "source_id": "ad-limit_309",
+    "detail": "Ad 41 in scope_883 is capped at $0.0."
+   },
+   {
+    "source_id": "outcome-report_3509",
+    "detail": "Ad 42 in scope_884 had 120 retained orders and a 4.88% return rate."
+   },
+   {
+    "detail": "Ad 42 in scope_884 is capped at $80.0.",
+    "source_id": "ad-limit_311"
+   }
+  ],
+  "creative_recommendations": [],
+  "comparisons": [
+   {
+    "arms": [
+     "Ad 42 (Quick Share)",
+     "Ad 41 (Group Chats)"
+    ],
+    "decision_rule": "Switch to Ad 41 in scope_884 if it lowers cost per retained order and the return rate stays at or below 10% after results settle.",
+    "status": "proposed",
+    "varied": [
+     "creative angle"
+    ],
+    "held_fixed": [
+     "Texas audience",
+     "copy",
+     "CTA",
+     "offer",
+     "placement"
+    ]
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_370",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_884\"},\"allocation_usd\":80}]",
+  "unallocated_budget_usd": "80",
+  "decision_metrics_json": "[{\"qualifying_outcomes\":168,\"scope\":{\"scope_id\":\"scope_883\"},\"ad_variant_id\":\"ad_41\",\"secondary\":{\"unit\":\"percent\",\"operator\":\"<=\",\"status\":\"confirmed\",\"name\":\"eligible_fold8_return_rate\",\"limit\":10,\"meets_limit\":true,\"value\":7.94},\"spend_usd\":679.84,\"primary\":{\"unit\":\"USD\",\"value\":4.05,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\"}},{\"ad_variant_id\":\"ad_42\",\"spend_usd\":679.84,\"secondary\":{\"meets_limit\":true,\"status\":\"confirmed\",\"name\":\"eligible_fold8_return_rate\",\"limit\":10,\"value\":4.88,\"unit\":\"percent\",\"operator\":\"<=\"},\"qualifying_outcomes\":120,\"scope\":{\"scope_id\":\"scope_884\"},\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":5.67}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"arms\":[\"Ad 42 (Quick Share)\",\"Ad 41 (Group Chats)\"],\"decision_rule\":\"Switch to Ad 41 in scope_884 if it lowers cost per retained order and the return rate stays at or below 10% after results settle.\",\"status\":\"proposed\",\"varied\":[\"creative angle\"],\"held_fixed\":[\"Texas audience\",\"copy\",\"CTA\",\"offer\",\"placement\"]}]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome, Budget: 160.0, Cutoff: 2026-03-25.\",\"source_id\":\"case_370\"},{\"source_id\":\"scope_883\",\"detail\":\"Scope 883 is eligible.\"},{\"source_id\":\"scope_884\",\"detail\":\"Scope 884 is eligible.\"},{\"detail\":\"Ad 41 in scope_883 had 168 retained orders and a 7.94% return rate.\",\"source_id\":\"outcome-report_3507\"},{\"source_id\":\"ad-limit_309\",\"detail\":\"Ad 41 in scope_883 is capped at $0.0.\"},{\"source_id\":\"outcome-report_3509\",\"detail\":\"Ad 42 in scope_884 had 120 retained orders and a 4.88% return rate.\"},{\"detail\":\"Ad 42 in scope_884 is capped at $80.0.\",\"source_id\":\"ad-limit_311\"}]",
+  "rationale": "Ad 41 is more efficient but is currently capped at $0 in scope_883. Ad 42 passes the secondary limit in scope_884 and is funded up to its $80 cap. $80 remains unallocated due to these constraints."
+ },
+ "loop_log": []
+}

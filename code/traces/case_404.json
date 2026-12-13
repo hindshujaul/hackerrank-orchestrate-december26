@@ -1,0 +1,627 @@
+{
+ "case_id": "case_404",
+ "provider": "gemini",
+ "model": "gemini-3.1-flash-lite",
+ "turns": 6,
+ "repairs": 1,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "case_404"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "campaign_briefs/red-bull.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_404",
+    "scope_1427",
+    "scope_1428"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_577",
+    "ad-limit_578",
+    "ad-limit_579",
+    "ad-limit_580",
+    "ad_67",
+    "ad_68",
+    "scope_1427",
+    "scope_1428"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_67",
+    "ad_68",
+    "ad_70",
+    "delivery_2433",
+    "delivery_2434",
+    "delivery_2435",
+    "outcome-report_5101",
+    "outcome-report_5102",
+    "outcome-report_5103",
+    "outcome-report_5104",
+    "outcome-report_5105",
+    "outcome-report_5106",
+    "scope_1427",
+    "scope_1428",
+    "secondary-report_2444",
+    "secondary-report_2445",
+    "secondary-report_2446"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_67_scope_1427",
+      "outcome_report_ids": [
+       "outcome-report_5102"
+      ],
+      "delivery_ids": [
+       "delivery_2433"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2444"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_5104"
+      ],
+      "label": "ad_68_scope_1428",
+      "delivery_ids": [
+       "delivery_2434"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2445"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2446"
+      ],
+      "delivery_ids": [
+       "delivery_2435"
+      ],
+      "label": "ad_70_scope_1427",
+      "outcome_report_ids": [
+       "outcome-report_5106"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_67",
+    "question": "Does the ad show retailer availability or a festive montage?"
+   },
+   "ms": 8668,
+   "error": null,
+   "result_ids": [
+    "ad_67"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the ad show retailer availability or a festive montage?",
+    "ad_id": "ad_68"
+   },
+   "ms": 53854,
+   "error": null,
+   "result_ids": [
+    "ad_68"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1427",
+      "ad_id": "ad_67",
+      "allocation_usd": 87
+     },
+     {
+      "ad_id": "ad_68",
+      "allocation_usd": 58,
+      "scope_id": "scope_1428"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 67,
+      "scope_id": "scope_1427",
+      "ad_id": "ad_67"
+     },
+     {
+      "scope_id": "scope_1428",
+      "ad_id": "ad_68",
+      "allocation_usd": 78
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: compute_metrics_results; decision_metrics for ad_67 in scope_1427: spend_usd 67 but its 1 visible deliveries spent 1137.92; decision_metrics for ad_67 in scope_1427: primary.value 6.77 does not follow from spend_usd 67 and qualifying_outcomes 168 for objective cost_per_outcome (expected about 0.40); decision_metrics for ad_68 in scope_1428: spend_usd 78 but its 1 visible deliveries spent 1137.92; decision_metrics for ad_68 in scope_1428: primary.value 10.16 does not follow from spend_usd 78 and qualifying_outcomes 112 for objective cost_per_outcome (expected about 0.70); decision_metrics for ad_70 in scope_1427: spend_usd 0 but its 1 visible deliveries spent 1137.92; decision_metrics for ad_70 in scope_1427: primary.value 4.9 does not follow from spend_usd 0 and qualifying_outcomes 232 for objective cost_per_outcome (expected about 0.00)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "case_404"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_15",
+    "campaign_briefs/red-bull.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_404",
+    "scope_1427",
+    "scope_1428"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_577",
+    "ad-limit_578",
+    "ad-limit_579",
+    "ad-limit_580",
+    "ad_67",
+    "ad_68",
+    "scope_1427",
+    "scope_1428"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_67",
+    "ad_68",
+    "ad_70",
+    "delivery_2433",
+    "delivery_2434",
+    "delivery_2435",
+    "outcome-report_5101",
+    "outcome-report_5102",
+    "outcome-report_5103",
+    "outcome-report_5104",
+    "outcome-report_5105",
+    "outcome-report_5106",
+    "scope_1427",
+    "scope_1428",
+    "secondary-report_2444",
+    "secondary-report_2445",
+    "secondary-report_2446"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "label": "ad_67_scope_1427",
+      "outcome_report_ids": [
+       "outcome-report_5102"
+      ],
+      "delivery_ids": [
+       "delivery_2433"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2444"
+      ]
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_5104"
+      ],
+      "label": "ad_68_scope_1428",
+      "delivery_ids": [
+       "delivery_2434"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2445"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2446"
+      ],
+      "delivery_ids": [
+       "delivery_2435"
+      ],
+      "label": "ad_70_scope_1427",
+      "outcome_report_ids": [
+       "outcome-report_5106"
+      ]
+     }
+    ]
+   },
+   "ms": 1,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "ad_id": "ad_67",
+    "question": "Does the ad show retailer availability or a festive montage?"
+   },
+   "ms": 8668,
+   "error": null,
+   "result_ids": [
+    "ad_67"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Does the ad show retailer availability or a festive montage?",
+    "ad_id": "ad_68"
+   },
+   "ms": 53854,
+   "error": null,
+   "result_ids": [
+    "ad_68"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "scope_id": "scope_1427",
+      "ad_id": "ad_67",
+      "allocation_usd": 87
+     },
+     {
+      "ad_id": "ad_68",
+      "allocation_usd": 58,
+      "scope_id": "scope_1428"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 67,
+      "scope_id": "scope_1427",
+      "ad_id": "ad_67"
+     },
+     {
+      "scope_id": "scope_1428",
+      "ad_id": "ad_68",
+      "allocation_usd": 78
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": "evidence_refs cite IDs no tool returned in this run: compute_metrics_results; decision_metrics for ad_67 in scope_1427: spend_usd 67 but its 1 visible deliveries spent 1137.92; decision_metrics for ad_67 in scope_1427: primary.value 6.77 does not follow from spend_usd 67 and qualifying_outcomes 168 for objective cost_per_outcome (expected about 0.40); decision_metrics for ad_68 in scope_1428: spend_usd 78 but its 1 visible deliveries spent 1137.92; decision_metrics for ad_68 in scope_1428: primary.value 10.16 does not follow from spend_usd 78 and qualifying_outcomes 112 for objective cost_per_outcome (expected about 0.70); decision_metrics for ad_70 in scope_1427: spend_usd 0 but its 1 visible deliveries spent 1137.92; decision_metrics for ad_70 in scope_1427: primary.value 4.9 does not follow from spend_usd 0 and qualifying_outcomes 232 for objective cost_per_outcome (expected about 0.00)",
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 2
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 709,
+   "output_tokens": 711
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "purpose": "inspect_creative",
+   "input_tokens": 693,
+   "output_tokens": 148
+  }
+ ],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 3,
+   "input": 12442,
+   "output": 2068,
+   "cache_read": 14204,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 3,
+   "input": 15346,
+   "output": 4137,
+   "cache_read": 16242,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 163.6,
+ "plan": {
+  "allocations": [
+   {
+    "ad_variant_id": "ad_67",
+    "scope_id": "scope_1427",
+    "allocation_usd": 67.0
+   },
+   {
+    "ad_variant_id": "ad_68",
+    "scope_id": "scope_1428",
+    "allocation_usd": 78.0
+   }
+  ],
+  "creative_recommendations": [
+   {
+    "proposed_change": "Test if showing retailer availability before the festive montage improves performance.",
+    "reference": "Proposed test awaiting approval.",
+    "element": "opening scene"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "unit": "percent",
+     "value": 5.33,
+     "name": "stock_related_cancellation_rate",
+     "limit": 8,
+     "status": "confirmed",
+     "operator": "<=",
+     "meets_limit": true
+    },
+    "scope": {
+     "scope_id": "scope_1427"
+    },
+    "ad_variant_id": "ad_67",
+    "spend_usd": 1137.92,
+    "primary": {
+     "value": 6.77,
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "unit": "USD"
+    },
+    "qualifying_outcomes": 168
+   },
+   {
+    "qualifying_outcomes": 112,
+    "scope": {
+     "scope_id": "scope_1428"
+    },
+    "primary": {
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "status": "confirmed",
+     "value": 10.16
+    },
+    "spend_usd": 1137.92,
+    "secondary": {
+     "meets_limit": true,
+     "unit": "percent",
+     "limit": 8,
+     "status": "confirmed",
+     "value": 4.88,
+     "name": "stock_related_cancellation_rate",
+     "operator": "<="
+    },
+    "ad_variant_id": "ad_68"
+   },
+   {
+    "primary": {
+     "unit": "USD",
+     "status": "confirmed",
+     "value": 4.9,
+     "name": "cost_per_outcome"
+    },
+    "ad_variant_id": "ad_70",
+    "qualifying_outcomes": 232,
+    "scope": {
+     "scope_id": "scope_1427"
+    },
+    "spend_usd": 1137.92,
+    "secondary": {
+     "unit": "percent",
+     "meets_limit": false,
+     "operator": "<=",
+     "limit": 8,
+     "status": "confirmed",
+     "value": 13.04,
+     "name": "stock_related_cancellation_rate"
+    }
+   }
+  ],
+  "comparisons": [
+   {
+    "varied": [
+     "opening scene"
+    ],
+    "finding": "The proposed test is awaiting approval and should not affect today's spend.",
+    "status": "proposed",
+    "held_fixed": [
+     "audience",
+     "placement",
+     "copy",
+     "CTA"
+    ],
+    "arms": [
+     "current creative",
+     "retailer availability shown first"
+    ],
+    "decision_rule": "Switch if the test establishes a lower cost per fulfilled featured multipack order while maintaining a stock-related cancellation rate <= 8%."
+   }
+  ],
+  "evidence_refs": [
+   {
+    "source_id": "ad-limit_577",
+    "detail": "ad-limit_577 governs scope_1427 for ad_67 with a max spend of $67.0."
+   },
+   {
+    "detail": "ad-limit_579 governs scope_1428 for ad_68 with a max spend of $83.0.",
+    "source_id": "ad-limit_579"
+   },
+   {
+    "detail": "ad_70 was rejected in scope_1427 because its stock-related cancellation rate of 13.04% exceeded the 8% limit.",
+    "source_id": "secondary-report_2446"
+   },
+   {
+    "detail": "ad_67 observed performance: $6.77 CPO with 168 outcomes from delivery_2433.",
+    "source_id": "delivery_2433"
+   },
+   {
+    "source_id": "delivery_2434",
+    "detail": "ad_68 observed performance: $10.16 CPO with 112 outcomes from delivery_2434."
+   }
+  ],
+  "rationale": "We allocate $67 to ad_67 in Greater London (scope_1427) to meet the $67.0 governing spend limit. The remaining $78 is allocated to ad_68 in the West Midlands (scope_1428), which is within its $83 limit and passes the secondary cancellation rate limit. Ad_70 is rejected due to a 13.04% cancellation rate, which exceeds the 8% maximum. The proposed creative test is awaiting approval and should not affect today's spend."
+ },
+ "row": {
+  "case_id": "case_404",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_1427\"},\"allocation_usd\":67},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_1428\"},\"allocation_usd\":78}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"unit\":\"percent\",\"value\":5.33,\"name\":\"stock_related_cancellation_rate\",\"limit\":8,\"status\":\"confirmed\",\"operator\":\"<=\",\"meets_limit\":true},\"scope\":{\"scope_id\":\"scope_1427\"},\"ad_variant_id\":\"ad_67\",\"spend_usd\":1137.92,\"primary\":{\"value\":6.77,\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"unit\":\"USD\"},\"qualifying_outcomes\":168},{\"qualifying_outcomes\":112,\"scope\":{\"scope_id\":\"scope_1428\"},\"primary\":{\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"status\":\"confirmed\",\"value\":10.16},\"spend_usd\":1137.92,\"secondary\":{\"meets_limit\":true,\"unit\":\"percent\",\"limit\":8,\"status\":\"confirmed\",\"value\":4.88,\"name\":\"stock_related_cancellation_rate\",\"operator\":\"<=\"},\"ad_variant_id\":\"ad_68\"},{\"primary\":{\"unit\":\"USD\",\"status\":\"confirmed\",\"value\":4.9,\"name\":\"cost_per_outcome\"},\"ad_variant_id\":\"ad_70\",\"qualifying_outcomes\":232,\"scope\":{\"scope_id\":\"scope_1427\"},\"spend_usd\":1137.92,\"secondary\":{\"unit\":\"percent\",\"meets_limit\":false,\"operator\":\"<=\",\"limit\":8,\"status\":\"confirmed\",\"value\":13.04,\"name\":\"stock_related_cancellation_rate\"}}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Test if showing retailer availability before the festive montage improves performance.\",\"reference\":\"Proposed test awaiting approval.\",\"element\":\"opening scene\"}]",
+  "comparisons_json": "[{\"varied\":[\"opening scene\"],\"finding\":\"The proposed test is awaiting approval and should not affect today's spend.\",\"status\":\"proposed\",\"held_fixed\":[\"audience\",\"placement\",\"copy\",\"CTA\"],\"arms\":[\"current creative\",\"retailer availability shown first\"],\"decision_rule\":\"Switch if the test establishes a lower cost per fulfilled featured multipack order while maintaining a stock-related cancellation rate <= 8%.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"ad-limit_577\",\"detail\":\"ad-limit_577 governs scope_1427 for ad_67 with a max spend of $67.0.\"},{\"detail\":\"ad-limit_579 governs scope_1428 for ad_68 with a max spend of $83.0.\",\"source_id\":\"ad-limit_579\"},{\"detail\":\"ad_70 was rejected in scope_1427 because its stock-related cancellation rate of 13.04% exceeded the 8% limit.\",\"source_id\":\"secondary-report_2446\"},{\"detail\":\"ad_67 observed performance: $6.77 CPO with 168 outcomes from delivery_2433.\",\"source_id\":\"delivery_2433\"},{\"source_id\":\"delivery_2434\",\"detail\":\"ad_68 observed performance: $10.16 CPO with 112 outcomes from delivery_2434.\"}]",
+  "rationale": "We allocate $67 to ad_67 in Greater London (scope_1427) to meet the $67.0 governing spend limit. The remaining $78 is allocated to ad_68 in the West Midlands (scope_1428), which is within its $83 limit and passes the secondary cancellation rate limit. Ad_70 is rejected due to a 13.04% cancellation rate, which exceeds the 8% maximum. The proposed creative test is awaiting approval and should not affect today's spend."
+ },
+ "loop_log": []
+}

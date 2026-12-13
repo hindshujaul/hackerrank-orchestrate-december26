@@ -1,0 +1,405 @@
+{
+ "case_id": "case_177",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "case_177"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "campaign_briefs/barnes-and-noble.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_177",
+    "scope_408"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "campaign_11"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_89",
+    "ad_51",
+    "scope_408"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_50",
+    "ad_51",
+    "delivery_935",
+    "delivery_936",
+    "outcome-report_1907",
+    "outcome-report_1908",
+    "outcome-report_1909",
+    "outcome-report_1910",
+    "outcome-report_1911",
+    "scope_408",
+    "secondary-report_1004",
+    "secondary-report_1005"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1004"
+      ],
+      "delivery_ids": [
+       "delivery_935"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1911"
+      ],
+      "value_per_outcome_usd": 26,
+      "label": "ad_50"
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1909"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1005"
+      ],
+      "label": "ad_51",
+      "value_per_outcome_usd": 26,
+      "delivery_ids": [
+       "delivery_936"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 125,
+      "scope_id": "scope_408",
+      "ad_id": "ad_50"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "case_177"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_11",
+    "campaign_briefs/barnes-and-noble.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_177",
+    "scope_408"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "campaign_11"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad-limit_89",
+    "ad_51",
+    "scope_408"
+   ]
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_50",
+    "ad_51",
+    "delivery_935",
+    "delivery_936",
+    "outcome-report_1907",
+    "outcome-report_1908",
+    "outcome-report_1909",
+    "outcome-report_1910",
+    "outcome-report_1911",
+    "scope_408",
+    "secondary-report_1004",
+    "secondary-report_1005"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "secondary_report_ids": [
+       "secondary-report_1004"
+      ],
+      "delivery_ids": [
+       "delivery_935"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_1911"
+      ],
+      "value_per_outcome_usd": 26,
+      "label": "ad_50"
+     },
+     {
+      "outcome_report_ids": [
+       "outcome-report_1909"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_1005"
+      ],
+      "label": "ad_51",
+      "value_per_outcome_usd": 26,
+      "delivery_ids": [
+       "delivery_936"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 125,
+      "scope_id": "scope_408",
+      "ad_id": "ad_50"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [],
+ "usage": {
+  "gemini-3.5-flash-lite": {
+   "calls": 2,
+   "input": 9046,
+   "output": 2717,
+   "cache_read": 4054,
+   "cache_write": 0
+  },
+  "gemini-3.1-flash-lite": {
+   "calls": 1,
+   "input": 6760,
+   "output": 930,
+   "cache_read": 0,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 63.7,
+ "plan": {
+  "decision_metrics": [
+   {
+    "primary": {
+     "qualifying_outcomes": 22,
+     "spend_usd": 119.68,
+     "status": "confirmed",
+     "value": 452.32,
+     "name": "net_value",
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_408"
+    },
+    "ad_variant_id": "ad_50",
+    "secondary": {
+     "value": 6.06,
+     "name": "late_gift_delivery_rate",
+     "unit": "percent",
+     "meets_limit": true,
+     "operator": "<=",
+     "status": "confirmed",
+     "limit": 8
+    }
+   },
+   {
+    "scope": {
+     "scope_id": "scope_408"
+    },
+    "secondary": {
+     "limit": 8,
+     "value": 5.68,
+     "status": "confirmed",
+     "meets_limit": true,
+     "operator": "<=",
+     "name": "late_gift_delivery_rate",
+     "unit": "percent"
+    },
+    "ad_variant_id": "ad_51",
+    "primary": {
+     "status": "confirmed",
+     "qualifying_outcomes": 13,
+     "value": 218.32,
+     "spend_usd": 119.68,
+     "name": "net_value",
+     "unit": "USD"
+    }
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope_id": "scope_408",
+    "allocation_usd": 125.0
+   }
+  ],
+  "rationale": "Commit the remaining $125 to ad_50 in scope_408. Both ad_50 and ad_51 exceed the 11-outcome confirmation threshold, but ad_50 yields a higher net value ($452.32 vs $218.32) while satisfying the 8% late delivery rate limit.",
+  "evidence_refs": [
+   {
+    "source_id": "case_177",
+    "detail": "Request for net contribution from retained eligible playsets, budget $125."
+   },
+   {
+    "source_id": "outcome-report_1911",
+    "detail": "ad_50 delivered 22 confirmed retained eligible playset orders with $452.32 net value."
+   },
+   {
+    "source_id": "secondary-report_1004",
+    "detail": "ad_50 late gift delivery rate is 6.06%, meeting the <= 8% limit."
+   },
+   {
+    "source_id": "outcome-report_1909",
+    "detail": "ad_51 delivered 13 confirmed retained eligible playset orders with $218.32 net value."
+   },
+   {
+    "source_id": "secondary-report_1005",
+    "detail": "ad_51 late gift delivery rate is 5.68%, meeting the <= 8% limit."
+   }
+  ],
+  "comparisons": [],
+  "creative_recommendations": []
+ },
+ "row": {
+  "case_id": "case_177",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_408\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"primary\":{\"qualifying_outcomes\":22,\"spend_usd\":119.68,\"status\":\"confirmed\",\"value\":452.32,\"name\":\"net_value\",\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_408\"},\"ad_variant_id\":\"ad_50\",\"secondary\":{\"value\":6.06,\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\",\"meets_limit\":true,\"operator\":\"<=\",\"status\":\"confirmed\",\"limit\":8}},{\"scope\":{\"scope_id\":\"scope_408\"},\"secondary\":{\"limit\":8,\"value\":5.68,\"status\":\"confirmed\",\"meets_limit\":true,\"operator\":\"<=\",\"name\":\"late_gift_delivery_rate\",\"unit\":\"percent\"},\"ad_variant_id\":\"ad_51\",\"primary\":{\"status\":\"confirmed\",\"qualifying_outcomes\":13,\"value\":218.32,\"spend_usd\":119.68,\"name\":\"net_value\",\"unit\":\"USD\"}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_177\",\"detail\":\"Request for net contribution from retained eligible playsets, budget $125.\"},{\"source_id\":\"outcome-report_1911\",\"detail\":\"ad_50 delivered 22 confirmed retained eligible playset orders with $452.32 net value.\"},{\"source_id\":\"secondary-report_1004\",\"detail\":\"ad_50 late gift delivery rate is 6.06%, meeting the <= 8% limit.\"},{\"source_id\":\"outcome-report_1909\",\"detail\":\"ad_51 delivered 13 confirmed retained eligible playset orders with $218.32 net value.\"},{\"source_id\":\"secondary-report_1005\",\"detail\":\"ad_51 late gift delivery rate is 5.68%, meeting the <= 8% limit.\"}]",
+  "rationale": "Commit the remaining $125 to ad_50 in scope_408. Both ad_50 and ad_51 exceed the 11-outcome confirmation threshold, but ad_50 yields a higher net value ($452.32 vs $218.32) while satisfying the 8% late delivery rate limit."
+ },
+ "loop_log": []
+}

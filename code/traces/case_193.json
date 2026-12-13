@@ -1,0 +1,513 @@
+{
+ "case_id": "case_193",
+ "provider": "gemini",
+ "model": "gemma-4-31b-it",
+ "turns": 3,
+ "repairs": 0,
+ "unresolved_issues": [],
+ "tool_calls": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "case_193"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "campaign_briefs/chagee.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_193",
+    "scope_1163",
+    "scope_1164",
+    "scope_1165"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "delivery_2075",
+    "delivery_2076",
+    "delivery_2077",
+    "delivery_2078",
+    "outcome-report_4359",
+    "outcome-report_4360",
+    "outcome-report_4361",
+    "outcome-report_4362",
+    "outcome-report_4363",
+    "outcome-report_4364",
+    "outcome-report_4365",
+    "outcome-report_4366",
+    "scope_1163",
+    "scope_1164",
+    "scope_1165",
+    "secondary-report_2128",
+    "secondary-report_2129",
+    "secondary-report_2130"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4360"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2128"
+      ],
+      "label": "ad_102_scope_1164",
+      "delivery_ids": [
+       "delivery_2075"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2129"
+      ],
+      "label": "ad_101_scope_1164",
+      "delivery_ids": [
+       "delivery_2076"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4362"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_105",
+    "campaign_22",
+    "delivery_740",
+    "delivery_741",
+    "outcome-report_1081",
+    "outcome-report_1082",
+    "outcome-report_1083",
+    "outcome-report_1084",
+    "scope_277",
+    "scope_278",
+    "secondary-report_602",
+    "secondary-report_603"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Describe the image details and style of this ad.",
+    "ad_id": "ad_105"
+   },
+   "ms": 59242,
+   "error": null,
+   "result_ids": [
+    "ad_105"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 135,
+      "scope_id": "scope_1164",
+      "ad_id": "ad_102"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "trace": [
+  {
+   "tool": "get_request",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "case_193"
+   ]
+  },
+  {
+   "tool": "get_campaign_brief",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "campaign_22",
+    "campaign_briefs/chagee.md"
+   ]
+  },
+  {
+   "tool": "list_case_scopes",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "case_193",
+    "scope_1163",
+    "scope_1164",
+    "scope_1165"
+   ]
+  },
+  {
+   "tool": "list_ads",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "query_performance",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": [
+    "ad_101",
+    "ad_102",
+    "delivery_2075",
+    "delivery_2076",
+    "delivery_2077",
+    "delivery_2078",
+    "outcome-report_4359",
+    "outcome-report_4360",
+    "outcome-report_4361",
+    "outcome-report_4362",
+    "outcome-report_4363",
+    "outcome-report_4364",
+    "outcome-report_4365",
+    "outcome-report_4366",
+    "scope_1163",
+    "scope_1164",
+    "scope_1165",
+    "secondary-report_2128",
+    "secondary-report_2129",
+    "secondary-report_2130"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {},
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "compute_metrics",
+   "args": {
+    "groups": [
+     {
+      "outcome_report_ids": [
+       "outcome-report_4360"
+      ],
+      "secondary_report_ids": [
+       "secondary-report_2128"
+      ],
+      "label": "ad_102_scope_1164",
+      "delivery_ids": [
+       "delivery_2075"
+      ]
+     },
+     {
+      "secondary_report_ids": [
+       "secondary-report_2129"
+      ],
+      "label": "ad_101_scope_1164",
+      "delivery_ids": [
+       "delivery_2076"
+      ],
+      "outcome_report_ids": [
+       "outcome-report_4362"
+      ]
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "get_peer_benchmarks",
+   "args": {},
+   "ms": 1,
+   "error": null,
+   "result_ids": [
+    "ad_105",
+    "campaign_22",
+    "delivery_740",
+    "delivery_741",
+    "outcome-report_1081",
+    "outcome-report_1082",
+    "outcome-report_1083",
+    "outcome-report_1084",
+    "scope_277",
+    "scope_278",
+    "secondary-report_602",
+    "secondary-report_603"
+   ]
+  },
+  {
+   "tool": "inspect_creative",
+   "args": {
+    "question": "Describe the image details and style of this ad.",
+    "ad_id": "ad_105"
+   },
+   "ms": 59242,
+   "error": null,
+   "result_ids": [
+    "ad_105"
+   ]
+  },
+  {
+   "tool": "check_allocation",
+   "args": {
+    "allocations": [
+     {
+      "allocation_usd": 135,
+      "scope_id": "scope_1164",
+      "ad_id": "ad_102"
+     }
+    ]
+   },
+   "ms": 0,
+   "error": null,
+   "result_ids": []
+  },
+  {
+   "tool": "submit_plan",
+   "args": {
+    "n_alloc": 1
+   },
+   "error": null,
+   "result_ids": []
+  }
+ ],
+ "vision_usage": [
+  {
+   "model": "gemma-4-31b-it",
+   "purpose": "inspect_creative",
+   "input_tokens": 404,
+   "output_tokens": 909
+  }
+ ],
+ "usage": {
+  "gemma-4-31b-it": {
+   "calls": 2,
+   "input": 7362,
+   "output": 4387,
+   "cache_read": 8142,
+   "cache_write": 0
+  },
+  "gemma-4-26b-a4b-it": {
+   "calls": 1,
+   "input": 6604,
+   "output": 4596,
+   "cache_read": 2034,
+   "cache_write": 0
+  }
+ },
+ "wall_s": 1230.8,
+ "plan": {
+  "comparisons": [],
+  "rationale": "Gong cha Vietnam can provide an engagement target using its 'next_step_started' event (approx. 0.40% rate). Ad 102 in scope 1164 is funded as the top performer with a cost per outcome of $3.92 and a cancellation rate of 4.35%, which is within the 8% limit. The full budget of $135 is allocated to this placement.",
+  "creative_recommendations": [
+   {
+    "proposed_change": "Use a bright, festive themed background and style the drinks with complementary treats like cookie crumbles and chocolate sandwich cookies to increase visual appeal.",
+    "element": "visual styling",
+    "ad_variant_id": null,
+    "reference": "three light-green drinks... with dark cookie crumbles on top, chocolate sandwich cookies"
+   }
+  ],
+  "decision_metrics": [
+   {
+    "secondary": {
+     "limit": 8,
+     "status": "confirmed",
+     "name": "paid_pickup_cancellation_rate",
+     "value": 4.35,
+     "operator": "<=",
+     "unit": "percent",
+     "meets_limit": true
+    },
+    "primary": {
+     "status": "confirmed",
+     "unit": "USD",
+     "name": "cost_per_outcome",
+     "value": 3.92
+    },
+    "scope": {
+     "scope_id": "scope_1164"
+    },
+    "qualifying_outcomes": 152,
+    "ad_variant_id": "ad_102",
+    "spend_usd": 596.32
+   },
+   {
+    "spend_usd": 596.32,
+    "qualifying_outcomes": 120,
+    "primary": {
+     "status": "confirmed",
+     "value": 4.97,
+     "name": "cost_per_outcome",
+     "unit": "USD"
+    },
+    "scope": {
+     "scope_id": "scope_1164"
+    },
+    "ad_variant_id": "ad_101",
+    "secondary": {
+     "name": "paid_pickup_cancellation_rate",
+     "value": 5.56,
+     "status": "confirmed",
+     "meets_limit": true,
+     "operator": "<=",
+     "unit": "percent",
+     "limit": 8
+    }
+   }
+  ],
+  "allocations": [
+   {
+    "ad_variant_id": "ad_102",
+    "scope_id": "scope_1164",
+    "allocation_usd": 135.0
+   }
+  ],
+  "evidence_refs": [
+   {
+    "detail": "Objective: cost_per_outcome, Budget: $135, Cutoff: 2026-07-26.",
+    "source_id": "case_193"
+   },
+   {
+    "detail": "Scope 1164 is eligible with a $135 cap.",
+    "source_id": "scope_1164"
+   },
+   {
+    "detail": "Ad 102 had 152 fulfilled paid featured-drink orders.",
+    "source_id": "outcome-report_4360"
+   },
+   {
+    "detail": "Ad 102 paid pickup cancellation rate was 4.35% (13/299).",
+    "source_id": "secondary-report_2128"
+   },
+   {
+    "source_id": "outcome-report_4362",
+    "detail": "Ad 101 had 120 fulfilled paid featured-drink orders."
+   },
+   {
+    "source_id": "secondary-report_2129",
+    "detail": "Ad 101 paid pickup cancellation rate was 5.56% (24/432)."
+   },
+   {
+    "source_id": "outcome-report_1081",
+    "detail": "Gong cha Vietnam engagement: 944 total next_step_started over 238,717 impressions (~0.40% rate)."
+   },
+   {
+    "detail": "Gong cha Vietnam engagement: 944 total next_step_started over 238,717 impressions (~0.40% rate).",
+    "source_id": "outcome-report_1083"
+   },
+   {
+    "detail": "Peer ad 105 features festive light blue background, cookie crumbles, and chocolate sandwich cookies.",
+    "source_id": "ad_105"
+   }
+  ]
+ },
+ "row": {
+  "case_id": "case_193",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_1164\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": "0",
+  "decision_metrics_json": "[{\"secondary\":{\"limit\":8,\"status\":\"confirmed\",\"name\":\"paid_pickup_cancellation_rate\",\"value\":4.35,\"operator\":\"<=\",\"unit\":\"percent\",\"meets_limit\":true},\"primary\":{\"status\":\"confirmed\",\"unit\":\"USD\",\"name\":\"cost_per_outcome\",\"value\":3.92},\"scope\":{\"scope_id\":\"scope_1164\"},\"qualifying_outcomes\":152,\"ad_variant_id\":\"ad_102\",\"spend_usd\":596.32},{\"spend_usd\":596.32,\"qualifying_outcomes\":120,\"primary\":{\"status\":\"confirmed\",\"value\":4.97,\"name\":\"cost_per_outcome\",\"unit\":\"USD\"},\"scope\":{\"scope_id\":\"scope_1164\"},\"ad_variant_id\":\"ad_101\",\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.56,\"status\":\"confirmed\",\"meets_limit\":true,\"operator\":\"<=\",\"unit\":\"percent\",\"limit\":8}}]",
+  "creative_recommendations_json": "[{\"proposed_change\":\"Use a bright, festive themed background and style the drinks with complementary treats like cookie crumbles and chocolate sandwich cookies to increase visual appeal.\",\"element\":\"visual styling\",\"ad_variant_id\":null,\"reference\":\"three light-green drinks... with dark cookie crumbles on top, chocolate sandwich cookies\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"detail\":\"Objective: cost_per_outcome, Budget: $135, Cutoff: 2026-07-26.\",\"source_id\":\"case_193\"},{\"detail\":\"Scope 1164 is eligible with a $135 cap.\",\"source_id\":\"scope_1164\"},{\"detail\":\"Ad 102 had 152 fulfilled paid featured-drink orders.\",\"source_id\":\"outcome-report_4360\"},{\"detail\":\"Ad 102 paid pickup cancellation rate was 4.35% (13/299).\",\"source_id\":\"secondary-report_2128\"},{\"source_id\":\"outcome-report_4362\",\"detail\":\"Ad 101 had 120 fulfilled paid featured-drink orders.\"},{\"source_id\":\"secondary-report_2129\",\"detail\":\"Ad 101 paid pickup cancellation rate was 5.56% (24/432).\"},{\"source_id\":\"outcome-report_1081\",\"detail\":\"Gong cha Vietnam engagement: 944 total next_step_started over 238,717 impressions (~0.40% rate).\"},{\"detail\":\"Gong cha Vietnam engagement: 944 total next_step_started over 238,717 impressions (~0.40% rate).\",\"source_id\":\"outcome-report_1083\"},{\"detail\":\"Peer ad 105 features festive light blue background, cookie crumbles, and chocolate sandwich cookies.\",\"source_id\":\"ad_105\"}]",
+  "rationale": "Gong cha Vietnam can provide an engagement target using its 'next_step_started' event (approx. 0.40% rate). Ad 102 in scope 1164 is funded as the top performer with a cost per outcome of $3.92 and a cancellation rate of 4.35%, which is within the 8% limit. The full budget of $135 is allocated to this placement."
+ },
+ "loop_log": []
+}
